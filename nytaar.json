@@ -1,5 +1,5 @@
 {
- "bygget": "2026-11-29T21:13:55+13:00",
+ "bygget": "2026-11-29T21:19:54+13:00",
  "tilbud_pct": 30,
  "maal_pp": 2000,
  "noegletal": {
@@ -18,7 +18,7 @@
    "titel": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag"
   },
   "tjekket_fra": "2026-11-29T15:45:00+13:00",
-  "tjekket_til": "2026-11-29T08:10:28+00:00"
+  "tjekket_til": "2026-11-29T09:14:00+01:00"
  },
  "omraader": [
   {
@@ -320,13 +320,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "optaget i de ønskede dage ifølge udbyderens kalender",
-     "tjekket": "2026-11-29T07, 55:04.263770+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "optaget",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": null,
      "adresse": null,
-     "note": "Begge ønskede perioder kan ikke gennemføres ifølge den offentlige kalender. 29., 30. og 31.12 har kode 2 for utilgængelig. 01. og 02.01 har kode 5 for ledig. Kodernes betydning er verificeret i sidens egen JavaScript. Derfor gives ingen pris som muligt ophold. Den nu læste annonce viser 749 SEK pr. døgn og 4.200 SEK pr. uge. Det tidligere 699 SEK spor er ikke genfundet og bruges ikke. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring påkrævet. Sauna og første portion brænde med, ekstra brænde 50 SEK pr. påfyldning. Udlejerens telefon og e-mail er ikke offentliggjort. Kontaktlink findes på annoncen. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. 20.12 til 31.12 er utilgængelige, 1. til 3.1 ledige, 4. til 6.1 utilgængelige. Intet treognatsvindue med nytårsaften inden for 26.12 til 4.1 er ledigt. Pris 749 SEK pr. døgn og 4.200 SEK pr. uge uden sæsonforskel. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring. Ekstra brænde 50 SEK. Dagene står som Ej tillgängligt, ikke som Bokat. Om de er udlejet andetsteds ses ikke, så spørg via annoncens kontaktlink. Telefon og e-mail er ikke offentliggjort. Ingen formular udfyldt.",
      "by": "Jönköping"
     },
     {
@@ -339,13 +339,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "optaget i de ønskede dage ifølge udbyderens kalender",
-     "tjekket": "2026-11-29T07, 55:04.263770+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "optaget",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": null,
      "adresse": null,
-     "note": "Begge ønskede perioder kan ikke gennemføres ifølge den offentlige kalender. 29., 30. og 31.12 har kode 2 for utilgængelig. 01. og 02.01 har kode 5 for ledig. Kodernes betydning er verificeret i sidens egen JavaScript. Derfor gives ingen pris som muligt ophold. Den nu læste annonce viser 749 SEK pr. døgn og 4.200 SEK pr. uge. Det tidligere 699 SEK spor er ikke genfundet og bruges ikke. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring påkrævet. Sauna og første portion brænde med, ekstra brænde 50 SEK pr. påfyldning. Udlejerens telefon og e-mail er ikke offentliggjort. Kontaktlink findes på annoncen. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. 20.12 til 31.12 er utilgængelige, 1. til 3.1 ledige, 4. til 6.1 utilgængelige. Intet treognatsvindue med nytårsaften inden for 26.12 til 4.1 er ledigt. Pris 749 SEK pr. døgn og 4.200 SEK pr. uge uden sæsonforskel. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring. Ekstra brænde 50 SEK. Dagene står som Ej tillgängligt, ikke som Bokat. Om de er udlejet andetsteds ses ikke, så spørg via annoncens kontaktlink. Telefon og e-mail er ikke offentliggjort. Ingen formular udfyldt.",
      "by": "Jönköping"
     }
    ],
@@ -404,7 +404,7 @@
     "i_alt_dkk": null,
     "pr_person_dkk": null
    },
-   "regnestykke": "Ingen brugbar samlet pris. Begge ønskede ophold indeholder utilgængelige kalenderdage",
+   "regnestykke": "Ingen samlet pris. Alle nytårsvinduer indeholder utilgængelige dage ved tjek 2026-11-29T09, 13+01:00",
    "fordele": [
     "Bedst dokumenterede kombination af hurtig fiber, spisebord, sø og sauna",
     "Separate sovepladser og linned med"
@@ -413,7 +413,7 @@
     "Ledighed og endelig pris ukendt",
     "Nytårsmiddagen øger regneeksemplet med ca. 864 DKK pr. person",
     "Mobilforbindelsen beskrives som svag",
-    "29., 30. og 31.12 er utilgængelige i annoncekalenderen"
+    "Kalenderen er lukket 20.12 til 31.12. Ingen nytårsvinduer ledige ved tjek 2026-11-29T09, 13+01:00"
    ],
    "kilder": [
     "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor",
@@ -421,13 +421,13 @@
     "https://www.oresundsbron.com/da/priser",
     "https://www.stugknuten.com/_next/static/chunks/5221.25774d107e025fc0.js"
    ],
-   "tjekket_iso": "2026-11-29T07:55:04+00:00",
+   "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
    "tjek_noter": [
-    "optaget i de ønskede dage ifølge udbyderens kalender"
+    "optaget"
    ],
    "score": -2.0,
    "begrundelse": "Ro til arbejde 9 af 10. Egen hytte på 30 m² med spiseplads til fire og oplyst fiber 100/100. Udlejeren beskriver ro ved søen. Ingen ergonomiske kontorstole dokumenteret. Oplevelse 8 af 10. Samlet pris pr. person er ukendt. Det tidligere tilbud på 699 SEK er ikke genfundet. Vurderet 1 ud af 10."
@@ -496,13 +496,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T08, 03:11.382291+00:00",
-     "tjekket_iso": "2026-11-29T08:03:11+00:00",
+     "ledighed": "ledig 28.12 til 4.1 (hel uge) på kalenderen, mindst tre dage, ring",
+     "tjekket": "2026-11-29T09, 14+01:00",
+     "tjekket_iso": "2026-11-29T09:14:00+01:00",
      "kilde": "egen annonce",
      "telefon": "+46 70 534 18 84",
      "adresse": null,
-     "note": "Valgfri ankomst og mindst tre dage ifølge annoncen. Kalenderugen 28.12.2026 til 04.01.2027 står ledig til 1.050 SEK pr. døgn. Begge ophold ligger i ugen, men en accepteret reservation og samlet slutpris er ikke set. El er inkluderet. Linned og rengøring er ikke prissat. E-mail ikke offentliggjort. Ring",
+     "note": "Genkontrolleret 2026-11-29T09, 14+01:00. Ugerne 21.12 til 28.12 og 28.12 til 4.1 står Ledig, ugen 4.1 til 11.1 er Bokad. Lavsæson 4.500 SEK pr. uge eller 1.050 SEK pr. døgn, mindst tre dage, valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 4.500 SEK, kun 300 SEK mere end fire nætter. El inkluderet. Linned og rengøring ikke nævnt. Gratis fiber uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Svedala"
     },
     {
@@ -515,13 +515,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T08, 03:11.382291+00:00",
-     "tjekket_iso": "2026-11-29T08:03:11+00:00",
+     "ledighed": "ledig 28.12 til 4.1 (hel uge) på kalenderen, mindst tre dage, ring",
+     "tjekket": "2026-11-29T09, 14+01:00",
+     "tjekket_iso": "2026-11-29T09:14:00+01:00",
      "kilde": "egen annonce",
      "telefon": "+46 70 534 18 84",
      "adresse": null,
-     "note": "Valgfri ankomst og mindst tre dage ifølge annoncen. Kalenderugen 28.12.2026 til 04.01.2027 står ledig til 1.050 SEK pr. døgn. Begge ophold ligger i ugen, men en accepteret reservation og samlet slutpris er ikke set. El er inkluderet. Linned og rengøring er ikke prissat. E-mail ikke offentliggjort. Ring",
+     "note": "Genkontrolleret 2026-11-29T09, 14+01:00. Ugerne 21.12 til 28.12 og 28.12 til 4.1 står Ledig, ugen 4.1 til 11.1 er Bokad. Lavsæson 4.500 SEK pr. uge eller 1.050 SEK pr. døgn, mindst tre dage, valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 4.500 SEK, kun 300 SEK mere end fire nætter. El inkluderet. Linned og rengøring ikke nævnt. Gratis fiber uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Svedala"
     }
    ],
@@ -589,13 +589,13 @@
     "https://www.stugnet.se/DRead/bilder/26370_0_755.JPG",
     "https://www.stugnet.se/DRead/bilder/26370_4.JPG"
    ],
-   "tjekket_iso": "2026-11-29T08:03:11+00:00",
+   "tjekket_iso": "2026-11-29T09:14:00+01:00",
    "tjekket_tekst": null,
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
    "tjek_noter": [
-    "ikke set"
+    "Samlet pris er ikke set."
    ],
    "score": 3.0,
    "begrundelse": "Ro til arbejde 9 af 10. Eget hus på 100 m² i beskrevet uforstyrrede omgivelser mellem marker. Gratis fiber. Billede 26370_0_755 viser stort køkkenbord og seks stole. Hastighed ikke oplyst Oplevelse 7 af 10. Samlet pris pr. person er ukendt. Ingen usædvanlig rabat dokumenteret. Vurderet 6 ud af 10."
@@ -843,13 +843,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263876+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), ring om kortophold",
+     "tjekket": "2026-11-29T09, 14+01:00",
+     "tjekket_iso": "2026-11-29T09:14:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 73 539 39 33",
      "adresse": null,
-     "note": "Ledig kalenderuge 27.12.2026 til 03.01.2027 til 1.200 SEK pr. døgn og 8.000 SEK pr. uge. Søndag er skiftedag. Det ønskede kortophold er ikke særskilt accepteret. Rengøring er ikke prissat. Medbring selv linned, håndklæder og puder. El er inkluderet. Fiber uden oplyst hastighed. Parkering ved hytten er oplyst uden udtrykkelig takst. Ring. Udlejerens e-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 14+01:00. Ugerne 20.12 til 27.12, 27.12 til 3.1 og 3.1 til 10.1 står Ledig. 1.200 SEK pr. døgn eller 8.000 SEK pr. uge. Søndag er skiftedag, så kortophold skal aftales. Medbring selv linned, håndklæder og puder. Rengøring er ikke prissat. Fiber uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Halmstad"
     },
     {
@@ -862,13 +862,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263876+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), ring om kortophold",
+     "tjekket": "2026-11-29T09, 14+01:00",
+     "tjekket_iso": "2026-11-29T09:14:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 73 539 39 33",
      "adresse": null,
-     "note": "Ledig kalenderuge 27.12.2026 til 03.01.2027 til 1.200 SEK pr. døgn og 8.000 SEK pr. uge. Søndag er skiftedag. Det ønskede kortophold er ikke særskilt accepteret. Rengøring er ikke prissat. Medbring selv linned, håndklæder og puder. El er inkluderet. Fiber uden oplyst hastighed. Parkering ved hytten er oplyst uden udtrykkelig takst. Ring. Udlejerens e-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 14+01:00. Ugerne 20.12 til 27.12, 27.12 til 3.1 og 3.1 til 10.1 står Ledig. 1.200 SEK pr. døgn eller 8.000 SEK pr. uge. Søndag er skiftedag, så kortophold skal aftales. Medbring selv linned, håndklæder og puder. Rengøring er ikke prissat. Fiber uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Halmstad"
     }
    ],
@@ -942,13 +942,13 @@
     "https://www.stugnet.se/objekt.asp?id=26329",
     "https://www.oresundsbron.com/da/priser"
    ],
-   "tjekket_iso": "2026-11-29T07:55:04+00:00",
+   "tjekket_iso": "2026-11-29T09:14:00+01:00",
    "tjekket_tekst": null,
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
    "tjek_noter": [
-    "ikke set"
+    "Samlet pris er ikke set."
    ],
    "score": 3.0,
    "begrundelse": "Ro til arbejde 8 af 10. Egen hytte på 48 m² i beskrevet roligt område. Lille indendørs spiseplads og fiber er oplyst. Bordmål, hastighed og kontorstole ukendt. Oplevelse 8 af 10. Samlet pris pr. person er ukendt. Ingen dokumenteret rabat. Vurderet 6 ud af 10."
@@ -1026,13 +1026,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263623+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig alle dage 26.12 til 10.1 på udbyderens kalender, ring for nytårspris",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 73 150 01 11",
      "adresse": null,
-     "note": "Alle kalenderdage i perioden er markeret ledige. Kortophold på mindst tre nætter skal aftales. Annoncen viser 990 til 1.200 SEK pr. døgn, men fordeler ikke satserne på nytårsdagene. Rengøring koster 650 SEK eller udføres selv. Linned og håndklæder koster 100 SEK pr. person eller medbringes selv. Gratis parkering. Eget wifi uden hastighed. Ring. Telefonerne findes i annoncens offentlige sidedata og bruges af dens kontaktvisning. E-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. Alle dage 26.12 til 10.1 står ledige, kun 23. til 25.12 er utilgængelige. Alle fire nytårsvinduer er ledige på kalenderen. Annoncen viser kun 990 til 1.200 SEK pr. døgn og 4.900 til 6.500 SEK pr. uge uden at fordele satserne på datoer. Rengøring 650 SEK eller selv. Linned og håndklæder 100 SEK pr. person pr. uge eller medbring. Gratis parkering. Eget wifi uden hastighed. Kortophold skal aftales, ring for nytårssats. Ingen formular udfyldt.",
      "by": "Rydsgård"
     },
     {
@@ -1045,13 +1045,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263623+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig alle dage 26.12 til 10.1 på udbyderens kalender, ring for nytårspris",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 73 150 01 11",
      "adresse": null,
-     "note": "Alle kalenderdage i perioden er markeret ledige. Kortophold på mindst tre nætter skal aftales. Annoncen viser 990 til 1.200 SEK pr. døgn, men fordeler ikke satserne på nytårsdagene. Rengøring koster 650 SEK eller udføres selv. Linned og håndklæder koster 100 SEK pr. person eller medbringes selv. Gratis parkering. Eget wifi uden hastighed. Ring. Telefonerne findes i annoncens offentlige sidedata og bruges af dens kontaktvisning. E-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. Alle dage 26.12 til 10.1 står ledige, kun 23. til 25.12 er utilgængelige. Alle fire nytårsvinduer er ledige på kalenderen. Annoncen viser kun 990 til 1.200 SEK pr. døgn og 4.900 til 6.500 SEK pr. uge uden at fordele satserne på datoer. Rengøring 650 SEK eller selv. Linned og håndklæder 100 SEK pr. person pr. uge eller medbring. Gratis parkering. Eget wifi uden hastighed. Kortophold skal aftales, ring for nytårssats. Ingen formular udfyldt.",
      "by": "Rydsgård"
     }
    ],
@@ -1126,13 +1126,13 @@
     "https://www.oresundsbron.com/da/priser",
     "https://www.stugknuten.com/_next/static/chunks/5221.25774d107e025fc0.js"
    ],
-   "tjekket_iso": "2026-11-29T07:55:04+00:00",
+   "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
    "tjek_noter": [
-    "ikke set"
+    "Samlet pris er ikke set."
    ],
    "score": 3.0,
    "begrundelse": "Ro til arbejde 8 af 10. Eget gæstehus på 50 m² ved marker. Spisebord med fire stole og eget wifi er udtrykkeligt oplyst. Hastighed og stabilitet er ikke dokumenteret. Oplevelse 8 af 10. Samlet pris pr. person er ukendt. Ingen dokumenteret rabat. Vurderet 6 ud af 10."
@@ -1210,13 +1210,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263302+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig på udbyderens kalender i ugerne 21.12 til 11.1, ring om kortophold",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 70 466 47 41",
      "adresse": null,
-     "note": "Kalenderen viser ledig 28.12.2026 til 04.01.2027 til 1.000 SEK pr. døgn. Valgfri skiftedag. Accept af det konkrete kortophold og eventuelle tillæg for rengøring og linned er ikke set. El er inkluderet. Wifi uden oplyst hastighed. Ring. Udlejerens e-mail er ikke offentliggjort. Tidligere forbehold om poolens vinterbrug gælder fortsat. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. Ugerne 21.12 til 28.12, 28.12 til 4.1 og 4.1 til 11.1 er alle Ledig i lavsæson. 1.000 SEK pr. døgn eller 5.000 SEK pr. uge. Valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 5.000 SEK, kun 1.000 SEK mere end fire nætter. Rengøring og linned er ikke nævnt i annoncen. Skrivebord med skærm. Wifi uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Skanör"
     },
     {
@@ -1229,13 +1229,13 @@
      "valuta": "SEK",
      "pris_dkk_for_to": null,
      "pris_dkk_pp": null,
-     "ledighed": "ikke set",
-     "tjekket": "2026-11-29T07, 55:04.263302+00:00",
-     "tjekket_iso": "2026-11-29T07:55:04+00:00",
+     "ledighed": "ledig på udbyderens kalender i ugerne 21.12 til 11.1, ring om kortophold",
+     "tjekket": "2026-11-29T09, 13+01:00",
+     "tjekket_iso": "2026-11-29T09:13:00+01:00",
      "kilde": "egen side",
      "telefon": "+46 70 466 47 41",
      "adresse": null,
-     "note": "Kalenderen viser ledig 28.12.2026 til 04.01.2027 til 1.000 SEK pr. døgn. Valgfri skiftedag. Accept af det konkrete kortophold og eventuelle tillæg for rengøring og linned er ikke set. El er inkluderet. Wifi uden oplyst hastighed. Ring. Udlejerens e-mail er ikke offentliggjort. Tidligere forbehold om poolens vinterbrug gælder fortsat. Ingen formular udfyldt.",
+     "note": "Genkontrolleret 2026-11-29T09, 13+01:00. Ugerne 21.12 til 28.12, 28.12 til 4.1 og 4.1 til 11.1 er alle Ledig i lavsæson. 1.000 SEK pr. døgn eller 5.000 SEK pr. uge. Valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 5.000 SEK, kun 1.000 SEK mere end fire nætter. Rengøring og linned er ikke nævnt i annoncen. Skrivebord med skærm. Wifi uden hastighed. Ring. Ingen formular udfyldt.",
      "by": "Skanör"
     }
    ],
@@ -1310,13 +1310,13 @@
     "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
     "https://www.oresundsbron.com/da/priser"
    ],
-   "tjekket_iso": "2026-11-29T07:55:04+00:00",
+   "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
    "tjek_noter": [
-    "ikke set"
+    "Samlet pris er ikke set."
    ],
    "score": 3.0,
    "begrundelse": "Ro til arbejde 8 af 10. Privat hus på 40 m² i roligt boligkvarter. Skrivebord med skærm, køkken med to siddepladser og wifi. Internethastighed og to fulde arbejdspladser ikke dokumenteret. Oplevelse 8 af 10. Samlet pris pr. person er ukendt. Ingen særlig rabat dokumenteret. Vurderet 6 ud af 10."
@@ -9039,7 +9039,7 @@
    "url": "https://www.stugknuten.com/sv/stuga/44491",
    "haster": true,
    "tjek_selv": true,
-   "note": "optaget i de ønskede dage ifølge udbyderens kalender.",
+   "note": "optaget.",
    "id": "rt-syd-granarp-0",
    "fund_id": "rt-syd-granarp",
    "fund": "Granarpssjön med sauna og en aften i Jönköping",
@@ -9050,7 +9050,7 @@
    "tekst": "Overnatning, Bjælkehytten ved Granarpssjön, 29.12.2026-02.01.2027",
    "url": "https://www.stugknuten.com/sv/stuga/44491",
    "haster": false,
-   "note": "optaget i de ønskede dage ifølge udbyderens kalender",
+   "note": "optaget",
    "tjek_selv": false,
    "id": "rt-syd-granarp-1",
    "fund_id": "rt-syd-granarp",
@@ -9087,7 +9087,7 @@
    "url": "https://www.stugnet.se/objekt.asp?id=26370",
    "haster": true,
    "tjek_selv": true,
-   "note": "ikke set.",
+   "note": "Samlet pris er ikke set.",
    "id": "rt2-svedala-fiber-0",
    "fund_id": "rt2-svedala-fiber",
    "fund": "Svedala med stort arbejdsbord og fiber",
@@ -9098,7 +9098,7 @@
    "tekst": "Overnatning, Svedala, 29.12.2026-02.01.2027",
    "url": "https://www.stugnet.se/objekt.asp?id=26370",
    "haster": false,
-   "note": "ikke set",
+   "note": "ledig 28.12 til 4.1 (hel uge) på kalenderen, mindst tre dage, ring",
    "tjek_selv": false,
    "id": "rt2-svedala-fiber-1",
    "fund_id": "rt2-svedala-fiber",
@@ -9135,7 +9135,7 @@
    "url": "https://www.stugnet.se/objekt.asp?id=26329",
    "haster": true,
    "tjek_selv": true,
-   "note": "ikke set.",
+   "note": "Samlet pris er ikke set.",
    "id": "rt-syd-halmstad-0",
    "fund_id": "rt-syd-halmstad",
    "fund": "Østra stranden med fiber og fyrværkeri ved Tylösand",
@@ -9146,7 +9146,7 @@
    "tekst": "Overnatning, Stuga Østra Stranden, annonce 26329, 29.12.2026-02.01.2027",
    "url": "https://www.stugnet.se/objekt.asp?id=26329",
    "haster": false,
-   "note": "ikke set",
+   "note": "ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), ring om kortophold",
    "tjek_selv": false,
    "id": "rt-syd-halmstad-1",
    "fund_id": "rt-syd-halmstad",
@@ -9171,7 +9171,7 @@
    "url": "https://www.stugknuten.com/sv/stuga/23724",
    "haster": true,
    "tjek_selv": true,
-   "note": "ikke set.",
+   "note": "Samlet pris er ikke set.",
    "id": "rt-syd-rosdala-0",
    "fund_id": "rt-syd-rosdala",
    "fund": "Rosdala gård med arbejdsro og nytår i Malmö",
@@ -9182,7 +9182,7 @@
    "tekst": "Overnatning, Rosdala gårds gæstehus, 29.12.2026-02.01.2027",
    "url": "https://www.stugknuten.com/sv/stuga/23724",
    "haster": false,
-   "note": "ikke set",
+   "note": "ledig alle dage 26.12 til 10.1 på udbyderens kalender, ring for nytårspris",
    "tjek_selv": false,
    "id": "rt-syd-rosdala-1",
    "fund_id": "rt-syd-rosdala",
@@ -9207,7 +9207,7 @@
    "url": "https://www.stugorskane.se/objekt.php?nr=26975",
    "haster": true,
    "tjek_selv": true,
-   "note": "ikke set.",
+   "note": "Samlet pris er ikke set.",
    "id": "rt-syd-skanor-0",
    "fund_id": "rt-syd-skanor",
    "fund": "Skanör med skrivebord, skærm og nytårsskål ved havnen",
@@ -9218,7 +9218,7 @@
    "tekst": "Overnatning, Attefallshuset i Skanör, 29.12.2026-02.01.2027",
    "url": "https://www.stugorskane.se/objekt.php?nr=26975",
    "haster": false,
-   "note": "ikke set",
+   "note": "ledig på udbyderens kalender i ugerne 21.12 til 11.1, ring om kortophold",
    "tjek_selv": false,
    "id": "rt-syd-skanor-1",
    "fund_id": "rt-syd-skanor",
@@ -10598,6 +10598,12 @@
   },
   {
    "emne": "Lukket mellem jul og nytår",
+   "tekst": "Kalenderen er lukket 20.12 til 31.12.",
+   "sted": "Granarpssjön med sauna og en aften i Jönköping",
+   "url": "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor"
+  },
+  {
+   "emne": "Lukket mellem jul og nytår",
    "tekst": "Stadtbibliothek Lübeck er LUKKET 24.12.2026 til 3.1.2027 (egen side).",
    "sted": "Lübeck og Travemünde, gratis strandfest",
    "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/neujahrsgarten-winterzauber-und-silvester-am-meer-2/"
@@ -10659,12 +10665,6 @@
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Den Gamle By står som åben 1. januar på VisitAarhus' oversigt over juleåbningstider (siden angiver ikke årstal).",
-   "sted": "Aarhus, 3 nætter i midtbyen med FlixBus",
-   "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
-  },
-  {
-   "emne": "Lukket mellem jul og nytår",
-   "tekst": "ARoS Aarhus Kunstmuseum, Åben 29. og 30. dec., lukket 31. dec. og 1. jan. ifølge VisitAarhus",
    "sted": "Aarhus, 3 nætter i midtbyen med FlixBus",
    "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
   },
