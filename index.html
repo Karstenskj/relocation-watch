@@ -67,7 +67,7 @@ h2{font-size:1.18rem;letter-spacing:-.025em;margin:44px 0 4px;font-weight:720}
 .deal{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
   box-shadow:var(--sh2);margin-bottom:16px}
 .deal.passer{border-color:var(--goodline)}
-.deal.naesten{border-color:var(--warnline)}
+.deal.naesten,.deal.ukendt{border-color:var(--warnline)}
 .deal.nej{opacity:.9}
 .photo{position:relative;aspect-ratio:16/7;background:var(--bg2);overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
@@ -88,7 +88,7 @@ h2{font-size:1.18rem;letter-spacing:-.025em;margin:44px 0 4px;font-weight:720}
 .verdict{font-size:.7rem;font-weight:750;padding:5px 10px;border-radius:999px;white-space:nowrap;
   text-transform:uppercase;letter-spacing:.055em}
 .verdict.passer{background:var(--goodbg);color:var(--good)}
-.verdict.naesten{background:var(--warnbg);color:var(--warn)}
+.verdict.naesten,.verdict.ukendt{background:var(--warnbg);color:var(--warn)}
 .verdict.nej{background:var(--badbg);color:var(--bad)}
 .veh{margin:11px 0 0;font-size:.93rem;color:var(--ink2)}
 .rt{margin:3px 0 0;font-size:.85rem;color:var(--muted)}
@@ -178,7 +178,7 @@ const SVGS={
  van:'<svg viewBox="0 0 400 175" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="175" fill="#dfe6ef"/><path d="M0 128h400v47H0z" fill="#c8d2df"/><path d="M70 120V54c0-6 5-11 11-11h190c6 0 11 3 14 8l34 44c3 4 8 7 13 7h4c6 0 10 5 10 10v8H70z" fill="#a9bcd4"/><rect x="90" y="56" width="70" height="40" rx="4" fill="#e8eef6"/><path d="M262 56h14l30 40h-44z" fill="#e8eef6"/><circle cx="120" cy="122" r="20" fill="#3f4b5e"/><circle cx="120" cy="122" r="8" fill="#c8d2df"/><circle cx="292" cy="122" r="20" fill="#3f4b5e"/><circle cx="292" cy="122" r="8" fill="#c8d2df"/></svg>'};
 SVGS.suv=SVGS.sedan; SVGS.truck=SVGS.van; SVGS.minibus=SVGS.van;
 const AVAIL={ledig:["","Ledig"],"ledig-snaevert":["snaevert","Ledig, snævert vindue"],"ikke-i-vindue":["ikke","Ikke i vinduet"],udsolgt:["ikke","Udsolgt"],ukendt:["ikke","Ukendt"]};
-const VERD={passer:"Passer",naesten:"Næsten",nej:"Opfylder ikke"};
+const VERD={passer:"Passer",naesten:"Næsten",ukendt:"Mangler tjek",nej:"Opfylder ikke"};
 let ZONE=300;
 const DIR={"fra-dk":"Fra Danmark","til-dk":"Til Danmark",zone:"Nær Danmark","indenrigs":"Inden for Danmark"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -236,7 +236,7 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
   const fra=pick(x=>x.fit==="passer"&&x.direction==="fra-dk");
   const til=pick(x=>x.fit==="passer"&&x.direction==="til-dk");
   const zone=pick(x=>x.fit==="passer"&&x.direction==="zone");
-  const naer=pick(x=>x.fit==="naesten"), nej=pick(x=>x.fit==="nej");
+  const naer=pick(x=>x.fit==="naesten"), ukendt=pick(x=>x.fit==="ukendt"), nej=pick(x=>x.fit==="nej");
   document.getElementById("stamp").innerHTML=
     `Opdateret ${ts(d.updated)}<br>${d.stopped?"Slukket, opdateres ikke mere":"Tjekkes hver 3. time"}`;
   if(d.stopped){const dot=document.querySelector(".dot"); if(dot){dot.style.background="var(--muted)";dot.style.boxShadow="none";}}
@@ -270,6 +270,7 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
      <div class="stats">
        <div class="stat g"><div class="n">${fra.length+til.length+zone.length}</div><div class="l">opfylder alle krav</div></div>
        <div class="stat w"><div class="n">${naer.length}</div><div class="l">næsten</div></div>
+       <div class="stat w"><div class="n">${ukendt.length}</div><div class="l">mangler tjek</div></div>
        <div class="stat"><div class="n">${d.sources.length}</div><div class="l">kilder gennemgået</div></div>
      </div>
      ${hidden?`<p class="hint">${hidden} tilbud med for høj aldersgrænse er sorteret fra.</p>`:`<p class="hint">Tilbud med for høj aldersgrænse bliver sorteret fra.</p>`}
@@ -279,6 +280,7 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    ${sec("Til Danmark","Afhentning i et andet land i vinduet, aflevering i Danmark, prisen under loftet.",til,"Ingen lige nu. Se forklaringen ovenfor.")}
    ${sec(`Inden for ${ZONE} km af Danmark`,`Ingen ende i Danmark, men den ene ende ligger højst ${ZONE} km fra Danmark, fx i Hamborg, Berlin, Malmö eller Oslo. Den anden ende kan ligge hvor som helst i Europa. Kortet viser stedet og afstanden. Regn rejsen derhen eller hjem med.`,zone,"Ingen lige nu.")}
    ${sec("Næsten",`Næsten alt passer. Enten går turen inden for Danmark, eller datoen ligger op til ${w.nearMissDays} dage ved siden af.`,naer,"Ingen lige nu.")}
+   ${sec("Kan passe, mangler bekræftelse","Her mangler pris, afhentningsdag eller førerkrav, så robotten kan ikke sige ja eller nej. De er ikke bekræftede. Åbn opslaget, og tjek datoerne, prisen og alderskravet, før du regner med dem.",ukendt,"Ingen lige nu.")}
    ${foldSec("Opfylder ikke kravene",`Ture med en ende i Danmark eller inden for ${ZONE} km, som ikke passer. Med her, så du kan se mønstret. Klik for at folde ud.`,nej,"Ingen lige nu.")}
 
    <h2>Det kan du vente ved nytår</h2>

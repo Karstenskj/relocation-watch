@@ -1,4 +1,5 @@
 """Skånsom læsning til nye kilder, med robotskontrol og et samlet kaldeloft."""
+import json
 import re
 import time
 import urllib.error
@@ -62,19 +63,23 @@ class SourceReader:
         self.calls, self.policies, self.last = 0, {}, {}
         self.opener = urllib.request.build_opener(NoRedirect())
 
-    def _raw(self, url, delay):
+    def _raw(self, url, delay, data=None):
         if self.calls >= self.max_calls:
             raise RuntimeError("Kildens kaldeloft er nået")
         host = urllib.parse.urlsplit(url).netloc
         time.sleep(max(0, self.last.get(host, 0) + delay - time.monotonic()))
         self.calls += 1
         self.last[host] = time.monotonic()
-        req = urllib.request.Request(url, headers={"User-Agent": UA,
-                                     "Accept-Language": "da-DK,da;q=0.9,en;q=0.6"})
+        headers = {"User-Agent": UA, "Accept-Language": "da-DK,da;q=0.9,en;q=0.6"}
+        if data is not None:
+            headers.update({"Content-Type": "application/json",
+                            "Accept": "application/json, text/event-stream"})
+        req = urllib.request.Request(url, data=data, headers=headers,
+                                     method="POST" if data is not None else "GET")
         with self.opener.open(req, timeout=45) as response:
             return response.read().decode("utf-8", "replace")
 
-    def read(self, url):
+    def _policy(self, url):
         parts = urllib.parse.urlsplit(url)
         origin = f"{parts.scheme}://{parts.netloc}"
         if origin not in self.policies:
@@ -92,6 +97,18 @@ class SourceReader:
         rules, delay = self.policies[origin]
         if not robot_allows(rules, url):
             raise PermissionError("Adressen er spærret i robots.txt")
+        return delay
+
+    def post_json(self, url, payload):
+        """JSON POST til offentlige læseopslag. Samme robotskontrol og kaldeloft.
+
+        Omdirigeringer følges aldrig. POST gentages ikke ved forbindelsesfejl.
+        """
+        delay = self._policy(url)
+        return self._raw(url, delay, data=json.dumps(payload).encode("utf-8"))
+
+    def read(self, url):
+        delay = self._policy(url)
         try:
             return self._raw(url, delay)
         except urllib.error.HTTPError:

@@ -34,7 +34,7 @@ def overslag_pp(tekst):
     return int(round(v)) if 100 <= v <= 20000 else None
 
 OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture", "ekstra": "Ekstra fund",
-           "rt-syd": "Roadtrip Sverige og Norge", "rt-dkde": "Roadtrip Danmark og Tyskland"}
+           "rt-syd": "Roadtrip Sverige og Norge", "rt-dkde": "Roadtrip Danmark og Tyskland", "rt2": "Roadtrip, flere forslag"}
 TYPER = ("roadtrip", "hytte", "by", "natur", "krydstogt", "retreat", "sommerhus")
 TILBUD_PCT = 30   # så meget under normalprisen tæller som et tilbud langt under normalpris
 MAAL_PP = 2000    # målet pr. person for hele turen
@@ -444,10 +444,24 @@ def prioritet(f):
             f["pris_pp"] if f["pris_pp"] is not None else float("inf"), -f["score"], f["id"])
 
 
+def langt_over_maal(f):
+    """Kendt pris eller overslag mere end 25 % over målet pr. person."""
+    p = f["pris_pp"] if f["pris_pp"] is not None else f.get("pris_est")
+    return p is not None and p > MAAL_PP * 1.25
+
+
+def optaget(f):
+    """Alle opholdene er optaget eller udsolgt ifølge udbyderens egen kalender."""
+    ov = f.get("overnatning") or []
+    return bool(ov) and all(re.search(r"optaget|udsolgt|ikke ledig|utilgængelig", o.get("ledighed") or "", re.I) for o in ov)
+
+
 def bedste(fund, n=3):
-    """Højst ét bud pr. by og type, valgt efter arbejdsro først."""
+    """Højst ét bud pr. by og type, valgt efter arbejdsro først. Optagne ture og ture langt over målet kommer sidst."""
     ud, set_ = [], set()
-    for f in sorted(fund, key=prioritet):
+    ordnet = sorted(fund, key=prioritet)
+    bagerst = lambda x: optaget(x) or langt_over_maal(x)
+    for f in [x for x in ordnet if not bagerst(x)] + [x for x in ordnet if bagerst(x)]:
         k = ((f["by"] or f["id"]).lower(), f["type"])
         if k not in set_:
             set_.add(k)

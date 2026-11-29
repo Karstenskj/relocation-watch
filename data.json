@@ -2819,7 +2819,7 @@
       "denmark": "ja, sider for Danmark og København, 0 opslag i Danmark og zonen 21. nov.",
       "note": "Største samleside for flyttebiler i Europa. Læses fra Europa-siden og lande-siderne for Danmark, Tyskland, Sverige, Norge, Holland og Polen (fra og til). API'et er lukket for robotter og bruges ikke. 1 EUR pr. dag plus bookinggebyr (99 EUR set 20. nov.).",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 0,
         "others": 4,
@@ -2840,10 +2840,10 @@
       "denmark": "nej, men stationer inden for 300 km (Hamborg, Berlin, Bremen, Hannover, Lübeck, Flensborg)",
       "note": "Campere til 129 EUR for op til 7 dage. 21. nov. var der ture til og fra Hamborg, Berlin og Bremen i vinduet. Bookingsiden er lukket for robotter, så ledigheden skal tjekkes ved at klikke.",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 20,
-        "others": 186,
+        "others": 185,
         "hidden": null,
         "skipped": false,
         "partial": null
@@ -2861,7 +2861,7 @@
       "denmark": "ja, af og til (Kastrup til Göteborg i dec. 2025)",
       "note": "Svensk ordning med gratis ture, en tank med, aflevering samme dag. Aldersgrænse og kørekortsår står ved hver tur. Booking kræver en gratis konto.",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 8,
         "others": 0,
@@ -2882,10 +2882,10 @@
       "denmark": "nej, men mange ture i Sverige og Norge inden for 300 km",
       "note": "Kan læses, men kræver svensk personnummer i profilen. Dansk kørekort (EØS) accepteres ifølge FAQ'en (hertzfreerider.se/page-data/faq/sv-se/page-data.json, 21. nov.). Uden personnummer kan turene ikke bookes. Kun de 5 ture tættest på vinduet vises, resten står som et tal.",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 5,
-        "others": 45,
+        "others": 49,
         "hidden": 72,
         "skipped": false,
         "partial": null
@@ -2893,14 +2893,14 @@
     },
     {
       "name": "Movacar",
-      "url": "https://www.movacar.com/offers",
+      "url": "https://www.movacar.com/de-DE/offers",
       "type": "1 euro-flytning",
       "priority": 2,
       "access": "blokeret",
       "minAge": "Movacar Xpress (Sixt): 25 år og 24 måneders EU-kørekort. Andre Movacar-tilbud: varierer pr. udlejer, ikke bekræftet",
       "youngDriverFee": "ikke bekræftet",
       "denmark": "ikke bekræftet, Hamburg nævnt som afhentningsby",
-      "note": "Største 1 euro-platform i Tyskland og det mest realistiske spor ud af Hamburg. Spærret med en Cloudflare-udfordring, som ikke omgås, så den skal tjekkes i Safari eller appen. Xpress-turene (Sixt) kræver 25 år og sorteres fra. Andre tilbud kan have en lavere grænse, men det er ikke bekræftet."
+      "note": "Automatisk læsning og offentlig genudgivelse er ikke afklaret i de officielle AGB, læst 29. november 2026. Den åbne backend bruges derfor ikke. Tilbuddene tjekkes manuelt. Xpress kræver en højere minimumsalder end søgningens grænse."
     },
     {
       "name": "DriiveMe",
@@ -2914,13 +2914,17 @@
       "note": "1 euro-ture, næsten alle i Frankrig. Hele den offentlige liste læses side for side, højst 60 kald med mindst 2 sekunders pause. Opslag og booking kræver login.",
       "autoKey": "driiveme",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 1,
         "others": 519,
         "hidden": null,
         "skipped": false,
-        "partial": null
+        "partial": null,
+        "total": 520,
+        "inZone": null,
+        "duplicates": 0,
+        "calls": 49
       }
     },
     {
@@ -2946,7 +2950,7 @@
       "note": "Hele Europas liste læses fra indlejret JSON i de offentlige sider, højst 19 sider. Fra-prisens valuta og konkrete afhentningsdatoer fremgår ikke. De bekræftes manuelt. Dagens ture ligger i foråret 2027.",
       "autoKey": "indiecampers",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 20,
         "others": 41,
@@ -2967,7 +2971,7 @@
       "note": "Tilbud læses fra offentlige HTML-kort. Dagsprisen er oplyst, men lejelængde, konkrete datoer og fast stationsgebyr skal bekræftes.",
       "autoKey": "touringcars",
       "lastCheck": {
-        "ts": "2026-11-29T08:21:48+01:00",
+        "ts": "2026-11-29T09:03:25+01:00",
         "ok": true,
         "count": 0,
         "others": 5,
@@ -3052,6 +3056,81 @@
       "youngDriverFee": "ikke bekræftet",
       "denmark": "Norsk tjeneste med Oslo som søgeområde. Ingen konkret rute i zonen bekræftet.",
       "note": "Den offentlige side har ingen tilbud i HTML. API og brugersider er spærret i robots.txt. Kun manuel kontrol."
+    },
+    {
+      "name": "Hjemferd",
+      "url": "https://www.hjemferd.no/finn-bil",
+      "type": "gratis flytning",
+      "priority": 2,
+      "access": "auto",
+      "autoKey": "hjemferd",
+      "minAge": "Læses pr. bil, ellers ikke oplyst",
+      "youngDriverFee": "ikke bekræftet",
+      "denmark": "Norske ruter med blandt andet Oslo, Drammen og Larvik i zonen. Begge ender kontrolleres.",
+      "note": "Kortene viser afhentningsfrist, sæder, kørekortsklasse og inkluderede udgifter. Nogle biler kræver BE. Pris, lejetid og dansk kørekort skal bekræftes hos udbyderen. Booking kræver konto og udbyderens godkendelse.",
+      "lastCheck": {
+        "ts": "2026-11-29T09:03:25+01:00",
+        "ok": true,
+        "count": 6,
+        "others": 2,
+        "hidden": null,
+        "skipped": false,
+        "partial": null,
+        "total": 8,
+        "inZone": 6,
+        "duplicates": 0,
+        "calls": 2
+      }
+    },
+    {
+      "name": "Norway Campers",
+      "url": "https://www.norwaycampers.no/oneway/",
+      "type": "camperudlejer",
+      "priority": 2,
+      "access": "auto",
+      "autoKey": "norwaycampers",
+      "minAge": "ikke bekræftet",
+      "youngDriverFee": "ikke bekræftet",
+      "denmark": "Oslo ligger i zonen. Tilbudstabellen har en tur fra Oslo til Tromsø.",
+      "note": "Beløbet i tabellen er en rabat fra normalprisen. Slutpris, konkret afhentningsdag og førerkrav kræver et tilbud fra udlejeren. Derfor er vurderingen ukendt.",
+      "lastCheck": {
+        "ts": "2026-11-29T09:03:25+01:00",
+        "ok": true,
+        "count": 1,
+        "others": 0,
+        "hidden": null,
+        "skipped": false,
+        "partial": null,
+        "total": 1,
+        "inZone": 1,
+        "duplicates": 0,
+        "calls": 2
+      }
+    },
+    {
+      "name": "Camper Rally Map",
+      "url": "https://camper.artems.net/connector",
+      "type": "samleside",
+      "priority": 2,
+      "access": "auto",
+      "autoKey": "camperrally",
+      "minAge": "ikke oplyst i MCP-svaret",
+      "youngDriverFee": "ikke oplyst",
+      "denmark": "Begge ender kontrolleres mod Danmark og zonen.",
+      "note": "Offentlig MCP uden konto. Kun læseopslag bruges. Dubletter fra Roadsurfer, Indie Campers og Imoova fjernes på rute og første dato. Pris, førerkrav og konkret afhentning skal bekræftes hos originalkilden. Et rejseoverlap bekræfter ikke afhentning i vinduet.",
+      "lastCheck": {
+        "ts": "2026-11-29T09:03:25+01:00",
+        "ok": true,
+        "count": 5,
+        "others": 34,
+        "hidden": null,
+        "skipped": false,
+        "partial": null,
+        "total": 41,
+        "inZone": 7,
+        "duplicates": 2,
+        "calls": 2
+      }
     }
   ],
   "outreach": [

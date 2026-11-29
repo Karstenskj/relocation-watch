@@ -77,6 +77,9 @@ Sådan læses et navn (`locate()` i `scripts/common.py`):
 | Hertz Freerider | Åben JSON på `www.hertzfreerider.se/api/transport-routes/?country=SWEDEN` og `NORWAY`. Kræver svensk personnummer, så alt mærkes `nej`. Kun til at se mønstret. Kun de 5 ture, der ligger tættest på vinduet, gemmes. Resten står som et tal på kildekortet og i loggen. | `scripts/sources/hertzfreerider.py` |
 | Indie Campers | Serverleverede Next.js-data på Europas tilbudssider. Alle sider læses op til 19 sider plus robots.txt. Begge ender kontrolleres. Data oplyser tidligste afhentning og seneste aflevering, udvalgte datoer og fra-pris uden valuta. De konkrete datoer, lejelængden og valutaen gættes aldrig, og tilbuddet kræver manuel bekræftelse. | `scripts/sources/indiecampers.py` |
 | Touring Cars Flash Deals | Offentlige HTML-kort med ruter, rejseperiode og dagspris. Kun ture i zonen gemmes. Lejelængde, konkrete datoer, alder og et ekstra stationsgebyr er ikke bekræftet. | `scripts/sources/touringcars.py` |
+| Hjemferd | Offentlige HTML-kort og indlejrede detaljer på `/finn-bil`. Begge ruteender kontrolleres. Afhentningsfrist, sæder, kørekortsklasse, alderskrav og inkluderede udgifter læses pr. kort. BE bevares som særskilt krav. Grundpris, lejetid og accept af dansk kørekort gættes ikke. Kendte udelukkelser får `nej`, ellers `ukendt`. | `scripts/sources/hjemferd.py` |
+| Norway Campers | Offentlig tilbudstabel på `/oneway/`. Begge ruteender kontrolleres. Beløbet gemmes som rabat, aldrig som lejepris. Tabellens seneste dato bruges ikke som seneste afhentning. Slutpris, konkret afhentningsdag og førerkrav skal bekræftes, så `fit` er `ukendt`. | `scripts/sources/norwaycampers.py` |
+| Camper Rally Map | Offentlig MCP på `https://camper.artems.net/mcp`. JSON POST med `tools/call` og kun læseværktøjet `search_deals`, hele rejsevinduet og højst 100 svar. Begge ruteender kontrolleres. Dubletter fra Roadsurfer, Indie Campers og Imoova fjernes på normaliseret rute og første dato. Nye originalopslag bruges først, bevarede opslag bruges ved kildefejl. Rejseoverlap bliver aldrig til en afhentningsperiode. Manglende pris og førerkrav giver `ukendt`. Et afkortet svar markeres som delvist læst. | `scripts/sources/camperrally.py` |
 | DriiveMe | Hele den offentlige liste `/en-GB/component/transport-list?page=N`, 20 kort pr. side, side for side til første tomme side. Højst 60 kald inklusive robots.txt og 5 sekunders pause, fordi DriiveMe svarede 429 (for mange kald), da listen blev læst flere gange inden for en halv time. Ved 429 fejler kilden i den kørsel, og de gamle opslag beholdes. Rute, gyldighed, lejetid, pris og bil står på kortet. Kun første side har kortdata med koordinater og link, så id'et bygges af rute, datoer og bil. Aldersgrænsen afhænger ifølge lejevilkårene af udlejer og biltype, så hvert opslag får «Tjek alder og kørekortsår». Opslag og booking kræver login. | `scripts/sources/driiveme.py` |
 
 `scripts/source_reader.py` bruges af de nye kilder og sideovervågningen. Den læser robots.txt ved hver
@@ -85,6 +88,20 @@ Robots 404 og 410 betyder ingen regler. Andre fejl stopper læsningen. Omdiriger
 automatisk, så et nyt domæne ikke læses uden kontrol. Højst 20 kald pr. kilde inklusive robots.txt.
 Ved en forbindelsesfejl forsøges selve tilbudssiden én gang til efter mindst fem sekunder.
 Begge forsøg tæller med. HTTP-fejl, robotsfejl og adgangsspærringer forsøges ikke igen.
+JSON POST bruger samme robotskontrol, generiske identitet, pauser og kaldeloft som GET.
+POST følger ingen omdirigeringer og gentages ikke ved forbindelsesfejl. De tre tilføjede
+kilder bruger højst 20 kald hver inklusive robots.txt og normalt kun to.
+
+Movacar er fortsat manuel. De officielle AGB er læst 29. november 2026 på
+`https://mobility.movacar.de/content/agb/`. Automatisk læsning og offentlig genudgivelse
+er ikke afklaret. Den begrænsede brugsret i § 4 giver ikke en klar ret til at genudgive
+tilbud. Derfor bruges heller ikke den åbne backend. Den konkrete ordlyd og beslutningen
+står i opgavens `RAPPORT.md` uden for repoet.
+
+`fit` kan for de nye kilder være `ukendt`, med grunden i `fitReason`. Den eksisterende
+`index.html` viser kun `passer`, `naesten` og `nej`. Uafklarede opslag ligger derfor i
+`data.json` og omtales i loggen og på kildekortene, men får endnu ikke egne tilbudskort.
+Visningen ændres ikke ved kildearbejdet.
 
 `scripts/sources/watchpages.py` holder øje med sider uden en liste, robotten kan aflæse (Just go,
 returbil.no og Europcars gebyrliste). HTML-kommentarer ignoreres, så gamle tilbud i kommentarer ikke
@@ -124,6 +141,7 @@ Imoova som fejlet.
 1. Kør `python3 scripts/refresh.py` og `python3 scripts/test_assess.py`.
    Ved ændringer i de nye kilder køres også `python3 scripts/test_new_sources.py`
    og `python3 scripts/test_driiveme.py`.
+   De tre nye kilder og JSON POST testes med `python3 scripts/test_added_sources.py`.
 2. Gå kilderne under `manualCheck` og `sources` igennem. Kunne en side ikke læses, så skriv det i loggen.
 3. Tjek reglerne under `rules`. De har kilde og dato. Ret tekst og dato, hvis noget har ændret sig.
 4. Fundne tilbud uden automatisk kilde lægges i `deals` uden `source`-felt. Så rører robotten dem ikke.

@@ -2,7 +2,7 @@
 import json, pathlib, sys, tempfile
 from datetime import datetime, timezone
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_nytaar import byg, md, rens, tal, tid, dato, url, normalisér, bedste, overslag_pp
+from build_nytaar import byg, md, rens, tal, tid, dato, url, normalisér, bedste, overslag_pp, langt_over_maal, optaget
 
 # Hjælpefunktioner
 assert tal("1.523 kr.") == 1523 and tal("762,5") == 762.5 and tal(None) is None and tal(840) == 840
@@ -138,4 +138,11 @@ assert overslag_pp("giver 1.971,08 kr. pr. person. Tre nætter sparer 300 kr. pr
 assert overslag_pp("cirka 2.485 kr. pr. person før parkering") == 2485
 assert overslag_pp("giver cirka 823 kr. pr. person for bilen. Overnatning ukendt.") is None, "uden overnatning er det ikke et overslag"
 assert overslag_pp("ingen tal her") is None and overslag_pp(None) is None
+# Ture langt over målet kommer sidst, men er stadig med, hvis der ikke er nok andre.
+assert bedste([road(id="dyr", by="A", ro=9, samlet_pris_pr_person_dkk=3361)] + [road(id=i, by=i, ro=8, samlet_pris_pr_person_dkk=1600) for i in ("b", "c", "d")]) == ["b", "c", "d"], "langt over målet kommer sidst"
+assert bedste([road(id="dyr", by="A", ro=9, samlet_pris_pr_person_dkk=3361), road(id="b", by="B", ro=8, samlet_pris_pr_person_dkk=1600)], n=2) == ["b", "dyr"], "men er med, hvis der mangler"
+assert not langt_over_maal(road(samlet_pris_pr_person_dkk=2500)) and langt_over_maal(road(samlet_pris_pr_person_dkk=2501))
+# Optagne ture kommer sidst, selv med top-ro.
+assert optaget(road(overnatning=[{"ledighed": "optaget 29.-31.12"}])) and not optaget(road(overnatning=[{"ledighed": "ikke set"}])) and not optaget(road())
+assert bedste([road(id="a", by="A", ro=9, overnatning=[{"ledighed": "optaget i de ønskede dage"}]), road(id="b", by="B", ro=7), road(id="c", by="C", ro=6), road(id="d", by="D", ro=5)]) == ["b", "c", "d"], "optaget kommer sidst"
 print("Alle test bestod.")

@@ -11,7 +11,7 @@ import common
 from common import ROOT, now_iso, past_cutoff, da, d
 
 SOURCES = ["imoova", "roadsurfer", "driveback", "hertzfreerider", "indiecampers", "touringcars",
-           "driiveme"]
+           "driiveme", "hjemferd", "norwaycampers", "camperrally"]
 
 # Kilder der afviser GitHubs servere, men virker fra en almindelig internetforbindelse.
 # Tom indtil en kørsel i skyen har vist andet.
@@ -45,7 +45,12 @@ def main():
             time.sleep(1)
         mod = importlib.import_module(f"sources.{name}")
         try:
-            deals = mod.fetch_deals(w, now)
+            if name == "camperrally":
+                # Nye originalopslag erstatter gamle. Ved kildefejl bruges de bevarede opslag.
+                originals = fresh + [x for x in data["deals"] if x.get("source") not in ok_sources]
+                deals = mod.fetch_deals(w, now, existing_deals=originals)
+            else:
+                deals = mod.fetch_deals(w, now)
             fresh += deals
             ok_sources.add(mod.SOURCE)
             counts[mod.LABEL] = len(deals)
@@ -72,6 +77,11 @@ def main():
                                   "skipped": mod.LABEL in skipped,
                                   "partial": (f"delvist læst ({', '.join(partial[mod.LABEL])})"
                                               if mod.LABEL in partial else None)}
+                if hasattr(mod, "LAST_TOTAL"):
+                    s["lastCheck"].update(total=mod.LAST_TOTAL,
+                                          inZone=getattr(mod, "LAST_ZONE", None),
+                                          duplicates=getattr(mod, "LAST_DUPLICATES", 0),
+                                          calls=getattr(mod, "LAST_CALLS", None))
 
     # Sider uden struktureret liste: hold øje med om de ændrer sig.
     watch_notes = []
@@ -101,9 +111,13 @@ def main():
         if x["fit"] == "nej":
             quiet += 1          # nye opslag uden for vinduet nævnes kun som et tal
             continue
-        tag = "NYT: " if x["fit"] == "passer" else "tæt på: "
-        bits.append(f"{tag}{x['platform']}: {x['vehicle']} ({x['route']}, {x['days']} dage, {x['price']}, "
-                    f"afhentning {x['availability']['from']} til {x['availability']['to']})")
+        tag = ("NYT: " if x["fit"] == "passer" else
+               "uafklaret tilbud fra " if x["fit"] == "ukendt" else "tæt på: ")
+        duration = f"{x['days']} dage" if x["days"] is not None else "lejetid ikke bekræftet"
+        dates = (f"afhentning {x['availability']['from']} til {x['availability']['to']}"
+                 if x["availability"]["from"] and x["availability"]["to"]
+                 else "afhentningsdag ikke bekræftet")
+        bits.append(f"{tag}{x['platform']}. {x['vehicle']} ({x['route']}, {duration}, {x['price']}, {dates})")
     if quiet:
         bits.append(f"{quiet} nye opslag, der ikke opfylder kravene")
     for x in changed:
@@ -121,7 +135,7 @@ def main():
         new_unknown = [n for n in unknown if n not in set(data.get("unknownPlaces") or [])]
         data["unknownPlaces"] = unknown[:80]
         if new_unknown:
-            bits.append(f"{len(new_unknown)} ukendte stednavne (tæller som uden for zonen): "
+            bits.append(f"{len(new_unknown)} ukendte stednavne (tæller som uden for zonen). "
                         + ", ".join(new_unknown[:10]) + (" m.fl." if len(new_unknown) > 10 else ""))
     if skipped:
         bits.append(", ".join(skipped) + " kunne ikke læses herfra (kræver almindelig internetforbindelse)")
@@ -130,7 +144,7 @@ def main():
     head = ("Automatisk tjek (" + ", ".join(
         f"{k} {v} med Danmark eller zonen" + (f" ({hidden[k]} flere ikke vist)" if k in hidden else "")
         + (f" og {others[k]} andre" if k in others else "")
-        for k, v in counts.items()) + "): ") if counts else "Automatisk tjek (ingen kilder kunne læses): "
+        for k, v in counts.items()) + "). ") if counts else "Automatisk tjek. Ingen kilder kunne læses. "
     summary = head + (" · ".join(bits) if bits else "ingen ændringer.")
 
     log = data.setdefault("log", [])
