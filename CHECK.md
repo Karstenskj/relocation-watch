@@ -91,16 +91,6 @@ returbil.no og Europcars gebyrliste). HTML-kommentarer ignoreres, så gamle tilb
 bliver tolket som aktuelle. Den siger til i loggen, hvis teksten ændrer sig, eller hvis en dansk by
 dukker op. DriiveMe har sit eget modul og overvåges ikke længere her.
 
-## Besked til telefonen
-
-`scripts/notify.py` kører i GitHub-arbejdsgangen efter hver opdatering. Den opretter ét issue i repoet
-for hver tur med `fit: "passer"`, som ikke har fået et før, med rute, datoer, pris og link. Karsten ejer
-repoet og får derfor en notifikation fra GitHub (mail og GitHub-appen). Issuet tildeles også ejeren.
-Opslagets id står usynligt i hvert issue, og alle issues tjekkes, også lukkede, så der kommer ingen
-dubletter. Højst 5 nye pr. kørsel, de tidligste afhentninger først. Luk et issue, når turen er set.
-Kan eksisterende issues ikke hentes, oprettes ingenting. Lokalt uden at oprette noget køres
-`python3 scripts/notify.py --dry-run`.
-
 Fejler en kilde, beholdes dens gamle opslag, og fejlen står i loggen og på kildekortet («FEJLEDE»).
 Nye kilder tilføjes som en fil i `scripts/sources/` med `SOURCE`, `LABEL` og `fetch_deals(window, now)`,
 og navnet skrives ind i `SOURCES` i `scripts/refresh.py` plus `autoKey` på kilden i `data.json`.
@@ -132,8 +122,8 @@ Imoova som fejlet.
 ## Manuel runde (når Karsten beder om en fuld gennemgang)
 
 1. Kør `python3 scripts/refresh.py` og `python3 scripts/test_assess.py`.
-   Ved ændringer i de nye kilder køres også `python3 scripts/test_new_sources.py`,
-   `python3 scripts/test_driiveme.py` og `python3 scripts/test_notify.py`.
+   Ved ændringer i de nye kilder køres også `python3 scripts/test_new_sources.py`
+   og `python3 scripts/test_driiveme.py`.
 2. Gå kilderne under `manualCheck` og `sources` igennem. Kunne en side ikke læses, så skriv det i loggen.
 3. Tjek reglerne under `rules`. De har kilde og dato. Ret tekst og dato, hvis noget har ændret sig.
 4. Fundne tilbud uden automatisk kilde lægges i `deals` uden `source`-felt. Så rører robotten dem ikke.
