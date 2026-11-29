@@ -1,0 +1,96 @@
+<!-- Testside til scripts/test_driiveme.py. Samme opbygning som DriiveMe's liste 29. nov. 2026,
+     forkortet og med opdigtede ture. Bruges kun i test og publiceres aldrig som tilbud. -->
+<div id="list-trajet" class="row">
+    <div class="col-md-12">
+        <div class="aligncenter">
+            <div id="block-map" class="hideme" style="height: 600px;"></div>
+            <script>POIS_TRANSPORTS = [{"a":{"lat":55.6295,"lng":12.6372,"tooltip":"<a href=\"\/en-GB\/rental\/kastrup-norderstedt-details-9000001.html\"><span class=\"gray\">Copenhagen (Airport)<br>Hamburg (Nord)<\/span><\/a>"},"b":{"lat":53.7064,"lng":10.0103,"tooltip":"<a href=\"\/en-GB\/rental\/kastrup-norderstedt-details-9000001.html\"><span class=\"gray\">Copenhagen (Airport)<br>Hamburg (Nord)<\/span><\/a>"}},{"a":{"lat":49.28909,"lng":2.19756,"tooltip":"<a href=\"\/en-GB\/rental\/saintegenevieve-grans-details-9000002.html\"><span class=\"gray\">Argenteuil (Nord)<br>Marseille (Nord)<\/span><\/a>"},"b":{"lat":43.60747,"lng":5.06384,"tooltip":"<a href=\"\/en-GB\/rental\/saintegenevieve-grans-details-9000002.html\"><span class=\"gray\">Argenteuil (Nord)<br>Marseille (Nord)<\/span><\/a>"}},{"a":{"lat":55.605,"lng":13.0038,"tooltip":"<a href=\"\/en-GB\/rental\/malmo-zaventem-details-9000003.html\"><span class=\"gray\">Malmö<br>Bruxelles (Zaventem)<\/span><\/a>"},"b":{"lat":50.9010,"lng":4.4856,"tooltip":"<a href=\"\/en-GB\/rental\/malmo-zaventem-details-9000003.html\"><span class=\"gray\">Malmö<br>Bruxelles (Zaventem)<\/span><\/a>"}}];</script>
+        </div>
+    </div>
+    <div id="list-trajet-content" class="col-md-9">
+        <div>
+            <div id="list-trajet-items">
+                            <div class="block-trajet filtr-item">
+        <div class="cell cell-trajet">
+            <span class="departure">
+                <span class="strong blueDark" data-toggle="tooltip" title="2770 Kastrup">Copenhagen (Airport)</span><br>
+            </span>
+            <span class="arrival">
+                <span class="strong blueDark" data-toggle="tooltip" title="22848 Norderstedt">Hamburg (Nord)</span><br>
+            </span>
+            <span class="availability">
+                <i class="fal fa-clock"></i> Valid between 27/12/2026 and 02/01/2027
+                <span class="visible-xs thin blue">proposed by Testudlejer</span>
+            </span>
+            <div class="labels">
+                <span class="label label-info"  data-toggle="tooltip" title="Possibility of keeping vehicle longer than 24 hours">More than 24h</span>
+            </div>
+        </div>
+        <div class="cell cell-separator"><div class="separator"></div></div>
+        <div class="cell cell-vehicle">
+<img width="120" src="https://cdn.driiveme.com/_platform/vehicles/category-1-1.png" alt="City&#x20;&#x2F;&#x20;Manual&#x20;&#x2F;&#x20;5&#x20;seats" data-toggle="tooltip"  title="City">
+<input type="hidden" name="filterVehiculeValue" value="City">        </div>
+        <div class="cell cell-option">
+                <span class="item" data-toggle="tooltip" title="5 seats"><i class="fal fa-user"></i><span class="value">5</span>
+                <span class="item" data-toggle="tooltip" title="48 rental hours"><i class="fal fa-stopwatch"></i><span class="value">48H</span>
+        </div>
+        <div class="cell cell-countdown hidden-xs">
+                <span data-toggle="tooltip" title="Offer ends on<br/>27/12/2026 07:00" class="upper-large gray">ending in</span><br><span class="upper gray">3 days</span>
+        </div>
+        <div class="cell cell-button">
+                <div class="price">1&nbsp;€</div>
+                <a class="btn btn-success btn-rounded" target="popup" data-pop-up-function-name="login" href="/en-GB/connexion.html">Log in</i></a>
+        </div>
+    </div>
+                            <div class="block-trajet filtr-item">
+        <div class="cell cell-trajet">
+            <span class="departure">
+                <span class="strong blueDark" data-toggle="tooltip" title="60730 Sainte-Geneviève">Argenteuil (Nord)</span><br>
+            </span>
+            <span class="arrival">
+                <span class="strong blueDark" data-toggle="tooltip" title="13450 Grans">Marseille (Nord)</span><br>
+            </span>
+            <span class="availability">
+                <i class="fal fa-clock"></i> Valid between 28/12/2026 and 30/12/2026
+            </span>
+            <div class="labels"></div>
+        </div>
+        <div class="cell cell-vehicle">
+<img width="120" src="https://cdn.driiveme.com/_platform/vehicles/category-6-6.png" alt="Van&#x20;6m&#x00B3;&#x20;&#x2F;&#x20;Manual&#x20;&#x2F;&#x20;3&#x20;seats" data-toggle="tooltip"  title="Van">
+<input type="hidden" name="filterVehiculeValue" value="Van">        </div>
+        <div class="cell cell-option">
+                <span class="item" data-toggle="tooltip" title="3 seats"><i class="fal fa-user"></i><span class="value">3</span>
+                <span class="item" data-toggle="tooltip" title="24 rental hours"><i class="fal fa-stopwatch"></i><span class="value">24H</span>
+        </div>
+        <div class="cell cell-button">
+                <div class="price">1&nbsp;€</div>
+        </div>
+    </div>
+                            <div class="block-trajet filtr-item">
+        <div class="cell cell-trajet">
+            <span class="departure">
+                <span class="strong blueDark" data-toggle="tooltip" title="21120 Malmö">Malmö</span><br>
+            </span>
+            <span class="arrival">
+                <span class="strong blueDark" data-toggle="tooltip" title="1930 Zaventem">Bruxelles (Zaventem)</span><br>
+            </span>
+            <span class="availability">
+                <i class="fal fa-clock"></i> Valid between 10/12/2026 and 12/12/2026
+            </span>
+            <div class="labels"></div>
+        </div>
+        <div class="cell cell-vehicle">
+<img width="120" src="https://cdn.driiveme.com/_platform/vehicles/category-12-12.png" alt="Van&#x20;12m&#x00B3;&#x20;&#x2F;&#x20;Manual&#x20;&#x2F;&#x20;3&#x20;seats" data-toggle="tooltip"  title="Van">
+<input type="hidden" name="filterVehiculeValue" value="Van">        </div>
+        <div class="cell cell-option">
+                <span class="item" data-toggle="tooltip" title="3 seats"><i class="fal fa-user"></i><span class="value">3</span>
+                <span class="item" data-toggle="tooltip" title="24 rental hours"><i class="fal fa-stopwatch"></i><span class="value">24H</span>
+        </div>
+        <div class="cell cell-button">
+                <div class="price">1&nbsp;€</div>
+        </div>
+    </div>
+            </div>
+        </div>
+    </div>
+</div>

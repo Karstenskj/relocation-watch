@@ -14,8 +14,6 @@ LABEL = "Sideovervågning"
 PAGES = [
     ("Just go, flyttetilbud", "https://www.justgo.uk.com/one-way-relocate.html",
      r"relocation|pick.up|drop.off|available|per night|germany|hamburg|berlin|oslo", True, True),
-    ("DriiveMe, første side af listen", "https://www.driiveme.com/en-GB/component/transport-list?page=1",
-     r"valid between|departure|arrival", True, False),
     ("returbil.no", "https://returbil.no/", r"retur|tilbake|bil", True, True),
     ("Europcar Danmark, gebyrer", "https://www.europcar.dk/info/en/prices-and-fees",
      r"one-way|cross border|young driver|winter|bridge", False, True),

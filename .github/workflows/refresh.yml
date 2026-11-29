@@ -13,6 +13,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 
 concurrency:
   group: refresh
@@ -58,6 +59,16 @@ jobs:
             git commit -m "tjek: automatisk opdatering"
             git push
           fi
+
+      # Ét issue pr. ny tur, der passer, så Karsten får en notifikation fra GitHub på telefonen.
+      # Ingen dubletter (opslagets id står usynligt i hvert issue, også lukkede tjekkes) og højst 5
+      # pr. kørsel. Fejler det, er siden alligevel opdateret, og næste kørsel prøver igen.
+      - name: Giv besked om nye ture, der passer
+        if: steps.cutoff.outputs.stop != 'yes'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/notify.py
 
       - name: Meld fejl, hvis ingen kilde kunne læses
         if: steps.refresh.outcome == 'failure'

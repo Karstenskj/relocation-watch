@@ -2787,11 +2787,21 @@
       "url": "https://www.driiveme.com/en-GB/search-rental.html",
       "type": "1 euro-flytning",
       "priority": 3,
-      "access": "manuel",
-      "minAge": "21 år og 2 års kørekort (vilkårene siger 1 år)",
+      "access": "auto",
+      "minAge": "Tjek alder og kørekortsår. Ifølge lejevilkårene (GB, sep. 2023) afhænger aldersgrænsen af udlejer og biltype.",
       "youngDriverFee": "ingen dagspris, men selvrisikoen fordobles under 25 år",
-      "denmark": "nej, 0 opslag i Danmark og Nordtyskland 20. nov.",
-      "note": "806 opslag til 1 euro 20. nov., næsten alle i Frankrig. Listen kan ikke filtreres på land eller by uden login, så robotten læser kun første side og siger til, hvis en dansk by dukker op."
+      "denmark": "nej, 0 opslag i Danmark og 1 af 526 i zonen (Braunschweig, uden for vinduet) 29. nov.",
+      "note": "1 euro-ture, næsten alle i Frankrig. Hele den offentlige liste læses side for side, højst 60 kald med mindst 2 sekunders pause. Opslag og booking kræver login.",
+      "autoKey": "driiveme",
+      "lastCheck": {
+        "ts": "2026-11-29T03:59:55+01:00",
+        "ok": false,
+        "count": null,
+        "others": null,
+        "hidden": null,
+        "skipped": false,
+        "partial": null
+      }
     },
     {
       "name": "Ugoki (tidligere Flipcar)",
