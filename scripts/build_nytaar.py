@@ -5,7 +5,7 @@ Brug:
       [--out nytaar.json] [--md noter/2026-11-nytaar-research.md]
 
 Hver fil har nøglerne muligheder, droppet og unge_siger. Mappens navn (dk, norden, tyskland,
-oest, saer) bliver til området. Felterne normaliseres, besparelsen regnes ud, hvor både
+oest, saer, ekstra, rt-syd, rt-dkde) bliver til området. Felterne normaliseres, besparelsen regnes ud, hvor både
 normalpris og pris findes, dubletter fjernes, og kilder og tidspunkter bevares. Sætninger med
 interne ord eller navne fjernes, og kun links med http eller https beholdes.
 Kun standardbiblioteket. Rører ikke data.json.
@@ -13,15 +13,37 @@ Kun standardbiblioteket. Rører ikke data.json.
 import argparse, json, pathlib, re, sys
 from datetime import datetime, timezone
 
-OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture", "ekstra": "Ekstra fund"}
-TYPER = ("by", "natur", "krydstogt", "retreat", "sommerhus")
+
+def overslag_pp(tekst):
+    """Første 'x kr. pr. person' i et regnestykke, som Codex og agenterne skrev. Kun et overslag, aldrig en datopris."""
+    t = tekst or ""
+    if re.search(r"overnatning ukendt", t, re.I):
+        return None
+    m = re.search(r"([\d.,]+)\s*(?:DKK|kr\.?)\s*pr\. person", t)
+    if not m:
+        return None
+    x = m[1].rstrip(".,")
+    if "," in x:
+        x = x.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", x):
+        x = x.replace(".", "")
+    try:
+        v = float(x)
+    except ValueError:
+        return None
+    return int(round(v)) if 100 <= v <= 20000 else None
+
+OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture", "ekstra": "Ekstra fund",
+           "rt-syd": "Roadtrip Sverige og Norge", "rt-dkde": "Roadtrip Danmark og Tyskland"}
+TYPER = ("roadtrip", "hytte", "by", "natur", "krydstogt", "retreat", "sommerhus")
 TILBUD_PCT = 30   # så meget under normalprisen tæller som et tilbud langt under normalpris
 MAAL_PP = 2000    # målet pr. person for hele turen
 
 # Sætninger med disse ord kommer ikke med. Siden er offentlig.
 FORBUDT = re.compile(
     r"agent|brief|\bjson\b|\.(?:json|py|md|sh)\b|karsten|frederik|helena|claude|applescript|stifter|softwarefirma"
-    r"|\b22[ -]?år|\bhjaelp|\bfork(?:_|\b)|\bdel [1-5]\b|\b[a-zæøå]+_[a-zæøå0-9_]+\b|\bhovedopgave|\bnz maskintid",
+    r"|\b\d{1,3}[ -]?år(?:ig(?:e|t)?)?\b|\b(?:ung|ungdom)\s+\d{1,2}\b"
+    r"|\bhjaelp|\bfork(?:_|\b)|\bdel [1-5]\b|\b[a-zæøå]+_[a-zæøå0-9_]+\b|\bhovedopgave|\bnz maskintid",
     re.I)
 SAETNING = re.compile(r'(?<=[.!?])\s+(?=[A-ZÆØÅÄÖÜ"(])')
 TS = re.compile(r"(\d{4}-\d{2}-\d{2})[T ](\d{1,2})[:.](\d{2})(?:[:.](\d{2}))?(?:\.\d+)?\s*(Z|[+-]\d{2}:?\d{2})?")
@@ -48,9 +70,11 @@ def rens(s):
     s = re.sub(r"\s+", " ", str(s)).strip()
     s = re.sub(r"\s+[–—]\s+", ", ", s)
     s = re.sub(r"(?<=\d)\s*[–—]\s*(?=\d)", "-", s).replace("—", "-").replace("–", "-")
+    s = re.sub(r"(\w):s\b", r"\1's", s)
+    s = re.sub(r"https?://[^\s]+|\b\d{1,2}:\d{2}\b|:", lambda m: ", " if m.group() == ":" else m.group(), s)
     if FORBUDT.search(s):
         s = " ".join(p for p in SAETNING.split(s) if not FORBUDT.search(p))
-    return s.strip() or None
+    return re.sub(r"\s+", " ", s).strip() or None
 
 
 def url(v):
@@ -134,6 +158,32 @@ def lst(v):
 
 def tekster(v):
     return [t for t in (rens(x) for x in lst(v)) if t]
+
+
+def score10(v):
+    n = tal(v)
+    return None if n is None or not -float("inf") < n < float("inf") else max(1, min(10, int(round(n))))
+
+
+def positivt(v):
+    n = tal(v)
+    return n if n is not None and 0 <= n < float("inf") else None
+
+
+def biltal(m):
+    if not isinstance(m, dict):
+        return None
+    felter = ("km_i_alt", "braendstof_dkk", "broer_faerger_dkk", "parkering_dkk")
+    b = {k: positivt(m.get(k)) for k in felter}
+    # Budgetter og bompenge må ikke forsvinde eller blive til bekræftede priser.
+    for k in ("broer_faerger_budget_dkk", "norske_bompenge_dkk"):
+        if k in m:
+            b[k] = positivt(m[k])
+    b["note"] = rens(m.get("note"))
+    udgifter = [b[k] for k in felter[1:]] + ([b["norske_bompenge_dkk"]] if "norske_bompenge_dkk" in b else [])
+    b["i_alt_dkk"] = round(sum(udgifter), 2) if all(x is not None for x in udgifter) else None
+    b["pr_person_dkk"] = round(b["i_alt_dkk"] / 2, 2) if b["i_alt_dkk"] is not None else None
+    return b
 
 
 def kilde(obj):
@@ -236,12 +286,18 @@ def normalisér(m, omr, hold_tid, nu=None):
         "titel": rens(m.get("titel")) or by or "Uden titel", "land": land(m.get("land")),
         "by": by, "lat": lat, "lon": lon, "type": typ, "omraade": OMRAADE.get(omr, omr.capitalize()),
         "pitch": rens(m.get("pitch")), "hvorfor_billigt": rens(m.get("hvorfor_billigt")),
-        "pris_pp": pris, "normal_pp": normal, "besparelse_pp": besp, "besparelse_pct": pct,
+        "pris_pp": pris, "pris_est": None if pris is not None else overslag_pp(rens(m.get("regnestykke"))), "normal_pp": normal, "besparelse_pp": besp, "besparelse_pct": pct,
         "tilbud": bool(pct and pct >= TILBUD_PCT), "under_maal": pris is not None and pris <= MAAL_PP,
         "vurdering": None if v is None else max(1, min(10, int(round(v)))),
         "nytaar": kilde(m.get("nytaar")), "nytaarsdag": kilde(m.get("nytaarsdag")),
         "lockin": {"tekst": rens(lockin.get("tekst")), "steder": [s for s in steder if s["navn"]]},
         "oplevelser": opl, "overnatning": ov, "transport": tr,
+        "rute": [{"sted": rens(s.get("sted")), "naetter": rens(s.get("naetter")),
+                  "koretid_fra_forrige": rens(s.get("koretid_fra_forrige")), "km": positivt(s.get("km")),
+                  "hvorfor": rens(s.get("hvorfor"))}
+                 for s in lst(m.get("rute")) if isinstance(s, dict) and rens(s.get("sted"))],
+        "ro": score10(m.get("ro")), "ro_tekst": rens(m.get("ro_tekst")),
+        "oplevelse_score": score10(m.get("oplevelse_score")), "bil": biltal(m.get("bil")),
         "regnestykke": rens(m.get("regnestykke")), "fordele": tekster(m.get("fordele")), "ulemper": tekster(m.get("ulemper")),
         "kilder": alle_links(m, []), "tjekket_iso": max(tider, key=lambda t: datetime.fromisoformat(t)) if tider else None,
         "tjekket_tekst": None if tider else rens(m.get("tjekket")),
@@ -261,10 +317,11 @@ def normalisér(m, omr, hold_tid, nu=None):
         if valgt:
             f["frist"], f["frist_tekst"] = valgt
     # Et tilbud, hvor ledigheden ikke er set, skal tjekkes af læseren selv.
-    f["tjek_selv"] = f["tilbud"] and not any((o["ledighed"] or "").lower().startswith("ledig") for o in ov)
+    f["tjek_selv"] = m.get("tjek_selv") is True or ((f["tilbud"] or typ in ("roadtrip", "hytte"))
+        and (pris is None or not ov or any(not (o["ledighed"] or "").lower().startswith("ledig") for o in ov)))
     f["tjek_noter"] = [x for x in f["ulemper"] if USIKKER.search(x) and PLADS.search(x)][:3] if f["tjek_selv"] else []
     if f["tjek_selv"] and not f["tjek_noter"]:
-        f["tjek_noter"] = [ov[0]["ledighed"] if ov else "Ledigheden er ikke set."]
+        f["tjek_noter"] = ["Ledigheden er ikke set." if not ov else next((o["ledighed"] for o in ov if not (o["ledighed"] or "").lower().startswith("ledig")), "Samlet pris er ikke set.")]
     s = f["vurdering"] if f["vurdering"] is not None else 5
     s += min(pct or 0, 80) / 16
     s += -3 if pris is None else (1 if pris <= MAAL_PP else 0)
@@ -274,6 +331,10 @@ def normalisér(m, omr, hold_tid, nu=None):
 
 def begrundelse(f):
     dele = []
+    if f["ro"] is not None and f["ro_tekst"]:
+        dele += [f"Ro til arbejde {f['ro']} af 10.", f["ro_tekst"]]
+    if f["oplevelse_score"] is not None:
+        dele.append(f"Oplevelse {f['oplevelse_score']} af 10.")
     if f["besparelse_pp"]:
         dele.append(f"Ca. {kr(f['pris_pp'])} kr. pr. person mod normalt {kr(f['normal_pp'])} kr., altså {f['besparelse_pct']} % under normalprisen.")
     elif f["pris_pp"] is not None:
@@ -368,10 +429,25 @@ def husk(fund, ekstra):
     return kort
 
 
+def prioritet(f):
+    """Ro med bevis, oplevelse, kildebelagt nytårsliv og kendt totalpris, i den rækkefølge.
+
+    Kildebelagt liv er et forslag, ikke en garanti for ledige pladser.
+    Gamle fund uden dokumenteret ro bliver reserve.
+    """
+    ny = f["nytaar"]
+    liv = bool(ny["kilde"] and any(
+        re.search(r"fest|fyrværkeri|middag|menu|arrangement|nytårsskål|fællesskab|koncert|nedtælling|\bdj\b", s, re.I)
+        and not re.search(r"ikke bekræftet|ingen bekræftet|intet.*bekræftet|ingen.*(?:fest|fyrværkeri)|ikke opfylder|forbudt", s, re.I)
+        for s in SAETNING.split(ny["tekst"] or "")))
+    return (-(f["ro"] or 0) if f["ro_tekst"] else 0, -(f["oplevelse_score"] or 0), -int(liv),
+            f["pris_pp"] if f["pris_pp"] is not None else float("inf"), -f["score"], f["id"])
+
+
 def bedste(fund, n=3):
-    """De stærkeste fund med tilbuddene først, højst ét pr. by og type, så de tre bud er forskellige."""
+    """Højst ét bud pr. by og type, valgt efter arbejdsro først."""
     ud, set_ = [], set()
-    for f in sorted(fund, key=lambda f: not f["tilbud"]):
+    for f in sorted(fund, key=prioritet):
         k = ((f["by"] or f["id"]).lower(), f["type"])
         if k not in set_:
             set_.add(k)
@@ -411,19 +487,20 @@ def byg(stier, nu=None):
                 unge.append({"kilde": "Reddit", "url": url(u), "tekst": "Søgning på Reddit. Reddit afviser automatisk læsning, så tjek selv."})
         ekstra += lst(d.get("faldgruber")) + lst(d.get("husk"))
     # Dubletter: samme id, eller samme by og samme første overnatning. Den bedste udgave bliver.
-    fund.sort(key=lambda f: (f["pris_pp"] is None, -(f["vurdering"] or 0), -len(f["kilder"])))
+    fund.sort(key=lambda f: (prioritet(f), -len(f["kilder"])))
     set_, rene, dubletter = {}, [], 0
     for f in fund:
         nogler = {("id", f["id"]), ("tt", (f["by"] or "").lower(), f["titel"].lower())}
         if f["overnatning"] and f["overnatning"][0]["navn"]:
-            nogler.add(("ov", (f["by"] or "").lower(), f["overnatning"][0]["navn"].lower(), f["overnatning"][0]["naetter"]))
+            nogler.add(("ov", (f["by"] or "").lower(), f["overnatning"][0]["navn"].lower(), f["overnatning"][0]["naetter"],
+                        tuple((s["sted"], s["naetter"]) for s in f["rute"])))
         if any(k in set_ for k in nogler):
             dubletter += 1
             continue
         for k in nogler:
             set_[k] = f["id"]
         rene.append(f)
-    fund = sorted(rene, key=lambda f: (-f["score"], f["pris_pp"] if f["pris_pp"] is not None else 9e9))
+    fund = sorted(rene, key=prioritet)
     brugte = set()
     for f in fund:
         i, base = 2, f["id"]
@@ -474,10 +551,10 @@ def stempel(iso):
 
 def md(data):
     L = ["# Nytår 2026, alle fund", "",
-         f"Bygget {stempel(data['bygget'])}. Intet er booket. Priser og ledighed er set på de tidspunkter, der står ved hver pris, og skal bekræftes før booking. Kroner er omregnet med ECB's kurser fra 27. nov. 2026.",
+         f"Bygget {stempel(data['bygget'])}. Intet er booket. Kendte priser og ledighed har tidspunkt ved fundet. Ukendte priser og ledighed står som ikke set. Bekræft hos udbyderen før booking. Kroner er omregnet med ECB's kurser fra 27. nov. 2026.",
          "", "Siden med filtre og stjerner ligger på https://karstenskj.github.io/relocation-watch/#nytaar", ""]
     by_id = {f["id"]: f for f in data["fund"]}
-    L += ["## Bedste bud", ""]
+    L += ["## Bedste bud", "", "Ro til arbejde først, derefter oplevelse, nytårsliv med kilde og samlet pris. Tidligere fund er reserve. Buddene kræver fortsat bekræftelse af pris og ledighed.", ""]
     for i, fid in enumerate(data["bedste"], 1):
         f = by_id[fid]
         L.append(f"{i}. {f['titel']}. {f['begrundelse']}" + (" Tjek selv, om der er plads. " + " ".join(f["tjek_noter"]) if f["tjek_selv"] else ""))
@@ -488,6 +565,23 @@ def md(data):
         L.append(f"- {', '.join(x for x in (f['by'], landnavn(f['land']), f['type'], f['omraade']) if x)}. Vurdering {f['vurdering'] or 'ukendt'} ud af 10.")
         L.append(f"- Pris pr. person {kr(f['pris_pp'])} kr., normalpris {kr(f['normal_pp'])}" + (" kr." if f["normal_pp"] is not None else "")
                  + (f", besparelse {kr(f['besparelse_pp'])} kr. ({f['besparelse_pct']} %)" if f["besparelse_pp"] else "") + ".")
+        if f["ro"] is not None or f["ro_tekst"]:
+            L.append(f"- Ro til arbejde {f['ro'] if f['ro'] is not None else 'ukendt'} af 10. {f['ro_tekst'] or 'Bevis ikke oplyst.'}")
+        if f["oplevelse_score"] is not None:
+            L.append(f"- Oplevelse {f['oplevelse_score']} af 10.")
+        for s in f["rute"]:
+            L.append(f"- Rutestop, {s['sted']}. Nætter eller besøg {s['naetter'] or 'ikke oplyst'}. Køretid fra forrige stop {s['koretid_fra_forrige'] or 'ikke oplyst'}. "
+                     + (f"{kr(s['km'])} km. " if s['km'] is not None else "Afstand ikke oplyst. ") + (s['hvorfor'] or ''))
+        if f["bil"]:
+            b = f["bil"]
+            L += [f"- Biloverslag for to. {kr(b['km_i_alt'])} km. Brændstof {kr(b['braendstof_dkk'])} kr. Broer og færger {kr(b['broer_faerger_dkk'])} kr. Parkering {kr(b['parkering_dkk'])} kr.",
+                  f"- Bil i alt {kr(b['i_alt_dkk'])} kr. for to, {kr(b['pr_person_dkk'])} kr. pr. person. Ukendte udgifter tæller ikke som nul."]
+            if "broer_faerger_budget_dkk" in b:
+                L.append(f"- Særskilt budget til broer og færger {kr(b['broer_faerger_budget_dkk'])} kr. Datopris ikke set.")
+            if "norske_bompenge_dkk" in b:
+                L.append(f"- Norske bompenge {kr(b['norske_bompenge_dkk'])} kr.")
+            if b["note"]:
+                L.append(f"- Bilforbehold. {b['note']}")
         if f["tjek_selv"]:
             L.append("- Tjek selv, om der er plads. " + " ".join(f["tjek_noter"]))
         for navn, v in [("Kort fortalt", f["pitch"]), ("Hvorfor billigt", f["hvorfor_billigt"]), ("Frist", f["frist_tekst"])]:
@@ -533,7 +627,7 @@ def md(data):
     L += ["", "## Fravalgt", ""]
     for x in data["droppet"]:
         L.append(f"- {x['navn']} ({x['omraade']}). {x['grund'] or 'Ingen grund skrevet.'}")
-    L += ["", "## Tidligere rapport", "", "Arbejdsture i januar til marts, uden nytår: https://github.com/Karstenskj/ture/blob/main/noter/2026-11-billig-arbejdstur-jan-mar.md", ""]
+    L += ["", "## Tidligere rapport", "", "Arbejdsture i januar til marts, uden nytår. https://github.com/Karstenskj/ture/blob/main/noter/2026-11-billig-arbejdstur-jan-mar.md", ""]
     return re.sub(r"(?<!\.)\.\.(?!\.)", ".", "\n".join(L))
 
 

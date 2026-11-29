@@ -156,4 +156,17 @@ De gamle ruter ligger som git-tags: `nz-christchurch-auckland` og `au-brisbane-s
 
 ## Nytår, alle fund
 
-`nytaar.json` bygges igen med `python3 scripts/build_nytaar.py <de fem resultat.json> --md noter/2026-11-nytaar-research.md` og testes med `python3 scripts/test_build_nytaar.py`. Robotten rører den ikke, og visningen i `nytaar.js` åbnes med `#nytaar`.
+`nytaar.json` bygges med alle otte filer fra dk, norden, tyskland, oest, saer, ekstra, rt-syd og rt-dkde.
+Fra repoets rod køres følgende, når inputmappen ligger ved siden af repoet.
+
+```sh
+python3 scripts/build_nytaar.py ../input/dk/resultat.json ../input/norden/resultat.json ../input/tyskland/resultat.json ../input/oest/resultat.json ../input/saer/resultat.json ../input/ekstra/resultat.json ../input/rt-syd/resultat.json ../input/rt-dkde/resultat.json --md noter/2026-11-nytaar-research.md
+python3 scripts/test_build_nytaar.py
+python3 scripts/test_assess.py
+node --check nytaar.js
+```
+
+Roadtrips og hytter har rute, ro med bevis, oplevelsesscore og biloverslag. Bedste bud vælges efter
+ro til arbejde, oplevelse, nytårsliv med kilde og samlet pris, i den rækkefølge. Fund uden dokumenteret
+ro bliver reserve. Ukendte biludgifter tæller ikke som nul, og budgetter bliver ikke til bekræftede priser.
+Robotten rører ikke filen, og visningen i `nytaar.js` åbnes med `#nytaar`.
