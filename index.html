@@ -153,6 +153,11 @@ details.fold h2{margin-top:0}
 footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.81rem}
 .err{background:var(--warnbg);color:var(--warn);padding:16px;border-radius:12px}
 @media(max-width:560px){.city{font-size:1.5rem}.stats{grid-template-columns:1fr 1fr}}
+/* skift mellem visningerne */
+.views{display:flex;gap:6px;margin-top:14px}
+.views a{flex:1;max-width:230px;text-align:center;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink2);text-decoration:none;font-size:.88rem;font-weight:640;box-shadow:var(--sh1)}
+.views a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
 </style>
 </head>
 <body>
@@ -160,7 +165,11 @@ footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:v
   <div class="brand"><span class="dot"></span> Relocation Watch</div>
   <div class="stamp" id="stamp"></div>
 </div></div>
-<div class="wrap"><div id="app"><p class="hint" style="padding:40px 0">Henter data…</p></div></div>
+<div class="wrap">
+<nav class="views" aria-label="Visning"><a href="#flyttebiler" data-v="flyt">Flyttebiler</a><a href="#nytaar" data-v="ny">Nytår, alle fund</a></nav>
+<div id="app"><p class="hint" style="padding:40px 0">Henter data…</p></div>
+<div id="ny" hidden><p class="hint" style="padding:40px 0">Henter fund…</p></div>
+</div>
 
 <script>
 const SVGS={
@@ -336,6 +345,14 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    Priser i kroner er cirka. Kurserne er ${esc(fx.name||"")} fra ${dk(fx.rateDate)}, <a href="${esc(fx.url)}" target="_blank" rel="noopener">kilde</a>.<br>
    Alle datoer og priser skal bekræftes hos udlejeren, før du booker.</footer>`;
 }).catch(e=>{document.getElementById("app").innerHTML=`<div class="err">Kunne ikke hente data.json. ${esc(e.message)}</div>`});
+</script>
+<script src="nytaar.js"></script>
+<script>
+(()=>{const vis=()=>{const ny=location.hash.startsWith("#nytaar");
+  document.body.classList.toggle("vis-ny",ny); document.getElementById("app").hidden=ny; document.getElementById("ny").hidden=!ny;
+  document.querySelectorAll(".views a").forEach(x=>(x.dataset.v==="ny")===ny?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
+  if(ny&&window.nytaarStart) window.nytaarStart();};
+ addEventListener("hashchange",()=>{vis();scrollTo(0,0);}); vis();})();
 </script>
 </body>
 </html>

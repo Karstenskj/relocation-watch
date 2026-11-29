@@ -163,3 +163,7 @@ De gamle ruter ligger som git-tags: `nz-christchurch-auckland` og `au-brisbane-s
   Alderen findes kun som tallet `window.maxMinAge`.
 - Starter et nyt tilbud med `fit: "passer"`, begynder logteksten med `NYT:`.
 - Ret ikke i `index.html` ved et tjek, kun `data.json`.
+
+## Nytår, alle fund
+
+`nytaar.json` bygges igen med `python3 scripts/build_nytaar.py <de fem resultat.json> --md noter/2026-11-nytaar-research.md` og testes med `python3 scripts/test_build_nytaar.py`. Robotten rører den ikke, og visningen i `nytaar.js` åbnes med `#nytaar`.
