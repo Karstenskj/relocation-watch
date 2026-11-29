@@ -13,7 +13,7 @@ Kun standardbiblioteket. Rører ikke data.json.
 import argparse, json, pathlib, re, sys
 from datetime import datetime, timezone
 
-OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture"}
+OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture", "ekstra": "Ekstra fund"}
 TYPER = ("by", "natur", "krydstogt", "retreat", "sommerhus")
 TILBUD_PCT = 30   # så meget under normalprisen tæller som et tilbud langt under normalpris
 MAAL_PP = 2000    # målet pr. person for hele turen

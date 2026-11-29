@@ -1,5 +1,5 @@
 {
- "bygget": "2026-11-29T16:21:02+13:00",
+ "bygget": "2026-11-29T17:57:22+13:00",
  "tilbud_pct": 30,
  "maal_pp": 2000,
  "noegletal": {
@@ -12,13 +12,13 @@
    "titel": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt"
   },
   "stoerst": {
-   "besparelse_pp": 2019,
-   "pct": 92,
-   "id": "gonordic-takeoffer-30dec",
-   "titel": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt"
+   "besparelse_pp": 800,
+   "pct": 40,
+   "id": "nilles-kro-sweetdeal",
+   "titel": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag"
   },
   "tjekket_fra": "2026-11-29T15:45:00+13:00",
-  "tjekket_til": "2026-11-29T16:20:00+13:00"
+  "tjekket_til": "2026-11-29T04:50:14+00:00"
  },
  "omraader": [
   {
@@ -50,6 +50,12 @@
    "fundet": true,
    "antal": 6,
    "tjekket_iso": "2026-11-29T16:08:00+13:00"
+  },
+  {
+   "omraade": "Ekstra fund",
+   "fundet": true,
+   "antal": 0,
+   "tjekket_iso": "2026-11-29T04:50:14+00:00"
   }
  ],
  "bedste": [
@@ -67,17 +73,17 @@
    "lon": 10.74,
    "type": "krydstogt",
    "omraade": "Særlige ture",
-   "pitch": "To nætter på krydstogtskibet København Oslo for 169 kr. pr. person alt i alt, og nytårsaften på havet på hjemvejen sammen med et skib fuld af nytårsgæster.",
-   "hvorfor_billigt": "Black Month-kampagne. Take Offer sælger en kode til en indvendig standardkahyt med køjesenge for 198 kr. for to, og Go Nordic lægger kun klimaafgiften (ETS) på 70 kr. pr. person oven i. Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026. Man betaler kun for kahytten. Mad, wifi og nytårspakke er ikke med, og koden kan ikke kombineres med events. Normalprisen 2.188 kr. er nytårspakken på samme sejlads med middag, fri øl og vin og morgenbuffet. Almindelig MiniCruise koster fra 259 kr. pr. person på vanlige dage.",
+   "pitch": "To nætter på krydstogtskibet København Oslo for 169 kr. pr. person for kahytten, og nytårsaften på havet på hjemvejen sammen med et skib fuld af nytårsgæster.",
+   "hvorfor_billigt": "Black Month-kampagne. Take Offer sælger en kode til en indvendig standardkahyt med køjesenge for 198 kr. for to, og Go Nordic lægger kun klimaafgiften (ETS) på 70 kr. pr. person oven i. Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026. Man betaler kun for kahytten. Mad, wifi og nytårspakke er ikke med, og koden kan ikke kombineres med events. Normalprisen her er den laveste almindelige pris, fra 259 kr. pr. person på helt almindelige dage. Prisen på en almindelig kahyt på nytårsafgangen er ikke set. Nytårspakken med middag, fri øl og vin og morgenbuffet koster fra 2.188 kr. pr. person, men det er en anden vare. Take Offers kampagneside viste 29.11 tallet 332 køb og teksten Slutter om 1 dag, og prisen er uden gebyrer.",
    "pris_pp": 169,
-   "normal_pp": 2188,
-   "besparelse_pp": 2019,
-   "besparelse_pct": 92,
+   "normal_pp": 259,
+   "besparelse_pp": 90,
+   "besparelse_pct": 35,
    "tilbud": true,
    "under_maal": true,
    "vurdering": 7,
    "nytaar": {
-    "tekst": "Skibet er fyldt med gæster på Go Nordics NytårsCruise med maritim maskerade. Program 31.12 ifølge egen side nytårsbanko 16.15, musikquiz 17.00, kongens nytårstale 18.00, livemusik 22.00, nedtælling med champagne og kransekage 23.45 i Club Liva, Anker og Natt, DJ fra 00.15 og natmad 01.00 til 02.00. Middag, champagne og kransekage hører til nytårspakken. Om barerne og Club Liva er åbne for gæster uden pakke, står ikke på siden. Spørg kundeservice.",
+    "tekst": "Skibet er fyldt med gæster på Go Nordics NytårsCruise med maritim maskerade. Program 31.12 ifølge egen side nytårsbanko 16.15, musikquiz 17.00, kongens nytårstale 18.00, livemusik 22.00, nedtælling med champagne og kransekage 23.45 i Club Liva, Anker og Natt, DJ fra 00.15 i Natt på Nordic Crown og fra 01.00 i Club Liva på Nordic Pearl, og natmad 01.00 til 02.00. Middag, champagne og kransekage hører til nytårspakken. Om barerne og Club Liva er åbne for gæster uden pakke, står ikke på siden. Spørg kundeservice.",
     "kilde": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
     "kilde_tekst": null
    },
@@ -87,13 +93,13 @@
     "kilde_tekst": null
    },
    "lockin": {
-    "tekst": "Svag. Arbejd hjemme 29.12 og om formiddagen 30.12, boarding senest 14.45 og afgang 16.30. Om bord kun kahyt og barer. Wifi i standardkahyt skal købes hos Nowhere Networks (pris ikke set). Køjekahytten har ifølge kahytssiden ikke nævnt skrivebord. Tænk det som en fest og to nætter væk, ikke en arbejdsuge.",
+    "tekst": "Svag. Arbejd hjemme 29.12 og 30.12 indtil afgang. Normal boarding for standardkahytter er kl. 15.15 til 16.15, og skibet sejler kl. 16.30. Om bord er der kun kahyt og barer. Wifi koster 39 kr. for 1 time, 79 kr. for 5 timer, 119 kr. for 24 timer og 199 kr. for 44 timer. Køjekahytten har ikke skrivebord nævnt. Tænk det som en fest og to nætter væk, ikke en arbejdsuge.",
     "steder": [
      {
       "navn": "Go Nordic om bord (barer og kahyt)",
       "url": "https://www.gonordiccruiseline.dk/kundeservice/faq/",
       "aabent": "om bord 30.12 fra ca. 16.30 og 31.12",
-      "pris": "wifi tilkøb, pris ikke set",
+      "pris": "wifi fra 39 kr. for 1 time, 199 kr. for 44 timer",
       "adresse": null,
       "by": "København og Oslo"
      }
@@ -123,7 +129,7 @@
     {
      "navn": "Go Nordic Cruiseline, Deal 1 via Take Offer",
      "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
-     "booking_url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+     "booking_url": "https://www.meyou.dk/takeoffer/kampagner/153792",
      "vaerelse": "2-sengs indvendig standardkahyt med køjesenge",
      "naetter": "30.12-1.1",
      "pris_total": 338.0,
@@ -136,7 +142,7 @@
      "kilde": "egen side",
      "telefon": "72 62 16 17 (Go Nordic grupperejser, hverdage 9 til 15; almindelig kundeservice findes via kundeservice-siden)",
      "adresse": null,
-     "note": "198 kr. for kahytten købes hos Take Offer, og ETS 2 x 70 kr. betales ved booking hos Go Nordic. Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events. Take Offers egen side må ikke hentes automatisk (robots.txt), så om koden stadig kan købes, er ikke set. Tjek selv på takeoffer.dk. Alternativ Go Nordics egen Black November (op til 70 procent) med booking senest 30.11.2026.",
+     "note": "Koden købes på Take Offers kampagneside (linket ovenfor), som 29.11 viste Slutter om 1 dag. Koden indløses bagefter på Go Nordics partnerside. 198 kr. for kahytten købes hos Take Offer, og ETS 2 x 70 kr. betales ved booking hos Go Nordic. Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events. Take Offers egen side må ikke hentes automatisk (robots.txt), så om koden stadig kan købes, er ikke set. Tjek selv på takeoffer.dk. Alternativ Go Nordics egen Black November (op til 70 procent) med booking senest 30.11.2026.",
      "by": "København og Oslo"
     }
    ],
@@ -144,7 +150,7 @@
     {
      "maade": "metro eller bus til Go Nordic-terminalen i Nordhavn",
      "straekning": "København H til terminalen tur/retur",
-     "afgang": "30.12 boarding 11.00 til 14.45, afgang 16.30",
+     "afgang": "30.12 normal boarding kl. 15.15 til 16.15, afgang 16.30. Følg altid bekræftelsen.",
      "pris_for_to": null,
      "pris_pp": null,
      "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
@@ -153,15 +159,15 @@
      "note": "Lokal billet, pris ikke tjekket. Kører de i egen bil, koster parkering ved terminalen 390 kr. (om bord 450 kr.) ifølge siden om bord."
     }
    ],
-   "regnestykke": "Kahyt 198 kr. + ETS 2 x 70 kr. = 338 kr. for to = 169 kr. pr. person. Lokal billet til terminalen og mad om bord kommer oveni (ikke set).",
+   "regnestykke": "Kahyt 198 kr. + ETS 2 x 70 kr. = 338 kr. for to = 169 kr. pr. person. Det dækker kun kahytten og klimaafgiften. Lokal transport til terminalen, mad, wifi og eventuelle gebyrer hos Take Offer kommer oveni.",
    "fordele": [
-    "Klart billigst af alt fundet, ca. 8 procent af nytårspakkens normalpris",
+    "Klart billigst af alt fundet og mindst 35 % under den laveste almindelige pris",
     "Nytårsaften på et skib, der er booket som nytårsfest",
     "Ingen fly eller lange rejser, afgang fra Københavns egen havn",
     "Køjekahyt passer til to venner"
    ],
    "ulemper": [
-    "Uvist om afgangen 30.12 stadig har kahytter på koden, og om Take Offer stadig sælger koden",
+    "Uvist om afgangen 30.12 stadig har kahytter på koden, og Take Offers salg slutter ca. 30.11",
     "Ingen middag eller champagne, og det er uvist, om festen i barerne er for alle",
     "Kun to nætter, og lock in er svag (betalt wifi, lille kahyt)",
     "Afgangen 29.12 er også med på koden, men så er man hjemme 31.12 om morgenen"
@@ -171,7 +177,8 @@
     "https://www.gonordiccruiseline.dk/kundeservice/sejlplaner/",
     "https://www.gonordiccruiseline.dk/kundeservice/faq/",
     "https://www.gonordiccruiseline.dk/om-bord/",
-    "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth"
+    "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+    "https://www.meyou.dk/takeoffer/kampagner/153792"
    ],
    "tjekket_iso": "2026-11-29T15:45:00+13:00",
    "tjekket_tekst": null,
@@ -179,31 +186,31 @@
    "frist_tekst": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026.",
    "tjek_selv": true,
    "tjek_noter": [
-    "Uvist om afgangen 30.12 stadig har kahytter på koden, og om Take Offer stadig sælger koden"
+    "Uvist om afgangen 30.12 stadig har kahytter på koden, og Take Offers salg slutter ca. 30.11"
    ],
-   "score": 13.0,
-   "begrundelse": "Ca. 169 kr. pr. person mod normalt 2.188 kr., altså 92 % under normalprisen. Black Month-kampagne. Vurderet 7 ud af 10."
+   "score": 10.19,
+   "begrundelse": "Ca. 169 kr. pr. person mod normalt 259 kr., altså 35 % under normalprisen. Black Month-kampagne. Vurderet 7 ud af 10."
   },
   {
    "id": "nilles-kro-sweetdeal",
-   "titel": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "titel": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "land": "DK",
    "by": "Sabro ved Aarhus",
    "lat": 56.2135,
    "lon": 10.0313,
    "type": "retreat",
    "omraade": "Danmark",
-   "pitch": "Det eneste fund langt under normalpris. 2 nætter med halvpension for to til 1.495 kr. mod normalt 3.396 kr., og vilkårene spærrer ikke nytår.",
-   "hvorfor_billigt": "Kroen sælger værdibeviser på Sweetdeal med 56 % rabat for at fylde værelser i lavsæsonen. Dealen er ikke spærret nytår i vilkårene, men ledighed 31.12 er ikke bekræftet.",
-   "pris_pp": 1046,
+   "pitch": "2 nætter med halvpension for to fra 1.795 kr. inkl. fredagstillæg mod normalt 3.396 kr. Vilkårene spærrer ikke nytår, men torsdagens middag 31.12 er suppe og stegt flæsk.",
+   "hvorfor_billigt": "Kroen sælger værdibeviser på Sweetdeal med 56 % rabat for at fylde værelser i lavsæsonen. Dealen er ikke spærret nytår i vilkårene, men ledighed 31.12 er ikke bekræftet. Vilkårene lægger 300 kr. pr. værelse pr. nat til fredag og lørdag, og natten 1.1.2027 er en fredag. Reservation via telefon eller mail koster 100 kr. pr. værelse ifølge Sweetdeal.",
+   "pris_pp": 1196,
    "normal_pp": 1996,
-   "besparelse_pp": 950,
-   "besparelse_pct": 48,
+   "besparelse_pp": 800,
+   "besparelse_pct": 40,
    "tilbud": true,
    "under_maal": true,
    "vurdering": 6,
    "nytaar": {
-    "tekst": "Middag (3-retters menu eller buffet) på kroen indgår begge aftener, hvis dealen kan bruges 31.12. Om kroen har åbent eller eget nytårsarrangement 31.12 er ikke bekræftet. Aarhus C ligger ca. 12 km væk.",
+    "tekst": "Vilkårene siger, at torsdagens middag er to retter med suppe og stegt flæsk, og 31.12.2026 er en torsdag. Om kroen har nytårsmenu eller eget arrangement 31.12, er ikke bekræftet. Aarhus centrum ligger små 20 km væk.",
     "kilde": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/",
     "kilde_tekst": null
    },
@@ -213,7 +220,7 @@
     "kilde_tekst": null
    },
    "lockin": {
-    "tekst": "Bord og wifi på værelset er ikke set. Dokk1 i Aarhus er lukket 31.12 og 1.1.",
+    "tekst": "Gratis wifi overalt ifølge dealen. Bord på værelset er ikke bekræftet. Dokk1 i Aarhus er lukket 31.12 og 1.1.",
     "steder": []
    },
    "oplevelser": [],
@@ -224,17 +231,17 @@
      "booking_url": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/",
      "vaerelse": "dobbeltværelse ifølge dealen, sengetype ikke set",
      "naetter": "31.12-2.1",
-     "pris_total": 1495.0,
+     "pris_total": 1795.0,
      "valuta": "DKK",
-     "pris_dkk_for_to": 1495,
-     "pris_dkk_pp": 748,
+     "pris_dkk_for_to": 1795,
+     "pris_dkk_pp": 898,
      "ledighed": "ikke set",
      "tjekket": "2026-11-29T04:00+0100",
      "tjekket_iso": "2026-11-29T04:00:00+01:00",
      "kilde": "tredjepart",
-     "telefon": null,
+     "telefon": "86 94 88 99 (kroen) eller 60 10 01 40 (reservation via Sweetdeal, 100 kr. pr. værelse)",
      "adresse": null,
-     "note": "Pris for 2 personer, 2 overnatninger inkl. halvpension, normalpris 3.396 kr. (Spar 56 %). 1 nat koster 849 kr. (normalt 1.698 kr.). Vilkår: kan benyttes med ankomst alle åbningsdage til og med 15. februar 2028, ingen nytårsspærring nævnt. Lukkedage og ledighed står på nilleskro.dk/deal, som afviser automatik (403). Ring eller tjek selv, før værdibeviset købes. Telefonnummer ikke set.",
+     "note": "1.495 kr. for dealen plus 300 kr. i fredagstillæg for natten 1.1. Pris for 2 personer, 2 overnatninger inkl. halvpension, normalpris 3.396 kr. (Spar 56 %). 1 nat koster 849 kr. (normalt 1.698 kr.). Vilkår: kan benyttes med ankomst alle åbningsdage til og med 15. februar 2028, ingen nytårsspærring nævnt. Lukkedage og ledighed står på nilleskro.dk/deal, som afviser automatik (403). Ring eller tjek selv, før værdibeviset købes. Telefonnummer ikke set.",
      "by": "Sabro ved Aarhus"
     }
    ],
@@ -251,17 +258,17 @@
      "note": "298 kr. for to hver vej. Lokalbus Aarhus til Sabro er ikke tjekket. Egen bil koster ca. 509 kr. pr. person og giver fri kørsel til kroen."
     }
    ],
-   "regnestykke": "Deal 1.495 kr. + FlixBus 596 kr. = 2.091 kr. for to, 1.046 kr. pr. person (afrundet), plus lokalbus. Middag begge aftener og morgenmad er med. Normalpris 3.396 + 596 = 3.992 kr., 1.996 kr. pr. person.",
+   "regnestykke": "Deal 1.495 kr. + fredagstillæg 300 kr. + FlixBus 596 kr. = 2.391 kr. for to, ca. 1.196 kr. pr. person, plus lokalbus. Reservation via telefon eller mail koster 100 kr. pr. værelse oveni. Middag begge aftener og morgenmad er med. Normalpris 3.396 + 596 = 3.992 kr., 1.996 kr. pr. person.",
    "fordele": [
-    "Halv pris med middag og morgenmad",
+    "40 % under normalprisen med middag og morgenmad",
     "Ingen nytårsspærring i vilkårene",
-    "Tæt på Aarhus"
+    "Gratis wifi"
    ],
    "ulemper": [
     "Ledighed nytårsaften ikke bekræftet",
-    "Kun 2 nætter",
-    "Ligger uden for byen, lidt liv",
-    "Lock in ikke bekræftet"
+    "Torsdagens middag 31.12 er suppe og stegt flæsk, nytårsmenu ikke bekræftet",
+    "Fredagstillæg 300 kr. for natten 1.1",
+    "Kun 2 nætter og små 20 km fra Aarhus"
    ],
    "kilder": [
     "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/",
@@ -275,8 +282,8 @@
    "tjek_noter": [
     "Ledighed nytårsaften ikke bekræftet"
    ],
-   "score": 10.0,
-   "begrundelse": "Ca. 1.046 kr. pr. person mod normalt 1.996 kr., altså 48 % under normalprisen. Kroen sælger værdibeviser på Sweetdeal med 56 % rabat for at fylde værelser i lavsæsonen. Vurderet 6 ud af 10."
+   "score": 9.5,
+   "begrundelse": "Ca. 1.196 kr. pr. person mod normalt 1.996 kr., altså 40 % under normalprisen. Kroen sælger værdibeviser på Sweetdeal med 56 % rabat for at fylde værelser i lavsæsonen. Vurderet 6 ud af 10."
   },
   {
    "id": "goteborg-vandrarhem-liseberg",
@@ -297,13 +304,13 @@
    "under_maal": true,
    "vurdering": 8,
    "nytaar": {
-    "tekst": "GP:s nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. goteborg.com's nytårsguide har kalenderlink til 31.12.2026, men event-siden viser ikke årstal og billedet hedder 2025, så 2026 er sandsynligt men ikke endeligt bekræftet. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
-    "kilde": "https://www.goteborg.com/guider/fira-nyar-i-goteborg",
+    "tekst": "GP:s nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. Den officielle eventside på goteborg.com bekræfter 31.12.2026 kl. 17.00. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
+    "kilde": "https://www.goteborg.com/en/events/gps-new-years-fireworks",
     "kilde_tekst": null
    },
    "nytaarsdag": {
     "tekst": "Liseberg har åbent 1. jan. 2027 kl. 11 til 17 (Kaninlandet, skøjtebane, Spelhuset med fri flipper og arkade for 225 SEK). Bastun i Frihamnen er gratis hele året, men vinterpas skal bookes på timecenter.se/jubileumsparken; tider 1. jan. ikke set. Organiseret nytårsdukkert 2027 ikke fundet.",
-    "kilde": "https://www.liseberg.se/kalender/#2027-01-01",
+    "kilde": "https://www.liseberg.se/oppettider-program",
     "kilde_tekst": null
    },
    "lockin": {
@@ -341,7 +348,7 @@
      "tekst": "Julemarked, lys og forlystelser. Sæsonen er 14. nov. til 30. dec. 2026, så 29. og 30. dec. er de sidste dage.",
      "pris": "Entré fra 125 SEK online; entré plus åkpass fra 285 SEK",
      "aabent": "29. og 30. dec. 2026 kl. 12-20; 31. dec. og 1. jan. kl. 11-17 kun Kaninlandet og Spelhuset",
-     "url": "https://www.liseberg.se/kalender/#2026-12-29",
+     "url": "https://www.liseberg.se/oppettider-program",
      "adresse": null,
      "by": "Göteborg"
     },
@@ -358,7 +365,7 @@
      "navn": "GP:s nytårsfyrværkeri",
      "tekst": "Sveriges største nytårsfyrværkeri ifølge The Local (2018), kl. 17 over älven, så man kan se det og stadig arbejde om aftenen.",
      "pris": "gratis",
-     "aabent": "31. dec. kl. 17.00 (årstal 2026 ikke endeligt bekræftet)",
+     "aabent": "31. dec. 2026 kl. 17.00",
      "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks",
      "adresse": null,
      "by": "Göteborg"
@@ -491,14 +498,12 @@
    ],
    "kilder": [
     "https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018",
-    "https://www.goteborg.com/guider/fira-nyar-i-goteborg",
-    "https://www.liseberg.se/kalender/#2027-01-01",
+    "https://www.goteborg.com/en/events/gps-new-years-fireworks",
+    "https://www.liseberg.se/oppettider-program",
     "https://www.goteborgsvandrarhem.se/sv",
     "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/hitta-biblioteken?uri=gbglnk%3Agbg.page.e4ccbf76-f44c-4429-a83c-f13825c43017&id=2401",
     "https://mindpark.se/en/goteborg-central-coworking/",
-    "https://www.liseberg.se/kalender/#2026-12-29",
     "https://goteborg.se/wps/portal/enheter/jubileumsparken/aktiviteter-i-parken/basta",
-    "https://www.goteborg.com/en/events/gps-new-years-fireworks",
     "https://www.hostelworld.com/pwa/hosteldetails.php/Gothenburg-Hostel/Gothenburg/40903?from=2026-12-29&to=2027-01-02&guests=2",
     "https://online.bookvisit.com/accommodation/list?channelId=42b16953-04e0-44d3-b054-16316c3e1e66&langid=1&currency=SEK",
     "https://www.hostelworld.com/pwa/hosteldetails.php/Gothenburg-Hostel/Gothenburg/40903?from=2026-12-30&to=2027-01-02&guests=2",
@@ -538,8 +543,8 @@
    "under_maal": true,
    "vurdering": 8,
    "nytaar": {
-    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Siden nævner kun Salling ROOFTOP med østers og champagne 31. december (pris og tid ikke angivet). Musikhuset Aarhus har en nytårskoncert listet som \"New Years Concert 2027\" hos VisitDenmark, dato ikke bekræftet. Byen fejrer ellers privat, og hvor der er fællesskab ved havnen er ikke bekræftet.",
-    "kilde": "https://www.visitaarhus.com/aarhus/plan-your-trip/new-years-eve-aarhus-gdk1062052",
+    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Salling ROOFTOP har 31.12.2026 to hold kl. 11.00 til 12.30 og 13.00 til 14.30 med tre østers og et glas champagne for 195 kr. pr. person, altså et dagarrangement. Musikhusets nytårskoncerter er først 7. til 16. januar. Byen fejrer ellers privat.",
+    "kilde": "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/",
     "kilde_tekst": null
    },
    "nytaarsdag": {
@@ -666,7 +671,7 @@
     "Kun 30. dec. til lock in på Dokk1"
    ],
    "kilder": [
-    "https://www.visitaarhus.com/aarhus/plan-your-trip/new-years-eve-aarhus-gdk1062052",
+    "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/",
     "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours",
     "https://www.visitaarhus.com/aarhus/plan/tourist-information-dokk1-gdk1077572",
     "https://danhostelaarhuscity.dk/",
@@ -705,8 +710,8 @@
    "under_maal": true,
    "vurdering": 8,
    "nytaar": {
-    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Siden nævner kun Salling ROOFTOP med østers og champagne 31. december (pris og tid ikke angivet). Musikhuset Aarhus har en nytårskoncert listet som \"New Years Concert 2027\" hos VisitDenmark, dato ikke bekræftet. Byen fejrer ellers privat, og hvor der er fællesskab ved havnen er ikke bekræftet.",
-    "kilde": "https://www.visitaarhus.com/aarhus/plan-your-trip/new-years-eve-aarhus-gdk1062052",
+    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Salling ROOFTOP har 31.12.2026 to hold kl. 11.00 til 12.30 og 13.00 til 14.30 med tre østers og et glas champagne for 195 kr. pr. person, altså et dagarrangement. Musikhusets nytårskoncerter er først 7. til 16. januar. Byen fejrer ellers privat.",
+    "kilde": "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/",
     "kilde_tekst": null
    },
    "nytaarsdag": {
@@ -833,7 +838,7 @@
     "Kun 30. dec. til lock in på Dokk1"
    ],
    "kilder": [
-    "https://www.visitaarhus.com/aarhus/plan-your-trip/new-years-eve-aarhus-gdk1062052",
+    "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/",
     "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours",
     "https://www.visitaarhus.com/aarhus/plan/tourist-information-dokk1-gdk1077572",
     "https://danhostelaarhuscity.dk/",
@@ -873,7 +878,7 @@
    "vurdering": 8,
    "nytaar": {
     "tekst": "Hamborg har det store nytårsfyrværkeri over havnen. hamburg.de har en guide til de bedste pladser ved havnen og Alsteren (Landungsbrücken og Elbbredden er de klassiske), fyrværkerisejladser på Elben og nytårskoncerter i hovedkirkerne. Priser på fester og sejladser står ikke på oversigten. Forbudszoner for fyrværkeri i Hamborg 2026/27 er ikke set (zonen omkring Binnenalster og Rathausmarkt fra tidligere år er ikke bekræftet for 2026). Fyrværkeri kategori F2 må i Tyskland kun sælges til forbrugere 29. til 31.12 (1. SprengV § 22).",
-    "kilde": "https://www.hamburg.de/tourismus/silvester%20;%20https://www.hamburg.de/tourismus/silvester/silvesterfeuerwerk-die-besten-plaetze-305864%20;%20https://www.gesetze-im-internet.de/sprengv_1/__22.html",
+    "kilde": "https://www.hamburg.de/tourismus/silvester",
     "kilde_tekst": null
    },
    "nytaarsdag": {
@@ -914,7 +919,7 @@
     {
      "navn": "Elbphilharmonie Plaza",
      "tekst": "Udsigtsterrassen rundt om koncerthuset i 37 meters højde.",
-     "pris": "Online bookinggebyr 5 EUR pr. billet; prisen ved køb på stedet står ikke på siden",
+     "pris": "5 EUR online og på stedet, studerende 3 EUR",
      "aabent": "Normalt dagligt 10 til 24 (sidste indgang 23.30). 31.12 kl. 10 til 18. 24.12 lukket.",
      "url": "https://www.elbphilharmonie.de/de/plaza",
      "adresse": null,
@@ -1018,7 +1023,7 @@
     },
     {
      "navn": "MEININGER Hamburg City Center",
-     "url": "https://www.meininger-hotels.com/de/hotels/hamburg/hotel-hamburg-city-center/",
+     "url": null,
      "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=de",
      "vaerelse": "tobedsværelse (Zweibettzimmer)",
      "naetter": "29.12-2.1",
@@ -1037,7 +1042,7 @@
     },
     {
      "navn": "MEININGER Hamburg City Center",
-     "url": "https://www.meininger-hotels.com/de/hotels/hamburg/hotel-hamburg-city-center/",
+     "url": null,
      "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=de",
      "vaerelse": "tobedsværelse (Zweibettzimmer)",
      "naetter": "30.12-2.1",
@@ -1056,7 +1061,7 @@
     },
     {
      "navn": "Superbude Hamburg St. Georg",
-     "url": "https://www.superbude.com/hamburg-st-georg/",
+     "url": null,
      "booking_url": "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-29&departure=2027-01-02&adults=2",
      "vaerelse": "billigste værelse for 2 voksne (seng type ikke set)",
      "naetter": "29.12-2.1",
@@ -1075,7 +1080,7 @@
     },
     {
      "navn": "Superbude Hamburg St. Georg",
-     "url": "https://www.superbude.com/hamburg-st-georg/",
+     "url": null,
      "booking_url": "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-30&departure=2027-01-02&adults=2",
      "vaerelse": "billigste værelse for 2 voksne (seng type ikke set)",
      "naetter": "30.12-2.1",
@@ -1256,8 +1261,6 @@
    ],
    "kilder": [
     "https://www.hamburg.de/tourismus/silvester",
-    "https://www.hamburg.de/tourismus/silvester/silvesterfeuerwerk-die-besten-plaetze-305864",
-    "https://www.gesetze-im-internet.de/sprengv_1/__22.html",
     "https://www.elbphilharmonie.de/de/plaza",
     "https://www.buecherhallen.de/zentralbibliothek.html",
     "https://www.ruby-workspaces.com/en/hamburg/ruby-hans-workspaces",
@@ -1269,10 +1272,8 @@
     "https://www.aohostels.com/de/hamburg/hamburg-city/",
     "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=21&arrival=29.12.2026&departure=02.01.2027",
     "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=21&arrival=30.12.2026&departure=02.01.2027",
-    "https://www.meininger-hotels.com/de/hotels/hamburg/hotel-hamburg-city-center/",
     "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=de",
     "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=de",
-    "https://www.superbude.com/hamburg-st-georg/",
     "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-29&departure=2027-01-02&adults=2",
     "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-30&departure=2027-01-02&adults=2",
     "https://staygenerator.com/hostels/hamburg",
@@ -1525,13 +1526,13 @@
    "under_maal": true,
    "vurdering": 7,
    "nytaar": {
-    "tekst": "GP:s nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. goteborg.com's nytårsguide har kalenderlink til 31.12.2026, men event-siden viser ikke årstal og billedet hedder 2025, så 2026 er sandsynligt men ikke endeligt bekræftet. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
-    "kilde": "https://www.goteborg.com/guider/fira-nyar-i-goteborg",
+    "tekst": "GP:s nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. Den officielle eventside på goteborg.com bekræfter 31.12.2026 kl. 17.00. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
+    "kilde": "https://www.goteborg.com/en/events/gps-new-years-fireworks",
     "kilde_tekst": null
    },
    "nytaarsdag": {
     "tekst": "Liseberg har åbent 1. jan. 2027 kl. 11 til 17 (Kaninlandet, skøjtebane, Spelhuset med fri flipper og arkade for 225 SEK). Bastun i Frihamnen er gratis hele året, men vinterpas skal bookes på timecenter.se/jubileumsparken; tider 1. jan. ikke set. Organiseret nytårsdukkert 2027 ikke fundet.",
-    "kilde": "https://www.liseberg.se/kalender/#2027-01-01",
+    "kilde": "https://www.liseberg.se/oppettider-program",
     "kilde_tekst": null
    },
    "lockin": {
@@ -1561,7 +1562,7 @@
      "tekst": "Julemarked, lys og forlystelser. Sæsonen er 14. nov. til 30. dec. 2026, så 29. og 30. dec. er de sidste dage.",
      "pris": "Entré fra 125 SEK online; entré plus åkpass fra 285 SEK",
      "aabent": "29. og 30. dec. 2026 kl. 12-20; 31. dec. og 1. jan. kl. 11-17 kun Kaninlandet og Spelhuset",
-     "url": "https://www.liseberg.se/kalender/#2026-12-29",
+     "url": "https://www.liseberg.se/oppettider-program",
      "adresse": null,
      "by": "Göteborg"
     },
@@ -1578,7 +1579,7 @@
      "navn": "GP:s nytårsfyrværkeri",
      "tekst": "Sveriges største nytårsfyrværkeri ifølge The Local (2018), kl. 17 over älven, så man kan se det og stadig arbejde om aftenen.",
      "pris": "gratis",
-     "aabent": "31. dec. kl. 17.00 (årstal 2026 ikke endeligt bekræftet)",
+     "aabent": "31. dec. 2026 kl. 17.00",
      "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks",
      "adresse": null,
      "by": "Göteborg"
@@ -1691,13 +1692,11 @@
    ],
    "kilder": [
     "https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018",
-    "https://www.goteborg.com/guider/fira-nyar-i-goteborg",
-    "https://www.liseberg.se/kalender/#2027-01-01",
+    "https://www.goteborg.com/en/events/gps-new-years-fireworks",
+    "https://www.liseberg.se/oppettider-program",
     "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/hitta-biblioteken?uri=gbglnk%3Agbg.page.e4ccbf76-f44c-4429-a83c-f13825c43017&id=2401",
     "https://mindpark.se/en/goteborg-central-coworking/",
-    "https://www.liseberg.se/kalender/#2026-12-29",
     "https://goteborg.se/wps/portal/enheter/jubileumsparken/aktiviteter-i-parken/basta",
-    "https://www.goteborg.com/en/events/gps-new-years-fireworks",
     "https://sov.nu/",
     "https://www.hostelworld.com/pwa/hosteldetails.php/Slottsskogens-Hostel/Gothenburg/6003?from=2026-12-29&to=2027-01-02&guests=2",
     "https://www.hostelworld.com/pwa/hosteldetails.php/Slottsskogens-Hostel/Gothenburg/6003?from=2026-12-30&to=2027-01-02&guests=2",
@@ -1735,7 +1734,7 @@
    "under_maal": true,
    "vurdering": 7,
    "nytaar": {
-    "tekst": "Skansen holder nytårsaften 2026 med Tolvslaget, SVT's direkte nedtælling fra Sollidenscenen, og koncerter i Seglora kyrka kl. 21 og 22. Åbent 10 til 16 og 20 til 24. Dag-, aften- og kombibillet sælges online, men ingen nytårsbillet lå i billetshoppen ved tjek kl. 03.44 dansk tid, så pris og udsolgt er ukendt. Fyrværkeri er forbudt inde på Skansen. Gratis udsigt til byens fyrværkeri fra Skinnarviksberget, Monteliusvägen, Fjällgatan, Vita Bergen, Mosebacketerrassen og Vanadislunden (Visit Stockholms guide, publiceret 5. nov. 2026). Et officielt kommunalt fyrværkeri for 2026 er ikke bekræftet. Fest med billet hos HYDE Stockholm på Jakobsbergsgatan 15, som holder nytårsaften 2026 kl. 22 til 03 (bekræftet på egen side, pris ikke vist, https://www.hydestockholm.se/newyear). Södra Teatern og Nostalgiklubben på Debaser Strand holdt nytårsfest i 2025, 2026 ikke bekræftet.",
+    "tekst": "Skansen holder nytårsaften 2026 med Tolvslaget, SVT's direkte nedtælling fra Sollidenscenen, og koncerter i Seglora kyrka kl. 21 og 22. Åbent 10 til 16 og 20 til 24. Dag-, aften- og kombibillet sælges online, men ingen nytårsbillet lå i billetshoppen ved tjek kl. 03.44 dansk tid, så pris og udsolgt er ukendt. Fyrværkeri er forbudt inde på Skansen. Gratis udsigt til byens fyrværkeri fra Skinnarviksberget, Monteliusvägen, Fjällgatan, Vita Bergen, Mosebacketerrassen og Vanadislunden (Visit Stockholms guide, publiceret 5. nov. 2026). Et officielt kommunalt fyrværkeri for 2026 er ikke bekræftet. Fest med billet hos HYDE Stockholm på Jakobsbergsgatan 15, som holder nytårsaften 2026 kl. 22 til 05 (bekræftet på egen side, pris ikke vist, https://www.hydestockholm.se/newyear). Södra Teatern og Nostalgiklubben på Debaser Strand holdt nytårsfest i 2025, 2026 ikke bekræftet.",
     "kilde": "https://www.skansen.se/en/new-years-eve",
     "kilde_tekst": null
    },
@@ -2468,7 +2467,7 @@
    "type": "by",
    "omraade": "Norden",
    "pitch": "Billigste transport af alle (49 kr. pr. person pr. vej med FlixBus), twin fra ca. 1.190 kr. pr. person for 4 nætter og stort bibliotek åbent 29. og 30. dec., men intet bekræftet nytårsprogram.",
-   "hvorfor_billigt": "Ikke et tilbud. Billigt fordi bussen koster 49 kr. pr. person pr. vej, mod 420 kr. for bilen over broen, og vandrerhjemmet er billigt uden for nytårsnatten (614 SEK).",
+   "hvorfor_billigt": "Ikke et tilbud. Billigt fordi bussen koster 49 kr. pr. person pr. vej, mod 470 kr. for bilen over broen ved bommen, og vandrerhjemmet er billigt uden for nytårsnatten (614 SEK).",
    "pris_pp": 1289,
    "normal_pp": null,
    "besparelse_pp": null,
@@ -2542,7 +2541,7 @@
      "tjekket": "2026-11-29 16:10 NZDT (04:10 dansk tid)",
      "tjekket_iso": "2026-11-29T16:10:00+13:00",
      "kilde": "egen side",
-     "telefon": null,
+     "telefon": "+46 40 655 13 00",
      "adresse": null,
      "note": "Natpriser i egen bookingmotor 29.12 927 SEK, 30.12 698 SEK, 31.12 1.334 SEK, 1.1 614 SEK. Almindelige januarnætter koster 614 SEK, så nytårsnatten er dobbelt pris.",
      "by": "Malmö"
@@ -2561,7 +2560,7 @@
      "tjekket": "2026-11-29 16:10 NZDT (04:10 dansk tid)",
      "tjekket_iso": "2026-11-29T16:10:00+13:00",
      "kilde": "egen side",
-     "telefon": null,
+     "telefon": "+46 40 655 13 00",
      "adresse": null,
      "note": "Natpriser i egen bookingmotor 29.12 927 SEK, 30.12 698 SEK, 31.12 1.334 SEK, 1.1 614 SEK. Almindelige januarnætter koster 614 SEK, så nytårsnatten er dobbelt pris.",
      "by": "Malmö"
@@ -2607,7 +2606,7 @@
      "url": "https://www.oresundsbron.com/da/priser",
      "tjekket": "2026-11-29 16:01 NZDT",
      "tjekket_iso": "2026-11-29T16:01:00+13:00",
-     "note": "Onlinebillet 420 kr. ud (2026-pris) og 428 kr. hjem (2027-pris) plus brændstof 85 kr. Ved bommen 470 og 480 kr. ØresundGO giver 182 og 187 kr. pr. tur, men koster 370 kr. i årsgebyr, i alt 739 kr. Bussen er langt billigere."
+     "note": "Onlinepris 420 kr. ud og 428 kr. hjem, som kræver tilmelding til nyhedsbrevet (10 % rabat), plus brændstof 85 kr. Ved bommen 470 og 480 kr. ØresundGO giver 182 og 187 kr. pr. tur, men koster 370 kr. i årsgebyr, i alt 739 kr. Bussen er langt billigere."
     },
     {
      "maade": "Øresundstog (Skånetrafiken)",
@@ -3680,7 +3679,7 @@
      "kilde": "egen side",
      "telefon": "+45 7550 9140",
      "adresse": null,
-     "note": "Med eget bad 2.010 kr. Linned, morgenmad, bord og afbestilling ikke set. Placering i byen ikke tjekket.",
+     "note": "Prislisten viser sæsonslut 19. eller 20. december, mens hovedsiden nævner selv-check-in hele året efter aftale. Åbning over nytår skal afklares. Med eget bad 2.010 kr. Linned, morgenmad, bord og afbestilling ikke set. Placering i byen ikke tjekket.",
      "by": "Kolding"
     },
     {
@@ -3723,6 +3722,7 @@
     "Ledigt, hvor de fleste andre Danhostels er fulde"
    ],
    "ulemper": [
+    "Prislisten viser sæsonslut 19. eller 20. december. Ring og hør, om der er åbent over nytår",
     "Nytårsliv ikke undersøgt",
     "Bussen ankommer først om aftenen 30.12",
     "Delt bad"
@@ -3762,8 +3762,8 @@
    "under_maal": true,
    "vurdering": 5,
    "nytaar": {
-    "tekst": "VisitOdense skriver, at Restaurant Bouillon holder nytårsfest, og at First Hotel Grand serverer nytårsmenu nytårsaften. Pris ikke angivet. Siden angiver ikke årstal, men henviser til en julefrokostguide for 2026. Offentligt fyrværkeri ikke fundet.",
-    "kilde": "https://www.visitodense.dk/turist/jul/de-har-aabent-mellem-jul-og-nytaar",
+    "tekst": "Restaurant Bouillon holder nytår 31.12.2026 for 748 kr. pr. person inkl. billetgebyr, ankomst kl. 17.30 til 18.00 og slut kl. 22. Grand Odenses galla kl. 17.30 til 02.00 koster 3.195 kr. pr. person uden overnatning. Ledige pladser er ikke set. Offentligt fyrværkeri er ikke fundet.",
+    "kilde": "https://madbillet.dk/show/event/nytaarsaften-paa-bouillon2",
     "kilde_tekst": null
    },
    "nytaarsdag": {
@@ -3911,7 +3911,7 @@
     "Dyrere end Aarhus"
    ],
    "kilder": [
-    "https://www.visitodense.dk/turist/jul/de-har-aabent-mellem-jul-og-nytaar",
+    "https://madbillet.dk/show/event/nytaarsaften-paa-bouillon2",
     "https://www.cabinn.com/hotel/cabinn-odense",
     "https://www.visitodense.dk/heat-space-gdk1154223",
     "https://www.visitodense.dk/saunagus-odense-gdk1147533",
@@ -5133,7 +5133,7 @@
    "url": "https://www.oresundsbron.com/da/priser",
    "tjekket": "2026-11-29 16:01 NZDT",
    "tjekket_iso": "2026-11-29T16:01:00+13:00",
-   "note": "Onlinebillet 420 kr. ud (2026-pris) og 428 kr. hjem (2027-pris) plus brændstof 85 kr. Ved bommen 470 og 480 kr. ØresundGO giver 182 og 187 kr. pr. tur, men koster 370 kr. i årsgebyr, i alt 739 kr. Bussen er langt billigere.",
+   "note": "Onlinepris 420 kr. ud og 428 kr. hjem, som kræver tilmelding til nyhedsbrevet (10 % rabat), plus brændstof 85 kr. Ved bommen 470 og 480 kr. ØresundGO giver 182 og 187 kr. pr. tur, men koster 370 kr. i årsgebyr, i alt 739 kr. Bussen er langt billigere.",
    "kategori": "Egen bil",
    "fund_id": "malmo-billig-transport",
    "fund": "Malmö, 49 kr. med bussen og billigt vandrerhjem"
@@ -5472,7 +5472,7 @@
    "note": "298 kr. for to hver vej. Lokalbus Aarhus til Sabro er ikke tjekket. Egen bil koster ca. 509 kr. pr. person og giver fri kørsel til kroen.",
    "kategori": "Bus",
    "fund_id": "nilles-kro-sweetdeal",
-   "fund": "Kro ved Aarhus til halv pris med middag nytårsaften"
+   "fund": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag"
   },
   {
    "maade": "FlixBus",
@@ -5715,7 +5715,7 @@
   {
    "maade": "metro eller bus til Go Nordic-terminalen i Nordhavn",
    "straekning": "København H til terminalen tur/retur",
-   "afgang": "30.12 boarding 11.00 til 14.45, afgang 16.30",
+   "afgang": "30.12 normal boarding kl. 15.15 til 16.15, afgang 16.30. Følg altid bekræftelsen.",
    "pris_for_to": null,
    "pris_pp": null,
    "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
@@ -5968,10 +5968,10 @@
  "todo": [
   {
    "tekst": "Tjek selv, om der er plads",
-   "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+   "url": "https://www.meyou.dk/takeoffer/kampagner/153792",
    "haster": true,
    "tjek_selv": true,
-   "note": "Uvist om afgangen 30.12 stadig har kahytter på koden, og om Take Offer stadig sælger koden.",
+   "note": "Uvist om afgangen 30.12 stadig har kahytter på koden, og Take Offers salg slutter ca. 30.11.",
    "id": "gonordic-takeoffer-30dec-0",
    "fund_id": "gonordic-takeoffer-30dec",
    "fund": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
@@ -5980,7 +5980,7 @@
   },
   {
    "tekst": "Book senest 30. nov.",
-   "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+   "url": "https://www.meyou.dk/takeoffer/kampagner/153792",
    "haster": true,
    "note": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026.",
    "tjek_selv": false,
@@ -5992,7 +5992,7 @@
   },
   {
    "tekst": "Overnatning, Go Nordic Cruiseline, Deal 1 via Take Offer, 30.12-1.1",
-   "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+   "url": "https://www.meyou.dk/takeoffer/kampagner/153792",
    "haster": false,
    "note": "ikke set. Nytårspakken på afgangen 30.12 er udsolgt ved tjek 15.45 NZDT. Om der er almindelige kahytter tilbage på koden, kan ikke ses, fordi robots.txt forbyder automatik i /booking. Tjek selv.",
    "tjek_selv": false,
@@ -6006,7 +6006,7 @@
    "tekst": "Metro eller bus til Go Nordic-terminalen i Nordhavn, København H til terminalen tur/retur",
    "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
    "haster": false,
-   "note": "30.12 boarding 11.00 til 14.45, afgang 16.30",
+   "note": "30.12 normal boarding kl. 15.15 til 16.15, afgang 16.30. Følg altid bekræftelsen.",
    "tjek_selv": false,
    "id": "gonordic-takeoffer-30dec-3",
    "fund_id": "gonordic-takeoffer-30dec",
@@ -6022,7 +6022,7 @@
    "note": "Ledighed nytårsaften ikke bekræftet.",
    "id": "nilles-kro-sweetdeal-0",
    "fund_id": "nilles-kro-sweetdeal",
-   "fund": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "fund": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "frist": null,
    "frist_tekst": null
   },
@@ -6034,7 +6034,7 @@
    "tjek_selv": false,
    "id": "nilles-kro-sweetdeal-1",
    "fund_id": "nilles-kro-sweetdeal",
-   "fund": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "fund": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "frist": null,
    "frist_tekst": null
   },
@@ -6046,7 +6046,7 @@
    "tjek_selv": false,
    "id": "nilles-kro-sweetdeal-2",
    "fund_id": "nilles-kro-sweetdeal",
-   "fund": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "fund": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "frist": null,
    "frist_tekst": null
   },
@@ -6225,18 +6225,6 @@
    "note": "valgfri",
    "tjek_selv": false,
    "id": "hamborg-ao-3",
-   "fund_id": "hamborg-ao",
-   "fund": "Hamborg, havnefyrværkeri og bibliotek",
-   "frist": null,
-   "frist_tekst": null
-  },
-  {
-   "tekst": "Oplevelse, Elbphilharmonie Plaza",
-   "url": "https://www.elbphilharmonie.de/de/plaza",
-   "haster": false,
-   "note": "Normalt dagligt 10 til 24 (sidste indgang 23.30). 31.12 kl. 10 til 18. 24.12 lukket.",
-   "tjek_selv": false,
-   "id": "hamborg-ao-4",
    "fund_id": "hamborg-ao",
    "fund": "Hamborg, havnefyrværkeri og bibliotek",
    "frist": null,
@@ -7070,37 +7058,37 @@
    "emne": "Frister og tilbud der udløber",
    "tekst": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events.",
    "sted": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
-   "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth"
+   "url": "https://www.meyou.dk/takeoffer/kampagner/153792"
   },
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Dokk1 i Aarhus er lukket 31.12 og 1.1.",
-   "sted": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "sted": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "url": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/"
   },
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Stadsbiblioteket på Götaplatsen ligger ca. 1 km væk (gratis, wifi); i dag søndag 10 til 18 plus lättöppet 8 til 10, men juleåbningstiden 29. til 31. dec. står ikke på siden endnu.",
    "sted": "Göteborg, fyrværkeri over älven og Liseberg om hjørnet",
-   "url": "https://www.goteborg.com/guider/fira-nyar-i-goteborg"
+   "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
   },
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Mindpark Göteborg Central har dagpas til 250 SEK ekskl. moms med hæve-sænkebord og hurtigt wifi; juleåbning ikke angivet.",
    "sted": "Göteborg, fyrværkeri over älven og Liseberg om hjørnet",
-   "url": "https://www.goteborg.com/guider/fira-nyar-i-goteborg"
+   "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
   },
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Bibliotekets og Mindparks juleåbning ikke offentliggjort",
    "sted": "Göteborg, fyrværkeri over älven og Liseberg om hjørnet",
-   "url": "https://www.goteborg.com/guider/fira-nyar-i-goteborg"
+   "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
   },
   {
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Dokk1 har gratis wifi og står som åben 29. og 30. december og lukket 31. december og 1. januar. 31. december arbejdes på hostellet i fælles lounge med altan på 5. sal eller på værelset (bord på værelset ikke bekræftet).",
    "sted": "Aarhus, 3 nætter i midtbyen med FlixBus",
-   "url": "https://www.visitaarhus.com/aarhus/plan-your-trip/new-years-eve-aarhus-gdk1062052"
+   "url": "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/"
   },
   {
    "emne": "Lukket mellem jul og nytår",
@@ -7130,7 +7118,7 @@
    "emne": "Lukket mellem jul og nytår",
    "tekst": "Bedst er Zentralbibliothek ved Hauptbahnhof, gratis og åben tirsdag 29. og onsdag 30. dec., men lukket 31. dec.",
    "sted": "Hamborg, havnefyrværkeri og bibliotek",
-   "url": "https://www.hamburg.de/tourismus/silvester%20;%20https://www.hamburg.de/tourismus/silvester/silvesterfeuerwerk-die-besten-plaetze-305864%20;%20https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+   "url": "https://www.hamburg.de/tourismus/silvester"
   },
   {
    "emne": "Lukket mellem jul og nytår",
@@ -7148,13 +7136,13 @@
    "emne": "Fyrværkeri",
    "tekst": "Forbudszoner for fyrværkeri i Hamborg 2026/27 er ikke set (zonen omkring Binnenalster og Rathausmarkt fra tidligere år er ikke bekræftet for 2026).",
    "sted": "Hamborg, havnefyrværkeri og bibliotek",
-   "url": "https://www.hamburg.de/tourismus/silvester%20;%20https://www.hamburg.de/tourismus/silvester/silvesterfeuerwerk-die-besten-plaetze-305864%20;%20https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+   "url": "https://www.hamburg.de/tourismus/silvester"
   },
   {
    "emne": "Fyrværkeri",
    "tekst": "Fyrværkeri kategori F2 må i Tyskland kun sælges til forbrugere 29. til 31.12 (1.",
    "sted": "Hamborg, havnefyrværkeri og bibliotek",
-   "url": "https://www.hamburg.de/tourismus/silvester%20;%20https://www.hamburg.de/tourismus/silvester/silvesterfeuerwerk-die-besten-plaetze-305864%20;%20https://www.gesetze-im-internet.de/sprengv_1/__22.html"
+   "url": "https://www.hamburg.de/tourismus/silvester"
   },
   {
    "emne": "Fyrværkeri",
@@ -7273,7 +7261,7 @@
   {
    "emne": "Spærredage og betingelser",
    "tekst": "Dealen er ikke spærret nytår i vilkårene, men ledighed 31.12 er ikke bekræftet.",
-   "sted": "Kro ved Aarhus til halv pris med middag nytårsaften",
+   "sted": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
    "url": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/"
   },
   {
@@ -7382,6 +7370,31 @@
    "kilde": "Hostelworld (blog)",
    "url": "https://www.hostelworld.com/blog/?p=1328739",
    "tekst": "11. november 2026. Riga er billigst af syv nytårsbyer (to nætter for to til 278 GBP uden fly, juni-priser), fulgt af Vilnius, Kraków, Lissabon, Budapest, Athen og Prag. Rigas nytårsfest var gratis på seks pladser i gamlebyen kl. 21 til 02, men programmet for 2026 var ikke offentliggjort."
+  },
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/hamburg/comments/18su7u9",
+   "tekst": "Tjekket via søgeresultat 2026-11-29T04:47Z. I en studerendes tråd fra december 2023 anbefaler et svar at gå på bar eller klub og finde andre gennem lokale grupper. Der er ingen billetpris eller bekræftelse for 2026. Kun søgeresultatet er brugt, tråden er ikke hentet. Supplerende kontrol på arrangørens egen side 2026-11-29T04:46:51Z viser nytårsfest på to dansegulve i Große Freiheit 36 den 31.12.2026 fra kl. 20 og billetter fra 10 EUR, ca. 75 kr. https://grossefreiheit36.de/events/xxl-silvester-party-hamburg-31-12-2026. Billetledighed ikke set. Telefon +49 40 31777810."
+  },
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/hamburg/comments/1xpby0o/silvester_in_hamburg/",
+   "tekst": "Tjekket via søgeresultat 2026-11-29T04:47Z. Tråd fra november 2026 om et enkelt nytår med middag og bar. Flere svar anbefaler at vælge sted og sikre bord eller billet på forhånd frem for at satse på fri adgang. Det er brugererfaringer, ikke dokumentation for, at alle barer kræver billet. Kun søgeresultatet er brugt. Supplerende kontrol 2026-11-29T04:46:46Z på Hamborgs turismekalender angiver gratis adgang hos Frieda B. 31.12.2026 fra kl. 22 https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/silvester-202627-im-frieda-b/. Arrangementet er kun set hos denne tredjepart. Egen side https://www.friedab.de/ viser telefon +49 40 31790622 ved tjek 04:49:26Z. Tjek selv, da egen side ikke bekræfter nytårsarrangementet."
+  },
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/urlaub/comments/1pgltso/silvester_reise/",
+   "tekst": "Tjekket via søgeresultat 2026-11-29T04:47Z. En tråd indekseret som 2025 foreslår et backpackerhostel i Berlin og advarer om høje nytårspriser. Danske sommerhuse beskrives som en mulighed, men ikke billig. Ingen aktuelle priser eller ledighed. Kun søgeresultatet er brugt."
+  },
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/Sverige/comments/1h9wort",
+   "tekst": "Tjekket via søgeresultat 2026-11-29T04:47Z. I en tråd fra december 2024 anbefales København som festby, mens der advares om meget lange køer til Berlins store technoklubber nytårsaften. Ingen billetpris eller program for 2026 bekræftet. Kun søgeresultatet er brugt."
+  },
+  {
+   "kilde": "YouTube",
+   "url": "https://www.youtube.com/watch?v=CbI2QncZ47M",
+   "tekst": "Tjekket via søgeresultat 2026-11-29T04:47Z. En video offentliggjort 3.1.2024 beskriver nytår på en båd i Hamborg. Søgeresultatet oplyser ingen pris eller særlig rabat. Den er kun et stemningsspor og dokumenterer ikke et billigt nytårscruise i 2026. Video og side er ikke hentet."
   }
  ],
  "droppet": [
@@ -7839,6 +7852,131 @@
    "navn": "Generiske YouTube-lister over billige nytårsbyer",
    "grund": "Fx '10 Cheapest Destinations to Celebrate New Year 2026' (nov. 2025) nævner kun Budapest og Lissabon i Europa og har ingen priser. For tynd til at bygge på.",
    "omraade": "Særlige ture"
+  },
+  {
+   "navn": "Color Line fra Kiel, nytårsprogram fundet",
+   "grund": "Tjekket 2026-11-29T04:37:30Z på egen side https://www.colorline.de/kiel-oslo/silvesterreise. Nytårsturen 30.12.2026 til 2.1.2027 findes og koster fra 829 EUR pr. person, ca. 6.196 kr. før transport. Tre nætter, morgenmad og nytårsmiddag indgår. Standardpakkens ledighed er ikke set, kun telefonbooking på +49 431 7300 100. Egen FAQ afviser adgang til nytårsfesten med en almindelig bilfærgebillet. Det lukker sporet om en billig almindelig overfart med adgang til festen. Ingen dokumenteret rabat mod normalprisen.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Stena Lines nytårsfest findes fra Kiel",
+   "grund": "Tjekket 2026-11-29T04:38:31Z på egen side https://www.stenaline.de/angebote/silvesterfahrt. Den bekræftede nytårstur afgår fra Kiel 30.12.2026 og er hjemme 1.1.2027. Fra 349 EUR pr. person, ca. 2.608 kr. før transport, to nætter i køjekahyt, morgenmad, nytårsmiddag, livemusik, DJ og bobler. Ingen dokumenteret usædvanlig rabat. Ledighed ikke set.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Åbningstilbud på Jørgensens Hotel",
+   "grund": "Tjekket 2026-11-29T04:38:41Z på egen side https://www.strawberryhotels.com/hotels/denmark/horsens/jorgensens-hotel/offers/opening-offer-jorgensens/. Søgeresultatet nævner ophold 1.11.2026 til 7.3.2027. Den aktuelle side siger, at tilbuddet er slut og bookingperioden lukket. Pris og nytårsledighed ikke set. Søgeresultatet alene kan derfor ikke bruges som aktuelt åbningstilbud.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Fjord Lines Black Week, ny afklaring om særsejlads",
+   "grund": "Tjekket 2026-11-29T04:37:11Z og 04:37:21Z på egne sider https://fjordline.com/da/vores-tilbud/black-week-cruise-hirtshals-bergen og https://fjordline.com/nb/vare-tilbud/nyttarscruise-kobenhavn-fra-bergen-stavanger. Black Week kan ikke bekræftes for en rejse med nytårsaften. Nytårsprogrammet beskriver i stedet Bergen og Stavanger til København 29.12.2026 til 1.1.2027 med obligatorisk middagspakke. Der er nytårsshow kl. 22, nedtælling med bobler og kransekage kl. 23.35 og natmad kl. 1 til 2. Det er ikke dokumenteret, at en Black Week-billet giver adgang. Den officielle fartplansside viste kun dagens afgange ved tjek 04:39:33Z. Fartplansfilen på cdn.sanity.io er spærret af robots.txt og blev ikke hentet ved tjek 04:42:31Z. Kampagnens bookinglink gav tomt svar ved tjek 04:38:09Z. Pris og ledighed på relevante nytårsdatoer er ikke set. Tjek selv via kampagnesiden.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Unity Lines rabat omfatter ikke hele færgebilletten",
+   "grund": "Tjekket 2026-11-29T04:37:27Z på egen side https://www.unityline.pl/oferty/oferty-indywidualne/black-weeks. Rabatten er kun 25 % på kahytter eller en plads i kahyt, ikke 25 % på hele rejsen. Vilkårene tillader alle datoer i den offentliggjorte fartplan, så nytår er ikke udtrykkeligt undtaget. Det bekræfter ikke afgange eller pladser 29.12.2026 og 2.1.2027. Bookinglinket er https://booking.polsca.com/. Certifikatkontrol fejlede ved tjek 04:38:31Z, og der blev stoppet. Ingen samlet pris eller normalpris set for to på datoerne. Tjek selv. Telefon +48 91 88 02 909. Ingen formular udfyldt.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Estrel Tower i Berlin, åbningstilbud uden nytårspris",
+   "grund": "Tjekket 2026-11-29T04:39:55Z og 04:40:37Z på egne sider https://www.estreltower.com/en/ og https://www.estreltower.com/en/offers-en. Hotellet åbner i december 2026. Det aktuelle prissatte særtilbud på 109 EUR pr. person pr. nat gælder udvalgte dage i januar og februar 2027. Det dokumenterer ikke et tilbud over nytår. https://estreltower.ihotelier.com/book/dates-of-stay?datein=12/29/2026&dateout=01/02/2027 viste kun en indlæsningsside ved tjek 04:40:43Z. Normalpris, datopris og ledighed ikke set. Tjek selv på +49 30 68310. Skybar og skyrestaurant åbner først i 2027 ifølge egen side.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "DanCenters resttilbud i nytårsugen",
+   "grund": "Tjekket 2026-11-29T04:39:15Z på egen side https://www.dancenter.dk/. Nytårsugen med ankomst 26.12.2026 vises fra 2.643 kr. og op til 39 % rabat. Fra-pris og største rabat er ikke knyttet til samme hus, så en førpris kan ikke beregnes. Det præcise søgelink https://www.dancenter.dk/sog.html?hc-country=dk&hc-period=20261226-7&boks=4&kmg=BOX4&hc-arrival-delta=1 viste ingen huse eller priser ved direkte hentning 04:40:05Z. De underliggende søge- og kalenderstier er spærret i robots.txt og blev ikke hentet. Intet konkret hus med usædvanligt lav totalpris, to senge, wifi og nærliggende nytårsliv bekræftet. Tjek selv. 29.12 til 2.1 og 30.12 til 2.1 er ikke prissat.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Sol og Strands Black Week gælder sensommeren",
+   "grund": "Tjekket 2026-11-29T04:41:22Z på egen side https://www.sologstrand.dk/blackweek. Den aktuelle rabat på op til 15 % gælder uge 32 til 40 i 2027 og kan ikke bruges til nytår 2026. Den generelle tilbudsside indeholder ældre datoer og er ikke bevis for en nytårsdeal. Nytårspris og ledighed ikke set. Søgning på konkrete ophold er spærret for generisk automatik i robots.txt under /find-sommerhus. Tjek selv på https://www.sologstrand.dk/tilbud/last-minute.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Feriepartner, aktuelle søgeresultater kunne ikke bekræftes",
+   "grund": "Tjekket 2026-11-29T04:39:38Z, 04:40:10Z, 04:41:20Z og 04:41:49Z. Søgeresultaterne viste nytårshuse og et tilbud for to, men egne sider returnerede 404, også forsiden https://www.feriepartner.dk/. De offentliggjorte robots-regler spærrer desuden datoforespørgsler med from og to samt booking. Ingen konkret pris eller ledighed 29.12.2026 til 2.1.2027 bekræftet. Det betyder ukendt, ikke udsolgt. Tjek selv.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "NOVASOL, adgang til robots.txt fejlede",
+   "grund": "Tjekket 2026-11-29T04:39:19Z og 04:39:40Z. https://www.novasol.dk/robots.txt returnerede 503. Derfor blev hverken https://www.novasol.dk/tilbud/vilkaar-og-betingelser eller https://www.novasol.dk/ferie/sommerhus-nytar hentet direkte. Søgeresultaterne viste generelle rabatter og fra-priser for andre datoer, ikke et verificeret nytårshus. Pris, normalpris og ledighed 29.12.2026 til 2.1.2027 ikke set. Tjek selv.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Landfolk, ingen usædvanlig nytårsrabat fundet",
+   "grund": "Tjekket 2026-11-29T04:39:31Z på egen side https://landfolk.com/da og ved websøgning gennemgået 04:44Z. Ingen konkret kampagne med førpris, tilbudspris og de relevante nytårsnætter fundet. Forsidens lodtrækning om at få bookingværdien tilbage er ikke en garanteret rabat. Ledighed og datopris ikke set. Søgninger med search-forespørgsler er spærret i robots.txt. Ingen sådanne sider hentet.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "STF, efterårstilbuddet er ikke aktuelt",
+   "grund": "Tjekket 2026-11-29T04:39:45Z på egen side https://www.svenskaturistforeningen.se/medlem/medlemsformaner/aktuella-boendeerbjudanden/. Søgemaskinen viste en ældre efterårskampagne med 20 % rabat. Den aktuelle side viser kun 10 % ved mindst tre nætter på tre vandrerhjem, ingen hytter i Skåne eller Småland. Der er derfor ikke belæg for at bruge efterårsrabatten på en nytårshytte.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "STF Klåveröd, arbejdsforhold men ingen restpris",
+   "grund": "Tjekket 2026-11-29T04:41:27Z på egen side https://www.svenskaturistforeningen.se/boende/stf-klaverod-logi-cafe/. Hytter, gæstekøkken, fællesrum, sauna og wifi er beskrevet, og stedet oplyser helårsåbent. Det er ikke bevis for ledighed 29.12 til 2.1. Ingen særlig nytårsrabat, datopris eller bekræftet fyrværkeri i en nærliggende by set. Derfor ikke løftet til en ny mulighed.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Naturbyrån kunne ikke identificeres som hytteudbyder",
+   "grund": "Websøgninger gennemgået 2026-11-29T04:44Z. Ingen identificerbar hytteudbyder i Skåne eller Småland fundet under dette navn. Domænet naturbyran.se kunne ikke slås op ved tjek 04:40:14Z. Der er ikke gættet på en anden udbyder.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Foreningshytter nær Lund og Helsingborg",
+   "grund": "Tjekket 2026-11-29T04:42:48Z til 04:42:51Z på egne sider. Stockstugan udlejes til skoler og foreninger og koster 2.800 SEK pr. nat for hele huset, ikke en lille hytte til to https://www.friluftsframjandet.se/regioner/syd/lokalavdelningar/lund/stockstugan/. Björkeröd koster 800 SEK pr. døgn for medlemmer, men indendørs overnatning er udtrykkeligt forbudt https://www.friluftsframjandet.se/regioner/syd/lokalavdelningar/helsingborg/bjorkerod2/. Otto Pers Gård er et forsamlingslokale med lejevilkår, der ikke passer til rejsen https://www.friluftsframjandet.se/regioner/syd/lokalavdelningar/bjerred-lomma/otto-pers-gard/. Ingen af dem dokumenterer en brugbar billig nytårshytte.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Color Line fra Hirtshals, juleprogrammet dækker ikke nytår",
+   "grund": "Tjekket 2026-11-29T04:40:03Z på egen side https://www.colorline.dk/ruter/jul-ombord. Det offentliggjorte julebord omfatter perioden 6.11 til 20.12. Det kan ikke bruges som bevis for fest nytårsaften. Ingen nytårskahyt eller usædvanlig datopris fra Hirtshals bekræftet. Den danske tilbudsside viser almindelige feriepakker, ikke et verificeret billigt nytårscruise.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "First Camps Black Week dækker 2027",
+   "grund": "Tjekket 2026-11-29T04:43:00Z på egen side https://firstcamp.se/kampanjer/blackweek-2026. Kampagnen giver op til 40 % på hytter i 2027, men kræver medlemslogin. Der er ikke dokumenteret rabat på overnatninger i december 2026 eller en samlet pris 29.12 til 2.1. Ingen login eller formular brugt. Kampagnen alene løser derfor ikke nytårsopholdet.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Stugsommars nytårsuge, lav fra-pris uden konkret hytte",
+   "grund": "Tjekket 2026-11-29T04:43:04Z på egen side https://www.stugsommar.se/. Ankomst 26.12.2026 vises fra 4.275 SEK og op til 42 % rabat. Fra-pris og maksimal rabat er ikke dokumenteret for samme hytte. Det officielle søgelink https://www.stugsommar.se/sog.html?hc-country=se&hc-period=20261226-7&boks=4&kmg=BOX4&hc-arrival-delta=1 viste ingen konkrete hytter ved direkte hentning 04:44:07Z. Ingen verificeret hytte i Skåne eller Småland med nytårsliv i nærheden. Pris og ledighed for fire nætter ikke set.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Bjælkehytte ved Granarpssjön, godt arbejdsspor men lille dokumenteret rabat",
+   "grund": "Tjekket 2026-11-29T04:42:53Z og 04:43:33Z på https://www.stugknuten.com/lastminute og https://www.stugknuten.com/sv/stuga/44491. Tilbudslisten viser 699 SEK pr. nat i perioden 27.11.2026 til 27.1.2027, mens selve annoncen viser 749 SEK pr. nat. Det er kun ca. 7 % lavere end den offentliggjorte dagspris. Hytten har køjeseng, spisebord, oplyst fiber 100/100 og sauna samt 15 km til Jönköping. Det er et brugbart reservespor, men datopris og ledighed 29.12 til 2.1 er ikke set. Telefon til udlejeren er ikke offentliggjort i den læste annonce, kun kontaktformular. Ingen formular udfyldt. Ikke en bekræftet pris langt under normalen.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Smålandsidyllens lave tilbud slutter før nytår",
+   "grund": "Tjekket 2026-11-29T04:42:53Z på https://www.stugknuten.com/lastminute og 04:43:38Z på https://www.stugknuten.com/sv/stuga/9993. Tilbuddet på 2.000 SEK står med slutdato 25.12.2026. Det kan derfor ikke anvendes som nytårspris. Selve annoncen viser almindelige dagspriser fra 1.700 SEK, uden bekræftet nytårsledighed.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Feddet, reel nytårsrabat men ingen usædvanligt lav datopris",
+   "grund": "Tjekket 2026-11-29T04:44:00Z på egen side https://feddet.dk/tilbud/juleferie-nytaarsferie/. Koden JN2026 giver 20 % på overnatning ved mindst tre nætter mellem 18.12.2026 og 3.1.2027. Strøm, slutrengøring og sengetøj rabatteres ikke. Rabatten kommer først efter indtastning af personoplysninger. Det trin blev ikke åbnet eller udfyldt. Ingen usædvanligt lav totalpris eller ledighed for to 29.12 til 2.1 bekræftet. Tjek selv på +45 56 72 52 06.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Hamborgs nye hoteller, flere annoncerede åbninger passer ikke",
+   "grund": "Tjekket 2026-11-29T04:43:08Z og 04:46:05Z på operatørens egne sider https://www.novum-hospitality.com/hotels.html og https://www.novum-hospitality.com/presse-holiday-inn-the-niu-clink-eroeffnet-in-hamburg. Clink åbnede i oktober, og Quay i maj 2026, så de er ikke nye åbninger i november eller december. Accors egen side https://group.accor.com/en/brands-and-experiences/our-hotel-brands/the-hoxton angiver sommer 2027 for The Hoxton ved tjek 04:46:08Z. https://all.accor.com/a/en/information/stay-for-more-2026-participating-hotels.html angiver første kvartal 2027 for ibis Styles Hamburg HafenCity ved tjek 04:46:12Z. De ældre åbningslister er derfor ikke nok til at finde et nytårstilbud.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "TikTok, intet nyt brugbart pristip",
+   "grund": "Websøgninger gennemgået 2026-11-29T04:47Z med kombinationer af nyår, Göteborg, Malmö, billigt, gratis, kryssning og Silvester Hamburg. Ingen nye TikTok-resultater med et konkret billigt nytårsophold eller en verificerbar pris fundet. Ingen videoer eller profilsider hentet. Ingen anbefaling eller pris er udledt af manglende søgeresultater.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Radisson RED Potsdamer Platz, åbning udskudt ifølge kædens søgeresultat",
+   "grund": "Søgeresultater gennemgået 2026-11-29T04:49Z fra kædens egne sider https://www.radissonhotels.com/de-de/marke/radisson-red/hotels og https://www.radissonhotels.com/en-us/hotels/radisson-red-berlin-potsdamer-platz. Den første angiver forventet åbning maj 2027, den anden siger, at reservationer endnu ikke modtages. Det modsiger de ældre lister med åbning sidst i 2026. Direkte kontrol blev stoppet, fordi robots.txt returnerede 403 ved tjek 04:47:17Z og 04:47:23Z. Tjek selv. Ingen nytårspris eller ledighed bekræftet.",
+   "omraade": "Ekstra fund"
+  },
+  {
+   "navn": "Living Hotel l’Opéra, ingen stor åbningsrabat dokumenteret",
+   "grund": "Tjekket 2026-11-29T04:47:27Z på egen side https://www.living-hotels.com/en/locations/hamburg/living-hotel-lopera. Den annoncerer 10 % rabat, men ingen stor åbningsrabat eller konkret pris 29.12.2026 til 2.1.2027. Normalpris og nytårsledighed ikke set. Parkering koster 30 EUR pr. nat, så bilen er heller ikke gratis at have med.",
+   "omraade": "Ekstra fund"
   }
  ]
 }
