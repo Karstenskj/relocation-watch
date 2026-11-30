@@ -225,3 +225,8 @@ standardsorteringen. Fund uden dokumenteret ro bliver reserve. Ukendte biludgift
 budgetter bliver ikke til bekræftede priser. Robotten rører ikke filen, og visningen i `nytaar.js` åbnes med `#nytaar`. Stjerner, afkrydsning,
 pakkeliste og sete fund gemmes kun i browserens lager. Begge visninger markerer nye fund og flyttebiler
 med «Ny» fra andet besøg.
+
+## 23. til 31. januar
+
+Fanen `#januar` læser `januar.json`, som bygges med `NYTAAR_PRIVATE_WORDS=<fil> python3 scripts/build_nytaar.py nytaar-kilder/feb/resultat.json --planer /findes/ikke --praktisk /findes/ikke --planb /findes/ikke --biler nytaar-kilder/feb-biler.json --out januar.json`. Nytårsfundene ligger uændret på fanen `#nytaar` (Til nytår).
+

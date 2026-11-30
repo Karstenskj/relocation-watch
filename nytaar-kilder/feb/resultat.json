@@ -1,0 +1,3572 @@
+{
+ "tjekket": "2026-11-30T21:49:41+01:00",
+ "periode": {
+  "tidligste_afrejse": "2027-01-23",
+  "seneste_hjemkomst": "2027-01-31",
+  "personer": 2
+ },
+ "prismetode": "Kendt minimum er leje med kendte obligatoriske tillæg plus beregnet brændstof og bro. Ukendt forbrug, gebyrer, parkering og norske vejafgifter sættes ikke til nul. Derfor er samlet_pris_pr_person_dkk null. Leje beregnet fra døgntakst eller sæsontabel er markeret. Kørsel og lokal kørsel er beregningsforudsætninger. Mad er ikke medregnet.",
+ "sortering": "Efter kendt minimum for ophold og bil. Ukendt opholdspris står sidst. Dette er ikke en rangering af fulde slutpriser.",
+ "valuta": {
+  "SEK_DKK": 0.6668,
+  "EUR_DKK": 7.4737,
+  "NOK_DKK": 0.6995,
+  "grundlag": "Faste kurser fra FAELLES.md, angivet for 27. november 2026"
+ },
+ "metode": "Kun søgning og HTTP med generisk User-Agent samt offentlige læseforespørgsler til udbydernes egne tjenester. Ingen browser, formularer, kontakt eller booking. Score er egne vurderinger. Bord på fotos er en visuel vurdering. WiFi uden hastighed dokumenterer ikke stabilitet.",
+ "anbefalet_at_undersoege_foerst": [
+  "sk-44491",
+  "bv-133",
+  "bv-28",
+  "sk-20570"
+ ],
+ "muligheder": [
+  {
+   "id": "sk-12548",
+   "titel": "Arild, lille vinterhytte ved havet",
+   "land": "SE",
+   "by": "Arild",
+   "lat": 56.2681266,
+   "lon": 12.59337,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Meget lav dokumenteret døgntakst og kortere kørsel.",
+   "ankomst": "2027-01-26",
+   "afrejse": "2027-01-29",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen vinteropvarmet hytte på 19 m2. Foto viser rundt bord og flere stole. Bredbånd er oplyst, hastighed og stabilitet mangler.",
+    "steder": [
+     {
+      "navn": "Arild, lille vinterhytte ved havet",
+      "url": "https://www.stugknuten.com/sv/stuga/12548",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Kullaberg og kysten",
+     "tekst": "Kystvandring og naturreservat tæt på Arild.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/12548"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Arild, lille vinterhytte ved havet",
+     "url": "https://www.stugknuten.com/sv/stuga/12548",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/12548",
+     "vaerelse": "Tre rigtige senge ifølge beskrivelsen.",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "pris_total": 1200,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 800.16,
+     "ledighed": "ledig ved tjek 2026-11-30T21:21:34+01:00",
+     "tjekket": "2026-11-30T21:21:34+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 x 400 SEK efter lavsæsonens døgntakst. Ugeprisen er modstridende i teksten, så den bruges ikke. Forbrug, rengøringsvilkår og parkeringens pris skal afklares.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/12548",
+       "tjekket": "2026-11-30T21:21:34+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Arild og retur",
+     "afgang": "2027-01-26",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1286.57,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.59337,56.2681266?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:36+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1043.37,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (1.200,00 SEK x 0,6668 + 1.286,57 kr. kendt biludgift) / 2 = 1.043,37 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "400 SEK pr. nat uden for sommersæsonen. Sommerprisen er 700 SEK, men dette er en sæsonforskel og ikke en rabat på samme datoer.",
+   "fordele": [
+    "Meget lav dokumenteret døgntakst og kortere kørsel.",
+    "Havet er oplyst 200 m væk."
+   ],
+   "ulemper": [
+    "Trangt til to arbejdspladser.",
+    "Ingen oplyst internethastighed."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-26"
+    },
+    {
+     "sted": "Arild",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 151,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 151,
+     "hvorfor": "Hjemtur 2027-01-29. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen vinteropvarmet hytte på 19 m2. Foto viser rundt bord og flere stole. Bredbånd er oplyst, hastighed og stabilitet mangler.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 342,
+    "braendstof_dkk": 346.57,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.59337,56.2681266?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/12548",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:21:34+01:00"
+   },
+   "prisrang_kendt_minimum": 1,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares. Bordets størrelse eller siddepladserne gør stedet mindre egnet til lange arbejdsdage.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.stugknuten.com/img/be6c1450-d14a-11e9-8dac-47c60b17f53c.jpeg"
+   ]
+  },
+  {
+   "id": "sk-9990",
+   "titel": "Herråkra, vinterhus på gård i Glasriket",
+   "land": "SE",
+   "by": "Herråkra",
+   "lat": 56.9322478,
+   "lon": 15.1977789,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Lav udtrykkelig døgntakst i lavsæsonen.",
+   "ankomst": "2027-01-26",
+   "afrejse": "2027-01-29",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget vinterisoleret hus med gratis WiFi. Foto viser et lille bord og to stole i et rum med radiator. Nettype og hastighed mangler.",
+    "steder": [
+     {
+      "navn": "Herråkra, vinterhus på gård i Glasriket",
+      "url": "https://www.stugknuten.com/sv/stuga/9990",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Skoven ved Herråkra",
+     "tekst": "Udbyderen beskriver skov og naturstier omkring landsbyen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/9990"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Herråkra, vinterhus på gård i Glasriket",
+     "url": "https://www.stugknuten.com/sv/stuga/9990",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/9990",
+     "vaerelse": "Et soveværelse med dobbeltseng og et med separate senge.",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "pris_total": 1800,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1200.24,
+     "ledighed": "ledig ved tjek 2026-11-30T21:35:15+01:00",
+     "tjekket": "2026-11-30T21:35:15+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 x 600 SEK efter oplyst lavsæsontakst. Januar falder uden for de oplistede mellemperioder og højperioder. Ingen slutpris fra betalingsforløb er indhentet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/9990",
+       "tjekket": "2026-11-30T21:35:15+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Herråkra og retur",
+     "afgang": "2027-01-26",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1550.04,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;15.1977789,56.9322478?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:49+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1375.14,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (1.800,00 SEK x 0,6668 + 1.550,04 kr. kendt biludgift) / 2 = 1.375,14 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Lavsæson 600 SEK pr. nat mod højsæsonens 750 SEK. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Lav udtrykkelig døgntakst i lavsæsonen.",
+    "Egen have og skov omkring den lille landsby."
+   ],
+   "ulemper": [
+    "Kompakt bord.",
+    "Linned, rengøring og forbrug er ikke prissat i annoncen."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-26"
+    },
+    {
+     "sted": "Herråkra",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "koretid_fra_forrige": "ca. 4 t 05",
+     "km": 281,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 4 t 05",
+     "km": 281,
+     "hvorfor": "Hjemtur 2027-01-29. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Eget vinterisoleret hus med gratis WiFi. Foto viser et lille bord og to stole i et rum med radiator. Nettype og hastighed mangler.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 602,
+    "braendstof_dkk": 610.04,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;15.1977789,56.9322478?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/9990",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:35:15+01:00"
+   },
+   "prisrang_kendt_minimum": 2,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares. Bordets størrelse eller siddepladserne gør stedet mindre egnet til lange arbejdsdage.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.stugknuten.com/img/463c0810-fe67-11ee-a672-8b584b87f586.jpeg"
+   ]
+  },
+  {
+   "id": "sk-19370",
+   "titel": "Vittskövle, stråtækt gæstehytte med sauna",
+   "land": "SE",
+   "by": "Vittskövle",
+   "lat": 55.8517109,
+   "lon": 14.1455851,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "To separate senge og sengetøj inkluderet.",
+   "ankomst": "2027-01-26",
+   "afrejse": "2027-01-29",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen gæstehytte med WiFi. Foto viser et lille indendørs bord og to stole ved sovepladserne. Bordet er kompakt til to bærbare, og hastigheden er ukendt.",
+    "steder": [
+     {
+      "navn": "Vittskövle, stråtækt gæstehytte med sauna",
+      "url": "https://www.stugknuten.com/sv/stuga/19370",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna",
+     "tekst": "Sauna er oplyst, men kræver forhåndsaftale.",
+     "pris": "150 SEK pr. gang",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/19370"
+    },
+    {
+     "navn": "Kyst ved Yngsjö",
+     "tekst": "Havet er oplyst cirka 6 km væk.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/19370"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Vittskövle, stråtækt gæstehytte med sauna",
+     "url": "https://www.stugknuten.com/sv/stuga/19370",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/19370",
+     "vaerelse": "To enkeltsenge.",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "pris_total": 2250,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1500.3,
+     "ledighed": "ledig ved tjek 2026-11-30T21:35:12+01:00",
+     "tjekket": "2026-11-30T21:35:12+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 x 750 SEK er en udtrykkelig pris for to personer. Sauna kræver bestilling på forhånd og koster 150 SEK pr. gang. Sauna, uafklaret rengøring og forbrug er ikke med i minimumsbeløbet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/19370",
+       "tjekket": "2026-11-30T21:35:12+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Vittskövle og retur",
+     "afgang": "2027-01-26",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1286.57,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.1455851,55.8517109?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:47+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1393.43,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (2.250,00 SEK x 0,6668 + 1.286,57 kr. kendt biludgift) / 2 = 1.393,43 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Fast døgntakst, ingen dokumenteret rabat.",
+   "fordele": [
+    "To separate senge og sengetøj inkluderet.",
+    "Sauna kan tilbestilles på stedet."
+   ],
+   "ulemper": [
+    "Lille arbejdsbord og ukendt netstabilitet.",
+    "Slutrengøring er ikke inkluderet."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-26"
+    },
+    {
+     "sted": "Vittskövle",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 151,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 151,
+     "hvorfor": "Hjemtur 2027-01-29. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen gæstehytte med WiFi. Foto viser et lille indendørs bord og to stole ved sovepladserne. Bordet er kompakt til to bærbare, og hastigheden er ukendt.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 342,
+    "braendstof_dkk": 346.57,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.1455851,55.8517109?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/19370",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:35:12+01:00"
+   },
+   "prisrang_kendt_minimum": 3,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares. Bordets størrelse eller siddepladserne gør stedet mindre egnet til lange arbejdsdage.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.stugknuten.com/img/75bb0f00-2cdd-11eb-aec1-f927b01fe674.jpeg"
+   ]
+  },
+  {
+   "id": "sodan-strandkrone-26-18",
+   "titel": "Kühlungsborn, Strandkrone 26 18",
+   "land": "DE",
+   "by": "Kühlungsborn",
+   "lat": 54.15186785,
+   "lon": 11.725826798141208,
+   "type": "hytte",
+   "boligtype": "ferielejlighed",
+   "pitch": "Eget lejemål og kystoplevelse uden behov for en byferie.",
+   "ankomst": "2027-01-25",
+   "afrejse": "2027-01-28",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed med WiFi hotspot. Plantegningen viser spisebord med fire stole. Et gæsteudsagn på egen side omtaler rolig beliggenhed, men netstabilitet mangler.",
+    "steder": [
+     {
+      "navn": "Kühlungsborn, Strandkrone 26 18",
+      "url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østersøkysten",
+     "tekst": "Strand og kystture tæt på boligen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kühlungsborn, Strandkrone 26 18",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html",
+     "booking_url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html",
+     "vaerelse": "Et soveværelse med dobbeltseng og sovesofa i stuen.",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "pris_total": 180,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1345.27,
+     "ledighed": "ledig ved tjek 2026-11-30T21:25:21+01:00",
+     "tjekket": "2026-11-30T21:25:21+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter efter sæsonpris 60 EUR pr. nat. Forbrug og fast parkeringsplads er oplyst inkluderet. Udbyderens vilkår kræver professionel slutrengøring og kurafgift, men beløbene er ikke set. Intet betalingsforløb eller nogen formular er åbnet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html",
+       "tjekket": "2026-11-30T21:25:21+01:00"
+      },
+      {
+       "url": "https://www.sodan-ostsee.de/agb.html",
+       "tjekket": "2026-11-30T21:33:39+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Kühlungsborn og retur",
+     "afgang": "2027-01-25",
+     "pris_for_to_tur_retur_dkk": 1708.31,
+     "kendt_del_for_to_tur_retur_dkk": 1708.31,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.725826798141208,54.15186785?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:09+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1526.79,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (180,00 EUR x 7,4737 + 1.708,31 kr. kendt biludgift) / 2 = 1.526,79 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Almindelig lavsæsonpris. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Eget lejemål og kystoplevelse uden behov for en byferie."
+   ],
+   "ulemper": [
+    "Slutrengøring, bookinggebyr og kurafgift mangler i slutprisen.",
+    "WiFi hastighed er ikke oplyst."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-25"
+    },
+    {
+     "sted": "Kühlungsborn",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 591,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 591,
+     "hvorfor": "Hjemtur 2027-01-28. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Egen lejlighed med WiFi hotspot. Plantegningen viser spisebord med fire stole. Et gæsteudsagn på egen side omtaler rolig beliggenhed, men netstabilitet mangler.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 1222,
+    "braendstof_dkk": 1238.31,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.725826798141208,54.15186785?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.sodan-ostsee.de/ferienwohnung/strandkrone-26-18.html#bookingcalendars",
+    "metode": "Synlige kalenderceller har day_free for hver nat og afrejsedagen. Sæsontabellen tillader ankomst mandag og mindst to nætter.",
+    "naetter": [
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     }
+    ],
+    "tjekket": "2026-11-30T21:25:21+01:00"
+   },
+   "prisstatus": "Beregnet lejedel fra dateret sæsontabel. Fuld periodepris er ikke set.",
+   "prisrang_kendt_minimum": 4,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.sodan-ostsee.de/files/fewo_images/id-386/groundplan/id-26-18-1-etage-3d-floor-plan.jpg"
+   ]
+  },
+  {
+   "id": "sodan-duenenschloss-2-03",
+   "titel": "Kühlungsborn, Dünenschloss 02 03 med 10 procent rabat",
+   "land": "DE",
+   "by": "Kühlungsborn",
+   "lat": 54.15203214969175,
+   "lon": 11.738555053459208,
+   "type": "hytte",
+   "boligtype": "ferielejlighed",
+   "pitch": "Eget lejemål og kystoplevelse uden behov for en byferie.",
+   "ankomst": "2027-01-25",
+   "afrejse": "2027-01-28",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 35 m2 med WiFi hotspot og spisebord til fire på plantegningen. Udbyderen oplyser at lejligheden ikke rammes af byggestøj, men dette er ikke uafhængigt bekræftet.",
+    "steder": [
+     {
+      "navn": "Kühlungsborn, Dünenschloss 02 03 med 10 procent rabat",
+      "url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østersøkysten",
+     "tekst": "Strand og kystture tæt på boligen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kühlungsborn, Dünenschloss 02 03 med 10 procent rabat",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html",
+     "booking_url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html",
+     "vaerelse": "Dobbeltseng og sovesofa.",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "pris_total": 183.6,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1372.17,
+     "ledighed": "ledig ved tjek 2026-11-30T21:25:29+01:00",
+     "tjekket": "2026-11-30T21:25:29+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter efter sæsonpris 68 EUR pr. nat. Forbrug og fast parkeringsplads er oplyst inkluderet. Udbyderens vilkår kræver professionel slutrengøring og kurafgift, men beløbene er ikke set. Intet betalingsforløb eller nogen formular er åbnet. 10 procent rabat fra 15. januar til 30. april 2027 ved mindst to nætter er anvendt på lejedelen. Pool, sauna og fitness er lukket på grund af renovering. Rabatten er ikke bekræftet i en individuel prisberegning.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html",
+       "tjekket": "2026-11-30T21:25:29+01:00"
+      },
+      {
+       "url": "https://www.sodan-ostsee.de/agb.html",
+       "tjekket": "2026-11-30T21:33:39+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Kühlungsborn og retur",
+     "afgang": "2027-01-25",
+     "pris_for_to_tur_retur_dkk": 1708.31,
+     "kendt_del_for_to_tur_retur_dkk": 1708.31,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.738555053459208,54.15203214969175?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:13+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1540.24,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (183,60 EUR x 7,4737 + 1.708,31 kr. kendt biludgift) / 2 = 1.540,24 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": 1524.63,
+   "hvorfor_billigt": "Dokumenteret rabat på 10 procent på sæsonlejen på grund af lukket wellnessområde under renovering. Normal leje for tre nætter er 204 EUR og beregnet rabatleje 183,60 EUR.",
+   "fordele": [
+    "Eget lejemål og kystoplevelse uden behov for en byferie."
+   ],
+   "ulemper": [
+    "Slutrengøring, bookinggebyr og kurafgift mangler i slutprisen.",
+    "WiFi hastighed er ikke oplyst.",
+    "Sauna og pool er lukket. Renovering gør arbejdsroen mindre sikker."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-25"
+    },
+    {
+     "sted": "Kühlungsborn",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 591,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 591,
+     "hvorfor": "Hjemtur 2027-01-28. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen lejlighed på 35 m2 med WiFi hotspot og spisebord til fire på plantegningen. Udbyderen oplyser at lejligheden ikke rammes af byggestøj, men dette er ikke uafhængigt bekræftet.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 1222,
+    "braendstof_dkk": 1238.31,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.738555053459208,54.15203214969175?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.sodan-ostsee.de/ferienwohnung/duenenschloss-2-03.html#bookingcalendars",
+    "metode": "Synlige kalenderceller har day_free for hver nat og afrejsedagen. Sæsontabellen tillader ankomst mandag og mindst to nætter.",
+    "naetter": [
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     }
+    ],
+    "tjekket": "2026-11-30T21:25:29+01:00"
+   },
+   "prisstatus": "Beregnet lejedel fra dateret sæsontabel. Fuld periodepris er ikke set.",
+   "prisrang_kendt_minimum": 5,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.sodan-ostsee.de/files/fewo_images/id-252/groundplan/grundriss.jpg"
+   ]
+  },
+  {
+   "id": "bv-124",
+   "titel": "Blåvand, hus 070 på ugenert grund",
+   "land": "DK",
+   "by": "Blåvand",
+   "lat": "55.559477",
+   "lon": "8.167424",
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Lav verificeret ugepris med gebyr medregnet.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på 73 m2 med WiFi. Foto viser stort spisebord og seks stole. Ugenert grund beskrives af udbyderen. Hastighed er ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Blåvand, hus 070 på ugenert grund",
+      "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Vesterhavet",
+     "tekst": "Stranden er oplyst cirka 2 km væk.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Blåvand, hus 070 på ugenert grund",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7",
+     "booking_url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7",
+     "vaerelse": "Separate sovepladser findes ifølge udbyderens faciliteter.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 1925.0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1925.0,
+     "ledighed": "ledig ved tjek 2026-11-30T21:30:53+01:00",
+     "tjekket": "2026-11-30T21:30:53+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter for to. 1.925,00 DKK inklusive obligatorisk ekspeditionsgebyr på 165 DKK. El er oplyst til 4,50 DKK pr. kWh og vand til 56 DKK pr. m3, men januarforbruget er ukendt. Egen slutrengøring og eget linned forudsættes. Rengøring kan købes for 875 DKK. Den generelle vilkårsside nævner et ældre gebyr på 110 DKK, men periodeprisen og prislinjen på 165 DKK bruges.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7",
+       "tjekket": "2026-11-30T21:30:53+01:00"
+      },
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/",
+       "tjekket": "2026-11-30T21:37:36+01:00"
+      }
+     ],
+     "prisgrundlag": "Periodepris fra udbyderens offentlige bookingtjeneste for to personer, 23. til 30. januar 2027"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Blåvand og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1161.1,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.167424,55.559477?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:59+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1543.05,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (1.925,00 DKK x 1 + 1.161,10 kr. kendt biludgift) / 2 = 1.543,05 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": 1925.0,
+   "hvorfor_billigt": "Lavsæson. Bookingmotoren viser ingen rabat og samme normalpris som lejeprisen. Billig leje er derfor ikke et dokumenteret tilbud.",
+   "fordele": [
+    "Lav verificeret ugepris med gebyr medregnet.",
+    "To soveværelser og varmepumpe."
+   ],
+   "ulemper": [
+    "Ingen oplyst internethastighed.",
+    "Vinterforbrug kan løfte slutprisen over budgettet."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Blåvand",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus på 73 m2 med WiFi. Foto viser stort spisebord og seks stole. Ugenert grund beskrives af udbyderen. Hastighed er ikke oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 682,
+    "braendstof_dkk": 691.1,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.167424,55.559477?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/gl-maelkevej-14/?adu=2&ari=01-23-2027&dur=7",
+    "data_url": "https://www.blaavand-ferienhaus.dk/umbraco/bookingstudio/api/graphql?culture=da-DK",
+    "metode": "Udbyderens offentlige kalender og prisforespørgsel med kun læseoperationer. Hver nat har hasCalendarData og isAvailable sat til true. Periodeprisen har status Booking.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig"
+     }
+    ],
+    "tjekket": "2026-11-30T21:30:53+01:00"
+   },
+   "forbrugspriser": {
+    "el_dkk_pr_kwh": 4.5,
+    "vand_dkk_pr_m3": 56,
+    "kilde": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/"
+   },
+   "prisrang_kendt_minimum": 6,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://assets.bookingstudio.dk/images/cl/4628a67a-f6fb-42ba-a4c3-0eeb0c855b19/default/44fd6441-f2ea-4960-8d1d-f933fa567c05_638524965202170000.jpg"
+   ]
+  },
+  {
+   "id": "sk-44491",
+   "titel": "Granarpssjön, bjælkehytte med fiber og sauna",
+   "land": "SE",
+   "by": "Jönköping",
+   "lat": 57.65427925,
+   "lon": 14.14339548,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Det bedst dokumenterede match til arbejde med fiber, bord og sauna.",
+   "ankomst": "2027-01-26",
+   "afrejse": "2027-01-29",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "Jönköping ligger cirka 15 km væk. Ingen bestemte januararrangementer er bekræftet.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/44491"
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 30 m2, spiseplads til fire og oplyst fiber 100/100 Mbit. Roligt sømiljø beskrives af udbyderen.",
+    "steder": [
+     {
+      "navn": "Granarpssjön, bjælkehytte med fiber og sauna",
+      "url": "https://www.stugknuten.com/sv/stuga/44491",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna ved søen",
+     "tekst": "Sauna på grunden og udsigt over Granarpssjön.",
+     "pris": "Indgår med begrænset brænde",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/44491"
+    },
+    {
+     "navn": "Taberg",
+     "tekst": "Vandrestier ved Taberg omtales i annoncen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/44491"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Granarpssjön, bjælkehytte med fiber og sauna",
+     "url": "https://www.stugknuten.com/sv/stuga/44491",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44491",
+     "vaerelse": "Køjeseng og sovesofa, to separate sovepladser kan bruges.",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "pris_total": 2247,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1498.3,
+     "ledighed": "ledig ved tjek 2026-11-30T21:18:37+01:00",
+     "tjekket": "2026-11-30T21:18:37+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 x 749 SEK er beregnet fra den faste døgntakst. Slutrengøring udføres selv. Sauna med en portion brænde indgår, ekstra påfyldning koster 50 SEK. Særskilt pris for el og parkering er ikke oplyst.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/44491",
+       "tjekket": "2026-11-30T21:18:37+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Jönköping og retur",
+     "afgang": "2027-01-26",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1659.48,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.14339548,57.65427925?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:34+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1578.89,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (2.247,00 SEK x 0,6668 + 1.659,48 kr. kendt biludgift) / 2 = 1.578,89 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Fast pris uden dokumenteret rabat. Ugeprisen 4.200 SEK kan ikke bruges på tre nætter.",
+   "fordele": [
+    "Det bedst dokumenterede match til arbejde med fiber, bord og sauna.",
+    "Sengelinned og håndklæder indgår."
+   ],
+   "ulemper": [
+    "Køjeseng og sovesofa.",
+    "Ledig fra 26. januar, men 25. januar er utilgængelig."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-26"
+    },
+    {
+     "sted": "Jönköping",
+     "naetter": "2027-01-26 til 2027-01-29",
+     "koretid_fra_forrige": "ca. 4 t 00",
+     "km": 335,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 4 t 00",
+     "km": 335,
+     "hvorfor": "Hjemtur 2027-01-29. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Egen hytte på 30 m2, spiseplads til fire og oplyst fiber 100/100 Mbit. Roligt sømiljø beskrives af udbyderen.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 710,
+    "braendstof_dkk": 719.48,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.14339548,57.65427925?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/44491",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:18:37+01:00"
+   },
+   "prisrang_kendt_minimum": 7,
+   "arbejdsstatus": "Fiber og indendørs bord er dokumenteret i annoncen. Faktisk hastighed og støj under opholdet er ikke målt.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet"
+  },
+  {
+   "id": "bv-133",
+   "titel": "Ho, hus 066 ved plantagen",
+   "land": "DK",
+   "by": "Ho",
+   "lat": "55.548483",
+   "lon": "8.204079",
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Meget roligt skovmiljø og stor arbejdsplads.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på 75 m2, WiFi og spisebord med seks stole set på foto. Udbyderen beskriver lang afstand til naboer og skov direkte ved grunden.",
+    "steder": [
+     {
+      "navn": "Ho, hus 066 ved plantagen",
+      "url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Ho Plantage",
+     "tekst": "Gåture i skoven ved grunden.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ho, hus 066 ved plantagen",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7",
+     "booking_url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7",
+     "vaerelse": "Separate sovepladser findes ifølge udbyderens faciliteter.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 2032.0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 2032.0,
+     "ledighed": "ledig ved tjek 2026-11-30T21:30:49+01:00",
+     "tjekket": "2026-11-30T21:30:49+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter for to. 2.032,00 DKK inklusive obligatorisk ekspeditionsgebyr på 165 DKK. El er oplyst til 4,50 DKK pr. kWh og vand til 56 DKK pr. m3, men januarforbruget er ukendt. Egen slutrengøring og eget linned forudsættes. Rengøring kan købes for 875 DKK. Den generelle vilkårsside nævner et ældre gebyr på 110 DKK, men periodeprisen og prislinjen på 165 DKK bruges.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7",
+       "tjekket": "2026-11-30T21:30:49+01:00"
+      },
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/",
+       "tjekket": "2026-11-30T21:37:36+01:00"
+      }
+     ],
+     "prisgrundlag": "Periodepris fra udbyderens offentlige bookingtjeneste for to personer, 23. til 30. januar 2027"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Ho og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1161.1,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.204079,55.548483?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:56+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1596.55,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (2.032,00 DKK x 1 + 1.161,10 kr. kendt biludgift) / 2 = 1.596,55 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": 2032.0,
+   "hvorfor_billigt": "Lavsæson. Bookingmotoren viser ingen rabat og samme normalpris som lejeprisen. Billig leje er derfor ikke et dokumenteret tilbud.",
+   "fordele": [
+    "Meget roligt skovmiljø og stor arbejdsplads.",
+    "Tre soveværelser og carport."
+   ],
+   "ulemper": [
+    "Ingen oplyst internethastighed.",
+    "Vinterforbrug kan løfte slutprisen over budgettet."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Ho",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Eget hus på 75 m2, WiFi og spisebord med seks stole set på foto. Udbyderen beskriver lang afstand til naboer og skov direkte ved grunden.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 682,
+    "braendstof_dkk": 691.1,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.204079,55.548483?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.blaavand-ferienhaus.dk/feriehus/ho/tane-hedevej-66/?adu=2&ari=01-23-2027&dur=7",
+    "data_url": "https://www.blaavand-ferienhaus.dk/umbraco/bookingstudio/api/graphql?culture=da-DK",
+    "metode": "Udbyderens offentlige kalender og prisforespørgsel med kun læseoperationer. Hver nat har hasCalendarData og isAvailable sat til true. Periodeprisen har status Booking.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig"
+     }
+    ],
+    "tjekket": "2026-11-30T21:30:49+01:00"
+   },
+   "forbrugspriser": {
+    "el_dkk_pr_kwh": 4.5,
+    "vand_dkk_pr_m3": 56,
+    "kilde": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/"
+   },
+   "prisrang_kendt_minimum": 8,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://assets.bookingstudio.dk/images/cl/4628a67a-f6fb-42ba-a4c3-0eeb0c855b19/default/4b65a6d6-ae25-416a-97f2-6c45bf0f879d_639130653328270000.jpg"
+   ]
+  },
+  {
+   "id": "bv-28",
+   "titel": "Blåvand, hus 028 med sauna og vildmarksbad",
+   "land": "DK",
+   "by": "Blåvand",
+   "lat": "55.5619999",
+   "lon": "8.1604776",
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Sauna og vildmarksbad på grunden.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på 86 m2 med WiFi. Foto viser stort ovalt spisebord med seks stole. Naturgrund, men også nabo til et minigolfanlæg. Netstabilitet mangler.",
+    "steder": [
+     {
+      "navn": "Blåvand, hus 028 med sauna og vildmarksbad",
+      "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna og vildmarksbad",
+     "tekst": "Begge dele er oplyst. Forbrug og brænde kommer oveni.",
+     "pris": "Brugspris ikke særskilt oplyst",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7"
+    },
+    {
+     "navn": "Vesterhavet",
+     "tekst": "Stranden er oplyst cirka 2 km væk.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Blåvand, hus 028 med sauna og vildmarksbad",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7",
+     "booking_url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7",
+     "vaerelse": "Separate sovepladser findes ifølge udbyderens faciliteter.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 2365.0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 2365.0,
+     "ledighed": "ledig ved tjek 2026-11-30T21:30:55+01:00",
+     "tjekket": "2026-11-30T21:30:55+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter for to. 2.365,00 DKK inklusive obligatorisk ekspeditionsgebyr på 165 DKK. El er oplyst til 4,50 DKK pr. kWh og vand til 56 DKK pr. m3, men januarforbruget er ukendt. Egen slutrengøring og eget linned forudsættes. Rengøring kan købes for 875 DKK. Den generelle vilkårsside nævner et ældre gebyr på 110 DKK, men periodeprisen og prislinjen på 165 DKK bruges.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7",
+       "tjekket": "2026-11-30T21:30:55+01:00"
+      },
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/",
+       "tjekket": "2026-11-30T21:37:36+01:00"
+      }
+     ],
+     "prisgrundlag": "Periodepris fra udbyderens offentlige bookingtjeneste for to personer, 23. til 30. januar 2027"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Blåvand og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1161.1,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.1604776,55.5619999?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:01+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1763.05,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (2.365,00 DKK x 1 + 1.161,10 kr. kendt biludgift) / 2 = 1.763,05 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": 2365.0,
+   "hvorfor_billigt": "Lavsæson. Bookingmotoren viser ingen rabat og samme normalpris som lejeprisen. Billig leje er derfor ikke et dokumenteret tilbud.",
+   "fordele": [
+    "Sauna og vildmarksbad på grunden.",
+    "Store siddepladser og flere sovepladser."
+   ],
+   "ulemper": [
+    "Ingen oplyst internethastighed.",
+    "Vinterforbrug kan løfte slutprisen over budgettet."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Blåvand",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 3 t 40",
+     "km": 321,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus på 86 m2 med WiFi. Foto viser stort ovalt spisebord med seks stole. Naturgrund, men også nabo til et minigolfanlæg. Netstabilitet mangler.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 682,
+    "braendstof_dkk": 691.1,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.1604776,55.5619999?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/ved-skoven-16-blaavand/?adu=2&ari=01-23-2027&dur=7",
+    "data_url": "https://www.blaavand-ferienhaus.dk/umbraco/bookingstudio/api/graphql?culture=da-DK",
+    "metode": "Udbyderens offentlige kalender og prisforespørgsel med kun læseoperationer. Hver nat har hasCalendarData og isAvailable sat til true. Periodeprisen har status Booking.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig"
+     }
+    ],
+    "tjekket": "2026-11-30T21:30:55+01:00"
+   },
+   "forbrugspriser": {
+    "el_dkk_pr_kwh": 4.5,
+    "vand_dkk_pr_m3": 56,
+    "kilde": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/"
+   },
+   "prisrang_kendt_minimum": 9,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://assets.bookingstudio.dk/images/cl/4628a67a-f6fb-42ba-a4c3-0eeb0c855b19/default/371bad18-7b4f-4815-b34b-e9ca0a6c53a7_639315382973900000.jpg"
+   ]
+  },
+  {
+   "id": "bv-74",
+   "titel": "Blåvand, hus 074 mellem by og hav",
+   "land": "DK",
+   "by": "Blåvand",
+   "lat": "55.550455",
+   "lon": "8.136358",
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Tre soveværelser og bord med plads til to arbejdsstationer.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på 70 m2 med WiFi. Foto viser langt spisebord med mindst seks stole. Naturgrund i sommerhusområde. Hastighed er ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Blåvand, hus 074 mellem by og hav",
+      "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Blåvand Strand",
+     "tekst": "Gåtur ved kysten og klitterne.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Blåvand, hus 074 mellem by og hav",
+     "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7",
+     "booking_url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7",
+     "vaerelse": "Separate sovepladser findes ifølge udbyderens faciliteter.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 2365.0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 2365.0,
+     "ledighed": "ledig ved tjek 2026-11-30T21:30:57+01:00",
+     "tjekket": "2026-11-30T21:30:57+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter for to. 2.365,00 DKK inklusive obligatorisk ekspeditionsgebyr på 165 DKK. El er oplyst til 4,50 DKK pr. kWh og vand til 56 DKK pr. m3, men januarforbruget er ukendt. Egen slutrengøring og eget linned forudsættes. Rengøring kan købes for 875 DKK. Den generelle vilkårsside nævner et ældre gebyr på 110 DKK, men periodeprisen og prislinjen på 165 DKK bruges.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7",
+       "tjekket": "2026-11-30T21:30:57+01:00"
+      },
+      {
+       "url": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/",
+       "tjekket": "2026-11-30T21:37:36+01:00"
+      }
+     ],
+     "prisgrundlag": "Periodepris fra udbyderens offentlige bookingtjeneste for to personer, 23. til 30. januar 2027"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Blåvand og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1165.16,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.136358,55.550455?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:03+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1765.08,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (2.365,00 DKK x 1 + 1.165,16 kr. kendt biludgift) / 2 = 1.765,08 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": 2365.0,
+   "hvorfor_billigt": "Lavsæson. Bookingmotoren viser ingen rabat og samme normalpris som lejeprisen. Billig leje er derfor ikke et dokumenteret tilbud.",
+   "fordele": [
+    "Tre soveværelser og bord med plads til to arbejdsstationer.",
+    "Havet er oplyst 800 m væk."
+   ],
+   "ulemper": [
+    "Ingen oplyst internethastighed.",
+    "Vinterforbrug kan løfte slutprisen over budgettet."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Blåvand",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 3 t 45",
+     "km": 323,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 3 t 45",
+     "km": 323,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus på 70 m2 med WiFi. Foto viser langt spisebord med mindst seks stole. Naturgrund i sommerhusområde. Hastighed er ikke oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 686,
+    "braendstof_dkk": 695.16,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;8.136358,55.550455?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/horntoftevej-6-blaavand/?adu=2&ari=01-23-2027&dur=7",
+    "data_url": "https://www.blaavand-ferienhaus.dk/umbraco/bookingstudio/api/graphql?culture=da-DK",
+    "metode": "Udbyderens offentlige kalender og prisforespørgsel med kun læseoperationer. Hver nat har hasCalendarData og isAvailable sat til true. Periodeprisen har status Booking.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig"
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig"
+     }
+    ],
+    "tjekket": "2026-11-30T21:30:57+01:00"
+   },
+   "forbrugspriser": {
+    "el_dkk_pr_kwh": 4.5,
+    "vand_dkk_pr_m3": 56,
+    "kilde": "https://www.blaavand-ferienhaus.dk/info/forbrugs-og-rengoringspriser/"
+   },
+   "prisrang_kendt_minimum": 10,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://assets.bookingstudio.dk/images/cl/4628a67a-f6fb-42ba-a4c3-0eeb0c855b19/default/bc2fa098-d2e4-4275-bfc2-d51214852f53_637190115256100000.jpg"
+   ]
+  },
+  {
+   "id": "sk-21674",
+   "titel": "Källsjö, rolig Hallandslänga",
+   "land": "SE",
+   "by": "Källsjö",
+   "lat": 57.22853049,
+   "lon": 12.66431803,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Stor arbejdsplads til lav ugepris.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus med tre soveværelser og WiFi. Fotos viser stort indendørs spisebord med stole og køkkenbænk. Stedet beskrives som landligt.",
+    "steder": [
+     {
+      "navn": "Källsjö, rolig Hallandslänga",
+      "url": "https://www.stugknuten.com/sv/stuga/21674",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Skoven ved Källsjö",
+     "tekst": "Skovvandring omtales i annoncen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/21674"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Källsjö, rolig Hallandslänga",
+     "url": "https://www.stugknuten.com/sv/stuga/21674",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/21674",
+     "vaerelse": "Flere separate sovemuligheder i tre soveværelser.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 3100,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2067.08,
+     "ledighed": "ledig ved tjek 2026-11-30T21:35:05+01:00",
+     "tjekket": "2026-11-30T21:35:05+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter til oplyst lavsæsonpris 3.100 SEK. Højsæson er angivet som juni til august. Linned kan lejes for 100 SEK pr. sæt. Slutrengøring kan vælges til for 800 SEK. Egen rengøring og eget linned bruges i minimumsbeløbet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/21674",
+       "tjekket": "2026-11-30T21:35:05+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Källsjö og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1515.58,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.66431803,57.22853049?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:45+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1791.33,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (3.100,00 SEK x 0,6668 + 1.515,58 kr. kendt biludgift) / 2 = 1.791,33 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Lavsæson 3.100 SEK mod sommerens 4.200 SEK. Ingen dokumenteret rabat for de valgte datoer.",
+   "fordele": [
+    "Stor arbejdsplads til lav ugepris.",
+    "Skovture lige fra landet omkring huset."
+   ],
+   "ulemper": [
+    "Ingen oplyst internethastighed.",
+    "Forbrug og eventuelle obligatoriske tillæg mangler afklaring."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Källsjö",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 3 t 30",
+     "km": 264,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 3 t 30",
+     "km": 264,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus med tre soveværelser og WiFi. Fotos viser stort indendørs spisebord med stole og køkkenbænk. Stedet beskrives som landligt.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 568,
+    "braendstof_dkk": 575.58,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.66431803,57.22853049?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/21674",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:35:05+01:00"
+   },
+   "prisrang_kendt_minimum": 11,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.stugknuten.com/img/1496436469972.jpg",
+    "https://www.stugknuten.com/img/1496436489034.jpg"
+   ]
+  },
+  {
+   "id": "sodan-parkblick-01-07",
+   "titel": "Kühlungsborn, Parkblick 01 07",
+   "land": "DE",
+   "by": "Kühlungsborn",
+   "lat": 54.1484977,
+   "lon": 11.753473500000041,
+   "type": "hytte",
+   "boligtype": "ferielejlighed",
+   "pitch": "Eget lejemål og kystoplevelse uden behov for en byferie.",
+   "ankomst": "2027-01-25",
+   "afrejse": "2027-01-28",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed med gratis WiFi hotspot og udtrykkeligt beskrevet stort spisebord. To separate soveværelser. Netstabilitet og støjisolering er ikke dokumenteret.",
+    "steder": [
+     {
+      "navn": "Kühlungsborn, Parkblick 01 07",
+      "url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østersøkysten",
+     "tekst": "Strand og kystture tæt på boligen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kühlungsborn, Parkblick 01 07",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html",
+     "booking_url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html",
+     "vaerelse": "Dobbeltseng, køjeseng og sovesofa.",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "pris_total": 255,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1905.79,
+     "ledighed": "ledig ved tjek 2026-11-30T21:25:25+01:00",
+     "tjekket": "2026-11-30T21:25:25+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter efter sæsonpris 85 EUR pr. nat. Forbrug og fast parkeringsplads er oplyst inkluderet. Udbyderens vilkår kræver professionel slutrengøring og kurafgift, men beløbene er ikke set. Intet betalingsforløb eller nogen formular er åbnet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html",
+       "tjekket": "2026-11-30T21:25:25+01:00"
+      },
+      {
+       "url": "https://www.sodan-ostsee.de/agb.html",
+       "tjekket": "2026-11-30T21:33:39+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Kühlungsborn og retur",
+     "afgang": "2027-01-25",
+     "pris_for_to_tur_retur_dkk": 1714.39,
+     "kendt_del_for_to_tur_retur_dkk": 1714.39,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.753473500000041,54.1484977?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:11+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1810.09,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (255,00 EUR x 7,4737 + 1.714,39 kr. kendt biludgift) / 2 = 1.810,09 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Almindelig lavsæsonpris. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Eget lejemål og kystoplevelse uden behov for en byferie."
+   ],
+   "ulemper": [
+    "Slutrengøring, bookinggebyr og kurafgift mangler i slutprisen.",
+    "WiFi hastighed er ikke oplyst."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-25"
+    },
+    {
+     "sted": "Kühlungsborn",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 594,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 594,
+     "hvorfor": "Hjemtur 2027-01-28. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Egen lejlighed med gratis WiFi hotspot og udtrykkeligt beskrevet stort spisebord. To separate soveværelser. Netstabilitet og støjisolering er ikke dokumenteret.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 1228,
+    "braendstof_dkk": 1244.39,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.753473500000041,54.1484977?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.sodan-ostsee.de/ferienwohnung/parkblick-01-07.html#bookingcalendars",
+    "metode": "Synlige kalenderceller har day_free for hver nat og afrejsedagen. Sæsontabellen tillader ankomst mandag og mindst to nætter.",
+    "naetter": [
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     }
+    ],
+    "tjekket": "2026-11-30T21:25:25+01:00"
+   },
+   "prisstatus": "Beregnet lejedel fra dateret sæsontabel. Fuld periodepris er ikke set.",
+   "prisrang_kendt_minimum": 12,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.sodan-ostsee.de/files/fewo_images/id-11/groundplan/roomsketcher-3d-floor-plan.jpg"
+   ]
+  },
+  {
+   "id": "sodan-laguna-residenz-am-meer-25-14",
+   "titel": "Kühlungsborn, Laguna 25 14 med skrivebord",
+   "land": "DE",
+   "by": "Kühlungsborn",
+   "lat": 54.151840549305774,
+   "lon": 11.758662591508577,
+   "type": "hytte",
+   "boligtype": "ferielejlighed",
+   "pitch": "Eget lejemål og kystoplevelse uden behov for en byferie.",
+   "ankomst": "2027-01-25",
+   "afrejse": "2027-01-28",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 75 m2 med WiFi. Plantegningen viser spisebord til fire samt et separat skrivebord i et soveværelse. Støjisolering og hastighed er ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Kühlungsborn, Laguna 25 14 med skrivebord",
+      "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østersøkysten",
+     "tekst": "Strand og kystture tæt på boligen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html"
+    },
+    {
+     "navn": "Sauna",
+     "tekst": "Sauna er oplyst, men åbning og brug skal aftales for opholdet.",
+     "pris": "Ekstra pris ikke set",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kühlungsborn, Laguna 25 14 med skrivebord",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html",
+     "booking_url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html",
+     "vaerelse": "Tre soveværelser med dobbeltseng og separate senge.",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "pris_total": 255,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1905.79,
+     "ledighed": "ledig ved tjek 2026-11-30T21:25:13+01:00",
+     "tjekket": "2026-11-30T21:25:13+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter efter sæsonpris 85 EUR pr. nat. Forbrug og fast parkeringsplads er oplyst inkluderet. Udbyderens vilkår kræver professionel slutrengøring og kurafgift, men beløbene er ikke set. Intet betalingsforløb eller nogen formular er åbnet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html",
+       "tjekket": "2026-11-30T21:25:13+01:00"
+      },
+      {
+       "url": "https://www.sodan-ostsee.de/agb.html",
+       "tjekket": "2026-11-30T21:33:39+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Kühlungsborn og retur",
+     "afgang": "2027-01-25",
+     "pris_for_to_tur_retur_dkk": 1716.42,
+     "kendt_del_for_to_tur_retur_dkk": 1716.42,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.758662591508577,54.151840549305774?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:07+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1811.11,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (255,00 EUR x 7,4737 + 1.716,42 kr. kendt biludgift) / 2 = 1.811,11 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Almindelig lavsæsonpris. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Eget lejemål og kystoplevelse uden behov for en byferie."
+   ],
+   "ulemper": [
+    "Slutrengøring, bookinggebyr og kurafgift mangler i slutprisen.",
+    "WiFi hastighed er ikke oplyst."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-25"
+    },
+    {
+     "sted": "Kühlungsborn",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 595,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 7 t 00",
+     "km": 595,
+     "hvorfor": "Hjemtur 2027-01-28. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Egen lejlighed på 75 m2 med WiFi. Plantegningen viser spisebord til fire samt et separat skrivebord i et soveværelse. Støjisolering og hastighed er ikke oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 1230,
+    "braendstof_dkk": 1246.42,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.758662591508577,54.151840549305774?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.sodan-ostsee.de/ferienwohnung/laguna-residenz-am-meer-25-14.html#bookingcalendars",
+    "metode": "Synlige kalenderceller har day_free for hver nat og afrejsedagen. Sæsontabellen tillader ankomst mandag og mindst to nætter.",
+    "naetter": [
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     }
+    ],
+    "tjekket": "2026-11-30T21:25:13+01:00"
+   },
+   "prisstatus": "Beregnet lejedel fra dateret sæsontabel. Fuld periodepris er ikke set.",
+   "prisrang_kendt_minimum": 13,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet",
+   "arbejdsbilleder": [
+    "https://www.sodan-ostsee.de/files/fewo_images/id-429/groundplan/laguna-3d-grundriss-image.jpg"
+   ]
+  },
+  {
+   "id": "sk-4982",
+   "titel": "Slättingebygd, gårdhus i Glasriket",
+   "land": "SE",
+   "by": "Nybro",
+   "lat": 56.84873733,
+   "lon": 15.98693233,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Lav ugepris og eget arbejdsrum.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på landet med oplyst bredbånd. Beskrivelsen og billedteksten dokumenterer spiseplads i opholdsrummet. Internethastighed mangler.",
+    "steder": [
+     {
+      "navn": "Slättingebygd, gårdhus i Glasriket",
+      "url": "https://www.stugknuten.com/sv/stuga/4982",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Skov og landbrugsland",
+     "tekst": "Gåture omkring Slättingebygd og gårdens marker.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/4982"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Slättingebygd, gårdhus i Glasriket",
+     "url": "https://www.stugknuten.com/sv/stuga/4982",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/4982",
+     "vaerelse": "Soveværelse med dobbeltseng og separat område med andre senge.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 3000,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2000.4,
+     "ledighed": "ledig ved tjek 2026-11-30T21:35:03+01:00",
+     "tjekket": "2026-11-30T21:35:03+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "Uge 1 til 18 er oplyst til 3.000 SEK pr. uge plus el. Prisen er aflæst i sæsontabellen og anvendt på 23. til 30. januar. Rengøring og linned er ikke afklaret.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/4982",
+       "tjekket": "2026-11-30T21:35:03+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Nybro og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1625.02,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;15.98693233,56.84873733?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:43+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 1812.71,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (3.000,00 SEK x 0,6668 + 1.625,02 kr. kendt biludgift) / 2 = 1.812,71 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Oplyst lavsæsonpris 3.000 SEK mod sommerens 4.200 SEK. Ingen rabat mod normalpris på samme datoer.",
+   "fordele": [
+    "Lav ugepris og eget arbejdsrum.",
+    "Brændeovn og skovområder omkring gården."
+   ],
+   "ulemper": [
+    "El betales oveni uden oplyst enhedspris.",
+    "Ingen dokumenteret internethastighed."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Nybro",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 4 t 30",
+     "km": 318,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 4 t 30",
+     "km": 318,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus på landet med oplyst bredbånd. Beskrivelsen og billedteksten dokumenterer spiseplads i opholdsrummet. Internethastighed mangler.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 676,
+    "braendstof_dkk": 685.02,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;15.98693233,56.84873733?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/4982",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:35:03+01:00"
+   },
+   "prisrang_kendt_minimum": 14,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Kendt minimum under 2.000 kr. pr. person. Det fulde budget er ikke bekræftet"
+  },
+  {
+   "id": "sodan-landhaus-zum-strande-44-07",
+   "titel": "Kägsdorf, Landhaus zum Strande 44 07",
+   "land": "DE",
+   "by": "Kägsdorf",
+   "lat": 54.13896,
+   "lon": 11.680010000000038,
+   "type": "hytte",
+   "boligtype": "feriehus",
+   "pitch": "Eget lejemål og kystoplevelse uden behov for en byferie.",
+   "ankomst": "2027-01-25",
+   "afrejse": "2027-01-28",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus på 100 m2 med gratis WiFi. Udbyderens plantegning viser rundt spisebord til seks. Roligt landligt miljø omtales, internethastighed mangler.",
+    "steder": [
+     {
+      "navn": "Kägsdorf, Landhaus zum Strande 44 07",
+      "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østersøkysten",
+     "tekst": "Strand og kystture tæt på boligen.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html"
+    },
+    {
+     "navn": "Sauna",
+     "tekst": "Sauna er oplyst, men åbning og brug skal aftales for opholdet.",
+     "pris": "Ekstra pris ikke set",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kägsdorf, Landhaus zum Strande 44 07",
+     "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html",
+     "booking_url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html",
+     "vaerelse": "Tre soveværelser, heraf et med to enkeltsenge.",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "pris_total": 315,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2354.22,
+     "ledighed": "ledig ved tjek 2026-11-30T21:25:09+01:00",
+     "tjekket": "2026-11-30T21:25:09+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter efter sæsonpris 105 EUR pr. nat. Forbrug og fast parkeringsplads er oplyst inkluderet. Udbyderens vilkår kræver professionel slutrengøring og kurafgift, men beløbene er ikke set. Intet betalingsforløb eller nogen formular er åbnet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html",
+       "tjekket": "2026-11-30T21:25:09+01:00"
+      },
+      {
+       "url": "https://www.sodan-ostsee.de/agb.html",
+       "tjekket": "2026-11-30T21:33:39+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Kägsdorf og retur",
+     "afgang": "2027-01-25",
+     "pris_for_to_tur_retur_dkk": 1702.23,
+     "kendt_del_for_to_tur_retur_dkk": 1702.23,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.680010000000038,54.13896?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:39:05+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 2028.22,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (315,00 EUR x 7,4737 + 1.702,23 kr. kendt biludgift) / 2 = 2.028,22 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Almindelig lavsæsonpris. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Eget lejemål og kystoplevelse uden behov for en byferie."
+   ],
+   "ulemper": [
+    "Slutrengøring, bookinggebyr og kurafgift mangler i slutprisen.",
+    "WiFi hastighed er ikke oplyst."
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-25"
+    },
+    {
+     "sted": "Kägsdorf",
+     "naetter": "2027-01-25 til 2027-01-28",
+     "koretid_fra_forrige": "ca. 6 t 55",
+     "km": 588,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 6 t 55",
+     "km": 588,
+     "hvorfor": "Hjemtur 2027-01-28. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus på 100 m2 med gratis WiFi. Udbyderens plantegning viser rundt spisebord til seks. Roligt landligt miljø omtales, internethastighed mangler.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 1216,
+    "braendstof_dkk": 1232.23,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Rute beregnet med OSRM via Storebælt samt Flensborg og Lübeck uden færge til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;9.437,54.783;10.684,53.865;11.680010000000038,54.13896?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.sodan-ostsee.de/ferienwohnung/landhaus-zum-strande-44-07.html#bookingcalendars",
+    "metode": "Synlige kalenderceller har day_free for hver nat og afrejsedagen. Sæsontabellen tillader ankomst mandag og mindst to nætter.",
+    "naetter": [
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "html_klasse": "day_free"
+     }
+    ],
+    "tjekket": "2026-11-30T21:25:09+01:00"
+   },
+   "prisstatus": "Beregnet lejedel fra dateret sæsontabel. Fuld periodepris er ikke set.",
+   "prisrang_kendt_minimum": 15,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Allerede over 2.000 kr. pr. person før uafklarede tillæg",
+   "arbejdsbilleder": [
+    "https://www.sodan-ostsee.de/files/fewo_images/id-201/groundplan/grundriss.jpg"
+   ]
+  },
+  {
+   "id": "sk-20570",
+   "titel": "Österlen, Spastugan med fiber 250/250",
+   "land": "SE",
+   "by": "Österlen",
+   "lat": 55.7695127,
+   "lon": 14.0842797,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Meget stærk arbejdsplads med sauna og opvarmet spa.",
+   "ankomst": "2027-01-24",
+   "afrejse": "2027-01-27",
+   "antal_naetter": 3,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus, spisebord til 15 og fiber 250/250 Mbit. Udbyderen beskriver brug til arbejde og møder samt landlige omgivelser.",
+    "steder": [
+     {
+      "navn": "Österlen, Spastugan med fiber 250/250",
+      "url": "https://www.stugknuten.com/sv/stuga/20570",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna og jacuzzi",
+     "tekst": "Sauna og opvarmet jacuzzi indgår ifølge annoncen.",
+     "pris": "Inkluderet",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/20570"
+    },
+    {
+     "navn": "Skåneleden",
+     "tekst": "Udbyderen angiver vandreruten tæt på huset.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/20570"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Österlen, Spastugan med fiber 250/250",
+     "url": "https://www.stugknuten.com/sv/stuga/20570",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/20570",
+     "vaerelse": "Fem soveværelser, separate senge eller værelser mulige.",
+     "naetter": "2027-01-24 til 2027-01-27",
+     "pris_total": 4770,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 3180.64,
+     "ledighed": "ledig ved tjek 2026-11-30T21:22:11+01:00",
+     "tjekket": "2026-11-30T21:22:11+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "3 nætter x 2 personer x 795 SEK. Hverdagsreglen tillader mindst to personer fra søndag til fredag. Weekendreglen med større minimumsselskab bruges ikke. Ingen kontakt eller reservation foretaget.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/20570",
+       "tjekket": "2026-11-30T21:22:11+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Österlen og retur",
+     "afgang": "2027-01-24",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1246.03,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.0842797,55.7695127?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:41+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 2213.34,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (4.770,00 SEK x 0,6668 + 1.246,03 kr. kendt biludgift) / 2 = 2.213,34 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Hverdag giver adgang for to personer, men ingen dokumenteret rabat. Sidste øjebliks tilbud i december gælder ikke januar.",
+   "fordele": [
+    "Meget stærk arbejdsplads med sauna og opvarmet spa.",
+    "El, vand, brænde og slutrengøring er oplyst inkluderet."
+   ],
+   "ulemper": [
+    "Over målet på cirka 2.000 kr. efter bil.",
+    "Huset er stort til to."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-24"
+    },
+    {
+     "sted": "Österlen",
+     "naetter": "2027-01-24 til 2027-01-27",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 131,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 2 t 05",
+     "km": 131,
+     "hvorfor": "Hjemtur 2027-01-27. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Eget hus, spisebord til 15 og fiber 250/250 Mbit. Udbyderen beskriver brug til arbejde og møder samt landlige omgivelser.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 302,
+    "braendstof_dkk": 306.03,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;14.0842797,55.7695127?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/20570",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:22:11+01:00"
+   },
+   "prisrang_kendt_minimum": 16,
+   "arbejdsstatus": "Fiber og indendørs bord er dokumenteret i annoncen. Faktisk hastighed og støj under opholdet er ikke målt.",
+   "budgetstatus": "Allerede over 2.000 kr. pr. person før uafklarede tillæg"
+  },
+  {
+   "id": "sk-2841",
+   "titel": "Björnliden, fiber og sauna i Grövelsjöfjällen",
+   "land": "SE",
+   "by": "Grövelsjön",
+   "lat": 62.03404466,
+   "lon": 12.38087977,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Fiber, sauna og tydelig vinterpris for den relevante uge.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen hytte med fiberbaseret WiFi og Ethernet. Foto viser spisebord med flere siddepladser. Roligt fjeldområde beskrives i annoncen.",
+    "steder": [
+     {
+      "navn": "Björnliden, fiber og sauna i Grövelsjöfjällen",
+      "url": "https://www.stugknuten.com/sv/stuga/2841",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna i hytten",
+     "tekst": "Elektrisk sauna er oplyst. Elvilkår mangler.",
+     "pris": "Leje af sauna er ikke særskilt oplyst",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/2841"
+    },
+    {
+     "navn": "Skispor ved Lövåsen",
+     "tekst": "Præparerede spor og vinterruter beskrives. Sne, sporkort og åbning er ikke bekræftet for datoerne.",
+     "pris": "Ikke set",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/2841"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Björnliden, fiber og sauna i Grövelsjöfjällen",
+     "url": "https://www.stugknuten.com/sv/stuga/2841",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/2841",
+     "vaerelse": "To separate soveværelser med køjesenge.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 3500,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2333.8,
+     "ledighed": "ledig ved tjek 2026-11-30T21:21:24+01:00",
+     "tjekket": "2026-11-30T21:21:24+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "7 nætter fra lørdag til lørdag. Vinterlavsæsonen i 2027, uge 2 til 6, er 3.500 SEK pr. uge. Linned og andre tillæg er ikke bekræftet.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/2841",
+       "tjekket": "2026-11-30T21:21:24+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Grövelsjön og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 2889.69,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.38087977,62.03404466?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:38+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 2611.74,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (3.500,00 SEK x 0,6668 + 2.889,69 kr. kendt biludgift) / 2 = 2.611,74 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "2027 vinterlavsæson er 3.500 SEK mod 5.000 SEK i visse højsæsonuger. Ingen dokumenteret rabat på samme datoer.",
+   "fordele": [
+    "Fiber, sauna og tydelig vinterpris for den relevante uge.",
+    "Separate sovemuligheder."
+   ],
+   "ulemper": [
+    "Lang køretur og højere samlet transportudgift.",
+    "Forbrugspris og slutrengøring er ikke oplyst."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Grövelsjön",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 12 t 15",
+     "km": 942,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 12 t 15",
+     "km": 942,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Egen hytte med fiberbaseret WiFi og Ethernet. Foto viser spisebord med flere siddepladser. Roligt fjeldområde beskrives i annoncen.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 1924,
+    "braendstof_dkk": 1949.69,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;12.38087977,62.03404466?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/2841",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:21:24+01:00"
+   },
+   "prisrang_kendt_minimum": 17,
+   "arbejdsstatus": "Fiber og indendørs bord er dokumenteret i annoncen. Faktisk hastighed og støj under opholdet er ikke målt.",
+   "budgetstatus": "Allerede over 2.000 kr. pr. person før uafklarede tillæg",
+   "arbejdsbilleder": [
+    "https://www.stugknuten.com/img/2841c.jpg"
+   ]
+  },
+  {
+   "id": "god-120",
+   "titel": "Ebeltoft, hus med fiber 1000/1000 og sauna",
+   "land": "DK",
+   "by": "Ebeltoft",
+   "lat": 56.2180668,
+   "lon": 10.6877285,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Meget stærkt oplyst internet og mulighed for separate arbejdsrum.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Eget hus med spisestue og oplyst fiber 1000/1000. Udbyderen angiver infrarød sauna og flere soveværelser. Ergonomiske arbejdsstole er ikke dokumenteret.",
+    "steder": [
+     {
+      "navn": "Ebeltoft, hus med fiber 1000/1000 og sauna",
+      "url": "https://www.godsommer.dk/danmark/ebeltoft/sommerhus-120.aspx",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna og strand",
+     "tekst": "Infrarød sauna er oplyst. Strøm afregnes særskilt.",
+     "pris": "Elforbrug oveni",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.godsommer.dk/danmark/ebeltoft/sommerhus-120.aspx"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ebeltoft, hus med fiber 1000/1000 og sauna",
+     "url": "https://www.godsommer.dk/danmark/ebeltoft/sommerhus-120.aspx",
+     "booking_url": "https://www.godsommer.dk/danmark/ebeltoft/sommerhus-120.aspx",
+     "vaerelse": "Flere soveværelser og separate senge.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 4250,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 4250,
+     "ledighed": "ledig ved tjek 2026-11-30T21:27:03+01:00",
+     "tjekket": "2026-11-30T21:27:03+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "Sæson D er 4.000 DKK plus fast vandtillæg 250 DKK, i alt 4.250 DKK. Den annoncerede fra pris 2.500 DKK gælder sæson E og bruges ikke. El koster 5 DKK pr. kWh. Slutrengøring er omtalt både som tilkøb og som 850 DKK i friteksten, så obligatorisk status skal afklares. Depositum 2.000 DKK er ikke en endelig udgift.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.godsommer.dk/danmark/ebeltoft/sommerhus-120.aspx",
+       "tjekket": "2026-11-30T21:27:03+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Ebeltoft og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 1227.99,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;10.6877285,56.2180668?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:44:50+01:00",
+     "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 2738.99,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (4.250,00 DKK x 1 + 1.227,99 kr. kendt biludgift) / 2 = 2.738,99 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Ingen dokumenteret rabat. Den offentlige januarkalender viser D og ikke den billigere E sæson.",
+   "fordele": [
+    "Meget stærkt oplyst internet og mulighed for separate arbejdsrum."
+   ],
+   "ulemper": [
+    "Over det ønskede budget allerede før el.",
+    "Lavsæsonens billigste ugepris gælder ikke denne uge."
+   ],
+   "vurdering": 8,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Ebeltoft",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 4 t 00",
+     "km": 354,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 4 t 00",
+     "km": 354,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Eget hus med spisestue og oplyst fiber 1000/1000. Udbyderen angiver infrarød sauna og flere soveværelser. Ergonomiske arbejdsstole er ikke dokumenteret.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 748,
+    "braendstof_dkk": 757.99,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Storebælt til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;10.6877285,56.2180668?overview=false&steps=false",
+    "bro_kilde": "https://storebaelt.dk/nyheder-presse/nyheder/nye-priser-pa-storebaelt-i-2026-for-fritidstrafikken/"
+   },
+   "kalender_bevis": {
+    "url": "https://www.godsommer.dk/ajax/getCalendar.aspx?id=120&y=2027&m=1&x=0",
+    "metode": "Kalenderen viser sæson D på de relevante datoer uden optaget markering. Sæsontabellens D pris er 4.000 DKK pr. uge.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "saeson": "D"
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "saeson": "D"
+     }
+    ],
+    "senest_opdateret_af_udlejer": "2026-11-03",
+    "tjekket": "2026-11-30T21:28:42+01:00"
+   },
+   "prisrang_kendt_minimum": 18,
+   "arbejdsstatus": "Fiber og indendørs bord er dokumenteret i annoncen. Faktisk hastighed og støj under opholdet er ikke målt.",
+   "budgetstatus": "Allerede over 2.000 kr. pr. person før uafklarede tillæg"
+  },
+  {
+   "id": "sk-41228",
+   "titel": "Ljørdalen, norsk fjeldhytte med sauna",
+   "land": "NO",
+   "by": "Sälen",
+   "lat": 61.39378894,
+   "lon": 12.69289129,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Sauna og langrend tæt på hytten.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen hytte med tre soveværelser og køkken med spiseplads. WiFi tilbydes til kostpris, men hastighed, datamængde og stabilitet er ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Ljørdalen, norsk fjeldhytte med sauna",
+      "url": "https://www.stugknuten.com/sv/stuga/41228",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna i hytten",
+     "tekst": "Privat sauna er oplyst. Forbrugsvilkår mangler.",
+     "pris": "Ikke særskilt oplyst",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/41228"
+    },
+    {
+     "navn": "Langrend og Fulufjellet",
+     "tekst": "Spor er oplyst 200 m væk og alpint skiløb 3 km væk. Sne og drift er ikke bekræftet.",
+     "pris": "Ikke set",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/41228"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ljørdalen, norsk fjeldhytte med sauna",
+     "url": "https://www.stugknuten.com/sv/stuga/41228",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/41228",
+     "vaerelse": "Tre soveværelser med flere separate senge.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": 6500,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 4334.2,
+     "ledighed": "ledig ved tjek 2026-11-30T21:23:40+01:00",
+     "tjekket": "2026-11-30T21:23:40+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "Lørdag til lørdag er normal skiftedag. Den valgte uge er oplyst til 6.500 SEK, selv om huset ligger i Norge. Kortere ophold kræver separat pris og bruges ikke.",
+     "pris_omfang": "Kendt lejedel og kendte obligatoriske tillæg. Uafklarede udgifter er beskrevet i note. Dette er ikke en bekræftet fuld opholdspris.",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/41228",
+       "tjekket": "2026-11-30T21:23:40+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Sälen og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 2680.94,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;13.7068,60.6836;12.69289129,61.39378894?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:51+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige og Malung til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum. Eventuelle norske vejafgifter er ikke afklaret og er udeladt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": 3507.57,
+   "regnestykke": "Kendt minimum før uafklarede tillæg (6.500,00 SEK x 0,6668 + 2.680,94 kr. kendt biludgift) / 2 = 3.507,57 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "6.500 SEK i øvrige uger mod 8.500 SEK i udvalgte højperioder. Ingen rabat på samme datoer.",
+   "fordele": [
+    "Sauna og langrend tæt på hytten.",
+    "Separate sovepladser."
+   ],
+   "ulemper": [
+    "Internet skal afklares før en arbejdstur.",
+    "Dyrere transport og ukendt WiFi tillæg."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Sälen",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 11 t 45",
+     "km": 839,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 11 t 45",
+     "km": 839,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen hytte med tre soveværelser og køkken med spiseplads. WiFi tilbydes til kostpris, men hastighed, datamængde og stabilitet er ikke oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 1718,
+    "braendstof_dkk": 1740.94,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige og Malung til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum. Eventuelle norske vejafgifter er ikke afklaret og er udeladt.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;13.7068,60.6836;12.69289129,61.39378894?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/41228",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:23:40+01:00"
+   },
+   "prisrang_kendt_minimum": 19,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares.",
+   "budgetstatus": "Allerede over 2.000 kr. pr. person før uafklarede tillæg"
+  },
+  {
+   "id": "sk-44745",
+   "titel": "Fageråsen, lille fjeldhytte ved Høyfjellssenteret",
+   "land": "NO",
+   "by": "Trysil",
+   "lat": 61.3239962,
+   "lon": 12.1492634,
+   "type": "hytte",
+   "boligtype": "hytte",
+   "pitch": "Sauna og ski fra området omkring hytten.",
+   "ankomst": "2027-01-23",
+   "afrejse": "2027-01-30",
+   "antal_naetter": 7,
+   "nytaar": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "nytaarsdag": {
+    "tekst": "",
+    "kilde": ""
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 44 m2 med WiFi og barbord med fem siddepladser. Nettype er ikke oplyst, og barstole er mindre egnede til lange arbejdsdage.",
+    "steder": [
+     {
+      "navn": "Fageråsen, lille fjeldhytte ved Høyfjellssenteret",
+      "url": "https://www.stugknuten.com/sv/stuga/44745",
+      "aabent_29_31_dec": "",
+      "aabent_ophold": "Eget lejemål under det foreslåede ophold. Internet er en udbyderoplysning og er ikke hastighedsmålt.",
+      "pris": "Indgår i opholdets leje"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna i hytten",
+     "tekst": "Egen sauna er oplyst, men pris og drift er ikke afklaret.",
+     "pris": "Ikke set",
+     "aabent": "Oplyst som facilitet under opholdet. Drift og adgang er ikke særskilt bekræftet for de konkrete datoer.",
+     "url": "https://www.stugknuten.com/sv/stuga/44745"
+    },
+    {
+     "navn": "Fageråsen",
+     "tekst": "Nærhed til ski, butik og restauranter er oplyst. Drift skal tjekkes.",
+     "pris": "Ikke set",
+     "aabent": "Udendørs i dagslys. Vejr og eventuelle lokale begrænsninger skal tjekkes før turen.",
+     "url": "https://www.stugknuten.com/sv/stuga/44745"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Fageråsen, lille fjeldhytte ved Høyfjellssenteret",
+     "url": "https://www.stugknuten.com/sv/stuga/44745",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44745",
+     "vaerelse": "Seks almindelige pladser og en ekstra ifølge annoncen. Sengefordeling skal afklares.",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig ved tjek 2026-11-30T21:23:54+01:00",
+     "tjekket": "2026-11-30T21:23:54+01:00",
+     "kilde": "egen side",
+     "telefon": "",
+     "note": "Alle syv nætter er markeret ledige. Annoncen viser ingen pris. Opholdet er en reserve til eget tjek af pris, minimumsophold og net. Stugknutens landfelt siger Sverige, men beskrivelsen og koordinaterne placerer hytten i Trysil i Norge.",
+     "pris_omfang": "Ingen offentlig opholdspris set",
+     "fuld_opholdspris_bekraeftet": false,
+     "priskilder": [
+      {
+       "url": "https://www.stugknuten.com/sv/stuga/44745",
+       "tjekket": "2026-11-30T21:23:54+01:00"
+      }
+     ],
+     "prisgrundlag": "Døgntakst eller sæsontabel på egen annonceside"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Trysil og retur",
+     "afgang": "2027-01-23",
+     "pris_for_to_tur_retur_dkk": null,
+     "kendt_del_for_to_tur_retur_dkk": 2709.31,
+     "url": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;13.7068,60.6836;12.1492634,61.3239962?overview=false&steps=false",
+     "tjekket": "2026-11-30T21:38:54+01:00",
+     "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige og Malung til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum. Eventuelle norske vejafgifter er ikke afklaret og er udeladt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "kendt_minimum_pr_person_dkk": null,
+   "regnestykke": "Opholdspris ukendt. Kun kendt bildel 2.709,31 kr. / 2 = 1.354,65 kr. pr. person",
+   "normalpris_pr_person_dkk": null,
+   "normalpris_overnatning_for_to_dkk": null,
+   "hvorfor_billigt": "Ukendt pris. Der kan ikke dokumenteres nogen besparelse.",
+   "fordele": [
+    "Sauna og ski fra området omkring hytten.",
+    "Eget barbord med fem siddepladser."
+   ],
+   "ulemper": [
+    "Ingen offentlig pris for de valgte nætter.",
+    "WiFi hastighed og vilkår mangler."
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "",
+     "km": 0,
+     "hvorfor": "Afrejse 2027-01-23"
+    },
+    {
+     "sted": "Trysil",
+     "naetter": "2027-01-23 til 2027-01-30",
+     "koretid_fra_forrige": "ca. 12 t 00",
+     "km": 853,
+     "hvorfor": "Én base til arbejde og natur"
+    },
+    {
+     "sted": "København",
+     "naetter": "",
+     "koretid_fra_forrige": "ca. 12 t 00",
+     "km": 853,
+     "hvorfor": "Hjemtur 2027-01-30. Hjemkomst senest 31. januar 2027. Køretider er uden pauser og ekstra vintertid."
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen hytte på 44 m2 med WiFi og barbord med fem siddepladser. Nettype er ikke oplyst, og barstole er mindre egnede til lange arbejdsdage.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 1746,
+    "braendstof_dkk": 1769.31,
+    "broer_faerger_dkk": 940,
+    "parkering_dkk": null,
+    "note": "Rute beregnet med OSRM via Øresundsbroen og Sverige og Malung til udbyderens oplyste kortpunkt. Afstande og tider er overslag. 40 km lokal kørsel er et budgettillæg. Brændstof er 6,5 l pr. 100 km til kilden 15,59 kr. pr. liter. Brobeløbet bruger offentliggjort 2026 normalpris for to passager. Januarprisen i 2027 er ikke bekræftet. Parkeringspris er ikke særskilt oplyst og er udeladt af det kendte minimum. Eventuelle norske vejafgifter er ikke afklaret og er udeladt.",
+    "rute_kilde": "https://router.project-osrm.org/route/v1/driving/12.5683,55.6761;13.0000,55.5660;13.7068,60.6836;12.1492634,61.3239962?overview=false&steps=false",
+    "bro_kilde": "https://www.oresundsbron.com/da/priser",
+    "oresundgo_alternativ_dkk": 734,
+    "oresundgo_note": "2026 priser ved ny aftale giver 370 kr. i årsafgift plus to passager a 182 kr. Ingen aftale er oprettet. Besparelse mod de anvendte 940 kr. er 103 kr. pr. person. 2027 pris er ikke bekræftet."
+   },
+   "kalender_bevis": {
+    "url": "https://www.stugknuten.com/sv/stuga/44745",
+    "metode": "Kalenderdata i annoncesidens offentlige HTML. Udbyderens egen visningskode oversætter state 5 til ledig. Manglende datoer tæller ikke som ledige.",
+    "naetter": [
+     {
+      "dato": "2027-01-23",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-24",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-25",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-26",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-27",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-28",
+      "status": "ledig",
+      "state": 5
+     },
+     {
+      "dato": "2027-01-29",
+      "status": "ledig",
+      "state": 5
+     }
+    ],
+    "afrejsedag_status": 5,
+    "tjekket": "2026-11-30T21:23:54+01:00"
+   },
+   "prisrang_kendt_minimum": 20,
+   "arbejdsstatus": "Betinget arbejdsmatch. Indendørs bord og WiFi er oplyst eller vist, men netstabilitet og hastighed skal afklares. Bordets størrelse eller siddepladserne gør stedet mindre egnet til lange arbejdsdage.",
+   "budgetstatus": "Opholdspris ukendt"
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Sol og Strand, kontrollerede huse ved Hasmark, Faldsled og Marielyst",
+   "grund": "Nogle har januarledighed og priser, men udlejningsreglerne afviser det beskrevne rejseselskab. Derfor er de ikke anbefalet.",
+   "url": "https://www.sologstrand.dk/hus/72-4013"
+  },
+  {
+   "navn": "Stugknuten 18639, 10461 og 44418",
+   "grund": "Udlejerens adgangskrav passer ikke til rejseselskabet. Ingen undtagelse antages.",
+   "url": "https://www.stugknuten.com/sv/stuga/18639"
+  },
+  {
+   "navn": "Kalvsås 38187",
+   "grund": "Udbyderen oplyser begrænset internethastighed. Dårligt match til koncentreret arbejde.",
+   "url": "https://www.stugknuten.com/sv/stuga/38187"
+  },
+  {
+   "navn": "Gyltigegården, værelse 1",
+   "grund": "Eget værelse og kalenderledighed er set, men arbejdsbord i værelset og ro i den fælles spisestue er ikke dokumenteret.",
+   "url": "https://www.stugknuten.com/sv/stuga/44003"
+  },
+  {
+   "navn": "Undenäs 2491, 2158 og 6321 samt Farhult 19500",
+   "grund": "Gode arbejdsfaciliteter på papiret, men ingen eksplicit januarledighed i de hentede kalendere. Manglende markering er ikke lig ledig.",
+   "url": "https://www.stugknuten.com/sv/stuga/2491"
+  },
+  {
+   "navn": "Godsommer 7539, 1548 og 16378",
+   "grund": "Januarcellerne mangler sæsonmarkering. De kan ikke bruges som bevis for ledighed eller januarpris.",
+   "url": "https://www.godsommer.dk/danmark/tranekaer/feriehus-7539.aspx"
+  },
+  {
+   "navn": "Ho hus 042",
+   "grund": "Januarledighed og pris er set, men de viste siddepladser er en sofagruppe med lavt bord. De andre danske huse har bedre dokumenteret spisebord.",
+   "url": "https://www.blaavand-ferienhaus.dk/feriehus/blavand/vestervaenget-15-ho/"
+  },
+  {
+   "navn": "Stugsommar og Traum-Ferienwohnungen",
+   "grund": "robots.txt udelukker de relevante kalender eller API stier for en generisk klient. De stier er ikke brugt. Tyske muligheder er i stedet tjekket hos udlejeren Sodan-Ostsee.",
+   "url": "https://www.stugsommar.se/robots.txt"
+  },
+  {
+   "navn": "Novasol",
+   "grund": "robots.txt gav HTTP 503. Adgangen er ikke forsøgt omgået. Ingen ledighed på egen kalender er dokumenteret.",
+   "url": "https://www.novasol.dk/robots.txt"
+  },
+  {
+   "navn": "Norgesbooking",
+   "grund": "De relevante bookingstier er udelukket i robots.txt. Ingen dato eller pris er bekræftet der.",
+   "url": "https://www.norgesbooking.no/robots.txt"
+  },
+  {
+   "navn": "Sidste øjebliks tilbud på Stugknuten",
+   "grund": "De læste tilbud gælder november og december 2026. De er ikke overført til januar 2027.",
+   "url": "https://www.stugknuten.com/lastminute"
+  }
+ ],
+ "unge_siger": []
+}

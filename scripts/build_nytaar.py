@@ -42,7 +42,7 @@ def overslag_pp(tekst):
 OMRAADE = {"dk": "Danmark", "norden": "Norden", "tyskland": "Tyskland", "oest": "Østeuropa", "saer": "Særlige ture", "ekstra": "Ekstra fund",
            "rt-syd": "Roadtrip Sverige og Norge", "rt-dkde": "Roadtrip Danmark og Tyskland", "rt2": "Roadtrip, flere forslag",
            "rt3-skaane": "Roadtrip Skåne og Blekinge", "rt3-vestsverige": "Roadtrip Vestsverige og Småland", "rt3-oestdk": "Roadtrip Østdanmark",
-           "rt3-jylland": "Roadtrip Jylland", "rt3-tyskland": "Roadtrip Nordtyskland"}
+           "rt3-jylland": "Roadtrip Jylland", "rt3-tyskland": "Roadtrip Nordtyskland", "feb": "Roadtrip 23. til 31. januar"}
 TYPER = ("roadtrip", "hytte", "by", "natur", "krydstogt", "retreat", "sommerhus")
 TILBUD_PCT = 30   # så meget under normalprisen tæller som et tilbud langt under normalpris
 MAAL_PP = 2000    # målet pr. person for hele turen
@@ -1056,9 +1056,12 @@ def main(argv=None):
     ap.add_argument("--md", default=None)
     for nogle in ("planer", "praktisk", "planb"):
         ap.add_argument(f"--{nogle}", default=str(rod / "nytaar-kilder" / f"{nogle}.json"))
+    ap.add_argument("--biler", default=None)
     a = ap.parse_args(argv)
-    filer = a.filer or [rod / "nytaar-kilder" / omr / "resultat.json" for omr in OMRAADE]
+    filer = a.filer or [rod / "nytaar-kilder" / omr / "resultat.json" for omr in OMRAADE if omr != "feb"]
     data = byg(filer, bilag_stier={"planer": a.planer, "praktisk": a.praktisk, "planb": a.planb})
+    if a.biler and pathlib.Path(a.biler).exists():
+        data["biler"] = json.loads(pathlib.Path(a.biler).read_text(encoding="utf-8"))
     pathlib.Path(a.out).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     if a.md:
         pathlib.Path(a.md).parent.mkdir(parents=True, exist_ok=True)

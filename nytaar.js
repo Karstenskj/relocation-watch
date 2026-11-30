@@ -73,7 +73,7 @@ document.head.appendChild(css);
 const e = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const ok = u => typeof u === "string" && /^https?:\/\/[^\s"'<>]+$/i.test(u.trim()) ? u.trim() : null;
 const a = (u, html, cls, goto) => {
-  const intern = u === "#nytaar" || u === "#flyttebiler";
+  const intern = u === "#nytaar" || u === "#januar" || u === "#flyttebiler";
   const href = intern ? u : ok(u);
   return href ? `<a${cls ? ` class="${e(cls)}"` : ""} href="${e(href)}"${intern ? "" : ' target="_blank" rel="noopener"'}${goto ? ` data-goto="${e(goto)}"` : ""}>${html}</a>` : "";
 };
@@ -108,7 +108,9 @@ const store = {
   set(k, s) { try { localStorage.setItem(k, JSON.stringify([...s])); } catch (_) {} }
 };
 const stars = store.get("nytaar-gemt"), done = store.get("nytaar-todo"), pakket = store.get("nytaar-pakket");
-const sete = store.raw("nytaar-sete");   // null ved første besøg, så intet står som nyt
+let sete = store.raw("nytaar-sete");
+let JAN = false, FIL = "nytaar.json";
+const HX = () => JAN ? "#januar" : "#nytaar";   // null ved første besøg, så intet står som nyt
 const S = {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false, sort: "anbefalet", alle: false};
 let D = null, started = false, nye = new Set(), BESK = [], PAK = [];
 const arr = v => Array.isArray(v) ? v : [];
@@ -228,7 +230,7 @@ function card(f) {
 function transportRow(t) {
   return `<div class="ny-row">
    <div class="t">${e([t.maade, t.straekning].filter(Boolean).join(", ") || "Transport")}</div>
-   ${t.fund ? `<div class="d">${lbl("Til")}${a("#nytaar", e(t.fund), "", t.fund_id)}</div>` : ""}
+   ${t.fund ? `<div class="d">${lbl("Til")}${a(HX(), e(t.fund), "", t.fund_id)}</div>` : ""}
    <div class="d">${lbl("Pris")}${t.pris_for_to != null ? `${kr(t.pris_for_to)} for to tur retur, ${kr(t.pris_pp)} pr. person` : "ukendt"}</div>
    ${t.afgang ? `<div class="d">${lbl("Afgang")}${e(t.afgang)}</div>` : ""}
    <div class="d">${lbl("Tjekket")}${e(tid(t.tjekket_iso) || t.tjekket || "ukendt")}</div>
@@ -248,7 +250,7 @@ function liste() {
   }[S.sort];
   fs = [...fs].sort(by);
   const nl = D.fund.filter(f => f.ledig).length;
-  document.getElementById("ny-count").textContent = `Viser ${fs.length} af ${D.fund.length} fund.${nl ? ` ${nl} er bekræftet ledige i nytårsugen.` : ""}`;
+  document.getElementById("ny-count").textContent = `Viser ${fs.length} af ${D.fund.length} fund.${nl ? ` ${nl} er bekræftet ledige ${JAN ? "23. til 31. januar" : "i nytårsugen"}.` : ""}`;
   document.getElementById("ny-list").innerHTML = fs.length ? fs.map(card).join("")
     : `<div class="empty">Ingen fund passer til filtrene.${S.gemte && !stars.size ? " Du har ikke gemt nogen endnu. Tryk på stjernen på et fund." : ""}</div>`;
 }
@@ -308,7 +310,7 @@ function planKort(p, i, f) {
     ${sub("Budget pr. person", 0, budgetRows(p.budget, p.i_alt_pr_person_dkk))}
     ${sub("Book i denne rækkefølge", arr(p.book).length, book)}
     ${sub("Forbehold", arr(p.forbehold).length, forbehold(p.forbehold))}
-    ${f ? `<div class="ny-links">${a("#nytaar", "Se hele fundet", "btn sm", f.id)}</div>` : ""}
+    ${f ? `<div class="ny-links">${a(HX(), "Se hele fundet", "btn sm", f.id)}</div>` : ""}
   </div></article>`;
 }
 
@@ -409,16 +411,16 @@ function render() {
   const nLedige = D.fund.filter(f => f.ledig).length;
   const sek = {planer: planer(byId), planb: planB(), beskeder: beskeder(), praktisk: praktisk()};
   const hop = [["ny-s-bedste", "Bedste bud"], sek.planer && ["ny-s-planer", "Planer"], sek.planb && ["ny-s-planb", "Plan B"], ["ny-s-alle", "Alle fund"], ["ny-s-todo", "To do"],
-    sek.beskeder && ["ny-s-beskeder", "Beskeder"], sek.praktisk && ["ny-s-praktisk", "Praktisk"], ["ny-s-transport", "Transport"], ["ny-s-husk", "Husk"]].filter(Boolean);
+    sek.beskeder && ["ny-s-beskeder", "Beskeder"], sek.praktisk && ["ny-s-praktisk", "Praktisk"], D.biler && ["ny-s-biler", "Flyttebiler"], ["ny-s-transport", "Transport"], ["ny-s-husk", "Husk"]].filter(Boolean);
   NY.innerHTML = `
   <div class="hero">
-    <div class="route"><span class="city">Nytår, alle fund</span></div>
+    <div class="route"><span class="city">${JAN ? "23. til 31. januar" : "Nytår, alle fund"}</span></div>
     ${nye.size ? `<div class="ny-nytbar"><span><span class="tag ny-nyt">Ny</span> <b>${e(nye.size)} ${nye.size === 1 ? "nyt fund" : "nye fund"}</b> siden dit sidste besøg</span><button class="btn sm" type="button" data-visnye>Vis kun de nye</button></div>` : ""}
     <nav class="ny-hop" aria-label="Hop til">${hop.map(([id, t]) => `<button type="button" data-hop="${id}">${e(t)}</button>`).join("")}</nav>
-    <p class="lede">Ture for to fra København med ro til arbejde, oplevelser og lidt nytårsliv. Bekræftet ledige står først, derefter roadtrips og hytter med ro til arbejde. Tidligere fund er reserve.</p>
+    <p class="lede">${JAN ? "Ture for to fra København i egen bil med ro til arbejde og en oplevelse, afrejse tidligst 23. januar og hjem senest 31. januar. Bekræftet ledige står først." : "Ture for to fra København med ro til arbejde, oplevelser og lidt nytårsliv. Bekræftet ledige står først, derefter roadtrips og hytter med ro til arbejde. Tidligere fund er reserve."}</p>
     <div class="chips">
-      <span class="chip">Grundforslag <b>29. dec. til 2. jan.</b></span>
-      <span class="chip">Andre datoer fra <b>26. dec. til 4. jan.</b> med nytårsaften</span>
+      ${JAN ? `<span class="chip">Afrejse tidligst <b>23. jan.</b></span><span class="chip">Hjem senest <b>31. jan.</b></span>` : `<span class="chip">Grundforslag <b>29. dec. til 2. jan.</b></span>
+      <span class="chip">Andre datoer fra <b>26. dec. til 4. jan.</b> med nytårsaften</span>`}
       <span class="chip">Mål under <b>${kr(D.maal_pp)}</b> pr. person</span>
       <span class="chip"><b>2 personer</b>, egen bil mulig</span>
     </div>
@@ -441,7 +443,7 @@ function render() {
      <div class="d">${f.besparelse_pp ? `Normalt ${kr(f.normal_pp)}, du sparer ${kr(f.besparelse_pp)} (${e(f.besparelse_pct)} %)` : f.normal_pp != null ? "Almindelig pris, intet tilbud" : "Ingen normalpris at sammenligne med"}</div>
      <div class="d">${e(f.begrundelse)}</div>
      ${f.tjek_selv ? `<div class="ny-tjek">${lbl(tjekLbl(f))}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
-     <div class="ny-links">${a("#nytaar", "Se hele fundet", "btn sm", f.id)}${arr(D.planer).some(p => p && p.id === f.id) ? `<button type="button" class="btn sm" data-hop="ny-p-${e(f.id)}">Se planen</button>` : ""}</div></div>`).join("")}</div>` : `<div class="empty">Ingen fund endnu.</div>`}
+     <div class="ny-links">${a(HX(), "Se hele fundet", "btn sm", f.id)}${arr(D.planer).some(p => p && p.id === f.id) ? `<button type="button" class="btn sm" data-hop="ny-p-${e(f.id)}">Se planen</button>` : ""}</div></div>`).join("")}</div>` : `<div class="empty">Ingen fund endnu.</div>`}
 
   ${sek.planer}
   ${sek.planb}
@@ -453,7 +455,7 @@ function render() {
     <select data-f="land" aria-label="Land">${opts(landeAlle, LAND, "Alle lande")}</select>
     <select data-f="type" aria-label="Type">${opts(typer, TYPE, "Alle typer")}</select>
     <select data-f="sort" aria-label="Sortering"><option value="anbefalet">Ledige og arbejdsro først</option><option value="besparelse">Sortér efter besparelse</option><option value="pris">Sortér efter pris</option><option value="vurdering">Sortér efter vurdering</option></select>
-    <label><input type="checkbox" data-f="ledige"> Kun ledige i nytårsugen</label>
+    <label><input type="checkbox" data-f="ledige"> ${JAN ? "Kun ledige i perioden" : "Kun ledige i nytårsugen"}</label>
     ${nye.size ? `<label><input type="checkbox" data-f="nye"> Kun nye</label>` : ""}
     <label><input type="checkbox" data-f="roadtrips"> Kun roadtrips</label>
     <label><input type="checkbox" data-f="tilbud"> Kun mindst ${e(D.tilbud_pct)} % under normalpris</label>
@@ -462,6 +464,7 @@ function render() {
   <p class="ny-count" id="ny-count"></p>
   <div id="ny-list"></div>
 
+  ${bilerSek()}
   <h2 id="ny-s-transport">Transport samlet</h2>
   <p class="hint">Al transport fra fundene, delt op efter måde. Priser er for to tur retur. Egen bil er regnet med brændstof, broer og færger, og prisen pr. person er delt på to.</p>
   <div class="list">
@@ -556,17 +559,28 @@ NY.addEventListener("click", ev => {
   }
 });
 
-window.nytaarStart = () => {
-  if (started) return;
-  started = true;
-  fetch("nytaar.json?t=" + Date.now()).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+function bilerSek() {
+  const B = D.biler;
+  if (!B) return "";
+  const rk = arr(B.moenstre).map(m => `<div class="item"><div class="t">${e(m.title)}</div><div class="d">${e(m.text)}${a(m.url, " Kilde", "")}${m.checked ? `, tjekket ${e(m.checked)}` : ""}</div></div>`).join("");
+  return `<h2 id="ny-s-biler">Flyttebiler 23. til 31. januar</h2>
+  <p class="hint">${e(B.status)} Robotten tjekker flyttebilerne hver tredje time på fanen Flyttebiler.</p>
+  <div class="list">${rk}</div>`;
+}
+
+window.nytaarStart = (fil) => {
+  const j = fil === "januar.json";
+  if (started && j === JAN) return;
+  started = true; JAN = j; FIL = j ? "januar.json" : "nytaar.json";
+  sete = store.raw(j ? "januar-sete" : "nytaar-sete");
+  fetch(FIL + "?t=" + Date.now()).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(d => {
       D = d;
       const ids = arr(D.fund).map(f => f.id), set_ = new Set(sete || []);
       nye = new Set(sete ? ids.filter(id => !set_.has(id)) : []);   // første besøg viser ingen nye
-      store.set("nytaar-sete", [...new Set([...set_, ...ids])].slice(-2000));
+      store.set(JAN ? "januar-sete" : "nytaar-sete", [...new Set([...set_, ...ids])].slice(-2000));
       render();
     })
-    .catch(err => { started = false; NY.innerHTML = `<div class="err" style="margin-top:30px">Kunne ikke hente nytaar.json. ${e(err.message)}</div>`; });
+    .catch(err => { started = false; NY.innerHTML = `<div class="err" style="margin-top:30px">Kunne ikke hente ${e(FIL)}. ${e(err.message)}</div>`; });
 };
 })();

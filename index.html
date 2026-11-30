@@ -172,7 +172,7 @@ footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:v
   <div class="stamp" id="stamp"></div>
 </div></div>
 <div class="wrap">
-<nav class="views" aria-label="Visning"><a href="#flyttebiler" data-v="flyt">Flyttebiler</a><a href="#nytaar" data-v="ny">Nytår, alle fund</a></nav>
+<nav class="views" aria-label="Visning"><a href="#januar" data-v="jan">23.–31. januar</a><a href="#nytaar" data-v="ny">Til nytår</a><a href="#flyttebiler" data-v="flyt">Flyttebiler</a></nav>
 <div id="app"><p class="hint" style="padding:40px 0">Henter data…</p></div>
 <div id="ny" hidden><p class="hint" style="padding:40px 0">Henter fund…</p></div>
 </div>
@@ -374,10 +374,10 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
 </script>
 <script src="nytaar.js"></script>
 <script>
-(()=>{const vis=()=>{const ny=location.hash.startsWith("#nytaar");
+(()=>{const vis=()=>{const hs=location.hash||"#januar",jan=hs.startsWith("#januar"),ny=jan||hs.startsWith("#nytaar"),v=jan?"jan":ny?"ny":"flyt";
   document.body.classList.toggle("vis-ny",ny); document.getElementById("app").hidden=ny; document.getElementById("ny").hidden=!ny;
-  document.querySelectorAll(".views a").forEach(x=>(x.dataset.v==="ny")===ny?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
-  if(ny&&window.nytaarStart) window.nytaarStart();};
+  document.querySelectorAll(".views a").forEach(x=>x.dataset.v===v?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current"));
+  if(ny&&window.nytaarStart) window.nytaarStart(jan?"januar.json":"nytaar.json");};
  addEventListener("hashchange",()=>{vis();scrollTo(0,0);}); vis();})();
 </script>
 </body>
