@@ -155,6 +155,7 @@ footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:v
 .err{background:var(--warnbg);color:var(--warn);padding:16px;border-radius:12px}
 @media(max-width:560px){.city{font-size:1.5rem}.stats{grid-template-columns:1fr 1fr}}
 /* skift mellem visningerne */
+.per{display:block;margin:12px 0 4px;font-size:.88rem;color:var(--ink2)} .per select{display:block;margin-top:6px;max-width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
 .views{display:flex;gap:6px;margin-top:14px}
 .views a{flex:1;max-width:230px;text-align:center;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);
   color:var(--ink2);text-decoration:none;font-size:.88rem;font-weight:640;box-shadow:var(--sh1)}
@@ -225,7 +226,7 @@ function card(d){
    <div class="photo"><span class="avail ${ac}">${at}</span>${d.direction?`<span class="sleep">${esc(DIR[d.direction]||d.direction)}</span>`:""}${media}</div>
    <div class="body">
      <div class="dhead">
-       <div><div class="prov">${NYE.has(d.id)?`<span class="nyt">Ny</span>`:""}${esc(tider(d.provider))}</div><div class="plat">${esc(tider(d.platform))}</div></div>
+       <div><div class="prov">${NYE.has(d.id)?`<span class="nyt">Ny</span>`:""}${esc(tider(d.provider))}${d.period?` · ${esc(d.period.label)}`:""}</div><div class="plat">${esc(tider(d.platform))}</div></div>
        <span class="verdict ${esc(d.fit)}">${esc(VERD[d.fit]||"Mangler tjek")}</span>
      </div>
      <p class="veh">${esc(tider(d.vehicle))}${d.canSleepIn?" · kan sove i":""}</p>
@@ -246,7 +247,12 @@ function card(d){
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
   const w=d.window; CAP=w.maxPricePerDayDKK; ZONE=w.zoneKm||300;
   const tooOld=x=>x.minAge!=null&&w.maxMinAge!=null&&x.minAge>w.maxMinAge;
-  const shown=d.deals.filter(x=>!tooOld(x)), hidden=d.deals.length-shown.length;
+  let PER="alle"; try{PER=localStorage.getItem("rw-periode")||"alle";}catch(_){}
+  const pers=(w.windows||[]), harPer=(x,id)=>(x.periods||(x.period?[x.period.id]:[])).includes(id);
+  if(PER!=="alle"&&!pers.some(x=>x.id===PER)) PER="alle";
+  const ikkeGammel=d.deals.filter(x=>!tooOld(x));
+  const shown=ikkeGammel.filter(x=>PER==="alle"||harPer(x,PER)), hidden=d.deals.length-ikkeGammel.length;
+  const perAntal=id=>ikkeGammel.filter(x=>x.fit==="passer"&&(id==="alle"||harPer(x,id))).length;
   const sortf=(a,b)=>((a.pricePerDayDKK??9e9)-(b.pricePerDayDKK??9e9))||((a.availability.from||"").localeCompare(b.availability.from||""));
   const pick=f=>shown.filter(f).sort(sortf);
   const fra=pick(x=>x.fit==="passer"&&x.direction==="fra-dk");
@@ -282,15 +288,16 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    <div class="hero">
      <div class="route"><span class="city">${esc(w.home)}</span><span class="arrow">⇄</span><span class="city">Europa</span></div>
      ${NYE.size?`<p class="nytsum"><span class="nyt">Ny</span><b>${NYE.size} ${NYE.size===1?"ny flyttebil":"nye flyttebiler"}</b> siden dit sidste besøg${nyPasser?`, heraf ${nyPasser} der passer`:""}. De har mærket Ny.</p>`:""}
-     <p class="lede">Gratis eller næsten gratis flyttebiler omkring nytår, der starter eller slutter i Danmark eller inden for ${esc(ZONE)} km af Danmark. Begge retninger tæller.${d.stopped?"":" Overvåges automatisk hver tredje time."}</p>
+     <p class="lede">Gratis eller næsten gratis flyttebiler omkring nytår og 23. til 31. januar, der starter eller slutter i Danmark eller inden for ${esc(ZONE)} km af Danmark. Begge retninger tæller.${d.stopped?"":" Overvåges automatisk hver tredje time."}</p>
      <p class="hint">Afstanden er målt i luftlinje til det nærmeste punkt i Danmark. Bornholm tæller ikke som udgangspunkt, så fx Hamborg ligger ca. 140 km fra Danmark og Berlin ca. 245 km.</p>
      <div class="chips">
-       <span class="chip">Afhentning <b>${dk(w.pickupFrom)} 2026 til ${dk(w.pickupTo)} 2027</b></span>
+       ${(w.windows||[]).length?w.windows.map(x=>`<span class="chip">${esc(x.label)} <b>${dk(x.pickupFrom)} til ${dk(x.pickupTo)}</b></span>`).join(""):`<span class="chip">Afhentning <b>${dk(w.pickupFrom)} 2026 til ${dk(w.pickupTo)} 2027</b></span>`}
        <span class="chip">Den ene ende i <b>${esc(w.home)}</b> eller højst <b>${esc(ZONE)} km</b> derfra</span>
        <span class="chip">Maks <b>${esc(w.maxPricePerDayDKK)} kr./dag</b> for bilen</span>
        <span class="chip"><b>${esc(w.pax)} personer</b> med bagage</span>
        <span class="chip">Dansk kørekort</span>
      </div>
+     ${pers.length?`<label class="per">Vis flyttebiler for <select id="per-valg" aria-label="Periode"><option value="alle"${PER==="alle"?" selected":""}>Alle perioder (${perAntal("alle")} passer)</option>${pers.map(x=>`<option value="${esc(x.id)}"${PER===x.id?" selected":""}>${esc(x.label)}, ${dk(x.pickupFrom)} til ${dk(x.pickupTo)} (${perAntal(x.id)} passer)</option>`).join("")}</select></label>`:""}
      <div class="stats">
        <div class="stat g"><div class="n">${fra.length+til.length+zone.length}</div><div class="l">opfylder alle krav</div></div>
        <div class="stat w"><div class="n">${naer.length}</div><div class="l">næsten</div></div>
@@ -370,6 +377,7 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    Afstande er regnet ud fra stednavne i <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0) og Danmarks omrids fra <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain).<br>
    Priser i kroner er cirka. Kurserne er ${esc(fx.name||"")} fra ${dk(fx.rateDate)}, <a href="${esc(fx.url)}" target="_blank" rel="noopener">kilde</a>.<br>
    Alle datoer og priser skal bekræftes hos udlejeren, før du booker.</footer>`;
+  const pv=document.getElementById("per-valg"); if(pv) pv.addEventListener("change",()=>{try{localStorage.setItem("rw-periode",pv.value);}catch(_){} location.reload();});
 }).catch(e=>{document.getElementById("app").innerHTML=`<div class="err">Kunne ikke hente data.json. ${esc(e.message)}</div>`});
 </script>
 <script src="nytaar.js"></script>

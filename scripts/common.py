@@ -200,9 +200,9 @@ def to_dkk(window, amount, currency):
     return None if rate is None else round(amount * rate, 2)
 
 
-def assess(window, pickup_from, pickup_to, days, price_per_day, currency, direction_,
+def _assess_one(window, pickup_from, pickup_to, days, price_per_day, currency, direction_,
            min_age=None, license_years=None, blocker=None, count=None, zone=None):
-    """Vurdér et tilbud mod vinduet.
+    """Vurdér et tilbud mod ét vindue.
 
     pickup_from/pickup_to: udbyderens tidligste og seneste afhentningsdato.
     price_per_day: dagspris for selve bilen i `currency`. Gebyrer regnes ikke med her.
@@ -302,6 +302,30 @@ def assess(window, pickup_from, pickup_to, days, price_per_day, currency, direct
             "plan": plan, "overlap": overlap}
 
 
+_RANK = {"passer": 0, "naesten": 1, "ukendt": 2, "nej": 3}
+
+
+def assess(window, *args, **kw):
+    """Vurdér et tilbud mod alle perioder i window["windows"] (hvis de findes), ellers mod window selv.
+
+    Hvert opslag får den bedste vurdering og feltet period med periodens id og navn.
+    """
+    perioder = window.get("windows") or []
+    if not perioder:
+        return _assess_one(window, *args, **kw)
+    best, gaelder = None, []
+    for per in perioder:
+        w = {**window, "pickupFrom": per["pickupFrom"], "pickupTo": per["pickupTo"]}
+        a = _assess_one(w, *args, **kw)
+        a["period"] = {"id": per["id"], "label": per.get("label") or per["id"]}
+        if a["fit"] != "nej" or a.get("overlap", 0) > 0:
+            gaelder.append(per["id"])
+        if best is None or (_RANK.get(a["fit"], 3), -a.get("overlap", 0)) < (_RANK.get(best["fit"], 3), -best.get("overlap", 0)):
+            best = a
+    best["periods"] = gaelder or [best["period"]["id"]]
+    return best
+
+
 def past_cutoff(window):
     """Er sidste brugsdag passeret? Datoen står i data.json som window.stopAfter.
 
@@ -340,4 +364,8 @@ def build_deal(w, now, a, **kw):
                            "spaces": av.get("spaces"), "detail": av.get("detail"),
                            "checkedAt": now, "confidence": av.get("confidence", "direkte")}
     out.update({"yourPlan": a["yourPlan"], "fit": a["fit"], "fitReason": a["fitReason"]})
+    if a.get("period"):
+        out["period"] = a["period"]
+    if a.get("periods"):
+        out["periods"] = a["periods"]
     return out
