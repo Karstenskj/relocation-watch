@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c1424">
 <title>Relocation Watch, Danmark ved nytår</title>
+<link rel="icon" href="data:,">
 <style>
 :root{
   --bg:#f4f6f9; --bg2:#eaeef4; --card:#fff; --ink:#0d1626; --ink2:#3d4a61; --muted:#6b7a91;
@@ -117,7 +118,7 @@ h2{font-size:1.18rem;letter-spacing:-.025em;margin:44px 0 4px;font-weight:720}
   gap:10px;align-items:baseline;flex-wrap:wrap}
 .manual h3 a{text-decoration:none}
 .imp{font-size:.68rem;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:var(--warn)}
-.manual p{margin:8px 0 0;font-size:.87rem;color:var(--ink2)}
+.manual p{margin:8px 0 0;font-size:.87rem;color:var(--ink2);overflow-wrap:anywhere}
 .manual p.w{color:var(--muted)}
 
 /* generic list cards */
@@ -158,6 +159,11 @@ footer{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);color:v
 .views a{flex:1;max-width:230px;text-align:center;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);
   color:var(--ink2);text-decoration:none;font-size:.88rem;font-weight:640;box-shadow:var(--sh1)}
 .views a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+/* nyt siden sidst */
+.nyt{display:inline-block;vertical-align:2px;margin-right:8px;font-size:.66rem;font-weight:750;letter-spacing:.05em;text-transform:uppercase;
+  padding:3px 8px;border-radius:999px;background:var(--accent);color:var(--card)}
+.nytsum{margin:0 0 16px;padding:10px 14px;border-radius:12px;font-size:.9rem;
+  background:color-mix(in srgb,var(--accent) 9%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line))}
 </style>
 </head>
 <body>
@@ -181,17 +187,27 @@ const AVAIL={ledig:["","Ledig"],"ledig-snaevert":["snaevert","Ledig, snævert vi
 const VERD={passer:"Passer",naesten:"Næsten",ukendt:"Mangler tjek",nej:"Opfylder ikke"};
 let ZONE=300;
 const DIR={"fra-dk":"Fra Danmark","til-dk":"Til Danmark",zone:"Nær Danmark","indenrigs":"Inden for Danmark"};
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const dk=s=>s?new Date(s+"T00:00:00").toLocaleDateString("da-DK",{day:"numeric",month:"short"}):"";
-const ts=s=>new Date(s).toLocaleString("da-DK",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dk=s=>{const t=new Date(s+"T00:00:00"); return s&&!isNaN(t)?t.toLocaleDateString("da-DK",{day:"numeric",month:"short"}):"";};
+// Tider vises i dansk tid, fx "29. nov. kl. 12.10". En tid uden zone vises, som kilden skrev den.
+const tidFmt=z=>new Intl.DateTimeFormat("da-DK",{timeZone:z,day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+const I_DK=tidFmt("Europe/Copenhagen"), SOM_SKREVET=tidFmt("UTC");
+const ts=s=>{const zone=/(Z|[+-]\d\d:\d\d)$/.test(s), t=new Date(zone?s:s+"Z"); if(isNaN(t)) return "";
+  const p={}; for(const x of (zone?I_DK:SOM_SKREVET).formatToParts(t)) p[x.type]=x.value;
+  return `${p.day}. ${p.month} kl. ${p.hour}.${p.minute}`;};
+// ISO-tider og rene datoer i fri tekst, fx "2026-12-21" som "21. dec.". Datoer i adresser og parametre (efter / = . -)
+// røres ikke, og punktum efter "dec." bliver ikke dobbelt. Bruges før esc().
+const tider=s=>String(s??"").split(/(https?:\/\/[^\s"'<>]+)/i).map((p,i)=>i%2?p:p.replace(/(^|[^\w/=.-])(\d{4}-\d\d-\d\d)(T\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:\d\d)?)?(?![\w-])/g,
+  (m,a,d,t,i,hel)=>{const v=t?ts(d+t):dk(d); return a+(!v?d+(t||""):hel[i+m.length]==="."&&v.endsWith(".")?v.slice(0,-1):v);}).replace(/\bnull\b/gi,"ukendt").replace(/(\d{1,2}):(\d{2})/g,"$1.$2").replace(/:\s+/g,", ")).join("");
 const kr=n=>Math.round(n).toLocaleString("da-DK");
 let CAP=250;
+let NYE=new Set(); // flyttebiler, der er kommet til siden sidste besøg
 
 function card(d){
   let [ac,at]=AVAIL[d.availability?.state]||["ikke","Ukendt"];
   if(d.availability?.confidence&&d.availability.confidence!=="direkte"&&String(d.availability.state).startsWith("ledig")) at="I vinduet, ledighed ikke bekræftet";
   const media=d.imageUrl
-    ? `<img src="${esc(d.imageUrl)}" alt="${esc(d.vehicle)}" loading="lazy">`
+    ? `<img src="${esc(d.imageUrl)}" alt="${esc(tider(d.vehicle))}" loading="lazy">`
     : (SVGS[d.vehicleType]||SVGS.sedan);
   const day=d.pricePerDay==null?"Ikke oplyst"
     : d.pricePerDay===0?"Gratis"
@@ -199,31 +215,31 @@ function card(d){
   const age=d.minAge!=null?`Mindst ${d.minAge} år`:"Tjek aldersgrænsen";
   const cells=[
     ["Pris pr. dag",day,d.pricePerDayDKK!=null&&d.pricePerDayDKK<=CAP?"ok":"no"],
-    ["Dage",d.days??"?",""],
-    ["Alderskrav",esc(age)+(d.licenseYears?`, kørekort ${d.licenseYears} år`:""),d.minAge!=null?"":"no"],
+    ["Dage",esc(d.days??"?"),""],
+    ["Alderskrav",esc(age)+(d.licenseYears?`, kørekort ${esc(d.licenseYears)} år`:""),d.minAge!=null?"":"no"],
     ["Brændstof",d.fuel&&!/^ikke/.test(d.fuel)?esc(d.fuel):"Selv",""],
     d.kmLimit?["Km",esc(d.kmLimit),""]:null,
     d.bond?["Depositum",esc(d.bond),""]:null
   ].filter(Boolean).map(([k,v,c])=>`<div class="cell ${c}"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
-  return `<article class="deal ${d.fit}">
+  return `<article class="deal ${esc(d.fit)}">
    <div class="photo"><span class="avail ${ac}">${at}</span>${d.direction?`<span class="sleep">${esc(DIR[d.direction]||d.direction)}</span>`:""}${media}</div>
    <div class="body">
      <div class="dhead">
-       <div><div class="prov">${esc(d.provider)}</div><div class="plat">${esc(d.platform)}</div></div>
-       <span class="verdict ${d.fit}">${VERD[d.fit]}</span>
+       <div><div class="prov">${NYE.has(d.id)?`<span class="nyt">Ny</span>`:""}${esc(tider(d.provider))}</div><div class="plat">${esc(tider(d.platform))}</div></div>
+       <span class="verdict ${esc(d.fit)}">${esc(VERD[d.fit]||"Mangler tjek")}</span>
      </div>
-     <p class="veh">${esc(d.vehicle)}${d.canSleepIn?" · kan sove i":""}</p>
-     <p class="rt">${esc(d.route)}${d.pickupCountry||d.dropoffCountry?` (${esc(d.pickupCountry||"?")} til ${esc(d.dropoffCountry||"?")})`:""}</p>
-     ${d.direction==="zone"&&d.zonePlace?`<p class="zone">${esc(d.zonePlace)}</p>`:""}
+     <p class="veh">${esc(tider(d.vehicle))}${d.canSleepIn?" · kan sove i":""}</p>
+     <p class="rt">${esc(tider(d.route))}${d.pickupCountry||d.dropoffCountry?` (${esc(d.pickupCountry||"?")} til ${esc(d.dropoffCountry||"?")})`:""}</p>
+     ${d.direction==="zone"&&d.zonePlace?`<p class="zone">${esc(tider(d.zonePlace))}</p>`:""}
      <div class="grid">${cells}</div>
-     <div class="plan"><div class="k">Din plan</div><div class="v">${esc(d.yourPlan)}</div></div>
-     <p class="why">${esc(d.fitReason)}</p>
-     <p class="meta">📅 ${esc(d.availability.detail)}${d.availability.spaces?` · ${esc(d.availability.spaces)}`:""}</p>
-     <p class="meta">🧾 ${esc(d.price)}${d.totalCost?`. I alt ${esc(d.totalCost)}`:""}</p>
-     ${d.minAgeNote?`<p class="meta">Alder: ${esc(d.minAgeNote)}</p>`:""}
-     <p class="meta">Ung fører-tillæg: ${esc(d.youngDriverFee||"ikke bekræftet")}</p>
-     ${d.notes?`<p class="meta">${esc(d.notes)}</p>`:""}
-     <a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">Åbn hos ${esc(d.platform)} →</a>
+     <div class="plan"><div class="k">Din plan</div><div class="v">${esc(tider(d.yourPlan))}</div></div>
+     <p class="why">${esc(tider(d.fitReason))}</p>
+     <p class="meta">📅 ${esc(tider(d.availability.detail))}${d.availability.spaces?` · ${esc(d.availability.spaces)}`:""}</p>
+     <p class="meta">🧾 ${esc(tider(d.price))}${d.totalCost?`. I alt ${esc(tider(d.totalCost))}`:""}</p>
+     ${d.minAgeNote?`<p class="meta"><b>Alder</b> ${esc(tider(d.minAgeNote))}</p>`:""}
+     <p class="meta"><b>Ung fører-tillæg</b> ${esc(d.youngDriverFee||"ikke bekræftet")}</p>
+     ${d.notes?`<p class="meta">${esc(tider(d.notes))}</p>`:""}
+     <a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">Åbn hos ${esc(tider(d.platform))} →</a>
    </div></article>`;
 }
 
@@ -237,6 +253,13 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
   const til=pick(x=>x.fit==="passer"&&x.direction==="til-dk");
   const zone=pick(x=>x.fit==="passer"&&x.direction==="zone");
   const naer=pick(x=>x.fit==="naesten"), ukendt=pick(x=>x.fit==="ukendt"), nej=pick(x=>x.fit==="nej");
+  // Nyt siden sidst. Første besøg viser intet som nyt. Sete id'er gemmes først, når Flyttebiler faktisk vises.
+  let sete=null; try{const v=JSON.parse(localStorage.getItem("flyt-sete")); if(Array.isArray(v)) sete=v;}catch(_){}
+  if(sete){const s=new Set(sete); NYE=new Set(shown.map(x=>x.id).filter(id=>!s.has(id)));}
+  const nyPasser=shown.filter(x=>NYE.has(x.id)&&x.fit==="passer").length;
+  const gemSete=()=>{if(location.hash.startsWith("#nytaar")) return; removeEventListener("hashchange",gemSete);
+    try{localStorage.setItem("flyt-sete",JSON.stringify([...new Set([...(sete||[]),...d.deals.map(x=>x.id)])].slice(-2000)));}catch(_){}};
+  addEventListener("hashchange",gemSete); gemSete();
   document.getElementById("stamp").innerHTML=
     `Opdateret ${ts(d.updated)}<br>${d.stopped?"Slukket, opdateres ikke mere":"Tjekkes hver 3. time"}`;
   if(d.stopped){const dot=document.querySelector(".dot"); if(dot){dot.style.background="var(--muted)";dot.style.boxShadow="none";}}
@@ -258,13 +281,14 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    ${d.stopped?`<div class="stopped"><b>Overvågningen er slut</b><p>Overvågningen sluttede efter ${dk(w.stopAfter)}. Det automatiske tjek er slukket, og siden opdateres ikke længere.</p></div>`:""}
    <div class="hero">
      <div class="route"><span class="city">${esc(w.home)}</span><span class="arrow">⇄</span><span class="city">Europa</span></div>
-     <p class="lede">Gratis eller næsten gratis flyttebiler omkring nytår, der starter eller slutter i Danmark eller inden for ${ZONE} km af Danmark. Begge retninger tæller.${d.stopped?"":" Overvåges automatisk hver tredje time."}</p>
+     ${NYE.size?`<p class="nytsum"><span class="nyt">Ny</span><b>${NYE.size} ${NYE.size===1?"ny flyttebil":"nye flyttebiler"}</b> siden dit sidste besøg${nyPasser?`, heraf ${nyPasser} der passer`:""}. De har mærket Ny.</p>`:""}
+     <p class="lede">Gratis eller næsten gratis flyttebiler omkring nytår, der starter eller slutter i Danmark eller inden for ${esc(ZONE)} km af Danmark. Begge retninger tæller.${d.stopped?"":" Overvåges automatisk hver tredje time."}</p>
      <p class="hint">Afstanden er målt i luftlinje til det nærmeste punkt i Danmark. Bornholm tæller ikke som udgangspunkt, så fx Hamborg ligger ca. 140 km fra Danmark og Berlin ca. 245 km.</p>
      <div class="chips">
        <span class="chip">Afhentning <b>${dk(w.pickupFrom)} 2026 til ${dk(w.pickupTo)} 2027</b></span>
-       <span class="chip">Den ene ende i <b>${esc(w.home)}</b> eller højst <b>${ZONE} km</b> derfra</span>
-       <span class="chip">Maks <b>${w.maxPricePerDayDKK} kr./dag</b> for bilen</span>
-       <span class="chip"><b>${w.pax} personer</b> med bagage</span>
+       <span class="chip">Den ene ende i <b>${esc(w.home)}</b> eller højst <b>${esc(ZONE)} km</b> derfra</span>
+       <span class="chip">Maks <b>${esc(w.maxPricePerDayDKK)} kr./dag</b> for bilen</span>
+       <span class="chip"><b>${esc(w.pax)} personer</b> med bagage</span>
        <span class="chip">Dansk kørekort</span>
      </div>
      <div class="stats">
@@ -278,16 +302,16 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
 
    ${sec("Fra Danmark","Afhentning i Danmark i vinduet, aflevering i et andet land, prisen under loftet.",fra,emptyNY)}
    ${sec("Til Danmark","Afhentning i et andet land i vinduet, aflevering i Danmark, prisen under loftet.",til,"Ingen lige nu. Se forklaringen ovenfor.")}
-   ${sec(`Inden for ${ZONE} km af Danmark`,`Ingen ende i Danmark, men den ene ende ligger højst ${ZONE} km fra Danmark, fx i Hamborg, Berlin, Malmö eller Oslo. Den anden ende kan ligge hvor som helst i Europa. Kortet viser stedet og afstanden. Regn rejsen derhen eller hjem med.`,zone,"Ingen lige nu.")}
-   ${sec("Næsten",`Næsten alt passer. Enten går turen inden for Danmark, eller datoen ligger op til ${w.nearMissDays} dage ved siden af.`,naer,"Ingen lige nu.")}
+   ${sec(`Inden for ${esc(ZONE)} km af Danmark`,`Ingen ende i Danmark, men den ene ende ligger højst ${esc(ZONE)} km fra Danmark, fx i Hamborg, Berlin, Malmö eller Oslo. Den anden ende kan ligge hvor som helst i Europa. Kortet viser stedet og afstanden. Regn rejsen derhen eller hjem med.`,zone,"Ingen lige nu.")}
+   ${sec("Næsten",`Næsten alt passer. Enten går turen inden for Danmark, eller datoen ligger op til ${esc(w.nearMissDays)} dage ved siden af.`,naer,"Ingen lige nu.")}
    ${sec("Kan passe, mangler bekræftelse","Her mangler pris, afhentningsdag eller førerkrav, så robotten kan ikke sige ja eller nej. De er ikke bekræftede. Åbn opslaget, og tjek datoerne, prisen og alderskravet, før du regner med dem.",ukendt,"Ingen lige nu.")}
-   ${foldSec("Opfylder ikke kravene",`Ture med en ende i Danmark eller inden for ${ZONE} km, som ikke passer. Med her, så du kan se mønstret. Klik for at folde ud.`,nej,"Ingen lige nu.")}
+   ${foldSec("Opfylder ikke kravene",`Ture med en ende i Danmark eller inden for ${esc(ZONE)} km, som ikke passer. Med her, så du kan se mønstret. Klik for at folde ud.`,nej,"Ingen lige nu.")}
 
    <h2>Det kan du vente ved nytår</h2>
    <p class="hint">Hvad undersøgelserne viser. Kun det, der kan dokumenteres.</p>
    <div class="list">${(d.patterns||[]).map(p=>`<div class="item">
      <div class="t">${esc(p.title)}</div>
-     <div class="d">${esc(p.text)}<br><a href="${esc(p.url)}" target="_blank" rel="noopener">Kilde</a>, tjekket ${dk(p.checked)}</div></div>`).join("")}</div>
+     <div class="d">${esc(tider(p.text))}<br><a href="${esc(p.url)}" target="_blank" rel="noopener">Kilde</a>, tjekket ${dk(p.checked)}</div></div>`).join("")}</div>
 
    <h2>Tjekliste</h2>
    <p class="hint">Rækkefølgen for at overvåge og booke.</p>
@@ -297,22 +321,22 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    <h2>Regler og skjulte omkostninger</h2>
    <p class="hint">Det, der kan komme oveni prisen for bilen. Hver linje har sin kilde og datoen for tjekket.</p>
    <div class="list">${(d.rules||[]).map(r=>`<div class="item">
-     <div class="t">${esc(r.topic)}</div>
-     <div class="d">${esc(r.text)}<br><a href="${esc(r.url)}" target="_blank" rel="noopener">Kilde</a>, tjekket ${dk(r.checked)}</div></div>`).join("")}</div>
+     <div class="t">${esc(tider(r.topic))}</div>
+     <div class="d">${esc(tider(r.text))}<br><a href="${esc(r.url)}" target="_blank" rel="noopener">Kilde</a>, tjekket ${dk(r.checked)}</div></div>`).join("")}</div>
 
    <h2>Disse skal du selv tjekke</h2>
    <p class="hint">Robotten kan ikke læse dem. Her står hvorfor, og hvad du kan gøre i stedet.</p>
    ${d.manualCheck.map(m=>`<div class="manual">
      <h3><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)} →</a><span class="imp">${esc(m.impact)} betydning</span></h3>
-     <p><b>Hvorfor:</b> ${esc(m.reason)}</p>
-     <p class="w"><b>I stedet:</b> ${esc(m.workaround)}</p></div>`).join("")}
+     <p><b>Hvorfor</b> ${esc(tider(m.reason))}</p>
+     <p class="w"><b>I stedet</b> ${esc(tider(m.workaround))}</p></div>`).join("")}
 
    <h2>Slå disse alarmer til</h2>
    <p class="hint">Engangsopsætning, der får tilbuddene til at komme til dig af sig selv.</p>
    <div class="list">${d.alerts.map(a=>`<div class="item">
      <div class="t"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)} →</a></div>
-     <div class="d">${esc(a.how)}<br><b>Hvorfor:</b> ${esc(a.why)}</div>
-     <div class="tags"><span class="tag">${a.minutes} min</span></div></div>`).join("")}</div>
+     <div class="d">${esc(tider(a.how))}<br><b>Hvorfor</b> ${esc(tider(a.why))}</div>
+     <div class="tags"><span class="tag">${esc(a.minutes)} min</span></div></div>`).join("")}</div>
 
    <h2>Skriv direkte til udlejerne</h2>
    <p class="hint">Flyttebiler til og fra Danmark kommer sjældent på listerne. Brug kontaktformularen på deres hjemmeside. Mailskabeloner står i EMAILS.md i repoet.</p>
@@ -324,9 +348,9 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    <h2>Alle kilder</h2>
    <p class="hint">${autoSrc} kilder læses af robotten hver tredje time. De ${d.sources.length-autoSrc} andre er gennemgået i hånden, og her står hvorfor de ikke kan automatiseres.</p>
    <div class="srcgrid">${[...d.sources].sort((a,b)=>((b.autoKey?1:0)-(a.autoKey?1:0))||(a.priority-b.priority)).map(s=>`<div class="item">
-     <div class="t"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} →</a></div>
-     <div class="d">${esc(s.note)}<br><b>Danmark:</b> ${esc(s.denmark||"ikke bekræftet")}<br><b>Alder:</b> ${esc(s.minAge||"ikke bekræftet")}<br><b>Ung fører-tillæg:</b> ${esc(s.youngDriverFee||"ikke bekræftet")}${s.lastCheck?`<br><span style="opacity:.8">Sidst læst ${ts(s.lastCheck.ts)}${s.lastCheck.ok?` · ${s.lastCheck.count} med Danmark eller zonen${s.lastCheck.hidden?` (${s.lastCheck.hidden} flere ikke vist)`:""}${s.lastCheck.others!=null?`, ${s.lastCheck.others} andre`:""}${s.lastCheck.partial?` · ${esc(s.lastCheck.partial)}`:""}`:" · FEJLEDE"}</span>`:""}</div>
-     <div class="tags"><span class="tag">${esc(s.type)}</span>
+     <div class="t"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(tider(s.name))} →</a></div>
+     <div class="d">${esc(tider(s.note))}<br><b>Danmark</b> ${esc(tider(s.denmark||"ikke bekræftet"))}<br><b>Alder</b> ${esc(tider(s.minAge||"ikke bekræftet"))}<br><b>Ung fører-tillæg</b> ${esc(tider(s.youngDriverFee||"ikke bekræftet"))}${s.lastCheck?`<br><span style="opacity:.8">Sidst læst ${ts(s.lastCheck.ts)}${s.lastCheck.ok?` · ${esc(s.lastCheck.count)} med Danmark eller zonen${s.lastCheck.hidden?` (${esc(s.lastCheck.hidden)} flere ikke vist)`:""}${s.lastCheck.others!=null?`, ${esc(s.lastCheck.others)} andre`:""}${s.lastCheck.partial?` · ${esc(tider(s.lastCheck.partial))}`:""}`:" · FEJLEDE"}</span>`:""}</div>
+     <div class="tags"><span class="tag">${esc(tider(s.type))}</span>
      <span class="tag ${srcTag(s)[0]}">${srcTag(s)[1]}</span></div></div>`).join("")}</div>
 
    ${d.watch&&d.watch.length?`<h2>Sider robotten holder øje med</h2>
@@ -339,8 +363,8 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(d=>{
    <h2>Log</h2>
    <p class="hint">Hvad der er sket ved hvert tjek.</p>
    <div class="list">${[...d.log].reverse().map(l=>`<div class="item">
-     <div class="t">${new Date(l.ts).toLocaleString("da-DK",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</div>
-     <div class="d">${esc(l.summary)}</div></div>`).join("")}</div>
+     <div class="t">${ts(l.ts)}</div>
+     <div class="d">${esc(tider(l.summary))}</div></div>`).join("")}</div>
 
    <footer>${d.stopped?"Overvågningen er slut, og siden opdateres ikke længere.":`Tjekkes automatisk hver tredje time døgnet rundt. Slukker af sig selv efter ${dk(w.stopAfter)}, den sidste afhentningsdag, der tæller som næsten.`}<br>
    Afstande er regnet ud fra stednavne i <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0) og Danmarks omrids fra <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain).<br>

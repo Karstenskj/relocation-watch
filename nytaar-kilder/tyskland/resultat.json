@@ -1,0 +1,1167 @@
+{
+ "tjekket": "29. nov. kl. 04.10 (priser hentet kl. 03.38 til 04.06)",
+ "muligheder": [
+  {
+   "id": "luebeck-rucksack",
+   "titel": "Lübeck og Travemünde, gratis strandfest",
+   "land": "DE",
+   "by": "Lübeck",
+   "lat": 53.866,
+   "lon": 10.686,
+   "type": "by",
+   "pitch": "Billigste tyske mulighed. Hostel i den gamle by til 20 EUR pr. person pr. nat og gratis nytårsfest ved stranden i Travemünde.",
+   "nytaar": {
+    "tekst": "Travemünde, 'Silvester am Meer', Lübecks store open air-nytårsfest i den overdækkede Brügmanngarten ved strandpromenaden. DJ Patrick på scenen fra kl. 19, vinterbar, åbent 31.12.2026 kl. 12 til ca. kl. 2. Gratis entré. Midnatsfyrværkeri nævnes ikke. Lübecks gamle by havde fyrværkeriforbud i 2025/26; zonen for 2026/27 er ikke offentliggjort endnu.",
+    "kilde": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/neujahrsgarten-winterzauber-und-silvester-am-meer-2/"
+   },
+   "nytaarsdag": {
+    "tekst": "Neujahrsgarten i Brügmanngarten har åbent 1.1.2027 kl. 12-17 og 2.1.2027 kl. 12-18, gratis. Nytårsdukkert i Travemünde ikke fundet.",
+    "kilde": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/neujahrsgarten-winterzauber-und-silvester-am-meer-2/"
+   },
+   "lockin": {
+    "tekst": "Stadtbibliothek Lübeck er LUKKET 24.12.2026 til 3.1.2027 (egen side). Lock in må derfor ske på værelset eller i hostellets fællesrum. DJH Lübeck Altstadt har fællesrum; bord på værelset er ikke bekræftet.",
+    "steder": [
+     {
+      "navn": "Stadtbibliothek Lübeck, Zentralbibliothek Hundestraße",
+      "url": "https://www.luebeck.de/de/stadtleben/kultur/stadtbibliothek/index.html",
+      "aabent_29_31_dec": "LUKKET 24.12.2026-3.1.2027 (tjekket kl. 03.42)",
+      "pris": null,
+      "telefon": "+49 451 1224114"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Neujahrsgarten Travemünde",
+     "tekst": "Vintermarked og bar ved strandpromenaden 25.12.2026-3.1.2027.",
+     "pris": "gratis entré",
+     "aabent": "28.-30.12 kl. 12-21, 31.12 kl. 12-ca. 2, 1.1 kl. 12-17, 2.1 kl. 12-18",
+     "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/neujahrsgarten-winterzauber-und-silvester-am-meer-2/"
+    },
+    {
+     "navn": "Strandpromenaden i Travemünde og Priwall-færgen",
+     "tekst": "Gåtur langs Østersøen fra Brügmanngarten til Nordermole. Gratis.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.travemuende-tourismus.de/"
+    },
+    {
+     "navn": "Museum Holstentor og Lübecks gamle by",
+     "tekst": "Byporten fra 1478 med museum om Hansetiden; derefter gåtur på UNESCO-øen (Marienkirche, Gängeviertel).",
+     "pris": "9 EUR, gratis for studerende og under 18. Lübeck Day Pass til alle byens museer 14 EUR.",
+     "aabent": "Dagligt 10-18, men LUKKET 24.12, 25.12, 31.12 og 1.1. Altså åbent 29. og 30.12 og 2.1.",
+     "url": "https://museum-holstentor.de/oeffnungszeiten"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Rucksack Hotel Lübeck (Kanalstraße 70, i Werkhof ved den gamle by)",
+     "url": "http://www.rucksackhotel-luebeck.com/",
+     "booking_url": "http://www.rucksackhotel-luebeck.com/",
+     "vaerelse": "Dobbeltværelse med bad, WC og bruser, 20 EUR pr. person pr. nat ifølge 'Aktuelle Preise' på egen side (enkelt 27 EUR, 4-5-sengs 15 EUR, sovesal 14 EUR). Opholdsrum og fuldt udstyret køkken. Om dobbeltværelset har to senge er ikke oplyst.",
+     "naetter": "29.12-2.1",
+     "pris_total": 160,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1196,
+     "ledighed": "ikke set (ingen online-booking; booking pr. mail eller telefon)",
+     "tjekket": "2026-11-29T03:49:00+01:00",
+     "kilde": "egen side (udateret prisliste)",
+     "telefon": "+49 451 706892",
+     "note": "Prislisten er udateret og kan være forældet; ring og bekræft pris for nytår. 3 nætter 30.12-2.1 = 120 EUR (897 kr. for to). Mail piias-rucksackhotel@t-online.de. Værelser fra kl. 17, ud kl. 12. Ekstra håndklæder og sengetøj mod gebyr."
+    },
+    {
+     "navn": "DJH Jugendherberge Lübeck Altstadt (Mengstr. 33, gamle by)",
+     "url": "https://www.jugendherberge.de/jugendherbergen/luebeck-altstadt/",
+     "booking_url": "https://www.jugendherberge.de/jugendherbergen/luebeck-altstadt/",
+     "vaerelse": "2-sengsværelse 85,00 EUR pr. værelse pr. nat 2026 og 87,00 EUR i 2027, morgenmad og sengetøj inkl.",
+     "naetter": "29.12-2.1",
+     "pris_total": 342,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2556,
+     "ledighed": "ikke set (DJH's robots.txt forbyder automatik på bookingsiden, tjek selv)",
+     "tjekket": "29. nov. kl. 03.38 (prisark-PDF 2026 og 2027)",
+     "kilde": "egen side (prisark-PDF)",
+     "telefon": "+49 451 7020399",
+     "note": "3 x 85 + 1 x 87. Kun med DJH-kort eller International Hostelling Card."
+    },
+    {
+     "navn": "DJH Jugendherberge Lübeck Altstadt",
+     "url": "https://www.jugendherberge.de/jugendherbergen/luebeck-altstadt/",
+     "booking_url": "https://www.jugendherberge.de/jugendherbergen/luebeck-altstadt/",
+     "vaerelse": "2-sengsværelse, morgenmad inkl.",
+     "naetter": "30.12-2.1",
+     "pris_total": 257,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1921,
+     "ledighed": "ikke set (robots.txt, tjek selv)",
+     "tjekket": "2026-11-29T03:38:00+01:00",
+     "kilde": "egen side (prisark-PDF)",
+     "telefon": "+49 451 7020399",
+     "note": "2 x 85 + 1 x 87. Prisark, https://www.jugendherberge.de/upload/preise/preise-535-2026-1.pdf"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København-Lübeck (via Rødby-Puttgarden)",
+     "afgang": "29.12 kl. 16.00, ankomst 20.45 eller 30.12 kl. 06.25, ankomst 11.00; hjem 2.1 kl. 08.05, ankomst 13.00",
+     "pris_for_to_tur_retur_dkk": 1226,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dc0389-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&backRideDate=02.01.2027&adult=2",
+     "tjekket": "29. nov. kl. 03.41 (FlixBus' egen søge-API)",
+     "note": "Pris for to personer. Ud 29.12 kl. 16.00 498 kr. (kl. 20.55 398 kr., ankomst 01.35); ud 30.12 kl. 06.25 478 kr. Hjem 2.1 kl. 05.20 438 kr. eller kl. 08.05 728 kr. Tur/retur for to 29.12-2.1 med dagafgange 498+728=1.226 kr., 30.12-2.1 478+728=1.206 kr. Med tidlig hjemrejse kl. 05.20 936 kr. (29.12) eller 916 kr. (30.12). Servicegebyr ikke medregnet."
+    },
+    {
+     "maade": null,
+     "straekning": "Hamburg-Lübeck",
+     "afgang": "ca. 45 afgange om dagen, hurtigste 43 min",
+     "pris_for_to_tur_retur_dkk": 541,
+     "url": "https://www.sfk-kiel.de/resources/persistent/03d9458a09bcd167af58fba5eefaf92b9565995e/26-02-05_PI_Tarifanpassung_SH-Tarif_2026.pdf",
+     "tjekket": "2026-11-29T03:44:00+01:00",
+     "note": "Enkeltbillet 18,90 EUR (18,10 EUR i den anden kolonne, sandsynligvis app/eTarif). Dagbillet for op til 5 personer Hamburg-Lübeck 46,90/44,90 EUR. SH-Ticket hele Slesvig-Holsten plus Hamborg 34 EUR for 1 person plus 6 EUR pr. ekstra person, altså 40 EUR for to pr. dag. Travemünde ligger i Lübeck."
+    },
+    {
+     "maade": "Lokaltrafik Lübeck (SH-tarif fra 1.4.2026)",
+     "straekning": "Lübeck by inkl. Travemünde",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 126,
+     "url": "https://www.sfk-kiel.de/resources/persistent/03d9458a09bcd167af58fba5eefaf92b9565995e/26-02-05_PI_Tarifanpassung_SH-Tarif_2026.pdf",
+     "tjekket": "2026-11-29T03:44:00+01:00",
+     "note": "Dagbillet 'Stadt Lübeck' for op til 5 personer 17,80 EUR (16,80 i den billigere kolonne), enkeltbillet 3,60/3,40 EUR. Bruges nytårsaften til Travemünde."
+    },
+    {
+     "maade": "Egen bil via Rødby-Puttgarden",
+     "straekning": "København-Lübeck tur/retur, ca. 2 x 230 km (skøn)",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1184,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Benzin ca. 30 l x 15,59 = 466 kr. Færge LowPrice fra 359 kr. pr. vej = 718 kr. Fra-pris, datopris ikke set (robots.txt forbyder /api/). Parkering i Lübeck ikke set. Brændstof antaget 6,5 l pr. 100 km og OK's vejledende standerpris 15,59 kr. pr. liter blyfri 95 (29.11.2026). Afstand er eget skøn."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1052,
+   "regnestykke": "30.12-2.1. Rucksack Hotel 3 x 2 x 20 EUR = 120 EUR = 897 kr. FlixBus ud 30.12 kl. 6.25 (478 kr.) og hjem 2.1 kl. 8.05 (728 kr.) = 1.206 kr. for to. (897 + 1.206) / 2 = 1.052 kr. pr. person. Dagbillet Lübeck inkl. Travemünde 17,80 EUR for op til 5 personer giver ca. 67 kr. pr. person oveni. 29.12-2.1 med FlixBus 29.12 kl. 16.00 (498 kr.), (1.196 + 1.226) / 2 = 1.211 kr. Med DJH Lübeck Altstadt i stedet (prisark, morgenmad inkl., DJH-kort kræves) 30.12-2.1, (1.921 + 1.206) / 2 = 1.564 kr.",
+   "hvorfor_billigt": "Ikke et tilbud. Rucksack Hotel har en fast lav prisliste uden nytårstillæg, men listen er udateret, så prisen kan være forældet. Ring og bekræft.",
+   "normalpris_pr_person_dkk": 1052,
+   "fordele": [
+    "Klart billigst",
+    "Gratis 'Silvester am Meer' i Brügmanngarten med DJ fra kl. 19 til ca. kl. 2",
+    "Kort bustur, ca. 4 t 35 min",
+    "Holstentor-museet åbent 29. og 30.12"
+   ],
+   "ulemper": [
+    "Prisen er fra en udateret liste og skal bekræftes på +49 451 706892, ingen online-booking",
+    "Stadtbibliothek Lübeck lukket 24.12-3.1, så lock in sker i hostellets opholdsrum og køkken",
+    "Midnatsfyrværkeri i Travemünde er ikke bekræftet som officielt show",
+    "Om dobbeltværelset har to senge er ikke oplyst"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "hamborg-ao",
+   "titel": "Hamborg, havnefyrværkeri og bibliotek",
+   "land": "DE",
+   "by": "Hamborg",
+   "lat": 53.55,
+   "lon": 9.99,
+   "type": "by",
+   "pitch": "Storbynytår ved havnen, gratis Zentralbibliothek 29. og 30.12 og tobedsværelse på a&o til under 2.000 kr. pr. person i alt.",
+   "nytaar": {
+    "tekst": "Hamborg har det store nytårsfyrværkeri over havnen. hamburg.de har en guide til de bedste pladser ved havnen og Alsteren (Landungsbrücken og Elbbredden er de klassiske), fyrværkerisejladser på Elben og nytårskoncerter i hovedkirkerne. Priser på fester og sejladser står ikke på oversigten. Forbudszoner for fyrværkeri i Hamborg 2026/27 er ikke set (zonen omkring Binnenalster og Rathausmarkt fra tidligere år er ikke bekræftet for 2026). Fyrværkeri kategori F2 må i Tyskland kun sælges til forbrugere 29. til 31.12 (1. SprengV § 22).",
+    "kilde": "https://www.hamburg.de/tourismus/silvester"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet konkret program for 1.1.2027 fundet på hamburg.de. Elbphilharmonie Plaza har ingen særtid nævnt for 1.1, så normal tid kl. 10 til 24 gælder sandsynligvis (ikke bekræftet).",
+    "kilde": "https://www.elbphilharmonie.de/de/plaza"
+   },
+   "lockin": {
+    "tekst": "Bedst er Zentralbibliothek ved Hauptbahnhof, gratis og åben tirsdag 29. og onsdag 30. dec., men lukket 31. dec. Den 31. arbejdes i hostellets lobby eller et coworking-dagpas, hvis det har åbent.",
+    "steder": [
+     {
+      "navn": "Bücherhallen Zentralbibliothek, Hühnerposten 1",
+      "url": "https://www.buecherhallen.de/zentralbibliothek.html",
+      "aabent_29_31_dec": "29. og 30. dec. kl. 9 til 19 (kl. 9 til 10 uden personale). Lukket 24., 25., 26. og 31. dec. 2026 samt 1. jan. 2027 (bibliotekets egen side, tjekket kl. 03.42)",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Ruby Hans workspaces (coworking)",
+      "url": "https://www.ruby-workspaces.com/en/hamburg/ruby-hans-workspaces",
+      "aabent_29_31_dec": "Dagpas mandag til fredag kl. 9 til 17 (29.-31. dec. er tirsdag til torsdag). Juleåbning ikke nævnt på siden, tjek selv på +49 40 696352420",
+      "pris": "fra 25 EUR pr. dag"
+     },
+     {
+      "navn": "a&o-hostellernes lobby",
+      "url": "https://www.aohostels.com/de/hamburg/",
+      "aabent_29_31_dec": "24-timers reception; lobby med bar og siddehjørner og WLAN ifølge a&o. Bord og ro ikke bekræftet",
+      "pris": "gratis for gæster"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Elbphilharmonie Plaza",
+     "tekst": "Udsigtsterrassen rundt om koncerthuset i 37 meters højde.",
+     "pris": "5 EUR online og på stedet, studerende 3 EUR",
+     "aabent": "Normalt dagligt 10 til 24 (sidste indgang 23.30). 31.12 kl. 10 til 18. 24.12 lukket.",
+     "url": "https://www.elbphilharmonie.de/de/plaza"
+    },
+    {
+     "navn": "Hafenrundfahrt på Elben",
+     "tekst": "Havnerundfart, set på Urlaubsgurus Silvester-side via GetYourGuide.",
+     "pris": "fra 69 EUR pr. person (tredjepart)",
+     "aabent": "ikke set",
+     "url": "https://www.urlaubsguru.de/reisekalender/silvester/"
+    },
+    {
+     "navn": "Gamle Elbtunnel og Landungsbrücken",
+     "tekst": "Gåtur under Elben fra Landungsbrücken til Steinwerder med udsigt tilbage over havnen. Åbningstid og pris ikke tjekket af tidshensyn.",
+     "pris": "ikke tjekket",
+     "aabent": "ikke tjekket",
+     "url": "https://www.hamburg.de/tourismus/silvester"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "a&o Hamburg Hammer Kirche",
+     "url": "https://www.aohostels.com/de/hamburg/hamburg-hammer-kirche/",
+     "booking_url": "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=9&arrival=29.12.2026&departure=02.01.2027",
+     "vaerelse": "tobedsværelse (Zweibettzimmer), privat med eget bad",
+     "naetter": "29.12-2.1",
+     "pris_total": 330.48,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2470,
+     "ledighed": "ledig",
+     "tjekket": "29. nov. kl. 03.46 til kl. 03.47",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookingmotoren viser tobedsværelse 'ab 82.62 EUR pr. værelse pr. nat'; total = 4 x 82.62, beregnet. Uden morgenmad (tilvalg). Hamburgs Kultur- und Tourismustaxe ikke vist, ikke bekræftet om inkluderet. Lobby med bar og siddehjørner og WLAN ifølge a&o's Hamborg-side. Ligger i Hamm, U-Bahn Hammer Kirche, øst for centrum."
+    },
+    {
+     "navn": "a&o Hamburg Hammer Kirche",
+     "url": "https://www.aohostels.com/de/hamburg/hamburg-hammer-kirche/",
+     "booking_url": "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=9&arrival=30.12.2026&departure=02.01.2027",
+     "vaerelse": "tobedsværelse (Zweibettzimmer), privat med eget bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 257.04,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1921,
+     "ledighed": "ledig",
+     "tjekket": "29. nov. kl. 03.46 til kl. 03.47",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookingmotoren viser tobedsværelse 'ab 85.68 EUR pr. værelse pr. nat'; total = 3 x 85.68, beregnet. Uden morgenmad (tilvalg). Hamburgs Kultur- und Tourismustaxe ikke vist, ikke bekræftet om inkluderet. Lobby med bar og siddehjørner og WLAN ifølge a&o's Hamborg-side. Ligger i Hamm, U-Bahn Hammer Kirche, øst for centrum."
+    },
+    {
+     "navn": "a&o Hamburg City",
+     "url": "https://www.aohostels.com/de/hamburg/hamburg-city/",
+     "booking_url": "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=21&arrival=29.12.2026&departure=02.01.2027",
+     "vaerelse": "tobedsværelse (Zweibettzimmer), privat med eget bad",
+     "naetter": "29.12-2.1",
+     "pris_total": 377.16,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2819,
+     "ledighed": "ledig",
+     "tjekket": "29. nov. kl. 03.46 til kl. 03.47",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookingmotoren viser tobedsværelse 'ab 94.29 EUR pr. værelse pr. nat'; total = 4 x 94.29, beregnet. Uden morgenmad (tilvalg). Hamburgs Kultur- und Tourismustaxe ikke vist, ikke bekræftet om inkluderet. Lobby med bar og siddehjørner og WLAN ifølge a&o's Hamborg-side. Hammerbrook, gåafstand til Hauptbahnhof. Billigere alternativ, sovesal med 6 senge fra 29.80 EUR pr. seng pr. nat, 2 senge i 4 nætter = 238.40 EUR (1782 kr. for to)."
+    },
+    {
+     "navn": "a&o Hamburg City",
+     "url": "https://www.aohostels.com/de/hamburg/hamburg-city/",
+     "booking_url": "https://www.aohostels.com/de/bookingtool/step2/?number_children=0&number_children1=0&number_children2=0&number_children3=0&number_children4=0&number_parents=2&house_id=21&arrival=30.12.2026&departure=02.01.2027",
+     "vaerelse": "tobedsværelse (Zweibettzimmer), privat med eget bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 287.64,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2150,
+     "ledighed": "ledig",
+     "tjekket": "29. nov. kl. 03.46 til kl. 03.47",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookingmotoren viser tobedsværelse 'ab 95.88 EUR pr. værelse pr. nat'; total = 3 x 95.88, beregnet. Uden morgenmad (tilvalg). Hamburgs Kultur- und Tourismustaxe ikke vist, ikke bekræftet om inkluderet. Lobby med bar og siddehjørner og WLAN ifølge a&o's Hamborg-side. Hammerbrook, gåafstand til Hauptbahnhof. Billigere alternativ, sovesal med 6 senge fra 28.80 EUR pr. seng pr. nat, 2 senge i 3 nætter = 172.80 EUR (1291 kr. for to)."
+    },
+    {
+     "navn": "MEININGER Hamburg City Center",
+     "url": null,
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=de",
+     "vaerelse": "tobedsværelse (Zweibettzimmer)",
+     "naetter": "29.12-2.1",
+     "pris_total": 568.56,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 4249,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:49:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Totalpris for 4 nætter, 'inkl. City Tax & MwSt.'. FIX-pris 568,56 EUR (uden morgenmad, kan ikke afbestilles, betales straks). FLEX 626,50 EUR, med morgenmad 726,50 EUR. Ligger i Altona."
+    },
+    {
+     "navn": "MEININGER Hamburg City Center",
+     "url": null,
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=HAM-GA&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=de",
+     "vaerelse": "tobedsværelse (Zweibettzimmer)",
+     "naetter": "30.12-2.1",
+     "pris_total": 386.64,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2890,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Totalpris for 3 nætter inkl. City Tax og moms. FIX 386,64 EUR (ingen afbestilling, uden morgenmad). FLEX 426,00 EUR, med morgenmad 501,00 EUR."
+    },
+    {
+     "navn": "Superbude Hamburg St. Georg",
+     "url": null,
+     "booking_url": "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-29&departure=2027-01-02&adults=2",
+     "vaerelse": "billigste værelse for 2 voksne (seng type ikke set)",
+     "naetter": "29.12-2.1",
+     "pris_total": 416,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3109,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:39:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookingmotoren viser 'ab 104 EUR / Nacht' for 4 nætter; total = 4 x 104, beregnet. Morgenmad, turistskat og om det er to senge, ikke bekræftet."
+    },
+    {
+     "navn": "Superbude Hamburg St. Georg",
+     "url": null,
+     "booking_url": "https://www.superbude.com/buchen/?lang=de&arrival=2026-12-30&departure=2027-01-02&adults=2",
+     "vaerelse": "billigste værelse for 2 voksne (seng type ikke set)",
+     "naetter": "30.12-2.1",
+     "pris_total": 309,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2309,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:39:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "'ab 103 EUR / Nacht' for 3 nætter; total beregnet. Samme forbehold."
+    },
+    {
+     "navn": "Generator Hamburg",
+     "url": "https://staygenerator.com/hostels/hamburg",
+     "booking_url": "https://app.mews.com/distributor/45c86ddc-b2f6-4f5d-9d64-3167c247dac2?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsRoute=rooms&mewsAdultCount=2",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": "+49 40 226358460",
+     "note": "Bookingmotoren (Mews) viser kun en cookie-dialog, så priserne er ikke set. Tjek selv. Ligger ved Hauptbahnhof."
+    },
+    {
+     "navn": "Jugendherberge Hamburg Auf dem Stintfang (DJH)",
+     "url": "https://www.jugendherberge.de/",
+     "booking_url": "https://www.jugendherberge.de/",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": "DJH Service Center 05231 7401-0",
+     "note": "Pris ikke set. Den kendte husside (jugendherberge.de/jugendherbergen/hamburg-auf-dem-stintfang-182/) gav 404 ved tjek kl. 03.53; søg 'Hamburg Auf dem Stintfang' på jugendherberge.de og tjek selv. Medlemskab kræves, et dansk Danhostel/HI-kort gælder; ellers Welcome Stamp 3,50 EUR pr. nat eller Full Card 18 EUR (jugendherberge.de/mitgliedschaft/infos, tjekket kl. 03.50). Ligger over Landungsbrücken, tæt på fyrværkeriet."
+    },
+    {
+     "navn": "Pyjama Park Hamburg",
+     "url": "https://www.pyjama-park.de/",
+     "booking_url": "https://neo.cultbooking.com/CPC/iframe.php?agentcode=58078&hotelcode=141468&propertygroup=true&lang=de",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "CultBooking-motoren tog ikke datoerne fra linket; priser ikke set. Tjek selv."
+    },
+    {
+     "navn": "Motel One Hamburg (fx am Michel, Altona, Fleetinsel)",
+     "url": "https://www.motel-one.com/de/hotels/hamburg/",
+     "booking_url": "https://www.motel-one.com/de/hotels/hamburg/",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ikke tjekket af tidshensyn."
+    },
+    {
+     "navn": "B&B Hotel Hamburg-Altona",
+     "url": "https://www.hotel-bb.com/de/hotel/hamburg-altona",
+     "booking_url": "https://www.hotel-bb.com/de/hotel/hamburg-altona?arrival_date=2026-12-29&departure_date=2027-01-02&adults=2",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Siden afviser automatiske opslag (Akamai). Tjek selv med linket."
+    },
+    {
+     "navn": "ibis budget Hamburg",
+     "url": "https://all.accor.com/",
+     "booking_url": "https://all.accor.com/",
+     "vaerelse": null,
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.40 til kl. 03.52",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ikke tjekket (Accor-siden afviser typisk automatik). Tjek selv."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København-Hamborg tur/retur",
+     "afgang": "Ud 30.12 kl. 6.25 eller 7.45 (558 kr. for to) eller 29.12 kl. 7.45 eller 16.00 (538 kr.). Hjem 2.1 kl. 6.55, ankomst 13.50 (798 kr.). Billigere hjem 3.1 kl. 18.00 (458 kr.)",
+     "pris_for_to_tur_retur_dkk": 1356,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40d91e53-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&backRideDate=02.01.2027&adult=2",
+     "tjekket": "29. nov. kl. 03.56 (FlixBus' egen søge-API, pris for to)",
+     "note": "Direkte busser, 38 til 69 ledige pladser pr. afgang ved tjek. Servicegebyr ikke regnet med."
+    },
+    {
+     "maade": "Tog, DB Super Sparpreis Europa",
+     "straekning": "København H-Hamborg Hbf via Odense og Jylland",
+     "afgang": "op til 9 tog om dagen, ca. 4 t 45 min",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.bahn.de/angebot/international/sparpreis-europa",
+     "tjekket": "2026-11-29T03:59:00+01:00",
+     "note": "DB skriver 'Super Sparpreis Europa Dänemark ab 28,99 Euro' pr. person pr. vej. Fire billetter til fra-prisen ville være 116 EUR = 867 kr. for to tur/retur, men prisen for de konkrete dage er IKKE set, fordi bahn.de's robots.txt forbyder automatik på /web/ (bookingmotoren). Tjek selv på bahn.de. Ingen ungdomsrabat nævnt på internationale billetter."
+    },
+    {
+     "maade": "Egen bil via Rødby-Puttgarden",
+     "straekning": "København-Hamborg tur/retur, ca. 2 x 300 km (skøn)",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1326,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Benzin 39 l x 15,59 = 608 kr. Færge LowPrice 'fra 359 kr.' pr. vej for bil op til 6 m = 718 kr. Datopris ikke set (Scandlines' bookingmotor ligger under /api/, som robots.txt forbyder), så det er en fra-pris, og juletrafik koster typisk mere. Parkering i Hamborg ikke set og kommer oveni. Brændstof antaget 6,5 l pr. 100 km og OK's vejledende standerpris 15,59 kr. pr. liter blyfri 95 (ok.dk, gældende 29.11.2026). Afstande er egne skøn, ikke målt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1639,
+   "regnestykke": "30.12-2.1. a&o Hammer Kirche tobedsværelse 3 x 85,68 EUR = 257,04 EUR = 1.921 kr. FlixBus 558 + 798 = 1.356 kr. for to. (1.921 + 1.356) / 2 = 1.639 kr. pr. person. 29.12-2.1, a&o 330,48 EUR = 2.470 kr., FlixBus 538 + 798 = 1.336 kr., (2.470 + 1.336) / 2 = 1.903 kr. Lokaltrafik og evt. turistskat kommer oveni.",
+   "hvorfor_billigt": "Ikke et tilbud. Almindelig lavpris på a&o og morgenbus med FlixBus. Tilbudssiderne gav intet billigere. Urlaubspiraten har 'Low Budget Citytrip Hamburg' fra 44,50 EUR pr. person for 31.12-1.1 (1 nat, publiceret 11.11.2026), som svarer til a&o-niveau.",
+   "normalpris_pr_person_dkk": 1639,
+   "fordele": [
+    "Største nytårsfest af de tyske muligheder, fyrværkeri over havnen",
+    "Zentralbibliothek gratis 29. og 30.12 kl. 9 til 19",
+    "Elbphilharmonie Plaza 31.12 kl. 10 til 18",
+    "Direkte bus, ca. 5 t 20 min"
+   ],
+   "ulemper": [
+    "a&o-prisen er en fra-pris pr. nat ganget op, morgenmad ikke med, turistskat ikke bekræftet",
+    "Biblioteket lukket 31.12",
+    "Mange mennesker og knald ved Landungsbrücken"
+   ],
+   "vurdering": 8
+  },
+  {
+   "id": "rostock-bluedoors",
+   "prisgrundlag": [1],
+   "titel": "Rostock og Warnemünde, fyrværkeri over stranden",
+   "land": "DE",
+   "by": "Rostock",
+   "lat": 54.09,
+   "lon": 12.13,
+   "type": "by",
+   "pitch": "Hostel i Rostocks gamle by, gratis S-Bahn med kurkort til stranden i Warnemünde og fyrværkeri ved Kurhaus.",
+   "nytaar": {
+    "tekst": "Warnemünde 31.12.2026, Kurhaus Warnemünde holder Silvesterball kl. 19 (229 EUR pr. person inkl. middag og drikke, for dyrt) og ifølge festivalsindeutschland.de (2026-udgaven) et folkefest i opvarmet telt i Konzertgarten West med fyrværkeri over stranden ved midnat; entré og tider for teltet ikke set (spørg Kurhaus, tlf. +49 152 05216107). Weihnachts- und Neujahrsmarkt Warnemünde på Kirchenplatz kører 28.11.2026-3.1.2027 og lover en 'Silvesterparty' (tid ikke oplyst). Privat fyrværkeri er forbudt på ALLE Rostocks strande fra Warnemünde til Markgrafenheide ved nytår 2026/27 (Bürgerschaft-beslutning, Nordkurier 23.1.2026). Offentlig fest i Rostocks Stadthafen ikke fundet.",
+    "kilde": "https://www.festivalsindeutschland.de/festival/silvesterball-kurhaus-warnemuende"
+   },
+   "nytaarsdag": {
+    "tekst": "Warnemünder Turmleuchten 1.1.2027 er IKKE bekræftet. Arrangøren (hanseatische-events) skrev 22.9.2026, at de søger sponsorer for at holde showet gratis; mvp.de skriver 'Termin 2027 folgt'. Fandt sted 1.1.2026 med 40.000 gæster (Nordkurier 2.1.2026), lys, laser og fyrværkeri ved fyrtårnet om aftenen, gratis; 2027 ikke bekræftet. Nytårsdukkert i Warnemünde 1.1.2027 ikke fundet (Boltenhagen har en kl. 11).",
+    "kilde": "https://www.warnemuender-turmleuchten.de/"
+   },
+   "lockin": {
+    "tekst": "Stadtbibliothek Rostock (Kröpeliner Str. 82) har normalt åbent tirsdag 10-18, onsdag 12-18, torsdag 10-18. Siden viser ingen særlige åbningstider for jul og nytår 2026, så 29. og 30. dec. er sandsynligvis åbne, men 31. dec. er ikke bekræftet. Ring først. DJH Warnemünde har gratis wifi og fællesrum; DOCK INN har stue med sofa i hver container.",
+    "steder": [
+     {
+      "navn": "Stadtbibliothek Rostock, Zentralbibliothek",
+      "url": "https://www.stadtbibliothek-rostock.de/",
+      "aabent_29_31_dec": "Normalt tir 29.12 kl. 10-18, ons 30.12 kl. 12-18, tor 31.12 kl. 10-18; ingen juleundtagelser vist på siden ved tjek kl. 03.43, ikke bekræftet for 31.12",
+      "pris": "gratis ophold",
+      "telefon": "+49 381 3812840"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Stranden og Westmole i Warnemünde",
+     "tekst": "Bred sandstrand, molen ud til fyret ved havneindløbet, Teepott og Alter Strom med fiskeboder. Gratis.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.rostock.de/"
+    },
+    {
+     "navn": "Weihnachts- und Neujahrsmarkt Warnemünde",
+     "tekst": "Marked på Kirchenplatz til og med 3.1.2027, med nytårsfest.",
+     "pris": "gratis entré",
+     "aabent": "28.11.2026-3.1.2027; timer 29.12-2.1 kun i en grafik på siden, ikke læst",
+     "url": "https://www.weihnachtsmarkt-warnemuende.de/"
+    },
+    {
+     "navn": "SEEBAD i aja Warnemünde (badeland og sauna på promenaden)",
+     "tekst": null,
+     "pris": "fra 14,50 EUR pr. person (aja's egen side, udateret 'fra'-pris); tredjepart siger 20,50 EUR",
+     "aabent": "man-fre 08-21 ifølge visit-mv.com; åbningstider 31.12 og 1.1 ikke set",
+     "url": "https://www.aja.de/en/locations/warnemuende.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Blue Doors Hostel Altstadt, Rostock (Beginenberg 25, gamle by)",
+     "url": "https://bluedoorshostel.de/de/altstadt",
+     "booking_url": "https://onepagebooking.com/blue-doors-altstadt?arrival=29.12.2026&departure=02.01.2027&adults=2",
+     "vaerelse": "2-sengsværelse (twin) med fællesbad, 12 m². Samme pris for dobbeltværelse med fællesbad. Morgenmad 10 EUR pr. person pr. dag ekstra.",
+     "naetter": "29.12-2.1",
+     "pris_total": 368,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2750,
+     "ledighed": "ledig ved tjek kl. 03.52",
+     "tjekket": "2026-11-29T03:52:00+01:00",
+     "kilde": "egen side (hostellets bookingmotor onepagebooking.com)",
+     "telefon": "+49 381 33724860",
+     "note": "Nætterne koster 68, 100, 100 og 100 EUR; 30. og 31.12 kræver mindst 2 nætter; ankomst 1.1 ikke muligt. Dobbeltværelse med eget bad blev ikke vist for datoerne. Gratis afbestilling til 1 dag før. Rostocks kurafgift opkræves af hostellet, 3,70 EUR pr. voksen pr. dag ifølge hostellets PDF (sats fra 1.9.2023, ankomst- og afrejsedag tæller begge), altså 18,50 EUR pr. person for 4 nætter og 14,80 EUR for 3. Kurkortet giver gratis bus, sporvogn og S-Bahn i VVW, også til Warnemünde (ikke færger). Aktuel sats usikker, da Nordkurier aug. 2026 skriver, at byen skal omlægge afgiften efter en retssag."
+    },
+    {
+     "navn": "Blue Doors Hostel Altstadt, Rostock",
+     "url": "https://bluedoorshostel.de/de/altstadt",
+     "booking_url": "https://onepagebooking.com/blue-doors-altstadt?arrival=30.12.2026&departure=02.01.2027&adults=2",
+     "vaerelse": "2-sengsværelse (twin) med fællesbad, 12 m²",
+     "naetter": "30.12-2.1",
+     "pris_total": 300,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2242,
+     "ledighed": "ledig ved tjek kl. 03.53",
+     "tjekket": "2026-11-29T03:53:00+01:00",
+     "kilde": "egen side (bookingmotor)",
+     "telefon": "+49 381 33724860",
+     "note": "3 x 100 EUR."
+    },
+    {
+     "navn": "DJH Jugendherberge Warnemünde (ved stranden)",
+     "url": "https://www.jugendherberge.de/jugendherbergen/warnemuende/",
+     "booking_url": "https://www.jugendherberge.de/jugendherbergen/warnemuende/",
+     "vaerelse": "Eget 2-sengsværelse med køjeseng, morgenmad inkl.",
+     "naetter": "29.12-2.1",
+     "pris_total": 312,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2332,
+     "ledighed": "ikke set (DJH's robots.txt forbyder automatik på /buchung/, tjek selv)",
+     "tjekket": "29. nov. kl. 03.38 (prisark-PDF)",
+     "kilde": "egen side (prisark-PDF)",
+     "telefon": "+49 381 548170",
+     "note": "Prisen er 'fra'-pris for værelset, for to personer kan den være højere. To senge i flersengsværelse 2 x 43 x 4 = 344 EUR. Kurabgabe lægges oveni. Kun med DJH-kort eller HI-kort (Danhostel-kort)."
+    },
+    {
+     "navn": "DJH Jugendherberge Warnemünde",
+     "url": "https://www.jugendherberge.de/jugendherbergen/warnemuende/",
+     "booking_url": "https://www.jugendherberge.de/jugendherbergen/warnemuende/",
+     "vaerelse": "som ovenfor, fra 78 EUR pr. værelse pr. nat",
+     "naetter": "30.12-2.1",
+     "pris_total": 234,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1749,
+     "ledighed": "ikke set (robots.txt, tjek selv)",
+     "tjekket": "2026-11-29T03:38:00+01:00",
+     "kilde": "egen side (prisark-PDF)",
+     "telefon": "+49 381 548170",
+     "note": "Prisark, https://www.jugendherberge.de/upload/preise/188/484/1/jh-Warnemuende_Preissheet_2026.pdf"
+    },
+    {
+     "navn": "DOCK INN Hostel Warnemünde (containerhostel ved Werft, nær stranden)",
+     "url": "https://www.dock-inn.de/zimmer",
+     "booking_url": "https://www.dock-inn.de/",
+     "vaerelse": "Dobbeltværelse i container 25 m² med dobbeltseng, eget bad, stue med sofa og TV, gratis wifi. 4-sengs family dorm har én twinseng plus køjeseng. Siden skriver 'ab 14 Euro' (seng).",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set (bookingmotoren indlæses med JavaScript og kunne ikke læses, tjek selv)",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+49 381 670700",
+     "note": "Dobbeltseng. Pris for nytårsnætterne ikke set."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København-Rostock (via Gedser-færgen)",
+     "afgang": "30.12 kl. 08.20, ankomst 13.40; hjem 2.1 kl. 12.10, ankomst 17.35",
+     "pris_for_to_tur_retur_dkk": 1246,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40da4248-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&backRideDate=02.01.2027&adult=2",
+     "tjekket": "29. nov. kl. 03.41 (FlixBus' egen søge-API)",
+     "note": "Pris for to personer. Ud 30.12 kl. 08.20 468 kr. (ud 29.12 kl. 08.20 koster 778 kr., kl. 13.05 838 kr.). Hjem 2.1 kl. 12.10 778 kr., natbus 2.1 kl. 01.30 518 kr. Billigste realistiske tur/retur for to, 468+778=1.246 kr. (30.12-2.1) eller 778+778=1.556 kr. (29.12-2.1). Eventuelt servicegebyr ved booking ikke medregnet. Ledige pladser ved tjek, 32 til 64 pr. afgang."
+    },
+    {
+     "maade": "Egen bil via Gedser-Rostock",
+     "straekning": "København-Rostock tur/retur, ca. 2 x 170 km (skøn)",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1323,
+     "url": "https://www.scandlines.dk/billetter/gedser-rostock/",
+     "tjekket": "2026-11-29T04:01:00+01:00",
+     "note": "Benzin ca. 22 l x 15,59 = 345 kr. Færge LowPrice 'fra 489 kr.' pr. vej = 978 kr. Standard fra 619 kr., Easy Return tur/retur fra 1.749 kr. Datopris ikke set (robots.txt forbyder /api/). Weekendbilletten (fra 699 kr.) gælder kun fredag ud og søndag hjem og passer ikke. Brændstof antaget 6,5 l pr. 100 km og OK's vejledende standerpris 15,59 kr. pr. liter blyfri 95 (ok.dk, gældende 29.11.2026). Afstande er egne skøn, ikke målt."
+    },
+    {
+     "maade": "Scandlines færge som gående",
+     "straekning": "Gedser-Rostock",
+     "afgang": "ikke set",
+     "pris_for_to_tur_retur_dkk": 463,
+     "url": "https://scandlines.com/prices/rostock-gedser/pedestrian",
+     "tjekket": "2026-11-29T03:37:00+01:00",
+     "note": "Gående er tilladt. Eneste gående billet er '1-dags billet' 15,50 EUR, retur samme kalenderdag. Ved overnatning skal der derfor købes to (én ud, én hjem), 2 personer x 2 x 15,50 = 62 EUR. Pris kan variere med efterspørgsel. Check-in 15 min før i Gedser, 30 min før i Rostock."
+    },
+    {
+     "maade": "Lokaltrafik Rostock (VVW)",
+     "straekning": "Rostock by inkl. S-Bahn til Warnemünde",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 0,
+     "url": "https://www.nordkurier.de/regional/rostock/bus-und-bahnfahren-mit-den-oeffis-wird-teurer-vvw-mit-neuen-ticketpreisen-ab-dezember-4111562",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "note": "Takst fra december 2025 ifølge Nordkurier, enkeltbillet 3,20 EUR, dagbillet Rostock 8 EUR pr. person, 4-turskort 10,80 EUR. En ny takst fra december 2026 er ikke set på VVW's egen side. Overnatter man i Rostock, giver kurkortet (kurafgift 3,70 EUR pr. dag ifølge Blue Doors' PDF) gratis lokaltrafik i VVW, så dagbillet er unødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1855,
+   "regnestykke": "30.12-2.1. Blue Doors twin med fællesbad 3 x 100 EUR = 300 EUR = 2.242 kr. FlixBus ud 30.12 kl. 8.20 (468 kr.) og hjem 2.1 kl. 12.10 (778 kr.) = 1.246 kr. for to. (2.242 + 1.246) / 2 = 1.744 kr. plus kurafgift ca. 111 kr. = ca. 1.855 kr. pr. person. Egen bil i stedet for bus giver ca. 1.323 kr. for to før parkering (fra-pris på færgen). DJH Warnemünde fra 78 EUR pr. værelse pr. nat ville give ca. 1.497 kr., men ledighed er ikke set.",
+   "hvorfor_billigt": "Ikke et tilbud. Kurkortet giver gratis lokaltrafik, og FlixBus 30.12 kl. 8.20 er billig (234 kr. pr. person).",
+   "normalpris_pr_person_dkk": 1855,
+   "fordele": [
+    "Strand og mole i Warnemünde",
+    "Neujahrsmarkt i Warnemünde til 3.1",
+    "Rostocks bibliotek sandsynligvis åbent 29. og 30.12"
+   ],
+   "ulemper": [
+    "Warnemünder Turmleuchten 1.1.2027 er ikke bekræftet",
+    "Privat fyrværkeri forbudt på alle Rostocks strande",
+    "Entré og tider for Kurhaus-teltet ikke set",
+    "Kurafgiftens sats er usikker"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "berlin-silvester-tilbud",
+   "titel": "Berlin, Silvester-tilbud på firestjernet spahotel",
+   "land": "DE",
+   "by": "Berlin",
+   "lat": 52.53,
+   "lon": 13.457,
+   "type": "by",
+   "pitch": "Urlaubspiraten-tilbud på Vienna House by Wyndham Andel's Berlin 31.12-2.1 til 136 EUR pr. person for to nætter, plus gratis fest ved Brandenburger Tor.",
+   "nytaar": {
+    "tekst": "Festen ved Brandenburger Tor 31.12.2026 er bekræftet af Senatskanzlei (Berliner Kurier 16.09.2026), gratis, udendørs, DJ'er og fyrværkeri for tusinder. berlin.de's eventside, Platz des 18. März og Straße des 17. Juni, åbent fra kl. 20, fyrværkeri ved midnat, DJ til kl. 1, gratis men kræver billet, billetter fra midt i december. ZDF sender fra porten, men uden stort show (Berliner Kurier 17.11.2026). Reglerne for 2026/27 er ikke offentliggjort. Forbudszoner for fyrværkeri 2026/27 er ikke offentliggjort. I 2025/26 var der forbud 31.12 kl. 18 til 1.1 kl. 6 ved Alexanderplatz, Steinmetzkiez, en del af Sonnenallee og Admiralbrücke, kun kategori F1 tilladt dér, plus våben- og knivforbud omkring festområdet og Tiergarten. Ifølge et søgeresultat fra Tagesspiegel (artiklen ikke læst i fuld længde) kan bredere forbud, fx inden for S-Bahn-ringen, komme fra 2026/27. Intet er besluttet.",
+    "kilde": "https://www.berlin.de/en/events/3303144-2842498-silvester-am-brandenburger-tor-2026.en.html",
+    "kilder": [
+     "https://www.berliner-kurier.de/article/silvesterparty-brandenburger-tor-2026-10396535",
+     "https://www.berlin.de/polizei/polizeimeldungen/2025/pressemitteilung.1628885.php",
+     "https://kpbcdn.berlinartweek.de/wp-content/uploads/2025/11/251128_Yeah26_Veranstaltungsordnung_NEU.pdf",
+     "https://www.tagesspiegel.de/berlin/bollerverbote-zu-silvester-was-2025-in-berlin-gilt--und-was-2026-kommen-konnte-15025596.html"
+    ]
+   },
+   "nytaarsdag": {
+    "tekst": "Staatliche Museen zu Berlin (fx Bode-Museum, Pergamon-området, Neues Museum) har alle åbent 1.1.2027 kl. 12 til 18 (Musikinstrumenten-Museum 10 til 17). Lukket 31.12. Entré ikke tjekket. Vintermarkederne ved Rotes Rathaus, Gedächtniskirche og Humboldt Forum kører til 3.1.2027 (åbningstid 1.1 ikke oplyst).",
+    "kilde": "https://www.smb.museum/museen-einrichtungen/bode-museum/besuch-planen/sonderoeffnungszeiten-an-feiertagen/",
+    "kilder": [
+     "https://www.berlin.de/weihnachtsmarkt/zwischen-den-jahren/"
+    ]
+   },
+   "lockin": {
+    "tekst": "Svag. Man ankommer 31.12 om eftermiddagen, og 1.1 er helligdag. Kun hotellets Business-Deluxe-værelse har skrivebord ifølge hotellets egen side. Vil de locke ind, så læg en ekstra nat 30.12 på Meininger og brug ZLB-biblioteket 30.12.",
+    "steder": [
+     {
+      "navn": "Amerika-Gedenkbibliothek (ZLB), Kreuzberg",
+      "url": "https://www.zlb.de/en/branches/",
+      "aabent_29_31_dec": "29. og 30. dec. sandsynligvis 10 til 21 (ingen særtider nævnt), 31. dec. lukket",
+      "pris": "gratis adgang; lånerkort/wifi ikke bekræftet"
+     },
+     {
+      "navn": "Berliner Stadtbibliothek (ZLB), Mitte",
+      "url": "https://www.zlb.de/en/branches/",
+      "aabent_29_31_dec": "29. og 30. dec. sandsynligvis 10 til 21, 31. dec. lukket",
+      "pris": "gratis adgang; lånerkort/wifi ikke bekræftet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "WeihnachtsZauber Gendarmenmarkt",
+     "tekst": "Klassisk julemarked som slutter med nytårsfejring og fyrværkeri 31. dec.",
+     "pris": "2 EUR, gratis man. til fre. kl. 11 til 14 undtagen 24., 25., 26. og 31. dec. (dvs. gratis 29. og 30. dec. kl. 11 til 14)",
+     "aabent": "23.11 til 31.12.2026, søn. til tors. 11 til 22, fre. og lør. 11 til 23; særtid 31. dec. ikke oplyst",
+     "url": "https://www.visitberlin.de/de/weihnachtsmarkt-weihnachtszauber-gendarmenmarkt-berlin"
+    },
+    {
+     "navn": "Vintermarkeder ved Rotes Rathaus, Gedächtniskirche og Humboldt Forum",
+     "tekst": "Åbne til 3.1.2027 ifølge berlin.de",
+     "pris": "ikke oplyst",
+     "aabent": "til 3.1.2027, tider ikke oplyst",
+     "url": "https://www.berlin.de/weihnachtsmarkt/zwischen-den-jahren/"
+    },
+    {
+     "navn": "Center on Ice, Potsdamer Platz",
+     "tekst": "Skøjtebane i Center am Potsdamer Platz",
+     "pris": "ikke oplyst",
+     "aabent": "13.11.2026 til 10.1.2027",
+     "url": "https://www.visitberlin.de/de/weihnachtsmarkt-potsdamer-platz-berlin"
+    },
+    {
+     "navn": "Staatliche Museen zu Berlin",
+     "tekst": "Åbent nytårsdag 12 til 18, godt til en rolig 1. jan.",
+     "pris": "ikke tjekket",
+     "aabent": "1.1.2027 12 til 18; 31.12 lukket",
+     "url": "https://www.smb.museum/museen-einrichtungen/bode-museum/besuch-planen/sonderoeffnungszeiten-an-feiertagen/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Vienna House by Wyndham Andel's Berlin (tilbud via Urlaubspiraten og Trivago)",
+     "url": "https://www.urlaubspiraten.de/hotels/silvester-hotel-vienna-house-berlin",
+     "booking_url": "https://www.trivago.de/de/lm?search=100-545706;dr-20261231-20270102;drs-23;rc-1-2&tab=deals",
+     "vaerelse": "ikke oplyst (sandsynligvis dobbeltseng)",
+     "naetter": "31.12-2.1",
+     "pris_total": 273,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2040,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 04.02 (Urlaubspiraten-artikel publiceret 18.11.2026)",
+     "kilde": "tredjepart",
+     "telefon": "+49 30 4530530",
+     "note": "'273 EUR / 2 Personen = 136 EUR p.P.' for 2 nætter. Morgenmad mod tillæg, spa-adgang ikke nævnt i tilbuddet. Trivago kan kræve registrering med mail. Ved Ringbahn-stationen Landsberger Allee; Urlaubspiraten anbefaler tagterrassen til fyrværkeriet. Prisen er ikke set på hotellets egen side. Hotellets egen prisside (wyndhamhotels.com rooms-rates) viste ingen priser ved tjek kl. 04.06, så normalpris og ledighed er ikke set. Wyndhams reservation i Tyskland 0800 724 06 15."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København-Berlin tur/retur",
+     "afgang": "Ud 31.12 kl. 8.20 direkte, ankomst 16.30 (618 kr. for to). Hjem 2.1 kl. 9.20 direkte, ankomst 17.35 (1.088 kr.) eller kl. 4.15 (938 kr.)",
+     "pris_for_to_tur_retur_dkk": 1706,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40d8f682-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&backRideDate=02.01.2027&adult=2",
+     "tjekket": "29. nov. kl. 03.56 (FlixBus' egen søge-API, pris for to)",
+     "note": "Servicegebyr ikke regnet med."
+    },
+    {
+     "maade": "Egen bil via Gedser-Rostock",
+     "straekning": "København-Berlin tur/retur, ca. 2 x 400 km (skøn)",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1789,
+     "url": "https://www.scandlines.dk/billetter/gedser-rostock/",
+     "tjekket": "2026-11-29T04:01:00+01:00",
+     "note": "Benzin ca. 52 l x 15,59 = 811 kr. Færge LowPrice fra 489 kr. pr. vej = 978 kr. Fra-pris, datopris ikke set. Parkering i Berlin ikke set og kommer oveni. Lidt billigere end FlixBus før parkering. Brændstof antaget 6,5 l pr. 100 km og OK's vejledende standerpris 15,59 kr. pr. liter blyfri 95 (ok.dk, gældende 29.11.2026). Afstande er egne skøn, ikke målt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1873,
+   "regnestykke": "31.12-2.1. Hotel 273 EUR = 2.040 kr. FlixBus 618 + 1.088 = 1.706 kr. for to. (2.040 + 1.706) / 2 = 1.873 kr. pr. person. Med hjemrejse kl. 4.15 bliver det 1.798 kr.",
+   "hvorfor_billigt": "Hotellet sælger nytårsnætterne billigt via Trivago-tilbud, fundet af Urlaubspiraten 18.11.2026. Normalprisen er ikke oplyst og ikke set, så besparelsen kan ikke dokumenteres. Hotellets egen side gav ingen pris ved automatisk tjek.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Firestjernet hotel med spa-område på 550 m² og tagterrasse til fyrværkeriet",
+    "Gratis fest ved Brandenburger Tor (billet fra midt i december)",
+    "Kun 2 nætter, så billig i alt"
+   ],
+   "ulemper": [
+    "Prisen er kun set hos tredjepart og ikke bekræftet for ledighed",
+    "Næsten ingen lock in-tid",
+    "Værelsestype ikke oplyst",
+    "Busturen er ca. 8 timer"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "berlin-meininger",
+   "titel": "Berlin, Brandenburger Tor og bibliotek",
+   "land": "DE",
+   "by": "Berlin",
+   "lat": 52.505,
+   "lon": 13.44,
+   "type": "by",
+   "pitch": "Den store gratis fest ved Brandenburger Tor og twin på Meininger East Side Gallery med City Tax inkluderet.",
+   "nytaar": {
+    "tekst": "Festen ved Brandenburger Tor 31.12.2026 er bekræftet af Senatskanzlei (Berliner Kurier 16.09.2026), gratis, udendørs, DJ'er og fyrværkeri for tusinder. berlin.de's eventside, Platz des 18. März og Straße des 17. Juni, åbent fra kl. 20, fyrværkeri ved midnat, DJ til kl. 1, gratis men kræver billet, billetter fra midt i december. ZDF sender fra porten, men uden stort show (Berliner Kurier 17.11.2026). Reglerne for 2026/27 er ikke offentliggjort. Forbudszoner for fyrværkeri 2026/27 er ikke offentliggjort. I 2025/26 var der forbud 31.12 kl. 18 til 1.1 kl. 6 ved Alexanderplatz, Steinmetzkiez, en del af Sonnenallee og Admiralbrücke, kun kategori F1 tilladt dér, plus våben- og knivforbud omkring festområdet og Tiergarten. Ifølge et søgeresultat fra Tagesspiegel (artiklen ikke læst i fuld længde) kan bredere forbud, fx inden for S-Bahn-ringen, komme fra 2026/27. Intet er besluttet.",
+    "kilde": "https://www.berlin.de/en/events/3303144-2842498-silvester-am-brandenburger-tor-2026.en.html",
+    "kilder": [
+     "https://www.berliner-kurier.de/article/silvesterparty-brandenburger-tor-2026-10396535",
+     "https://www.berlin.de/polizei/polizeimeldungen/2025/pressemitteilung.1628885.php",
+     "https://kpbcdn.berlinartweek.de/wp-content/uploads/2025/11/251128_Yeah26_Veranstaltungsordnung_NEU.pdf",
+     "https://www.tagesspiegel.de/berlin/bollerverbote-zu-silvester-was-2025-in-berlin-gilt--und-was-2026-kommen-konnte-15025596.html"
+    ]
+   },
+   "nytaarsdag": {
+    "tekst": "Staatliche Museen zu Berlin (fx Bode-Museum, Pergamon-området, Neues Museum) har alle åbent 1.1.2027 kl. 12 til 18 (Musikinstrumenten-Museum 10 til 17). Lukket 31.12. Entré ikke tjekket. Vintermarkederne ved Rotes Rathaus, Gedächtniskirche og Humboldt Forum kører til 3.1.2027 (åbningstid 1.1 ikke oplyst).",
+    "kilde": "https://www.smb.museum/museen-einrichtungen/bode-museum/besuch-planen/sonderoeffnungszeiten-an-feiertagen/",
+    "kilder": [
+     "https://www.berlin.de/weihnachtsmarkt/zwischen-den-jahren/"
+    ]
+   },
+   "lockin": {
+    "tekst": "Bedst 29. og 30. dec. i Amerika-Gedenkbibliothek eller Berliner Stadtbibliothek (ZLB), som kun lister lukning 24., 25., 26. og 31. dec. samt 1. jan. Normal tid hverdage 10 til 21, men særtider for 29. og 30. er ikke nævnt eksplicit. 31. dec. er de lukket, så den dag må være værelse eller betalt coworking. Wifi og krav om lånerkort ikke bekræftet. Grimm-Zentrum (HU) har normalt 9 til 24 på hverdage, juleluk 2026/27 ikke fundet. Staatsbibliothek, juleluk 2026/27 ikke fundet. Coworking-åbning 29. til 31. dec. er ikke bekræftet nogen steder.",
+    "steder": [
+     {
+      "navn": "Amerika-Gedenkbibliothek (ZLB), Kreuzberg",
+      "url": "https://www.zlb.de/en/branches/",
+      "aabent_29_31_dec": "29. og 30. dec. sandsynligvis 10 til 21 (ingen særtider nævnt), 31. dec. lukket",
+      "pris": "gratis adgang; lånerkort/wifi ikke bekræftet"
+     },
+     {
+      "navn": "Berliner Stadtbibliothek (ZLB), Mitte",
+      "url": "https://www.zlb.de/en/branches/",
+      "aabent_29_31_dec": "29. og 30. dec. sandsynligvis 10 til 21, 31. dec. lukket",
+      "pris": "gratis adgang; lånerkort/wifi ikke bekræftet"
+     },
+     {
+      "navn": "Jacob-und-Wilhelm-Grimm-Zentrum (HU)",
+      "url": "https://www.ub.hu-berlin.de/en/locations/jacob-und-wilhelm-grimm-zentrum",
+      "aabent_29_31_dec": "ikke bekræftet (normalt 9 til 24 hverdage)",
+      "pris": "ikke bekræftet"
+     },
+     {
+      "navn": "MACHWERK coworking",
+      "url": "https://machwerk.berlin/en/day-passes/",
+      "aabent_29_31_dec": "ikke bekræftet; normalt man. til fre. 9 til 18 (29. til 31. dec. er tirs. til tors.). Ring +49 176 588 836 76",
+      "pris": "hel dag 41,65 EUR, 4 timer 23,80 EUR inkl. moms"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "WeihnachtsZauber Gendarmenmarkt",
+     "tekst": "Klassisk julemarked som slutter med nytårsfejring og fyrværkeri 31. dec.",
+     "pris": "2 EUR, gratis man. til fre. kl. 11 til 14 undtagen 24., 25., 26. og 31. dec. (dvs. gratis 29. og 30. dec. kl. 11 til 14)",
+     "aabent": "23.11 til 31.12.2026, søn. til tors. 11 til 22, fre. og lør. 11 til 23; særtid 31. dec. ikke oplyst",
+     "url": "https://www.visitberlin.de/de/weihnachtsmarkt-weihnachtszauber-gendarmenmarkt-berlin"
+    },
+    {
+     "navn": "Vintermarkeder ved Rotes Rathaus, Gedächtniskirche og Humboldt Forum",
+     "tekst": "Åbne til 3.1.2027 ifølge berlin.de",
+     "pris": "ikke oplyst",
+     "aabent": "til 3.1.2027, tider ikke oplyst",
+     "url": "https://www.berlin.de/weihnachtsmarkt/zwischen-den-jahren/"
+    },
+    {
+     "navn": "Center on Ice, Potsdamer Platz",
+     "tekst": "Skøjtebane i Center am Potsdamer Platz",
+     "pris": "ikke oplyst",
+     "aabent": "13.11.2026 til 10.1.2027",
+     "url": "https://www.visitberlin.de/de/weihnachtsmarkt-potsdamer-platz-berlin"
+    },
+    {
+     "navn": "Staatliche Museen zu Berlin",
+     "tekst": "Åbent nytårsdag 12 til 18, godt til en rolig 1. jan.",
+     "pris": "ikke tjekket",
+     "aabent": "1.1.2027 12 til 18; 31.12 lukket",
+     "url": "https://www.smb.museum/museen-einrichtungen/bode-museum/besuch-planen/sonderoeffnungszeiten-an-feiertagen/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "MEININGER Berlin East Side Gallery",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-east-side-gallery/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-AP&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "29.12-2.1",
+     "pris_total": 340.1,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2542,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX (kan afbestilles) 374,50 EUR. Dobbeltseng FIX 305,89 EUR (billigere, men én seng). 10 twin ledige. Friedrichshain ved Ostbahnhof, tæt på barer."
+    },
+    {
+     "navn": "MEININGER Berlin East Side Gallery",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-east-side-gallery/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-AP&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "30.12-2.1",
+     "pris_total": 264.1,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1974,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX 291 EUR. Dobbeltseng FIX 237,49 EUR."
+    },
+    {
+     "navn": "MEININGER Berlin Tiergarten",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-tiergarten/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-TS&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "29.12-2.1",
+     "pris_total": 344.37,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2574,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX 378,50 EUR. Dobbeltseng FIX 326,80 EUR. 15 twin ledige. Sovesal udsolgt disse nætter."
+    },
+    {
+     "navn": "MEININGER Berlin Tiergarten",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-tiergarten/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-TS&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "30.12-2.1",
+     "pris_total": 268.37,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2006,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX 295 EUR. Dobbeltseng FIX 254,60 EUR."
+    },
+    {
+     "navn": "MEININGER Berlin Central Station (Hauptbahnhof)",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-hauptbahnhof/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-WP&arrival=2026-12-29&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "29.12-2.1",
+     "pris_total": 366.22,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2737,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX 404 EUR. Sovesal FIX 135,36 EUR (formentlig pr. seng, ikke bekræftet). Nærmest festen ved Brandenburger Tor og ankomst med tog/bus."
+    },
+    {
+     "navn": "MEININGER Berlin Central Station (Hauptbahnhof)",
+     "url": "https://www.meininger-hotels.com/en/hotels/berlin/hotel-berlin-hauptbahnhof/",
+     "booking_url": "https://book.meininger-hotels.com/deep-links?step=rooms&hotel=BER-WP&arrival=2026-12-30&departure=2027-01-02&adults=2&lang=en",
+     "vaerelse": "Twin, ikke-refunderbar (FIX)",
+     "naetter": "30.12-2.1",
+     "pris_total": 286.42,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2141,
+     "ledighed": "ledig ved tjek 29.11 kl. 03.39 til 03.41",
+     "tjekket": "29. nov. kl. 03.39 til kl. 03.41",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Pris for hele opholdet, 2 voksne, læst i Meiningers egen bookingmotor. Motoren markerer City Tax som inkluderet (cityTaxIsExcluded=false, andel vist separat). Uden morgenmad. Bord på værelset ikke bekræftet. FLEX 316 EUR. Sovesal FIX 107,34 EUR (formentlig pr. seng)."
+    },
+    {
+     "navn": "a&o Berlin (Mitte, Friedrichshain, Hauptbahnhof m.fl.)",
+     "url": "https://www.aohostels.com/de/berlin/",
+     "booking_url": "https://www.aohostels.com/de/berlin/",
+     "vaerelse": "twin eller privat",
+     "naetter": "29.12-2.1 og 30.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.37 til kl. 03.50",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ikke set. a&o's robots.txt forbyder automatisk adgang til bookingværktøjet med datoer. Tjek selv."
+    },
+    {
+     "navn": "Generator Berlin Mitte / Prenzlauer Berg / Alexanderplatz",
+     "url": "https://staygenerator.com/hostels/berlin/mitte",
+     "booking_url": "https://staygenerator.com/hostels/berlin/mitte",
+     "vaerelse": "twin eller privat",
+     "naetter": "29.12-2.1 og 30.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.37 til kl. 03.50",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ikke set. Booking går gennem Mews, hvis robots.txt forbyder automatisk adgang. Tjek selv."
+    },
+    {
+     "navn": "Jugendherberge Berlin International / Ostkreuz (DJH)",
+     "url": "https://www.jugendherberge.de/",
+     "booking_url": "https://www.jugendherberge.de/",
+     "vaerelse": "twin eller privat",
+     "naetter": "29.12-2.1 og 30.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.37 til kl. 03.50",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ikke set. DJH forbyder /buchung/ og /api/ i robots.txt. Tjek selv."
+    },
+    {
+     "navn": "U inn Berlin Hostel",
+     "url": "https://uinnberlinhostel.com/de/preise-und-zimmer/",
+     "booking_url": "https://uinnberlinhostel.com/de/preise-und-zimmer/",
+     "vaerelse": "twin eller privat",
+     "naetter": "29.12-2.1 og 30.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "29. nov. kl. 03.37 til kl. 03.50",
+     "kilde": "egen side",
+     "telefon": "030 33024410",
+     "note": "Offentliggjort vinterpris (nov. til feb.) fra 25 EUR pr. person pr. nat i dobbelt/twin, dvs. fra 200 EUR for 2 personer i 4 nætter eller 150 EUR i 3 nætter. Nytårstillæg, City Tax, linned og ledighed står ikke på siden. Kalenderen må ikke læses automatisk. Ring."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København-Berlin tur/retur",
+     "afgang": "Ud 30.12 kl. 6.25 via skift, ankomst 17.15 (856 kr. for to) eller 29.12 kl. 7.45 (816 kr.). Hjem 2.1 kl. 9.20 direkte (1.088 kr.)",
+     "pris_for_to_tur_retur_dkk": 1944,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40d8f682-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&backRideDate=02.01.2027&adult=2",
+     "tjekket": "29. nov. kl. 03.56 (FlixBus' egen søge-API, pris for to)",
+     "note": "Natbus 29.12 kl. 20.55 koster 698 kr. for to. Servicegebyr ikke regnet med."
+    },
+    {
+     "maade": "Tog, DB Super Sparpreis Young (under 27)",
+     "straekning": "Indenlandsk, fx Hamborg-Berlin eller Hamborg-Rostock",
+     "afgang": "ICE/IC, bundet til toget",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.bahn.de/angebot/sparpreis-flexpreis",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "bahn.de viser 'Super Sparpreis Young unter 27 ab 4,99 Euro' og 'Sparpreis Young ab 16,99 Euro'. Gælder inden for Tyskland, ikke ombytning eller afbestilling (kun gratis afbestilling inden for 3 timer efter køb). Datopris ikke set (robots.txt forbyder /web/), tjek selv."
+    },
+    {
+     "maade": "Egen bil via Gedser-Rostock",
+     "straekning": "København-Berlin tur/retur, ca. 2 x 400 km (skøn)",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1789,
+     "url": "https://www.scandlines.dk/billetter/gedser-rostock/",
+     "tjekket": "2026-11-29T04:01:00+01:00",
+     "note": "Benzin ca. 52 l x 15,59 = 811 kr. Færge LowPrice fra 489 kr. pr. vej = 978 kr. Fra-pris, datopris ikke set. Parkering i Berlin ikke set og kommer oveni. Lidt billigere end FlixBus før parkering. Brændstof antaget 6,5 l pr. 100 km og OK's vejledende standerpris 15,59 kr. pr. liter blyfri 95 (ok.dk, gældende 29.11.2026). Afstande er egne skøn, ikke målt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1959,
+   "regnestykke": "30.12-2.1. Meininger East Side Gallery twin 264,10 EUR = 1.974 kr. FlixBus 856 + 1.088 = 1.944 kr. for to. (1.974 + 1.944) / 2 = 1.959 kr. pr. person. 29.12-2.1, 340,10 EUR = 2.542 kr., FlixBus 816 + 1.088, (2.542 + 1.904) / 2 = 2.223 kr. (lidt over målet).",
+   "hvorfor_billigt": "Ikke et tilbud. Meiningers ikke-refunderbare pris er den billigste centrale twin set.",
+   "normalpris_pr_person_dkk": 1959,
+   "fordele": [
+    "Berlins store gratis fest ved Brandenburger Tor",
+    "Gendarmenmarkt åbent til 31.12, gratis 29. og 30.12 kl. 11 til 14",
+    "Statens museer åbne 1.1 kl. 12 til 18"
+   ],
+   "ulemper": [
+    "Lang bustur (8 til 11 timer)",
+    "ZLB-bibliotekerne lukket 31.12",
+    "Ikke-refunderbar pris",
+    "Mulige bredere fyrværkeriforbud i 2026/27, ikke besluttet"
+   ],
+   "vurdering": 7
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Deutschlandticket",
+   "grund": "Koster 63 EUR i december 2026 og 66,80 EUR fra januar 2027 pr. person pr. kalendermåned (bahn.de). En tur 29.12-2.1 kræver to måneder. Gælder ikke ICE, IC, EC eller FlixTrain. En SH-dagbillet Hamborg-Lübeck for op til 5 personer koster 46,90 EUR og er billigere."
+  },
+  {
+   "navn": "Scandlines weekendbillet (fra 699 kr. retur)",
+   "grund": "Gælder kun fredag ud og søndag hjem. Eneste mulighed 1.1-3.1 mister nytårsaften."
+  },
+  {
+   "navn": "Scandlines som gående",
+   "grund": "Kun 1-dagsbilletter (Gedser-Rostock 15,50 EUR, Rødby-Puttgarden 11 EUR), så man skal købe to pr. person. FlixBus er billigere og enklere."
+  },
+  {
+   "navn": "Secret Escapes",
+   "grund": "Tilbuddene kræver login. Ikke set."
+  },
+  {
+   "navn": "Travelzoo Tyskland",
+   "grund": "Ikke gennemgået af tidshensyn; tilbudsadresserne /de/g/ og /de/l/ er forbudt i robots.txt."
+  },
+  {
+   "navn": "Urlaubsguru Silvester",
+   "grund": "Ingen prissatte tyske hoteltilbud til nytår 2026/27, kun havnerundfart i Hamborg fra 69 EUR og generelle søgelinks, flere med gamle datoer."
+  },
+  {
+   "navn": "Andre Urlaubspiraten-hoteller (Lindner am Michel, Grand Elysee, Hyperion, Empire Riverside, Aquamaris Rügen, Steigenberger Heringsdorf)",
+   "grund": "Ingen nytårsdatoer angivet eller kun adventsdatoer."
+  },
+  {
+   "navn": "Åbningstilbud på nye hoteller",
+   "grund": "Ikke fundet. Websøgningen var opbrugt, så der er ikke søgt bredt."
+  },
+  {
+   "navn": "Leipzig og Dresden",
+   "grund": "Ikke undersøgt. Længere væk og intet tegn på markant lavere pris."
+  },
+  {
+   "navn": "Kurhaus Warnemünde Silvesterball",
+   "grund": "229 EUR pr. person, for dyrt."
+  },
+  {
+   "navn": "Meininger Berlin Airport",
+   "grund": "Billigst i Berlin (211,37 EUR for 4 nætter), men langt fra centrum og dårlig nytårsnat."
+  },
+  {
+   "navn": "Winterwelt am Potsdamer Platz",
+   "grund": "Lukker 26.12.2026."
+  },
+  {
+   "navn": "Kiel",
+   "grund": "Ingen offentlig nytårsfest eller fyrværkeri fundet for 2026 (kun Kieler Silvesterlauf 31.12.2026). Ingen fordel frem for Hamborg eller Lübeck."
+  },
+  {
+   "navn": "Flensborg",
+   "grund": "Ingen nytårsarrangementer fundet for 2026."
+  },
+  {
+   "navn": "Bremen",
+   "grund": "Ikke undersøgt i dybden; langt fra København og intet særligt nytårsaften fundet. Hamborg dækker storbyfesten."
+  },
+  {
+   "navn": "Motel One Rostock og Lübeck",
+   "grund": "robots.txt forbyder automatik på bookingadresser og /api, og der er kun dobbeltsenge. Pris ikke set, tjek selv, Lübeck tlf. +49 451 1608910, Rostock Schröderplatz 2."
+  },
+  {
+   "navn": "B&B Hotel Lübeck og Rostock",
+   "grund": "robots.txt forbyder getAvailability og /search. Pris ikke set, tjek selv på hotel-bb.com."
+  },
+  {
+   "navn": "Scandlines Gedser som gående med tog",
+   "grund": "Dyrere og langsommere end FlixBus København-Rostock, som sejler samme færge."
+  }
+ ],
+ "unge_siger": [
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/robots.txt",
+   "tekst": "Ikke hentet. Reddits robots.txt forbyder al automatik (Disallow, /). Tjek selv r/hamburg og r/berlin, søg 'Silvester'."
+  },
+  {
+   "kilde": "TikTok",
+   "url": "https://www.tiktok.com/",
+   "tekst": "Ikke forsøgt af tidshensyn."
+  },
+  {
+   "kilde": "YouTube",
+   "url": "https://www.youtube.com/",
+   "tekst": "Ikke forsøgt af tidshensyn."
+  }
+ ]
+}

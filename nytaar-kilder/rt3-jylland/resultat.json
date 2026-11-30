@@ -1,0 +1,1016 @@
+{
+ "tjekket": "2026-11-29T12:33:00+01:00",
+ "muligheder": [
+  {
+   "id": "rt3-jylland-roende-danhostel",
+   "titel": "Rønde ved Mols Bjerge med eget bad og Aarhus nytårsaften",
+   "land": "DK",
+   "by": "Rønde",
+   "lat": 56.3,
+   "lon": 10.48,
+   "type": "hytte",
+   "pitch": "Billigste bekræftede base i Jylland med eget bad, nationalpark lige uden for døren og Aarhus 35 minutter væk.",
+   "nytaar": {
+    "tekst": "Aarhus ligger ca. 35 minutters kørsel væk. Comwell Aarhus holder nytårsaften 31.12.2026 med seks retter, fri bar og bobler med kransekage ved midnat, men kun som pakke med overnatning og uden vist pris. Ingen kommunal fest eller officielt fyrværkeri fundet for 2026. Den der kører hjem drikker ikke.",
+    "kilde": "https://www.comwell.com/en/packages/new-year-s-eve-at-comwell-aarhus"
+   },
+   "nytaarsdag": {
+    "tekst": "Gåtur i Mols Bjerge eller ved Kalø Vig. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Eget dobbeltværelse med eget bad og toilet. Hostellet skriver gratis wifi, fælles gæstekøkken og hyggelige fællesrum. Bord på værelset og wifi-hastighed står ikke på siden. Reception kl. 8 til 16.",
+    "steder": [
+     {
+      "navn": "Danhostel Rønde, Grenåvej 10 B",
+      "url": "https://www.danhostel.dk/hostel/danhostel-roende",
+      "aabent_29_31_dec": "værelset er jeres hele døgnet, reception kl. 8 til 16",
+      "pris": "i værelsesprisen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Nationalpark Mols Bjerge",
+     "tekst": "Hostellet ligger tæt på nationalparken med vandreture i bakkerne.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.danhostel.dk/hostel/danhostel-roende"
+    },
+    {
+     "navn": "Kalø Slotsruin og Kalø Vig",
+     "tekst": "Ruin på en halvø og kyst ved vigen, nævnt af hostellet som nærmeste natur.",
+     "pris": "ikke tjekket",
+     "aabent": "ikke tjekket",
+     "url": "https://www.danhostel.dk/hostel/danhostel-roende"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Danhostel Rønde",
+     "url": "https://www.danhostel.dk/hostel/danhostel-roende",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-roende/select-room?from=30-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "Værelse 2 senge med toilet/bad, 1 til 2 personer",
+     "naetter": "30.12-2.1",
+     "pris_total": 1960,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1960,
+     "ledighed": "ledig 30.12 til 2.1 (3 nætter) ved tjek 29.11 kl. 12.22",
+     "tjekket": "2026-11-29T12:22:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 40 40 18 11",
+     "note": "Linnedpakke kan lejes eller medbringes, pris ikke set. Morgenmad kan købes, pris ikke set."
+    },
+    {
+     "navn": "Danhostel Rønde, 4 nætter",
+     "url": "https://www.danhostel.dk/hostel/danhostel-roende",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-roende/select-room?from=29-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "Værelse 2 senge med toilet/bad, 1 til 2 personer",
+     "naetter": "29.12-2.1",
+     "pris_total": 2610,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 2610,
+     "ledighed": "ledig 29.12 til 2.1 (4 nætter) ved tjek 29.11 kl. 12.23",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 40 40 18 11",
+     "note": "Samme værelsestype."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Rønde, Aarhus og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1200,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Brændstof og Storebælt. Parkering ved hostellet er gratis ifølge hostellet. Parkering i Aarhus ikke tjekket."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1580,
+   "regnestykke": "Linned og morgenmad er ikke med. (1.960 kr. værelse 3 nætter + 1.200 kr. bil) / 2 = 1.580 kr. pr. person. Med 4 nætter (2.610 kr. + 1.200 kr.) / 2 = 1.905 kr. pr. person.",
+   "hvorfor_billigt": "Vandrerhjemmets almindelige pris uden nytårstillæg. Ingen særlig rabat.",
+   "normalpris_pr_person_dkk": null,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Danhostel Rønde",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 3 t 45 (anslået)",
+     "km": 355,
+     "hvorfor": "arbejde i ro med eget bad, Mols Bjerge"
+    },
+    {
+     "sted": "Aarhus nytårsaften",
+     "naetter": "31.12 aften",
+     "koretid_fra_forrige": "ca. 35 min (anslået)",
+     "km": 35,
+     "hvorfor": "byliv og fyrværkeri"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Eget dobbeltværelse med eget bad og toilet, gratis wifi og fællesrum ifølge hostellets egen side. Bord og hastighed er ikke oplyst. Udsigt over marker, skov og vand.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 780,
+    "braendstof_dkk": 790,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Rønde ca. 355 km hver vej plus Aarhus nytårsaften tur/retur ca. 70 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Bekræftet ledig på egen bookingmotor",
+    "Under 2.000 kr. pr. person også med 4 nætter",
+    "Aarhus inden for 45 minutter"
+   ],
+   "ulemper": [
+    "Hostelværelse, ikke eget hus",
+    "Bord og wifi-hastighed ikke dokumenteret",
+    "Ingen bekræftet offentlig fest i Aarhus 2026"
+   ],
+   "vurdering": 8
+  },
+  {
+   "id": "rt3-jylland-thyboroen",
+   "titel": "Thyborøn ved Vesterhavet med gratis sauna og egen lejlighed som alternativ",
+   "land": "DK",
+   "by": "Thyborøn",
+   "lat": 56.7,
+   "lon": 8.21,
+   "type": "hytte",
+   "pitch": "Vesterhav, Limfjordens udløb og gratis adgang til sauna og dampbad for hostelgæster, billigst af alle bekræftede.",
+   "nytaar": {
+    "tekst": "Ingen nytårsfest eller offentligt fyrværkeri for 2026 fundet i Thyborøn eller Lemvig (20 min). Ikke bekræftet.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Vinterbad i Vesterhavet og varm op i saunaen i Wærket, hvis den har åbent. Åbningstid 31.12 og 1.1 ikke set.",
+    "kilde": "https://www.danhostel.dk/hostel/danhostel-thyboroen"
+   },
+   "lockin": {
+    "tekst": "Hostellet har gratis wifi, tv på værelset, stor fælles opholdsstue, spisesal og køkken. Alternativt egen lejlighed på 40 m² med internet hos SJ Feriehusudlejning. Hastighed og bord ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Danhostel Thyborøn, Harboørevej 10",
+      "url": "https://www.danhostel.dk/hostel/danhostel-thyboroen",
+      "aabent_29_31_dec": "værelset hele døgnet",
+      "pris": "i værelsesprisen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Wærket (Thyborøn Hallen), svømmehal og wellness",
+     "tekst": "Hostelgæster får fri entré til svømmebassiner, varmtvandsbassin og wellness med sauna og dampbad ifølge hostellet. Lukket tirsdag og torsdag uden for skoleferier.",
+     "pris": "gratis for hostelgæster",
+     "aabent": "ikke set for 30.12 til 1.1",
+     "url": "https://www.danhostel.dk/hostel/danhostel-thyboroen"
+    },
+    {
+     "navn": "Harboøre Tange og Vesterhavet",
+     "tekst": "Strand og klitter lige syd for byen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.danhostel.dk/hostel/danhostel-thyboroen"
+    },
+    {
+     "navn": "Færgen til Agger og Nationalpark Thy",
+     "tekst": "Kort overfart over Thyborøn Kanal til Agger Tange.",
+     "pris": "ikke tjekket",
+     "aabent": "ikke tjekket",
+     "url": null
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Danhostel Thyborøn",
+     "url": "https://www.danhostel.dk/hostel/danhostel-thyboroen",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-thyboroen/select-room?from=30-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "3 personers værelse med eget bad, til 2",
+     "naetter": "30.12-2.1",
+     "pris_total": 1575,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1575,
+     "ledighed": "ledig 30.12 til 2.1 ved tjek 29.11 kl. 12.22. Også 2 personers med fælles bad til 1.425 kr.",
+     "tjekket": "2026-11-29T12:22:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 2239 4183",
+     "note": "thyboron@danhostel.dk. Linned og morgenmad ikke set. 29.12 til 2.1 ikke tjekket."
+    },
+    {
+     "navn": "SJ Feriehusudlejning, lejlighed 1104 (Kirkevej 4)",
+     "url": "https://www.feriehusudlejning.dk/s/sommerhus/?id=2193",
+     "booking_url": "https://www.feriehusudlejning.dk/s/sommerhus/?id=2193&start=30-12-2026&end=02-01-2027&guests=2",
+     "vaerelse": "Egen lejlighed 40 m², 1 soveværelse, internet, 50 m til kysten",
+     "naetter": "30.12-2.1",
+     "pris_total": 3898,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 3898,
+     "ledighed": "ledig 30.12 til 2.1 og 29.12 til 2.1 (udbyderens IsAvailable gav ja) ved tjek 29.11 kl. 12.20",
+     "tjekket": "2026-11-29T12:20:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Leje 2.088 kr. + obligatorisk rengøring 800 + ekspeditionsgebyr 250 + forbrug 400 = 3.538 kr. + sengelinned 2 x 180 kr. 4 nætter 29.12 til 2.1 koster 3.662 kr. + linned. Nabolejlighed 1.105 koster 3.636 kr. for 3 nætter."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Thyborøn og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1281,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Gratis parkering ved hostellet ifølge hostellet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1428,
+   "regnestykke": "(1.575 kr. værelse med eget bad 3 nætter + 1.281 kr. bil) / 2 = 1.428 kr. pr. person. Med egen lejlighed (3.898 kr.) = 2.590 kr. pr. person.",
+   "hvorfor_billigt": "Vandrerhjemmets almindelige pris, og saunaen er gratis for gæster. Ingen særlig rabat.",
+   "normalpris_pr_person_dkk": null,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Thyborøn",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 4 t 30 (anslået)",
+     "km": 410,
+     "hvorfor": "arbejde, Vesterhav og sauna"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Hostel med eget bad i 3 personers værelse, gratis wifi og tv på værelset. Egen lejlighed på 40 m² med internet som dyrere alternativ (ro 7). Bord og hastighed er ikke oplyst nogen af stederne.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 860,
+    "braendstof_dkk": 871,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Thyborøn ca. 410 km hver vej plus lokale ture ca. 40 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Billigste bekræftede mulighed",
+    "Gratis sauna, dampbad og svømmehal for hostelgæster",
+    "Vesterhav og Nationalpark Thy med færgen"
+   ],
+   "ulemper": [
+    "Intet bekræftet nytårsliv inden for 45 minutter",
+    "Wærkets åbningstid i nytårsdagene ikke set"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "rt3-jylland-gjerrild-danhostel",
+   "titel": "Gjerrild på Djurslands nordkyst med strand og skov",
+   "land": "DK",
+   "by": "Gjerrild",
+   "lat": 56.51,
+   "lon": 10.82,
+   "type": "hytte",
+   "pitch": "Stille landsby mellem skov og hvid sandstrand med økologisk morgenmad og bekræftet ledigt værelse.",
+   "nytaar": {
+    "tekst": "Ingen nytårsfest eller fyrværkeri for 2026 fundet i Grenaa (15 min). Aarhus er ca. 1 time væk. Ikke bekræftet.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Strandtur ved Gjerrild. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Værelse til 2 med fælles bad. Hostellet skriver gratis wifi og gratis parkering. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Danhostel Gjerrild, Dyrehavevej 9",
+      "url": "https://www.danhostel.dk/hostel/danhostel-gjerrild",
+      "aabent_29_31_dec": "værelset hele døgnet",
+      "pris": "i værelsesprisen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Gjerrild Strand og skoven",
+     "tekst": "Hvide sandstrande og skov, som hostellet selv fremhæver.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.danhostel.dk/hostel/danhostel-gjerrild"
+    },
+    {
+     "navn": "Sostrup Kloster",
+     "tekst": "Klosteret fra 1300-tallet ligger i byen ifølge hostellet.",
+     "pris": "ikke tjekket",
+     "aabent": "ikke tjekket",
+     "url": "https://www.danhostel.dk/hostel/danhostel-gjerrild"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Danhostel Gjerrild",
+     "url": "https://www.danhostel.dk/hostel/danhostel-gjerrild",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-gjerrild/select-room?from=30-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "2 personer med fælles bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 1635,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1635,
+     "ledighed": "ledig 30.12 til 2.1 ved tjek 29.11 kl. 12.22. En anden værelsestype stod til 1.785 kr.",
+     "tjekket": "2026-11-29T12:22:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 4022 4199",
+     "note": "post@gjerrildhjemmet.com. Linned og morgenmad ikke set. 29.12 til 2.1 ikke tjekket."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Gjerrild og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1241,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Gratis parkering ved hostellet ifølge hostellet."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1438,
+   "regnestykke": "(1.635 kr. værelse 3 nætter + 1.241 kr. bil) / 2 = 1.438 kr. pr. person.",
+   "hvorfor_billigt": "Vandrerhjemmets almindelige pris. Ingen særlig rabat.",
+   "normalpris_pr_person_dkk": null,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Gjerrild",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 4 t 15 (anslået)",
+     "km": 395,
+     "hvorfor": "ro, strand og skov"
+    }
+   ],
+   "ro": 5,
+   "ro_tekst": "Eget værelse med fælles bad, gratis wifi ifølge hostellets side. Bord og hastighed ikke oplyst. Lille by ved skov og strand.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 820,
+    "braendstof_dkk": 831,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Gjerrild ca. 395 km hver vej plus ture til Grenaa ca. 30 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Bekræftet ledig og billig",
+    "Stille sted ved strand og skov"
+   ],
+   "ulemper": [
+    "Fælles bad",
+    "Intet bekræftet nytårsliv inden for 45 minutter"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-jylland-asaa-sos",
+   "titel": "Asaa ved Kattegat i egen lejlighed og Aalborg nytårsaften",
+   "land": "DK",
+   "by": "Asaa",
+   "lat": 57.148,
+   "lon": 10.411,
+   "type": "hytte",
+   "pitch": "Lille lejlighed til to tæt på strand og havn, ledig alle nytårsdatoer, med Aalborgs fyrværkeri 40 minutter væk.",
+   "nytaar": {
+    "tekst": "Aalborg ligger ca. 40 minutter væk. Comwell Hvide Hus' program for 31.12.2026 lover udsigt til fyrværkeriet over Aalborg (pakken er udsolgt). Barer i Jomfru Ane Gade, program for 2026 ikke set.",
+    "kilde": "https://www.comwell.com/en/packages/new-years-event-at-comwell-hvide-hus-aalborg"
+   },
+   "nytaarsdag": {
+    "tekst": "Strandtur ved Asaa eller Sæby. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 49 m² med trådløst internet. Sover på sovesofa i stuen. Ejeren bor på grunden. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Sol og Strand 43-1017, Åleje 4, Asaa",
+      "url": "https://www.sologstrand.dk/hus/43-1017",
+      "aabent_29_31_dec": "hele døgnet",
+      "pris": "i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Kattegat strand og Asaa havn",
+     "tekst": "600 m til havet ifølge udbyderen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/43-1017"
+    },
+    {
+     "navn": "Aalborg nytårsaften",
+     "tekst": "Fyrværkeri over byen og barer.",
+     "pris": "ikke tjekket",
+     "aabent": "31.12",
+     "url": "https://www.comwell.com/en/packages/new-years-event-at-comwell-hvide-hus-aalborg"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 43-1017, Asaa",
+     "url": "https://www.sologstrand.dk/hus/43-1017",
+     "booking_url": "https://www.sologstrand.dk/hus/43-1017?arrivalDate=2026-12-30&departureDate=2027-01-02&guests=2,0,0,0",
+     "vaerelse": "Lejlighed til 2, 49 m², sovesofa (dobbelt) i stuen",
+     "naetter": "30.12-2.1",
+     "pris_total": 4810,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 4810,
+     "ledighed": "ledig ankomst 27.12, 28.12, 29.12 og 30.12 med hjemrejse 2.1 eller 3.1 på udbyderens kalender, tjek 29.11 kl. 12.16. Pris for 30.12 til 2.1 set kl. 12.18",
+     "tjekket": "2026-11-29T12:18:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 98 28 31 11",
+     "note": "Leje 3.361 kr. + forventet strøm og vand 205 + rengøring 914 (valgfri) + linned 2 x 165 = 4.810 kr. Gør I selv rent og har eget linned, 3.566 kr. hals@sologstrand.dk."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Asaa, Aalborg og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1417,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Parkering ved boligen ifølge udbyderen. Parkering i Aalborg ikke tjekket."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 3114,
+   "regnestykke": "(4.810 kr. bolig med rengøring og linned + 1.417 kr. bil) / 2 = 3.114 kr. pr. person. Uden valgfri rengøring og med eget linned = 2.492 kr. pr. person.",
+   "hvorfor_billigt": "Ikke usædvanligt billigt. Almindelig nytårspris hos Sol og Strand.",
+   "normalpris_pr_person_dkk": null,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Asaa",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 4 t 45 (anslået)",
+     "km": 455,
+     "hvorfor": "egen lejlighed ved Kattegat"
+    },
+    {
+     "sted": "Aalborg nytårsaften",
+     "naetter": "31.12 aften",
+     "koretid_fra_forrige": "ca. 40 min (anslået)",
+     "km": 42,
+     "hvorfor": "fyrværkeri og barer"
+    }
+   ],
+   "ro": 5,
+   "ro_tekst": "Egen lejlighed med trådløst internet ifølge udbyderen, men sovesofa i stuen og ejeren bor på grunden. Bord og hastighed ikke oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 994,
+    "braendstof_dkk": 1007,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Asaa ca. 455 km hver vej plus Aalborg nytårsaften tur/retur ca. 84 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Ledig på alle nytårsdatoer",
+    "Aalborg inden for 45 minutter"
+   ],
+   "ulemper": [
+    "Over 2.000 kr. pr. person",
+    "Sovesofa i stuen, intet separat arbejdsrum"
+   ],
+   "vurdering": 5
+  },
+  {
+   "id": "rt3-jylland-agger-sos",
+   "titel": "Agger i Nationalpark Thy med tre soveværelser og fælles indendørs pool (lidt dyrere)",
+   "land": "DK",
+   "by": "Agger",
+   "lat": 56.778,
+   "lon": 8.26,
+   "type": "hytte",
+   "pitch": "Renoveret lejlighed mellem Vesterhavet og Limfjorden, hvor et soveværelse kan blive kontor, og Agger Tange ligger lige ved.",
+   "nytaar": {
+    "tekst": "Ingen nytårsfest eller fyrværkeri for 2026 fundet i Thisted (ca. 35 min) eller Agger. Ikke bekræftet.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Vinterbad i Vesterhavet eller tur på Agger Tange. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 60 m² med 3 soveværelser, trådløst internet, renoveret 2022 og fælles indendørs pool i feriecentret. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Sol og Strand 18-3139, Agger Havn Feriecenter 60",
+      "url": "https://www.sologstrand.dk/hus/18-3139",
+      "aabent_29_31_dec": "hele døgnet",
+      "pris": "i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Agger Tange og Nationalpark Thy",
+     "tekst": "Fugleliv ved tangen, Flade Sø og hvid sandstrand ifølge udbyderen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/18-3139"
+    },
+    {
+     "navn": "Fælles indendørs swimmingpool",
+     "tekst": "I feriecentret ifølge udbyderen.",
+     "pris": "ikke oplyst",
+     "aabent": "ikke set",
+     "url": "https://www.sologstrand.dk/hus/18-3139"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 18-3139, Agger",
+     "url": "https://www.sologstrand.dk/hus/18-3139",
+     "booking_url": "https://www.sologstrand.dk/hus/18-3139?arrivalDate=2026-12-29&departureDate=2027-01-02&guests=2,0,0,0",
+     "vaerelse": "Lejlighed 60 m², 3 soveværelser, 5 sovepladser",
+     "naetter": "29.12-2.1",
+     "pris_total": 5628,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 5628,
+     "ledighed": "ledig ankomst 28.12 (5 n), 29.12 (3 eller 4 n) og 30.12 (3 eller 4 n) på udbyderens kalender, tjek 29.11 kl. 12.16. Pris for 29.12 til 2.1 set kl. 12.19",
+     "tjekket": "2026-11-29T12:19:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 97 93 82 33",
+     "note": "Leje 4.936 kr. minus rabat 454 = 4.482 kr. + forventet strøm og vand 232 + rengøring 914 (valgfri) = 5.628 kr. Linnedpakke tilbydes ikke online, medbring eget. klitmoeller@sologstrand.dk."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Agger, Thisted og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1336,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Parkering ved boligen ifølge udbyderen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 3482,
+   "regnestykke": "(5.628 kr. bolig 4 nætter med rengøring + 1.336 kr. bil) / 2 = 3.482 kr. pr. person. Uden valgfri rengøring = 3.025 kr. pr. person.",
+   "hvorfor_billigt": "Udbyderen trækker 454 kr. fra lejen for perioden (ca. 9 procent). Ellers almindelig pris.",
+   "normalpris_pr_person_dkk": 3709,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Agger",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "ca. 4 t 30 (anslået)",
+     "km": 420,
+     "hvorfor": "arbejde med eget kontorværelse, nationalpark"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Egen renoveret lejlighed med 3 soveværelser, så et kan bruges som kontor, og trådløst internet ifølge udbyderen. Bord og hastighed ikke oplyst. Ligger i et feriecenter.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 914,
+    "braendstof_dkk": 926,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Agger ca. 420 km hver vej via Oddesund plus Thisted tur/retur ca. 74 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Plads til at arbejde i hvert sit rum",
+    "Nationalpark Thy og Vesterhavet"
+   ],
+   "ulemper": [
+    "Langt over 2.000 kr. pr. person",
+    "Intet bekræftet nytårsliv inden for 45 minutter"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-jylland-hals-sos",
+   "titel": "Bisnap ved Hals i nyrenoveret sommerhus og Aalborg nytårsaften (lidt dyrere)",
+   "land": "DK",
+   "by": "Hals",
+   "lat": 57.029,
+   "lon": 10.343,
+   "type": "hytte",
+   "pitch": "Eget hus renoveret i 2026 på stor grund ved Kattegat med Aalborgs nytår 35 minutter væk.",
+   "nytaar": {
+    "tekst": "Aalborg ligger ca. 35 minutter væk. Comwell Hvide Hus' program for 31.12.2026 lover udsigt til fyrværkeriet over Aalborg (udsolgt). Program for byens barer 2026 ikke set.",
+    "kilde": "https://www.comwell.com/en/packages/new-years-event-at-comwell-hvide-hus-aalborg"
+   },
+   "nytaarsdag": {
+    "tekst": "Strandtur ved Kattegat. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Eget hus på 64 m², 2 soveværelser, trådløst internet, varmepumpe og 1.277 m² have. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Sol og Strand 44-1288, Knudshoved 14, Hals",
+      "url": "https://www.sologstrand.dk/hus/44-1288",
+      "aabent_29_31_dec": "hele døgnet",
+      "pris": "i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Kattegat ved Bisnap",
+     "tekst": "1.150 m til havet ifølge udbyderen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/44-1288"
+    },
+    {
+     "navn": "Aalborg nytårsaften",
+     "tekst": "Fyrværkeri over byen.",
+     "pris": "ikke tjekket",
+     "aabent": "31.12",
+     "url": "https://www.comwell.com/en/packages/new-years-event-at-comwell-hvide-hus-aalborg"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 44-1288, Bisnap ved Hals",
+     "url": "https://www.sologstrand.dk/hus/44-1288",
+     "booking_url": "https://www.sologstrand.dk/hus/44-1288?arrivalDate=2026-12-30&departureDate=2027-01-02&guests=2,0,0,0",
+     "vaerelse": "Sommerhus 64 m², 2 soveværelser",
+     "naetter": "30.12-2.1",
+     "pris_total": 6384,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 6384,
+     "ledighed": "ledig ankomst 27.12, 28.12, 29.12 og 30.12 med hjemrejse 2.1 eller 3.1 på udbyderens kalender, tjek 29.11 kl. 12.16. Pris for 30.12 til 2.1 set kl. 12.23",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 98 28 31 11",
+     "note": "Leje 4.989 kr. + forventet strøm og vand 151 + rengøring 914 (valgfri) + linned 2 x 165 = 6.384 kr. 29.12 til 2.1 koster 5.294 kr. i leje. hals@sologstrand.dk."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Hals, Aalborg og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1389,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Parkering ved huset ifølge udbyderen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 3886,
+   "regnestykke": "(6.384 kr. hus med rengøring og linned + 1.389 kr. bil) / 2 = 3.886 kr. pr. person. Uden rengøring og med eget linned = 3.264 kr. pr. person.",
+   "hvorfor_billigt": "Ikke usædvanligt billigt. Almindelig nytårspris.",
+   "normalpris_pr_person_dkk": null,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Bisnap ved Hals",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 4 t 45 (anslået)",
+     "km": 445,
+     "hvorfor": "eget hus til at arbejde"
+    },
+    {
+     "sted": "Aalborg nytårsaften",
+     "naetter": "31.12 aften",
+     "koretid_fra_forrige": "ca. 35 min (anslået)",
+     "km": 38,
+     "hvorfor": "fyrværkeri og byliv"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Eget hus renoveret i 2026 med 2 soveværelser, trådløst internet og stor have ifølge udbyderen. Bord og hastighed ikke oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 966,
+    "braendstof_dkk": 979,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Bisnap ved Hals ca. 445 km hver vej plus Aalborg nytårsaften tur/retur ca. 76 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Mest ro af de bekræftede",
+    "Aalborg inden for 45 minutter"
+   ],
+   "ulemper": [
+    "Langt over 2.000 kr. pr. person"
+   ],
+   "vurdering": 5
+  },
+  {
+   "id": "rt3-jylland-romo-sos",
+   "titel": "Rømø i feriecenter med gratis badeland og sauna ved Vadehavet (lidt dyrere)",
+   "land": "DK",
+   "by": "Havneby, Rømø",
+   "lat": 55.088,
+   "lon": 8.548,
+   "type": "hytte",
+   "pitch": "Egen lejlighed på Rømø med fri adgang til feriecentrets pools og sauna, strand og vadehav lige ved.",
+   "nytaar": {
+    "tekst": "Ingen nytårsfest eller fyrværkeri for 2026 fundet på Rømø eller i Tønder. Ikke bekræftet.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Tur på stranden ved Lakolk eller i Vadehavet. Intet arrangement for 1.1.2027 fundet.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 45 m² med 1 soveværelse og trådløst internet i Feriecentret RIM. Køjeseng i entréen. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Sol og Strand 29-2522, Vestergade 235 B, Havneby",
+      "url": "https://www.sologstrand.dk/hus/29-2522",
+      "aabent_29_31_dec": "hele døgnet",
+      "pris": "i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Feriecentret RIM, pools og sauna",
+     "tekst": "Indendørs og udendørs pools, sauna og solarium ifølge udbyderen, gratis badeland for lejere.",
+     "pris": "gratis ifølge udbyderen",
+     "aabent": "ikke set for nytårsdagene",
+     "url": "https://www.sologstrand.dk/hus/29-2522"
+    },
+    {
+     "navn": "Vadehavet og Rømøs vestkyst",
+     "tekst": "1.000 m til havet ifølge udbyderen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/29-2522"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 29-2522, Rømø",
+     "url": "https://www.sologstrand.dk/hus/29-2522",
+     "booking_url": "https://www.sologstrand.dk/hus/29-2522?arrivalDate=2026-12-30&departureDate=2027-01-02&guests=2,0,0,0",
+     "vaerelse": "Lejlighed 45 m², 1 soveværelse med dobbeltseng",
+     "naetter": "30.12-2.1",
+     "pris_total": 4776,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 4776,
+     "ledighed": "ledig 29.12 til 2.1 og 30.12 til 2.1 på udbyderens kalender, tjek 29.11 kl. 12.30. Pris for 30.12 til 2.1 set kl. 12.31",
+     "tjekket": "2026-11-29T12:31:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 74 75 52 75",
+     "note": "Leje 4.007 kr. minus rabat 361 = 3.646 kr. + forventet strøm og vand 228 + rengøring 572 (valgfri) + linned 2 x 165 = 4.776 kr. romo@sologstrand.dk."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Rømø og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1140,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Rømødæmningen er gratis. Parkering ved boligen ifølge udbyderen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2958,
+   "regnestykke": "(4.776 kr. bolig med rengøring og linned + 1.140 kr. bil) / 2 = 2.958 kr. pr. person. Uden rengøring og med eget linned (3.874 kr. + 1.140 kr.) / 2 = 2.507 kr. pr. person.",
+   "hvorfor_billigt": "Udbyderen trækker 361 kr. fra lejen for perioden (ca. 9 procent).",
+   "normalpris_pr_person_dkk": 3138,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Havneby, Rømø",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 3 t 45 (anslået)",
+     "km": 345,
+     "hvorfor": "arbejde, sauna og vadehav"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen lejlighed med soveværelse og trådløst internet ifølge udbyderen, men i et feriecenter ved fælles legeplads. Bord og hastighed ikke oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 720,
+    "braendstof_dkk": 730,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Havneby på Rømø ca. 345 km hver vej plus lokale ture ca. 30 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Gratis pools og sauna for lejere ifølge udbyderen",
+    "Kortest køretid af husene"
+   ],
+   "ulemper": [
+    "Over 2.000 kr. pr. person",
+    "Intet bekræftet nytårsliv",
+    "Feriecenter med legeplads lige uden for"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-jylland-saedding-esbjerg-sos",
+   "titel": "Sædding ved Esbjerg med brændeovn, nytårsbad i Blåvand og Fanø-færgen tæt på (dyrere)",
+   "land": "DK",
+   "by": "Esbjerg",
+   "lat": 55.512,
+   "lon": 8.39,
+   "type": "hytte",
+   "pitch": "Stille sommerhus i udkanten af Esbjerg med Vadehavet 700 m væk, gratis nytårsbad i Blåvand og byen på cykelafstand.",
+   "nytaar": {
+    "tekst": "Gratis nytårsbad torsdag 31.12.2026 kl. 11 ved Hvidbjerg Strand Badebro i Blåvand, ca. 35 minutter væk. Esbjerg by ligger 10 minutter væk, men en nytårsfest for 2026 er ikke fundet.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/blavand-new-years-bath-2026-gdk1140719"
+   },
+   "nytaarsdag": {
+    "tekst": "Færgen til Fanø går fra Esbjerg. Fanø Bad reklamerer med nytårsdukkert, men år og tid står ikke på siden.",
+    "kilde": "https://www.vadehavskysten.com/ribe-esbjerg-fano/ribe-esbjerg-fano/sea-bathing-and-have-new-years-fun-fano-gdk1155154"
+   },
+   "lockin": {
+    "tekst": "Eget hus på 50 m² med 2 soveværelser (det ene i anneks), trådløst internet, brændeovn og varmepumpe i et stille sommerhusområde. Bord og hastighed ikke oplyst.",
+    "steder": [
+     {
+      "navn": "Sol og Strand 27-1081, Ådalen 69, Esbjerg",
+      "url": "https://www.sologstrand.dk/hus/27-1081",
+      "aabent_29_31_dec": "hele døgnet",
+      "pris": "i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsbad i Blåvand",
+     "tekst": "Fælles dukkert i Vesterhavet 31.12.2026 kl. 11.",
+     "pris": "gratis",
+     "aabent": "31.12.2026 kl. 11",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/blavand-new-years-bath-2026-gdk1140719"
+    },
+    {
+     "navn": "Vadehavet og Sædding Strand",
+     "tekst": "700 m til Vadehavet ifølge udbyderen, cykelsti til Esbjerg og Fanø-færgen.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/27-1081"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 27-1081, Sædding Strand",
+     "url": "https://www.sologstrand.dk/hus/27-1081",
+     "booking_url": "https://www.sologstrand.dk/hus/27-1081?arrivalDate=2026-12-30&departureDate=2027-01-02&guests=2,0,0,0",
+     "vaerelse": "Sommerhus 50 m², 2 soveværelser, det ene i anneks",
+     "naetter": "30.12-2.1",
+     "pris_total": 6692,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 6692,
+     "ledighed": "ledig 29.12 til 2.1 og 30.12 til 2.1 på udbyderens kalender, tjek 29.11 kl. 12.30. Pris for 30.12 til 2.1 set kl. 12.31",
+     "tjekket": "2026-11-29T12:31:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 75 27 80 00",
+     "note": "Leje 5.821 kr. minus rabat 542 = 5.279 kr. + forventet strøm og vand 169 + rengøring 914 (valgfri) + linned 2 x 165 = 6.692 kr. blaavand@sologstrand.dk."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Esbjerg, Blåvand og retur",
+     "afgang": "valgfri",
+     "pris_for_to_tur_retur_dkk": 1150,
+     "url": "https://www.storebaelt.dk/priser/",
+     "tjekket": "2026-11-29T12:23:00+01:00",
+     "note": "Parkering ved huset ifølge udbyderen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 3921,
+   "regnestykke": "(6.692 kr. hus med rengøring og linned + 1.150 kr. bil) / 2 = 3.921 kr. pr. person. Uden rengøring og med eget linned (5.448 kr. + 1.150 kr.) / 2 = 3.299 kr. pr. person.",
+   "hvorfor_billigt": "Udbyderen trækker 542 kr. fra lejen for perioden (ca. 9 procent). Ellers ikke billigt.",
+   "normalpris_pr_person_dkk": 4192,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "start"
+    },
+    {
+     "sted": "Sædding ved Esbjerg",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 3 t 30 (anslået)",
+     "km": 320,
+     "hvorfor": "eget hus med brændeovn"
+    },
+    {
+     "sted": "Blåvand, Hvidbjerg Strand",
+     "naetter": "31.12 formiddag",
+     "koretid_fra_forrige": "ca. 35 min (anslået)",
+     "km": 35,
+     "hvorfor": "gratis nytårsbad kl. 11"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus i stille sommerhusområde med 2 soveværelser, så der kan arbejdes hver for sig, og trådløst internet ifølge udbyderen. Bord og hastighed ikke oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 730,
+    "braendstof_dkk": 740,
+    "broer_faerger_dkk": 410,
+    "parkering_dkk": 0,
+    "note": "København til Sædding ved Esbjerg ca. 320 km hver vej plus Blåvand 31.12 tur/retur ca. 70 km og Esbjerg by ca. 20 km. Antaget 6,5 l pr. 100 km og OK blyfri 95 til 15,59 kr. Storebælt 205 kr. hver vej med Bizz eller nummerplade (235 kr. med kort). Km er anslået, ikke målt."
+   },
+   "fordele": [
+    "Bekræftet nytårsbad 2026 inden for 45 minutter",
+    "Esbjerg og Fanø tæt på"
+   ],
+   "ulemper": [
+    "Langt over 2.000 kr. pr. person",
+    "Nytårsfest i Esbjerg ikke fundet"
+   ],
+   "vurdering": 5
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Danhostel Henne Strand",
+   "grund": "Ingen ledige værelser online 30.12 til 2.1 ved tjek 29.11 kl. 12.21. Ring +45 52 19 14 18 eller +45 28 90 82 97."
+  },
+  {
+   "navn": "Danhostel Sæby",
+   "grund": "Ingen ledige værelser online 30.12 til 2.1 ved tjek kl. 12.22. Ring 98 46 36 50."
+  },
+  {
+   "navn": "Sol og Strand i Klitmøller og Vorupør",
+   "grund": "Af 232 huse i Klitmøller, Vorupør og Agger var kun husene i Agger ledige med fri ankomst over nytår (kalendere læst kl. 12.16)."
+  },
+  {
+   "navn": "Sol og Strand 60-0403 ved Mossø (Alken)",
+   "grund": "Ledig, men 7.088 kr. i leje for 29.12 til 2.1 plus forbrug 407 kr. Ca. 4.200 kr. pr. person med bil. For dyrt."
+  },
+  {
+   "navn": "Sol og Strand 48-7121 ved Hals",
+   "grund": "Ledig, men 6.261 kr. i leje for 30.12 til 2.1 efter rabat. For dyrt."
+  },
+  {
+   "navn": "Sol og Strand 53-2152 i Knebel, Mols Bjerge",
+   "grund": "Stråtækt bindingsværkshus på 115 m² med brændeovn og internet, ledigt på alle nytårsdatoer på kalenderen, men prisen kunne ikke hentes. Ring +45 86 36 12 76."
+  },
+  {
+   "navn": "Danwest 4507 i Stauning",
+   "grund": "Ledig 28.12, 29.12 og 30.12 til 2.1, men 4.845 kr. plus strøm, rengøring 870 og linned. Ca. 3.500 kr. pr. person med bil, og intet nytårsliv fundet."
+  },
+  {
+   "navn": "Skagen og Sæby via SJ Feriehusudlejnings portal",
+   "grund": "Portalen viser fx et værelse i Skagen til 3.278 kr. for 29.12 til 2.1, men udlejerens egen side er ikke fundet. Ikke bekræftet på egen side."
+  },
+  {
+   "navn": "Sol og Strand 25-5284 Vejers Strand, 28-5721 Fanø Bad og 44-0570 Hou",
+   "grund": "Kalenderne tillod kun ankomst fra 28.12 med 5 eller 6 nætter, og siden tog ikke imod 28.12 til 2.1 ved tjek kl. 12.29. Ledighed for en konkret periode ikke bekræftet."
+  },
+  {
+   "navn": "Sol og Strand på Rømø, i Blåvand og Vejers",
+   "grund": "Af 1.178 huse var kun 2 ledige med ankomst 29.12 eller 30.12 (kalendere læst kl. 12.28 til 12.31). De to er taget med."
+  },
+  {
+   "navn": "Feriepartner og DanCenter",
+   "grund": "Feriepartners robots.txt forbyder sider med datoer, og DanCenters forbyder kalender og pris. Ikke læst."
+  }
+ ],
+ "unge_siger": []
+}

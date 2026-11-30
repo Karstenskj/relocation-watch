@@ -2,9 +2,11 @@
 """Kører alle automatiske kilder og opdaterer data.json for ruten til og fra Danmark ved nytår.
 
 Manuelle tilbud (uden `source`-felt) rører vi ikke. Fejler en kilde, beholder vi dens
-gamle opslag og skriver fejlen i loggen, så Karsten kan se at den ikke blev tjekket.
+gamle opslag og skriver fejlen i loggen, så det kan ses, at den ikke blev tjekket.
+Logteksterne er uden kolon.
 """
-import importlib, json, sys, pathlib, time, traceback
+import importlib, json, sys, pathlib, re, time, traceback
+from datetime import datetime
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import common
@@ -18,13 +20,27 @@ SOURCES = ["imoova", "roadsurfer", "driveback", "hertzfreerider", "indiecampers"
 RESIDENTIAL_ONLY = set()
 
 
+def uden_kolon(s):
+    """Tider med punktum og anden tegnsætning med komma. Adresser bevares."""
+    def tekst(s):
+        def tidspunkt(m):
+            t = datetime.fromisoformat(m.group())
+            if t.tzinfo:
+                t = t.astimezone(common.CPH)
+            return f"{t.day}. {common.DA_MONTHS[t.month - 1]}. kl. {t:%H.%M}"
+        s = re.sub(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})?", tidspunkt, s)
+        s = re.sub(r"(\d{1,2}):(\d{2})", r"\1.\2", s)
+        return s.replace(": ", ", ").replace(":", ", ")
+    return "".join(x if i % 2 else tekst(x) for i, x in enumerate(re.split(r"(https?://\S+)", s)))
+
+
 def main():
     path = ROOT / "data.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     w = data["window"]
     now = now_iso()
 
-    # Slukket: efter sidste brugsdag henter vi ingenting mere.
+    # Slukket. Efter sidste brugsdag henter vi ingenting mere.
     if past_cutoff(w):
         if not data.get("stopped"):
             data["stopped"] = {"ts": now, "reason": f"Overvågningen sluttede efter {da(d(w['stopAfter']))}."}
@@ -33,9 +49,9 @@ def main():
                 "så det automatiske tjek er slukket. Siden bliver stående, som den så ud til sidst.")})
             data["updated"] = now
             path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            print("Slukket: sidste brugsdag er passeret. Skrev afsluttende status.")
+            print("Slukket, fordi sidste brugsdag er passeret. Skrev afsluttende status.")
         else:
-            print("Slukket: sidste brugsdag er passeret. Ingenting at gøre.")
+            print("Slukket, fordi sidste brugsdag er passeret. Ingenting at gøre.")
         return 0
 
     data.pop("stopped", None)
@@ -63,9 +79,9 @@ def main():
         except Exception as e:
             if name in RESIDENTIAL_ONLY:
                 skipped.append(mod.LABEL)
-                print(f"{mod.LABEL} sprunget over: afviser denne maskines IP-adresse ({type(e).__name__}).")
+                print(f"{mod.LABEL} sprunget over, fordi den afviser denne maskines IP-adresse ({type(e).__name__}).")
             else:
-                failures.append(f"{mod.LABEL} kunne ikke læses ({type(e).__name__}: {str(e)[:120]})")
+                failures.append(f"{mod.LABEL} kunne ikke læses ({type(e).__name__}, {uden_kolon(str(e)[:120])})")
                 traceback.print_exc()
         # Status på kildekortet
         for s in data.get("sources", []):
@@ -83,7 +99,7 @@ def main():
                                           duplicates=getattr(mod, "LAST_DUPLICATES", 0),
                                           calls=getattr(mod, "LAST_CALLS", None))
 
-    # Sider uden struktureret liste: hold øje med om de ændrer sig.
+    # Sider uden struktureret liste. Hold øje med, om de ændrer sig.
     watch_notes = []
     try:
         from sources import watchpages
@@ -91,7 +107,7 @@ def main():
         data["watch"] = entries
         data["watchState"] = fingerprints
     except Exception as e:
-        print(f"Sideovervågning fejlede ({type(e).__name__}: {str(e)[:100]})")
+        print(f"Sideovervågning fejlede ({type(e).__name__}, {uden_kolon(str(e)[:100])})")
 
     old = {x["id"]: x for x in data["deals"] if x.get("source") in ok_sources}
     kept = [x for x in data["deals"] if x.get("source") not in ok_sources]
@@ -111,8 +127,8 @@ def main():
         if x["fit"] == "nej":
             quiet += 1          # nye opslag uden for vinduet nævnes kun som et tal
             continue
-        tag = ("NYT: " if x["fit"] == "passer" else
-               "uafklaret tilbud fra " if x["fit"] == "ukendt" else "tæt på: ")
+        tag = ("NYT tilbud fra " if x["fit"] == "passer" else
+               "uafklaret tilbud fra " if x["fit"] == "ukendt" else "tilbud tæt på kravene fra ")
         duration = f"{x['days']} dage" if x["days"] is not None else "lejetid ikke bekræftet"
         dates = (f"afhentning {x['availability']['from']} til {x['availability']['to']}"
                  if x["availability"]["from"] and x["availability"]["to"]
@@ -121,12 +137,12 @@ def main():
     if quiet:
         bits.append(f"{quiet} nye opslag, der ikke opfylder kravene")
     for x in changed:
-        bits.append(f"ændret: {x['platform']}: {x['vehicle']}, nu {x['fit']}, "
+        bits.append(f"ændret hos {x['platform']}. {x['vehicle']}, nu {x['fit']}, "
                     f"{x['availability']['from']} til {x['availability']['to']}")
     for x in gone:
-        bits.append(f"væk: {x['platform']}: {x['vehicle']} ({x['route']})")
+        bits.append(f"væk fra {x['platform']}. {x['vehicle']} ({x['route']})")
     bits += watch_notes
-    bits += [f"FEJL: {f}" for f in failures]
+    bits += [f"FEJL. {f}" for f in failures]
     bits += [f"{k} delvist læst ({', '.join(v)})" for k, v in partial.items()]
 
     # Stednavne, som stedlisten ikke kender. De tæller som uden for zonen og kan lægges til senere.
@@ -145,7 +161,7 @@ def main():
         f"{k} {v} med Danmark eller zonen" + (f" ({hidden[k]} flere ikke vist)" if k in hidden else "")
         + (f" og {others[k]} andre" if k in others else "")
         for k, v in counts.items()) + "). ") if counts else "Automatisk tjek. Ingen kilder kunne læses. "
-    summary = head + (" · ".join(bits) if bits else "ingen ændringer.")
+    summary = uden_kolon(head + (" · ".join(bits) if bits else "ingen ændringer."))
 
     log = data.setdefault("log", [])
     if bits or not log or not log[-1]["summary"].startswith("Automatisk tjek"):

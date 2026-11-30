@@ -1,0 +1,1232 @@
+{
+ "tjekket": "2026-11-29T12:22:00+01:00",
+ "konklusion": "Otte hytter og lejligheder i Halland, Västra Götaland og Småland står som ledige på udlejerens egen kalender over nytår. Falkenberg har den bedst dokumenterede arbejdsplads til lav pris, Kungälv har rengøring og sengetøj med og to fyrværkerier tæt på, og Bokenäs er billigst. Alle priser er annoncerede døgn- eller ugepriser, ikke bindende tilbud.",
+ "forudsaetninger": "Ledighed er læst i kalenderdata, som Stugknutens side selv indlejrer. Kode 5 vises som Ledigt, 1 som Bokat og 2 som Ej tillgängligt, kontrolleret med sidens egen søgning med datofilter. Søgningen dækkede alle ledige annoncer med bredbånd i Hallands, Västra Götalands, Jönköpings, Kronobergs og Kalmar län for 29.12 til 2.1 og 30.12 til 2.1, i alt 201 annoncer. 1 SEK = 0,6668 kr. Brændstof 6,5 l pr. 100 km til 15,59 kr. Øresundsbroen 470 kr. ud og 480 kr. hjem. Afstande og køretider er skøn.",
+ "muligheder": [
+  {
+   "id": "rt3-kungalv-venaberg",
+   "titel": "Kungälv, stille skovhytte med fyrværkeri ved Bohus fästning",
+   "land": "SE",
+   "by": "Kungälv (Ytterby)",
+   "lat": 57.874,
+   "lon": 11.851,
+   "type": "hytte",
+   "pitch": "Privat hytte i en dal ved et naturreservat, rengøring og sengetøj er med, og to nytårsfyrværkerier ligger tæt på.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Vena Berg ved Ytterby via Øresundsbroen og E6",
+     "naetter": "29.12-02.01",
+     "koretid_fra_forrige": "3 t 45",
+     "km": 325,
+     "hvorfor": "Fire nætter med arbejde i stilheden"
+    },
+    {
+     "sted": "Bohus fästning i Kungälv",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 15",
+     "km": 10,
+     "hvorfor": "Fyrværkeri kl. 16.30. Alternativt GP's fyrværkeri i Göteborg kl. 17"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "3 t 45",
+     "km": 325,
+     "hvorfor": "Lokal kørsel 100 km er medregnet"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Hel privat hytte på 70 m² i en dal ved et naturreservat. Annoncen skriver \"Ingen trafik, inget buller, bara naturens ljud\" og WIFI. Separate soverum er afkrydset. Bord og internethastighed er ikke beskrevet.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 750,
+    "braendstof_dkk": 760.01,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 325 km hver vej plus 100 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt. Gennemkørsel af Göteborg på hverdage kan udløse trængselsskat, som ikke er regnet med."
+   },
+   "hvorfor_billigt": "Ny udlejer siden sommeren 2026. Lavsæsonpris 900 SEK pr. døgn med rengøring, rent sengetøj og håndklæder inkluderet. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Göteborgs officielle decemberguide for 2026 angiver fyrværkeri ved Bohus fästning i Kungälv kl. 16.30 og GP's fyrværkeri over älven i Göteborg kl. 17. Bohus fästning er ca. 15 minutters kørsel fra hytten (skøn), Göteborg ca. 40 minutter ifølge annoncen.",
+    "kilde": "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december",
+    "tjekket": "2026-11-29T12:15:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet. Vedfyret badetønde ved hytten kan bestilles for 200 SEK.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/42840"
+   },
+   "lockin": {
+    "tekst": "Arbejde i hytten. Stilheden er godt beskrevet, men bord og internethastighed skal bekræftes hos udlejer.",
+    "steder": [
+     {
+      "navn": "Hytten Vena Berg",
+      "url": "https://www.stugknuten.com/sv/stuga/42840",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Vedfyret badetønde",
+     "tekst": "Annoncen tilbyder badetønde efter aftale.",
+     "pris": "200 SEK",
+     "aabent": "Efter aftale med udlejer",
+     "url": "https://www.stugknuten.com/sv/stuga/42840"
+    },
+    {
+     "navn": "Naturreservat og hav",
+     "tekst": "Naturreservat ved hytten og 15 minutter til havet ifølge annoncen. Marstrand ligger i nærheden.",
+     "pris": "Gratis",
+     "aabent": "Egen tur i dagslys",
+     "url": "https://www.stugknuten.com/sv/stuga/42840"
+    },
+    {
+     "navn": "Nytårsfyrværkeri ved Bohus fästning",
+     "tekst": "Start kl. 16.30 ifølge Göteborgs officielle guide.",
+     "pris": "Gratis at se",
+     "aabent": "31.12 kl. 16.30",
+     "url": "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Stuga Vena Berg, annonce 42840",
+     "url": "https://www.stugknuten.com/sv/stuga/42840",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/42840",
+     "vaerelse": "Hel hytte på 70 m² til 2 til 4 gæster. Separate soverum afkrydset. Sengene er redt ved ankomst",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": 3600,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2400.48,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Lavsæson 900 SEK og højsæson 1.800 SEK pr. døgn. Hvilken sats der gælder over nytår, står ikke i annoncen, så beløbet er et overslag. Rengøring, sengetøj og håndklæder indgår. Bookes som forespørgsel via Stugknuten. Ingen formular udfyldt."
+    },
+    {
+     "navn": "Stuga Vena Berg, annonce 42840",
+     "url": "https://www.stugknuten.com/sv/stuga/42840",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/42840",
+     "vaerelse": "Som ovenfor",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 2700,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1800.36,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Overslag med lavsæsonprisen 900 SEK pr. døgn."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Ytterby og retur med lokale ture",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1710.01,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "750 km i alt. Brændstof 760 kr. og bro 950 kr. Delt på to giver det 855 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "4 nætter 29.12 til 2.1 á 900 SEK = 3.600 SEK x 0,6668 = 2.400 kr. plus brændstof 760 kr. og bro 950 kr. = 4.110 kr. for to = 2.055 kr. pr. person. 3 nætter 30.12 til 2.1 giver 1.755 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 2055,
+   "regneeksempel_sats": "900 SEK pr. døgn",
+   "regneeksempel_naetter": 4,
+   "fordele": [
+    "Rengøring, sengetøj og håndklæder er med i prisen",
+    "Meget stille beliggenhed ved naturreservat",
+    "To gratis nytårsfyrværkerier inden for 30 minutter"
+   ],
+   "ulemper": [
+    "Nytårsprisen kan være højsæsonprisen 1.800 SEK pr. døgn",
+    "Bord og internethastighed ikke beskrevet"
+   ],
+   "vurdering": 8,
+   "tjek_selv": "Spørg via Stugknuten om døgnpris over nytår, bord til to og internethastighed.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/42840",
+    "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-falkenberg-skrivebord",
+   "titel": "Falkenberg, lejlighed med skrivebord og 1 Gb netstik",
+   "land": "SE",
+   "by": "Falkenberg",
+   "lat": 56.907,
+   "lon": 12.486,
+   "type": "hytte",
+   "pitch": "Fritliggende lejlighed med skrivebord til arbejde og kablet net, tæt på Skrea strand og 40 minutter fra fyrværkeriet i Tylösand.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 29.12 til 4.1 på udlejerens kalender, 26.12 til 28.12 står Bokat (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Falkenberg via Øresundsbroen og E6",
+     "naetter": "29.12-02.01",
+     "koretid_fra_forrige": "2 t 45",
+     "km": 235,
+     "hvorfor": "Fire nætter med skrivebord, netstik og strand"
+    },
+    {
+     "sted": "Tylösand ved Halmstad",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 40",
+     "km": 45,
+     "hvorfor": "Fyrværkeri ved midnat. Retur 45 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "2 t 45",
+     "km": 235,
+     "hvorfor": "Lokal kørsel 100 km er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Fritliggende lejlighed på 62 m² på en rolig gade 400 m fra centrum. Fotobeskrivelserne siger \"Skrivbord för arbete\" og \"Matplats\". Annoncen nævner Snabbt WiFi og et netværksstik på 1 Gb. Dobbeltseng i soveværelset og sovesofa i stuen, så hver har sit rum.",
+   "oplevelse_score": 5,
+   "bil": {
+    "km_i_alt": 570,
+    "braendstof_dkk": 577.61,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 235 km hver vej plus 100 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt. Dagsplanen for samme tur bruger OSRM's 221 km hver vej og 50 km hver vej til Tylösand, i alt 542 km, ØresundGO til 739 kr. ud og hjem i stedet for 950 kr. ved bommen og mad, i alt 2052 kr. pr. person før parkering i Tylösand."
+   },
+   "hvorfor_billigt": "Lav døgnpris 800 SEK for 1 til 2 personer uden rengøringsgebyr, hvis man selv gør rent. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Hotel Tylösands nytårsprogram 2026/2027 bekræfter fyrværkeri ved midnat og fælles havbad kl. 16. Destination Halmstad nævner Tylösands strand og Galgberget som udsigtssteder. Tylösand er ca. 40 minutters kørsel fra Falkenberg (skøn).",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram",
+    "tjekket": "2026-11-29T12:15:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Leif's Pizzeria i Tylösand holder Stora Pizzadagen 1.1 kl. 12 til 21. Pris ikke set. Ellers gåtur på Skrea strand.",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+   },
+   "lockin": {
+    "tekst": "Skrivebord, spiseplads og kablet net i lejligheden.",
+    "steder": [
+     {
+      "navn": "Lejligheden i Falkenberg",
+      "url": "https://www.stugknuten.com/sv/stuga/6490",
+      "aabent_29_31_dec": "Eget lejemål, ledigt fra 29.12",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Skrea strand",
+     "tekst": "Sandstrand 2,5 km fra lejligheden ifølge annoncen.",
+     "pris": "Gratis",
+     "aabent": "Egen tur i dagslys",
+     "url": "https://www.stugknuten.com/sv/stuga/6490"
+    },
+    {
+     "navn": "Fælles nytårsbad i Tylösand",
+     "tekst": "Programmet angiver fælles havbad 31.12 kl. 16. Adgang uden hotelpakke ikke bekræftet.",
+     "pris": "Ikke set",
+     "aabent": "31.12 kl. 16",
+     "url": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Friliggande boende i centrala Falkenberg, annonce 6490",
+     "url": "https://www.stugknuten.com/sv/stuga/6490",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/6490",
+     "vaerelse": "Dobbeltseng i soveværelse og sovesofa til to i stuen",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": 3200,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2133.76,
+     "ledighed": "ledig 29.12 til 4.1 på udlejerens kalender, 26.12 til 28.12 står Bokat (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 70 590 20 02",
+     "note": "Annoncens tabel med 800 SEK pr. døgn for 1 til 2 personer gjaldt 17.8.2025 til 26.6.2026. Stugknutens lavsæsonfelt står stadig til 800 SEK. Bekræft nytårsprisen. Sengetøj 150 SEK pr. sæt, slutrengøring selv eller 1.000 SEK. Parkering på grunden. Ingen formular udfyldt."
+    },
+    {
+     "navn": "Friliggande boende i centrala Falkenberg, annonce 6490",
+     "url": "https://www.stugknuten.com/sv/stuga/6490",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/6490",
+     "vaerelse": "Som ovenfor",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 2400,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1600.32,
+     "ledighed": "ledig 29.12 til 4.1 på udlejerens kalender, 26.12 til 28.12 står Bokat (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 70 590 20 02",
+     "note": "Overslag med 800 SEK pr. døgn."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Falkenberg og retur med tur til Tylösand",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1527.61,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "570 km i alt. Brændstof 578 kr. og bro 950 kr. Delt på to giver det 764 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "4 nætter 29.12 til 2.1 á 800 SEK plus to sæt sengetøj á 150 SEK = 3.500 SEK x 0,6668 = 2.334 kr. plus brændstof 578 kr. og bro 950 kr. = 3.862 kr. for to = 1.931 kr. pr. person. 3 nætter 30.12 til 2.1 giver 1.664 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1931,
+   "regneeksempel_sats": "800 SEK pr. døgn",
+   "regneeksempel_naetter": 4,
+   "fordele": [
+    "Bedst dokumenterede arbejdsplads i området med skrivebord og 1 Gb netstik",
+    "Billigst at nå blandt de dokumenterede",
+    "Ledig netop 29.12 til 4.1",
+    "Udlejerens telefon står i annoncen"
+   ],
+   "ulemper": [
+    "Bymidte frem for natur",
+    "Prisen for vinteren 2026/2027 står ikke direkte i annoncen",
+    "Sengetøj og rengøring kommer oveni, hvis man ikke selv klarer det"
+   ],
+   "vurdering": 8,
+   "tjek_selv": "Ring +46 70 590 20 02 og bekræft 800 SEK pr. døgn for 29.12 til 2.1.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/6490",
+    "https://www.tylosand.se/paket-nojen/nyarsprogram",
+    "https://www.destinationhalmstad.se/evenemang/fira-nyar-i-halmstad",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-haverdal-1000mbit",
+   "titel": "Haverdal, lejlighed med 1000 Mbit ved stranden nord for Halmstad",
+   "land": "SE",
+   "by": "Haverdal (Halmstad)",
+   "lat": 56.726,
+   "lon": 12.691,
+   "type": "hytte",
+   "pitch": "Egen lejlighed med to soveværelser og oplyst 1000 Mbit, 1 km til stranden og 20 minutter til fyrværkeriet i Tylösand.",
+   "status": "ledig på kalenderen, pris skal aftales",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Haverdal via Øresundsbroen og E6",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "2 t 30",
+     "km": 205,
+     "hvorfor": "Tre nætter eller en hel uge med hurtigt net"
+    },
+    {
+     "sted": "Tylösand",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 20",
+     "km": 25,
+     "hvorfor": "Fyrværkeri ved midnat. Retur 25 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "2 t 30",
+     "km": 205,
+     "hvorfor": "Lokal kørsel 70 km er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Møbleret lejlighed på 60 m² med egen indgang, to soveværelser og internet oplyst til 1000 mbit/s. Fester er ikke tilladt. Bord er ikke nævnt i teksten.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 480,
+    "braendstof_dkk": 486.41,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 205 km hver vej plus 70 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "Lavsæson oktober til marts fra 1.200 SEK pr. døgn eller fra 4.500 SEK pr. uge. Ugeprisen er lavere end fire enkeltnætter. Særpris i ferier kan gælde ifølge annoncen.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Hotel Tylösands nytårsprogram 2026/2027 bekræfter fyrværkeri ved midnat og fælles havbad kl. 16. Tylösand er ca. 20 minutters kørsel (skøn).",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram",
+    "tjekket": "2026-11-29T12:15:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Stora Pizzadagen på Leif's Pizzeria i Tylösand 1.1 kl. 12 til 21. Ellers strandtur i Haverdal.",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+   },
+   "lockin": {
+    "tekst": "To soveværelser og 1000 Mbit giver hver sin arbejdsplads, hvis der er bord nok.",
+    "steder": [
+     {
+      "navn": "Lejligheden i Haverdal",
+      "url": "https://www.stugknuten.com/sv/stuga/44308",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Haverdals strand og naturreservat",
+     "tekst": "Sandstrand ca. 1 km væk og naturreservater i området ifølge annoncen.",
+     "pris": "Gratis",
+     "aabent": "Egen tur i dagslys",
+     "url": "https://www.stugknuten.com/sv/stuga/44308"
+    },
+    {
+     "navn": "Fælles nytårsbad i Tylösand",
+     "tekst": "31.12 kl. 16 ifølge programmet. Adgang uden hotelpakke ikke bekræftet.",
+     "pris": "Ikke set",
+     "aabent": "31.12 kl. 16",
+     "url": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Möblerad lägenhet nära havet i Haverdal, annonce 44308",
+     "url": "https://www.stugknuten.com/sv/stuga/44308",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44308",
+     "vaerelse": "To soveværelser, plads til op til 7",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Lavsæson fra 1.200 SEK pr. døgn og fra 4.500 SEK pr. uge. Udlejer beder om forespørgsel for præcis pris. Rengøring og sengetøj ikke omtalt. To parkeringspladser ved boligen. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Haverdal og retur med tur til Tylösand",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1436.41,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "480 km i alt. Brændstof 486 kr. og bro 950 kr. Delt på to giver det 718 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "3 nætter 30.12 til 2.1 á fra 1.200 SEK = 3.600 SEK x 0,6668 = 2.400 kr. plus brændstof 486 kr. og bro 950 kr. = 3.837 kr. for to = 1.918 kr. pr. person. En uge 27.12 til 3.1 fra 4.500 SEK = 4.500 SEK x 0,6668 = 3.001 kr. plus brændstof 486 kr. og bro 950 kr. = 4.437 kr. for to = 2.219 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1918,
+   "regneeksempel_sats": "fra 1.200 SEK pr. døgn",
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Hurtigste oplyste internet i området, 1000 Mbit",
+    "To soveværelser",
+    "Tæt på strand og Tylösand"
+   ],
+   "ulemper": [
+    "Ingen fast nytårspris, kun fra-priser",
+    "Rengøring og sengetøj ukendt",
+    "Bord ikke beskrevet"
+   ],
+   "vurdering": 7,
+   "tjek_selv": "Send forespørgsel via Stugknuten med datoerne og spørg om ugepris 27.12 til 3.1.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/44308",
+    "https://www.tylosand.se/paket-nojen/nyarsprogram",
+    "https://www.destinationhalmstad.se/evenemang/fira-nyar-i-halmstad",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-orust-henan",
+   "titel": "Orust, hus med eget lillehus og fyrværkeri i Uddevalla",
+   "land": "SE",
+   "by": "Henån (Orust)",
+   "lat": 58.237,
+   "lon": 11.681,
+   "type": "hytte",
+   "pitch": "Bohuslän ved havet med et ekstra lillehus, så hver har sit eget rum, og Uddevallas fyrværkeri kl. 18.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Henån på Orust via Øresundsbroen, E6 og Tjörnbroen",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "4 t 45",
+     "km": 390,
+     "hvorfor": "Mindst tre nætter ifølge annoncen"
+    },
+    {
+     "sted": "Uddevalla centrum",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 40",
+     "km": 35,
+     "hvorfor": "Fyrværkeri fra Kålgårdsberget kl. 18. Retur 35 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "4 t 45",
+     "km": 390,
+     "hvorfor": "Lokal kørsel 80 km er medregnet"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Hus på 75 m² med to soveværelser plus et separat lillehus ved terrassen med eget soveværelse, så man kan arbejde hver for sig. Bredbånd er afkrydset uden hastighed. Bord ikke nævnt. Ligger et stenkast fra Henåns torv.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 860,
+    "braendstof_dkk": 871.48,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 390 km hver vej plus 80 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "Lavsæson 1.000 SEK pr. døgn med sengetøj og håndklæder inkluderet. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Uddevalla kommun og Visit Uddevalla skyder nytårsfyrværkeri af fra Kålgårdsberget 31.12.2026 kl. 18. Kan ses fra flere steder i centrum. Ca. 40 minutters kørsel fra Henån (skøn).",
+    "kilde": "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/",
+    "tjekket": "2026-11-29T12:11:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet. Gåtur til badepladsen Småholmarna, ca. 15 minutter fra huset ifølge annoncen.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/40662"
+   },
+   "lockin": {
+    "tekst": "Arbejde i hovedhuset og lillehuset hver for sig.",
+    "steder": [
+     {
+      "navn": "Huset i Henån",
+      "url": "https://www.stugknuten.com/sv/stuga/40662",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Spabad på terrassen",
+     "tekst": "Annoncen nævner et mindre spabad på terrassen. Vinterbrug ikke bekræftet.",
+     "pris": "Del af lejen",
+     "aabent": "Spørg udlejer",
+     "url": "https://www.stugknuten.com/sv/stuga/40662"
+    },
+    {
+     "navn": "Henåns brygge og Bohusläns kyst",
+     "tekst": "Brygge, café og fiskebutik ved torvet ifølge annoncen.",
+     "pris": "Gratis",
+     "aabent": "Egen tur",
+     "url": "https://www.stugknuten.com/sv/stuga/40662"
+    },
+    {
+     "navn": "Uddevallas nytårsfyrværkeri",
+     "tekst": "Fra Kålgårdsberget kl. 18.",
+     "pris": "Gratis",
+     "aabent": "31.12 kl. 18",
+     "url": "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Mysig stuga med centralt läge nära havet, annonce 40662",
+     "url": "https://www.stugknuten.com/sv/stuga/40662",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/40662",
+     "vaerelse": "Dobbeltseng 160 og seng 120 i hovedhuset, dobbeltseng 160 i lillehuset",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 3000,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2000.4,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Lavsæson 1.000 SEK og højsæson 1.300 SEK pr. døgn, mindst tre døgn. Sæsongrænser ikke angivet, så beløbet er et overslag. Sengetøj og håndklæder indgår. Rengøring ikke omtalt. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Henån og retur med tur til Uddevalla",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1821.48,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "860 km i alt. Brændstof 871 kr. og bro 950 kr. Delt på to giver det 911 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "3 nætter 30.12 til 2.1 á 1.000 SEK = 3.000 SEK x 0,6668 = 2.000 kr. plus brændstof 871 kr. og bro 950 kr. = 3.822 kr. for to = 1.911 kr. pr. person. Fire nætter giver 2.244 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1911,
+   "regneeksempel_sats": "1.000 SEK pr. døgn",
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Hver sit hus at arbejde i",
+    "Sengetøj og håndklæder med",
+    "Bekræftet fyrværkeri i Uddevalla 2026"
+   ],
+   "ulemper": [
+    "Længste køretur, ca. 4 t 45 hver vej",
+    "Internethastighed og bord ikke beskrevet",
+    "Rengøringspris ukendt"
+   ],
+   "vurdering": 7,
+   "tjek_selv": "Spørg via Stugknuten om døgnprisen over nytår, rengøring og internethastighed.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/40662",
+    "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-bokenas-gaststuga",
+   "titel": "Bokenäs, billig gæstehytte ved Gullmarsfjorden og fyrværkeri i Uddevalla",
+   "land": "SE",
+   "by": "Bokenäs (Uddevalla)",
+   "lat": 58.344,
+   "lon": 11.657,
+   "type": "hytte",
+   "pitch": "Den billigste ledige hytte i området til 600 SEK pr. døgn, med pålideligt internet og Bohusläns kyst lige ved.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 27.12 til 4.1 på udlejerens kalender, 26.12 står Ej tillgängligt (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Bokenäs via Øresundsbroen og E6",
+     "naetter": "29.12-02.01",
+     "koretid_fra_forrige": "4 t 30",
+     "km": 415,
+     "hvorfor": "Fire billige nætter på landet"
+    },
+    {
+     "sted": "Uddevalla centrum",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 25",
+     "km": 25,
+     "hvorfor": "Fyrværkeri fra Kålgårdsberget kl. 18. Retur 25 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "4 t 30",
+     "km": 415,
+     "hvorfor": "Lokal kørsel 70 km er medregnet"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Hel gæstehytte på 30 m² på landet. Annoncen lover \"pålitlig internetanslutning\", fuldt udstyret køkken og aircondition. To sovepladser og intet separat soveværelse afkrydset. Bord ikke nævnt.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 900,
+    "braendstof_dkk": 912.01,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 415 km hver vej plus 70 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "Lavsæson 600 SEK pr. døgn, den laveste døgnpris blandt ledige hytter med bredbånd i området. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Uddevalla kommun og Visit Uddevalla skyder nytårsfyrværkeri af fra Kålgårdsberget 31.12.2026 kl. 18. Ca. 25 minutters kørsel (skøn).",
+    "kilde": "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/",
+    "tjekket": "2026-11-29T12:11:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet. Udflugt til Lysekil eller Skaftö, som annoncen nævner.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/38691"
+   },
+   "lockin": {
+    "tekst": "Lille hytte med pålideligt internet. Kun ét rum, så de arbejder side om side.",
+    "steder": [
+     {
+      "navn": "Gæstehytten i Bokenäs",
+      "url": "https://www.stugknuten.com/sv/stuga/38691",
+      "aabent_29_31_dec": "Eget lejemål, ledigt fra 27.12",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Lysekil, Skaftö og Gullmarsfjorden",
+     "tekst": "Nævnt i annoncen som nære udflugtsmål.",
+     "pris": "Gratis",
+     "aabent": "Egen tur i dagslys",
+     "url": "https://www.stugknuten.com/sv/stuga/38691"
+    },
+    {
+     "navn": "Uddevallas nytårsfyrværkeri",
+     "tekst": "Fra Kålgårdsberget kl. 18.",
+     "pris": "Gratis",
+     "aabent": "31.12 kl. 18",
+     "url": "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Mysig lantlig gäststuga, annonce 38691",
+     "url": "https://www.stugknuten.com/sv/stuga/38691",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/38691",
+     "vaerelse": "To sovepladser i én hytte på 30 m²",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": 2400,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1600.32,
+     "ledighed": "ledig 27.12 til 4.1 på udlejerens kalender, 26.12 står Ej tillgängligt (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Lavsæson 600 SEK og højsæson 1.200 SEK pr. døgn uden angivne sæsongrænser, så beløbet er et overslag. Rengøring og sengetøj ikke omtalt. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Bokenäs og retur med tur til Uddevalla",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1862.01,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "900 km i alt. Brændstof 912 kr. og bro 950 kr. Delt på to giver det 931 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "4 nætter 29.12 til 2.1 á 600 SEK = 2.400 SEK x 0,6668 = 1.600 kr. plus brændstof 912 kr. og bro 950 kr. = 3.462 kr. for to = 1.731 kr. pr. person. 3 nætter 30.12 til 2.1 giver 1.531 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1731,
+   "regneeksempel_sats": "600 SEK pr. døgn",
+   "regneeksempel_naetter": 4,
+   "fordele": [
+    "Billigst af alle fund",
+    "Pålideligt internet lovet i annoncen",
+    "Bekræftet fyrværkeri i Uddevalla 2026"
+   ],
+   "ulemper": [
+    "Kun 30 m² og ét rum",
+    "Lang køretur",
+    "Rengøring og sengetøj ukendt"
+   ],
+   "vurdering": 7,
+   "tjek_selv": "Spørg via Stugknuten om døgnprisen over nytår, hastighed og om der er bord til to.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/38691",
+    "https://www.vastsverige.com/uddevalla/evenemang/nyarsfyrverkerier/",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-granarp-fiber",
+   "titel": "Granarpssjön, nyrenoveret hytte med fiber og robåd",
+   "land": "SE",
+   "by": "Granarp (Jönköping)",
+   "lat": 57.659,
+   "lon": 14.134,
+   "type": "hytte",
+   "pitch": "Afløser for den optagne bjælkehytte ved samme sø, med to soveværelser, fiber og 15 km til Jönköping.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Granarpssjön via Øresundsbroen, Helsingborg og E4",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 370,
+     "hvorfor": "Tre nætter ved søen"
+    },
+    {
+     "sted": "Jönköping",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 20",
+     "km": 15,
+     "hvorfor": "Nytårsmiddag på NÒR som tilvalg. Retur 15 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 370,
+     "hvorfor": "Lokal kørsel 40 km er medregnet"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Nyrenoveret hytte på 55 m² med to soveværelser ved den rolige Granarpssjön. Annoncen nævner \"Smart Tv med fiber\", så der er fiber, men hastigheden er ikke oplyst. Bord ikke nævnt.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 780,
+    "braendstof_dkk": 790.41,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 370 km hver vej plus 40 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "Lavsæson 950 SEK pr. døgn, og rengøring og sengetøj er frivillige tilvalg. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "NÒR Jönköping har nytårsmenu til indgangen til 2027, fem retter til 1.295 SEK pr. person. Intet gratis offentligt fyrværkeri i Jönköping bekræftet for 2026.",
+    "kilde": "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor",
+    "tjekket": "2026-11-29T12:22:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Robåd ved søen 200 m fra hytten og badestrand ved Tahesjön 2 km væk ifølge annoncen.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/44386"
+   },
+   "lockin": {
+    "tekst": "To soveværelser og fiber. Bord skal bekræftes.",
+    "steder": [
+     {
+      "navn": "Hytten ved Granarpssjön",
+      "url": "https://www.stugknuten.com/sv/stuga/44386",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Granarpssjön med egen robåd",
+     "tekst": "Søen ligger ca. 200 m fra hytten ifølge annoncen.",
+     "pris": "Del af lejen",
+     "aabent": "Efter vejr",
+     "url": "https://www.stugknuten.com/sv/stuga/44386"
+    },
+    {
+     "navn": "Nytårsmiddag på NÒR",
+     "tekst": "Fem retter og otte serveringer.",
+     "pris": "1.295 SEK pr. person",
+     "aabent": "31.12, tid ikke set",
+     "url": "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Nyrenoverad stuga vid lugna Granarpssjön, annonce 44386",
+     "url": "https://www.stugknuten.com/sv/stuga/44386",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44386",
+     "vaerelse": "Dobbeltseng 180 i ét soveværelse og tre køjesenge i det andet",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 2850,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1900.38,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.21 dansk tid)",
+     "tjekket": "2026-11-29T12:21:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Lavsæson 950 SEK og højsæson 1.700 SEK pr. døgn uden angivne sæsongrænser, så beløbet er et overslag. Sengetøj 200 SEK pr. person, rengøring 600 SEK ved 1 til 3 døgn og 1.200 SEK ved 4 til 7 døgn. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Granarp og retur med tur til Jönköping",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1740.41,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "780 km i alt. Brændstof 790 kr. og bro 950 kr. Delt på to giver det 870 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "3 nætter 30.12 til 2.1 á 950 SEK med eget sengetøj og egen rengøring = 2.850 SEK x 0,6668 = 1.900 kr. plus brændstof 790 kr. og bro 950 kr. = 3.641 kr. for to = 1.820 kr. pr. person. Med lejet sengetøj 400 SEK og rengøring 600 SEK bliver det 2.154 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1820,
+   "regneeksempel_sats": "950 SEK pr. døgn",
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Fiber og to soveværelser",
+    "Ledig hele nytåret, modsat bjælkehytten ved samme sø",
+    "Sø og robåd ved hytten"
+   ],
+   "ulemper": [
+    "Ingen bekræftet gratis nytårsfest i Jönköping",
+    "Nytårsmiddagen er dyr"
+   ],
+   "vurdering": 6,
+   "tjek_selv": "Spørg via Stugknuten om døgnprisen over nytår og om bord til to.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/44386",
+    "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-jonsered-lejlighed",
+   "titel": "Jonsered, lejlighed i skovkanten 20 minutter fra Göteborgs fyrværkeri",
+   "land": "SE",
+   "by": "Jonsered (Partille)",
+   "lat": 57.735,
+   "lon": 12.192,
+   "type": "hytte",
+   "pitch": "Nyopført lejlighed med skov omkring og kort vej til GP's fyrværkeri over älven kl. 17.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.22 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Jonsered via Øresundsbroen og E6",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "3 t 45",
+     "km": 320,
+     "hvorfor": "Tre nætter tæt på storbyen"
+    },
+    {
+     "sted": "Göteborg, kajen ved Operaen",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 20",
+     "km": 15,
+     "hvorfor": "GP's fyrværkeri kl. 17. Retur 15 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "3 t 45",
+     "km": 320,
+     "hvorfor": "Lokal kørsel 40 km er medregnet"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Lejlighed på 75 m² på første sal over udlejers garage, med skov og natur ved huset. To enkeltsenge og en dobbeltseng. Wifi er angivet uden hastighed. Bord ikke nævnt.",
+   "oplevelse_score": 5,
+   "bil": {
+    "km_i_alt": 680,
+    "braendstof_dkk": 689.08,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 320 km hver vej plus 40 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "Lavsæson oktober til april 6.500 SEK pr. uge eller 1.100 SEK pr. døgn. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Göteborgs officielle decemberguide for 2026 angiver GP's fyrværkeri over älven kl. 17. Kajerne mellem GöteborgsOperan og Stenpiren er klassiske udsigtssteder. Ca. 20 minutters kørsel (skøn).",
+    "kilde": "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december",
+    "tjekket": "2026-11-29T12:15:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet. Gåtur i skoven ved huset.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/44143"
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed med wifi. Bord skal bekræftes.",
+    "steder": [
+     {
+      "navn": "Lejligheden i Jonsered",
+      "url": "https://www.stugknuten.com/sv/stuga/44143",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "GP's nytårsfyrværkeri",
+     "tekst": "Over älven kl. 17.",
+     "pris": "Gratis",
+     "aabent": "31.12 kl. 17",
+     "url": "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Nybyggd lägenhet, annonce 44143",
+     "url": "https://www.stugknuten.com/sv/stuga/44143",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44143",
+     "vaerelse": "To enkeltsenge og en dobbeltseng",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 3300,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2200.44,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.22 dansk tid)",
+     "tjekket": "2026-11-29T12:22:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Annoncen angiver lavsæson oktober til april 6.500 SEK pr. uge og 1.100 SEK pr. døgn i prisfeltet. Rengøring og sengetøj ikke omtalt. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Jonsered og retur med tur til Göteborg",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1639.08,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "680 km i alt. Brændstof 689 kr. og bro 950 kr. Delt på to giver det 820 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "3 nætter 30.12 til 2.1 á 1.100 SEK = 3.300 SEK x 0,6668 = 2.200 kr. plus brændstof 689 kr. og bro 950 kr. = 3.840 kr. for to = 1.920 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 1920,
+   "regneeksempel_sats": "1.100 SEK pr. døgn",
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Kortest vej til storbyens nytår",
+    "Plads og senge nok til hver sin seng"
+   ],
+   "ulemper": [
+    "Ingen beskrevet arbejdsplads eller hastighed",
+    "Mindre natur og oplevelse end de andre"
+   ],
+   "vurdering": 6,
+   "tjek_selv": "Spørg via Stugknuten om døgnpris, bord og internethastighed.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/44143",
+    "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  },
+  {
+   "id": "rt3-timmernabben-arbejdsrum",
+   "titel": "Timmernabben, vinterhus ved Østersøen med arbejdsrum og sauna (lidt dyrere)",
+   "land": "SE",
+   "by": "Timmernabben (Mönsterås)",
+   "lat": 56.956,
+   "lon": 16.451,
+   "type": "hytte",
+   "pitch": "Det bedste arbejdssted i området med eget arbejdsværelse, sauna og havet 100 m væk, men kun hele uger og intet bekræftet nytårsliv.",
+   "status": "ledig på kalenderen",
+   "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.22 dansk tid)",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Timmernabben via Øresundsbroen og E22",
+     "naetter": "26.12-02.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 355,
+     "hvorfor": "Skiftedag lørdag, så en hel uge"
+    },
+    {
+     "sted": "Kalmar",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 35",
+     "km": 40,
+     "hvorfor": "Nærmeste by. Nytårsarrangement ikke bekræftet. Retur 40 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 355,
+     "hvorfor": "Lokal kørsel 80 km er medregnet"
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Vinterisoleret hus på 80 m², ca. 100 m fra Østersøen, med \"ett arbetsrum med skrivbord\", to soveværelser, bredbånd og varmepumpe. Hastighed ikke oplyst.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 790,
+    "braendstof_dkk": 800.55,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": 0,
+    "note": "Planlægningsskøn 355 km hver vej plus 80 km lokal kørsel. 6,5 l pr. 100 km og 15,59 kr. pr. liter. Øresundsbroen 470 kr. ud og 480 kr. hjem i betalingsanlægget. Online billet kan være billigere. Parkering ved boligen er gratis ifølge annoncen eller ikke omtalt."
+   },
+   "hvorfor_billigt": "4.500 SEK for en hel vinteruge inklusive bookinggebyr er lavt for et helt hus ved havet. Ingen særlig nytårsrabat dokumenteret.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Ikke bekræftet. Intet nytårsarrangement for 2026 fundet på kalmar.com's evenemangsside, og Kalmar ligger ca. 40 km væk.",
+    "kilde": "https://kalmar.com/kalmar/evenemang",
+    "tjekket": "2026-11-29T12:14:00+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Egen sauna og havbad fra stranden 100 m væk. Kajak til to og cykler følger med huset.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/23884"
+   },
+   "lockin": {
+    "tekst": "Eget arbejdsværelse med skrivebord plus spisebord i køkkenet.",
+    "steder": [
+     {
+      "navn": "Huset i Timmernabben",
+      "url": "https://www.stugknuten.com/sv/stuga/23884",
+      "aabent_29_31_dec": "Eget lejemål, ledigt på kalenderen",
+      "pris": "Del af lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna og vinterbad",
+     "tekst": "Bastu i huset og Østersøen ca. 100 m væk.",
+     "pris": "Del af lejen",
+     "aabent": "Hele opholdet",
+     "url": "https://www.stugknuten.com/sv/stuga/23884"
+    },
+    {
+     "navn": "Kajak og cykler",
+     "tekst": "Kajak til to med veste og cykler til fire voksne.",
+     "pris": "Del af lejen",
+     "aabent": "Efter vejr",
+     "url": "https://www.stugknuten.com/sv/stuga/23884"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Strandnära boende i Timmernabben, annonce 23884",
+     "url": "https://www.stugknuten.com/sv/stuga/23884",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/23884",
+     "vaerelse": "To soveværelser plus arbejdsværelse",
+     "naetter": "26.12.2026-02.01.2027",
+     "pris_total": 4500,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 3000.6,
+     "ledighed": "ledig 26.12 til 4.1 på udlejerens kalender (tjek 29.11 kl. 12.22 dansk tid)",
+     "tjekket": "2026-11-29T12:22:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 70 964 02 56",
+     "note": "Annoncen angiver 4.500 SEK pr. uge uden for juli og august, inklusive bookinggebyr 1.000 SEK, og skiftedag lørdag kl. 15 til lørdag kl. 12. Sengetøj med håndklæde 250 SEK pr. person, rengøring 1.500 SEK som tilvalg. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Timmernabben og retur med tur til Kalmar",
+     "afgang": "Fri afgang",
+     "pris_for_to_tur_retur_dkk": 1750.55,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "29. nov. kl. 08.29 (broens prisside, tidligere runde)",
+     "note": "790 km i alt. Brændstof 801 kr. og bro 950 kr. Delt på to giver det 875 kr. pr. person."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "En uge lørdag 26.12 til lørdag 2.1 á 4.500 SEK plus sengetøj 2 x 250 SEK = 5.000 SEK x 0,6668 = 3.334 kr. plus brændstof 801 kr. og bro 950 kr. = 5.085 kr. for to = 2.542 kr. pr. person. Uden lejet sengetøj er det ca. 2.375 kr. pr. person.",
+   "regneeksempel_pr_person_dkk": 2542,
+   "regneeksempel_sats": "4.500 SEK pr. uge",
+   "regneeksempel_naetter": 7,
+   "fordele": [
+    "Eneste fund med eget arbejdsværelse og skrivebord",
+    "Sauna og hav ved huset",
+    "Fast ugepris i annoncen og telefon til udlejer"
+   ],
+   "ulemper": [
+    "Kun hele uger lørdag til lørdag",
+    "Over målet på 2.000 kr. pr. person",
+    "Intet bekræftet nytårsliv inden for 45 minutter"
+   ],
+   "vurdering": 6,
+   "tjek_selv": "Ring +46 70 964 02 56 og bekræft ugen 26.12 til 2.1 og internethastigheden.",
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/23884",
+    "https://kalmar.com/kalmar/evenemang",
+    "https://www.oresundsbron.com/da/priser"
+   ]
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Varberg, lejlighed 204 og 202 (annonce 22998 og 20864)",
+   "grund": "Ledig 26.12 til 4.1 på kalenderen, og weekendprisen torsdag til søndag er 3.000 SEK, altså 31.12 til 3.1 for ca. 1.754 kr. pr. person med bil. Men nytårsliv i Varberg 2026 er ikke bekræftet, indflytning er først 31.12 kl. 15, og Göteborg og Tylösand ligger ca. 55 minutter væk. Kælderlejlighed med to værelser og spisebord til fire. Ring +46 300 101 57 i kontortid.",
+   "omraade": "Halland"
+  },
+  {
+   "navn": "Kalmar, gæstehus ved havet (annonce 44157)",
+   "grund": "Ledig 26.12 til 4.1, 840 SEK pr. døgn, to rum og 8 km til Kalmar. Intet nytårsarrangement i Kalmar 2026 fundet, og internethastighed ikke oplyst.",
+   "omraade": "Småland"
+  },
+  {
+   "navn": "Vårgårda, gårdhytte ved Kvinnestadsjön (annonce 12030)",
+   "grund": "Ledig 26.12 til 4.1, 700 SEK pr. nat for 1 til 2 personer, bredbånd og 9 km vandresti om søen. Göteborgs fyrværkeri ligger ca. 50 minutter væk og intet lokalt nytår er fundet.",
+   "omraade": "Västra Götaland"
+  },
+  {
+   "navn": "Skir ved Växjö, tømmerhytte (annonce 21026)",
+   "grund": "Ledig og kun 2.500 SEK pr. uge i lavsæson, men kun mobilt bredbånd på 20 Mbit. Växjö har ifølge SVT ikke haft kommunalt fyrværkeri siden 2015.",
+   "omraade": "Småland"
+  },
+  {
+   "navn": "Lövshult ved Lammhult, hytte med badetønde (annonce 33766)",
+   "grund": "Ledig, 700 SEK pr. døgn, stille sø og vedfyret badetønde. Internethastighed ikke oplyst og intet nytårsliv bekræftet inden for 45 minutter.",
+   "omraade": "Småland"
+  },
+  {
+   "navn": "Hemsjö, torp mellem Göteborg og Alingsås (annonce 43685)",
+   "grund": "Egen prisliste siger 7.000 SEK for 30.12 til 2.1 plus rengøring 800 SEK. For dyrt.",
+   "omraade": "Västra Götaland"
+  },
+  {
+   "navn": "Nygård Cottage ved Varberg (annonce 14854)",
+   "grund": "Jul og nytår er mellemsæson til 9.016 SEK pr. uge plus rengøring 1.400 SEK. For dyrt.",
+   "omraade": "Halland"
+  },
+  {
+   "navn": "Hus ved Stråken, Rud (annonce 19103)",
+   "grund": "Fiber og 4.900 SEK pr. uge, men et stort hus, og døgnleje kun efter aftale. En uge bliver ca. 2.500 kr. pr. person med bil.",
+   "omraade": "Småland"
+  },
+  {
+   "navn": "Gyltigegården ved Simlångsdalen (annonce 44003 til 44009)",
+   "grund": "Værelser på 18 m² i et delt hus til 620 SEK pr. døgn hver. To værelser til hver sin arbejdsplads koster 1.240 SEK pr. døgn, og hastighed er ikke oplyst.",
+   "omraade": "Halland"
+  },
+  {
+   "navn": "Skummeslövsstrand, nybygget hytte (annonce 43557)",
+   "grund": "Kun ét allrum med sovesofa og køjeseng, så ingen ro til at arbejde hver for sig. Medbring sengetøj.",
+   "omraade": "Halland"
+  },
+  {
+   "navn": "Hönö, lejlighed ved havet (annonce 23895)",
+   "grund": "Kun ugepris plus el, kalenderen er ikke udfyldt fra 2.1, og lejer gør selv rent.",
+   "omraade": "Västra Götaland"
+  },
+  {
+   "navn": "Davidstorp ved Nässjö (annonce 28714 og 30270)",
+   "grund": "Den ene har kun mobilt wifi. Den anden beskriver ikke internet, og Jönköping ligger ca. 45 km væk.",
+   "omraade": "Småland"
+  },
+  {
+   "navn": "Eskilsby, annonce 12522 på Stugknuten",
+   "grund": "Samme søhytte som stugnet 8302, der allerede står på siden.",
+   "omraade": "Västra Götaland"
+  }
+ ],
+ "unge_siger": [],
+ "adgang": "Stugknutens robots.txt tillader alt. Generisk klient-id uden navn, ingen browser, ingen login, ingen formularer og ingen bookinger."
+}

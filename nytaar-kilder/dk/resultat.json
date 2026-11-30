@@ -1,0 +1,597 @@
+{
+ "tjekket": "2026-11-29T04:15:00+01:00",
+ "muligheder": [
+  {
+   "id": "nilles-kro-sweetdeal",
+   "titel": "Kro ved Aarhus via Sweetdeal, 2 nætter med middag",
+   "land": "DK",
+   "by": "Sabro ved Aarhus",
+   "lat": 56.2135,
+   "lon": 10.0313,
+   "type": "retreat",
+   "pitch": "2 nætter med halvpension for to fra 1.795 kr. inkl. fredagstillæg mod normalt 3.396 kr. Vilkårene spærrer ikke nytår, men torsdagens middag 31.12 er suppe og stegt flæsk.",
+   "nytaar": {
+    "tekst": "Vilkårene siger, at torsdagens middag er to retter med suppe og stegt flæsk, og 31.12.2026 er en torsdag. Om kroen har nytårsmenu eller eget arrangement 31.12, er ikke bekræftet. Aarhus centrum ligger små 20 km væk.",
+    "kilde": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/"
+   },
+   "nytaarsdag": {
+    "tekst": "Middag igen 1.1 ifølge dealen. Andet ikke undersøgt.",
+    "kilde": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/"
+   },
+   "lockin": {
+    "tekst": "Gratis wifi overalt ifølge dealen. Bord på værelset er ikke bekræftet. Dokk1 i Aarhus er lukket 31.12 og 1.1.",
+    "steder": []
+   },
+   "oplevelser": [],
+   "overnatning": [
+    {
+     "navn": "Nilles Kro, Sabro (Sweetdeal-værdibevis)",
+     "url": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/",
+     "booking_url": "https://www.sweetdeal.dk/deals/kobenhavn/nilles-kro/12-overnatninger-pa-hyggelig-kro-i-sabro-lidt-uden-for-aarhus-inkl-kaffe-sodt3-retters-menu-buffet-inkl-ekskl-drikkevarer-ad-libitum-mm-november2026-kobenhavn/",
+     "vaerelse": "dobbeltværelse ifølge dealen, sengetype ikke set",
+     "naetter": "31.12-2.1",
+     "pris_total": 1795,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1795,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "86 94 88 99 (kroen) eller 60 10 01 40 (reservation via Sweetdeal, 100 kr. pr. værelse)",
+     "note": "1.495 kr. for dealen plus 300 kr. i fredagstillæg for natten 1.1. Pris for 2 personer, 2 overnatninger inkl. halvpension, normalpris 3.396 kr. (Spar 56 %). 1 nat koster 849 kr. (normalt 1.698 kr.). Vilkår, kan benyttes med ankomst alle åbningsdage til og med 15. februar 2028, ingen nytårsspærring nævnt. Lukkedage og ledighed står på nilleskro.dk/deal, som afviser automatik (403). Ring eller tjek selv, før værdibeviset købes. Telefonnummer ikke set."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Aarhus 31.12 og retur 2.1",
+     "afgang": "Ud 31.12 kl. 14.00 til 17.35 (også 14.30, 15.00 og 16.00 til samme pris). Hjem 2.1 kl. 07.20 og mange flere.",
+     "pris_for_to_tur_retur_dkk": 596,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e0927c-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T04:13:00+01:00",
+     "note": "298 kr. for to hver vej. Lokalbus Aarhus til Sabro er ikke tjekket. Egen bil koster ca. 509 kr. pr. person og giver fri kørsel til kroen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1196,
+   "regnestykke": "Deal 1.495 kr. + fredagstillæg 300 kr. + FlixBus 596 kr. = 2.391 kr. for to, ca. 1.196 kr. pr. person, plus lokalbus. Reservation via telefon eller mail koster 100 kr. pr. værelse oveni. Middag begge aftener og morgenmad er med. Normalpris 3.396 + 596 = 3.992 kr., 1.996 kr. pr. person.",
+   "hvorfor_billigt": "Kroen sælger værdibeviser på Sweetdeal med 56 % rabat for at fylde værelser i lavsæsonen. Dealen er ikke spærret nytår i vilkårene, men ledighed 31.12 er ikke bekræftet. Vilkårene lægger 300 kr. pr. værelse pr. nat til fredag og lørdag, og natten 1.1.2027 er en fredag. Reservation via telefon eller mail koster 100 kr. pr. værelse ifølge Sweetdeal.",
+   "normalpris_pr_person_dkk": 1996,
+   "fordele": [
+    "40 % under normalprisen med middag og morgenmad",
+    "Ingen nytårsspærring i vilkårene",
+    "Gratis wifi"
+   ],
+   "ulemper": [
+    "Ledighed nytårsaften ikke bekræftet",
+    "Torsdagens middag 31.12 er suppe og stegt flæsk, nytårsmenu ikke bekræftet",
+    "Fredagstillæg 300 kr. for natten 1.1",
+    "Kun 2 nætter og små 20 km fra Aarhus"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "kolding-danhostel-flixbus-3n",
+   "titel": "Kolding, billigste rolige lock in",
+   "land": "DK",
+   "by": "Kolding",
+   "lat": 55.4904,
+   "lon": 9.4722,
+   "type": "by",
+   "pitch": "Billigste samlede tur fundet, med eget to-sengs værelse og bus, men uden bekræftet nytårsliv.",
+   "nytaar": {
+    "tekst": "Ikke undersøgt. Arrangementer i Kolding nytårsaften er ikke bekræftet.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Ikke undersøgt.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Eget to-sengs værelse på hostellet. Bord på værelset og Kolding Bibliotek er ikke tjekket.",
+    "steder": [
+     {
+      "navn": "Danhostel Kolding",
+      "url": "https://www.danhostel.dk/hostel/danhostel-kolding",
+      "aabent_29_31_dec": "har ledige værelser på datoerne",
+      "pris": "med i opholdet"
+     }
+    ]
+   },
+   "oplevelser": [],
+   "overnatning": [
+    {
+     "navn": "Danhostel Kolding",
+     "url": "https://www.danhostel.dk/hostel/danhostel-kolding",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-kolding/select-room?from=30-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "2-sengs værelse med fælles bad og toilet",
+     "naetter": "30.12-2.1",
+     "pris_total": 1455,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1455,
+     "ledighed": "ledig ved tjek 29. nov. kl. 04.08",
+     "tjekket": "2026-11-29T04:08:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 7550 9140",
+     "note": "Prislisten viser sæsonslut 19. eller 20. december, mens hovedsiden nævner selv-check-in hele året efter aftale. Åbning over nytår skal afklares. Med eget bad 2.010 kr. Linned, morgenmad, bord og afbestilling ikke set. Placering i byen ikke tjekket."
+    },
+    {
+     "navn": "Danhostel Kolding",
+     "url": "https://www.danhostel.dk/hostel/danhostel-kolding",
+     "booking_url": "https://www.danhostel.dk/hostel/danhostel-kolding/select-room?from=29-12-2026&to=02-01-2027&persons=2",
+     "vaerelse": "2-sengs værelse med fælles bad og toilet",
+     "naetter": "29.12-2.1",
+     "pris_total": 1940,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1940,
+     "ledighed": "ledig ved tjek 29. nov. kl. 04.11",
+     "tjekket": "2026-11-29T04:11:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 7550 9140",
+     "note": "Med eget bad 2.680 kr."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Kolding 30.12 og retur 2.1",
+     "afgang": "Ud 30.12 kl. 16.40 til 19.35 (318 kr. for to) eller 21.20 til 00.30. Hjem 2.1 kl. 11.10 til 13.50 (318 kr. for to) eller 05.55 til 09.20 (338 kr.).",
+     "pris_for_to_tur_retur_dkk": 636,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e09110-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "note": "Kun to afgange om dagen. 29.12 kl. 16.40 koster 298 kr. for to. Hjemrejse link, https://shop.flixbus.dk/search?departureCity=40e09110-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1046,
+   "regnestykke": "3 nætter 30.12 til 2.1, Danhostel 1.455 kr. + FlixBus 636 kr. = 2.091 kr. for to, 1.046 kr. pr. person (afrundet). 4 nætter 29.12 til 2.1, 1.940 kr. + FlixBus 616 kr. (298 ud, 318 hjem) = 2.556 kr., 1.278 kr. pr. person.",
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Danhostel Kolding har stadig ledige to-sengs værelser til 485 kr. pr. nat for to, og bussen er billig.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Billigste samlede pris",
+    "Eget værelse til to",
+    "Ledigt, hvor de fleste andre Danhostels er fulde"
+   ],
+   "ulemper": [
+    "Prislisten viser sæsonslut 19. eller 20. december. Ring og hør, om der er åbent over nytår",
+    "Nytårsliv ikke undersøgt",
+    "Bussen ankommer først om aftenen 30.12",
+    "Delt bad"
+   ],
+   "vurdering": 5
+  },
+  {
+   "id": "aarhus-danhostel-flixbus-3n",
+   "titel": "Aarhus, 3 nætter i midtbyen med FlixBus",
+   "land": "DK",
+   "by": "Aarhus",
+   "lat": 56.1555,
+   "lon": 10.209,
+   "type": "by",
+   "pitch": "Billigste bekræftede tur med liv. Hostel midt i Aarhus C og bus til 149 til 169 kr. pr. person hver vej.",
+   "nytaar": {
+    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Salling ROOFTOP har 31.12.2026 to hold kl. 11.00 til 12.30 og 13.00 til 14.30 med tre østers og et glas champagne for 195 kr. pr. person, altså et dagarrangement. Musikhusets nytårskoncerter er først 7. til 16. januar. Byen fejrer ellers privat.",
+    "kilde": "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/"
+   },
+   "nytaarsdag": {
+    "tekst": "Den Gamle By står som åben 1. januar på VisitAarhus' oversigt over juleåbningstider (siden angiver ikke årstal). Nytårsdukkert i Aarhus er ikke fundet.",
+    "kilde": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+   },
+   "lockin": {
+    "tekst": "Dokk1 har gratis wifi og står som åben 29. og 30. december og lukket 31. december og 1. januar. 31. december arbejdes på hostellet i fælles lounge med altan på 5. sal eller på værelset (bord på værelset ikke bekræftet).",
+    "steder": [
+     {
+      "navn": "Dokk1 (hovedbiblioteket)",
+      "url": "https://www.visitaarhus.com/aarhus/plan/tourist-information-dokk1-gdk1077572",
+      "aabent_29_31_dec": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. (VisitAarhus, årstal ikke angivet; tider se dokk1.dk/aabningstider-i-dokk1)",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Danhostel Aarhus City, lounge på 5. sal",
+      "url": "https://danhostelaarhuscity.dk/",
+      "aabent_29_31_dec": "for gæster",
+      "pris": "med i opholdet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Den Gamle By",
+     "tekst": "Frilandsmuseum med gamle bymiljøer, 15 minutters gang fra hostellet.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29., 30., 31. dec. og 1. jan. ifølge VisitAarhus (årstal ikke angivet)",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    },
+    {
+     "navn": "ARoS Aarhus Kunstmuseum",
+     "tekst": "Kunstmuseum med Your rainbow panorama på taget.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. ifølge VisitAarhus",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    },
+    {
+     "navn": "Moesgaard Museum",
+     "tekst": "Arkæologi og etnografi i skoven syd for byen.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. ifølge VisitAarhus",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Danhostel Aarhus City, Fiskergade 10",
+     "url": "https://danhostelaarhuscity.dk/",
+     "booking_url": "https://picassoonline.techotel.dk/da/danhostel-aarhus-city/danhostel-aarhus-city/booking/ophold/",
+     "vaerelse": "Twin med delt bad og toilet, sengene kan skilles ad (5. sal)",
+     "naetter": "30.12-2.1",
+     "pris_total": 1785,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1785,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.42",
+     "tjekket": "2026-11-29T03:42:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 8610 1020",
+     "note": "Non-Refundable stod ved prisen. Med eget bad 2.295 kr. i alt. Gratis wifi, gæstekøkken, morgenmad er tilkøb. Datoer vælges i søgefeltet, de kan ikke lægges i linket."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Aarhus 30.12 og Aarhus til København 2.1",
+     "afgang": "Ud 30.12 kl. 07.30 til 11.05 (også 08.30, 09.30, 10.30, 13.30, 14.00, 15.00 og 17.10 til samme pris). Hjem 2.1 kl. 07.20 til 10.55 og mange flere til 298 kr.",
+     "pris_for_to_tur_retur_dkk": 636,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e0927c-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "338 kr. for to ud og 298 kr. for to hjem, direkte, ledige pladser ved tjek. Hjemrejse link, https://shop.flixbus.dk/search?departureCity=40e0927c-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": null,
+     "straekning": "København H til Aarhus H",
+     "afgang": "ikke set",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.dsb.dk/rabatter-og-tilbud/unge-og-studerende",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "note": "DSB Orange er afgangsbundet. DSB oplyser fra 119 kr. København H til Aarhus H og fra 88 kr. Konkrete priser for 29.12, 30.12 og 2.1 er ikke set, fordi DSB forbyder automatisk søgning i robots.txt."
+    },
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Aarhus over Storebælt",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 1018,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Egen bil, antaget ca. 300 km hver vej (ikke målt). 600 km x 6,5 l/100 km = 39 l x 15,59 kr. (OK blyfri 95, vejledende standerpris set 29.11 kl. 03.58) = 608 kr. Storebælt 2 x 205 kr. (personbil 3 til 6 m, eksprespris med BroBizz eller app; 235 kr. kontant) = 410 kr. I alt 1.018 kr. for bilen, 509 kr. pr. person plus parkering i Aarhus C (ikke tjekket). Dyrere end FlixBus."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1211,
+   "regnestykke": "Danhostel 1.785 kr. + FlixBus 636 kr. = 2.421 kr. for to, 1.211 kr. pr. person (afrundet). Mad og morgenmad ikke med. Prisliste til sammenligning viser 499 til 585 kr. pr. nat for to (https://www.danhostel.dk/hostel/danhostel-aarhus-city/priser).",
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Danhostel Aarhus City tager ikke nytårstillæg. 1785 kr. for 3 nætter er 595 kr. pr. nat for to, og kædens egen prisliste for værelse uden bad til 2 personer siger 499 til 585 kr. pr. nat (årstal ikke angivet). FlixBus har stadig billige pladser på datoerne.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Under halvdelen af budgettet",
+    "Midt i byen, gåafstand til alt",
+    "Dokk1 åben 29. og 30. dec."
+   ],
+   "ulemper": [
+    "Delt bad",
+    "Ikke refunderbar",
+    "Ingen officiel nytårsfest bekræftet",
+    "Kun 30. dec. til lock in på Dokk1"
+   ],
+   "vurdering": 8
+  },
+  {
+   "id": "aarhus-danhostel-flixbus-4n",
+   "titel": "Aarhus, 4 nætter i midtbyen med FlixBus",
+   "land": "DK",
+   "by": "Aarhus",
+   "lat": 56.1555,
+   "lon": 10.209,
+   "type": "by",
+   "pitch": "Som 3-nætters turen, men med en ekstra arbejdsdag 29. december på Dokk1.",
+   "nytaar": {
+    "tekst": "Ingen officiel kommunal fest eller fyrværkeri fundet på VisitAarhus. Salling ROOFTOP har 31.12.2026 to hold kl. 11.00 til 12.30 og 13.00 til 14.30 med tre østers og et glas champagne for 195 kr. pr. person, altså et dagarrangement. Musikhusets nytårskoncerter er først 7. til 16. januar. Byen fejrer ellers privat.",
+    "kilde": "https://salling.dk/oplev-salling/eventkalender/mad-pa-rooftop-aarhus/"
+   },
+   "nytaarsdag": {
+    "tekst": "Den Gamle By står som åben 1. januar på VisitAarhus' oversigt over juleåbningstider (siden angiver ikke årstal). Nytårsdukkert i Aarhus er ikke fundet.",
+    "kilde": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+   },
+   "lockin": {
+    "tekst": "Dokk1 har gratis wifi og står som åben 29. og 30. december og lukket 31. december og 1. januar. 31. december arbejdes på hostellet i fælles lounge med altan på 5. sal eller på værelset (bord på værelset ikke bekræftet).",
+    "steder": [
+     {
+      "navn": "Dokk1 (hovedbiblioteket)",
+      "url": "https://www.visitaarhus.com/aarhus/plan/tourist-information-dokk1-gdk1077572",
+      "aabent_29_31_dec": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. (VisitAarhus, årstal ikke angivet; tider se dokk1.dk/aabningstider-i-dokk1)",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Danhostel Aarhus City, lounge på 5. sal",
+      "url": "https://danhostelaarhuscity.dk/",
+      "aabent_29_31_dec": "for gæster",
+      "pris": "med i opholdet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Den Gamle By",
+     "tekst": "Frilandsmuseum med gamle bymiljøer, 15 minutters gang fra hostellet.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29., 30., 31. dec. og 1. jan. ifølge VisitAarhus (årstal ikke angivet)",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    },
+    {
+     "navn": "ARoS Aarhus Kunstmuseum",
+     "tekst": "Kunstmuseum med Your rainbow panorama på taget.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. ifølge VisitAarhus",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    },
+    {
+     "navn": "Moesgaard Museum",
+     "tekst": "Arkæologi og etnografi i skoven syd for byen.",
+     "pris": "ikke tjekket",
+     "aabent": "Åben 29. og 30. dec., lukket 31. dec. og 1. jan. ifølge VisitAarhus",
+     "url": "https://www.visitaarhus.com/aarhus-region/plan-your-trip/christmas/christmas-opening-hours"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Danhostel Aarhus City, Fiskergade 10",
+     "url": "https://danhostelaarhuscity.dk/",
+     "booking_url": "https://picassoonline.techotel.dk/da/danhostel-aarhus-city/danhostel-aarhus-city/booking/ophold/",
+     "vaerelse": "Twin med delt bad og toilet, sengene kan skilles ad (5. sal)",
+     "naetter": "29.12-2.1",
+     "pris_total": 2295,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 2295,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.42",
+     "tjekket": "2026-11-29T03:42:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 8610 1020",
+     "note": "Non-Refundable stod ved prisen. Med eget bad 2.975 kr. i alt. Gratis wifi, gæstekøkken, morgenmad er tilkøb. Datoer vælges i søgefeltet, de kan ikke lægges i linket."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Aarhus 29.12 og Aarhus til København 2.1",
+     "afgang": "Ud 29.12 kl. 07.30 til 11.05 (også 08.30, 09.30, 10.30, 13.30, 14.00, 15.00 og 17.10 til 298 kr.). Hjem 2.1 kl. 07.20 til 10.55 og mange flere til 298 kr.",
+     "pris_for_to_tur_retur_dkk": 596,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e0927c-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "298 kr. for to hver vej, direkte, ledige pladser ved tjek. Hjemrejse link, https://shop.flixbus.dk/search?departureCity=40e0927c-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": null,
+     "straekning": "København H til Aarhus H",
+     "afgang": "ikke set",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.dsb.dk/rabatter-og-tilbud/unge-og-studerende",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "note": "DSB Orange er afgangsbundet. DSB oplyser fra 119 kr. København H til Aarhus H og fra 88 kr. Konkrete priser for 29.12, 30.12 og 2.1 er ikke set, fordi DSB forbyder automatisk søgning i robots.txt."
+    },
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Aarhus over Storebælt",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 1018,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Egen bil, antaget ca. 300 km hver vej (ikke målt). 600 km x 6,5 l/100 km = 39 l x 15,59 kr. (OK blyfri 95, vejledende standerpris set 29.11 kl. 03.58) = 608 kr. Storebælt 2 x 205 kr. (personbil 3 til 6 m, eksprespris med BroBizz eller app; 235 kr. kontant) = 410 kr. I alt 1.018 kr. for bilen, 509 kr. pr. person plus parkering i Aarhus C (ikke tjekket). Dyrere end FlixBus."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1446,
+   "regnestykke": "Danhostel 2.295 kr. + FlixBus 596 kr. = 2.891 kr. for to, 1.446 kr. pr. person (afrundet). Mad og morgenmad ikke med. Prisliste til sammenligning viser 499 til 585 kr. pr. nat for to (https://www.danhostel.dk/hostel/danhostel-aarhus-city/priser).",
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Danhostel Aarhus City tager ikke nytårstillæg. 2295 kr. for 4 nætter er 574 kr. pr. nat for to, og kædens egen prisliste for værelse uden bad til 2 personer siger 499 til 585 kr. pr. nat (årstal ikke angivet). FlixBus har stadig billige pladser på datoerne.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Godt under budgettet",
+    "To hele lock in dage på Dokk1 (29. og 30. dec.)",
+    "Midt i byen"
+   ],
+   "ulemper": [
+    "Delt bad",
+    "Ikke refunderbar",
+    "Ingen officiel nytårsfest bekræftet",
+    "Kun 30. dec. til lock in på Dokk1"
+   ],
+   "vurdering": 8
+  },
+  {
+   "id": "odense-nomad-flixbus",
+   "titel": "Odense, billigst at nå med saunagus på havnen",
+   "land": "DK",
+   "by": "Odense",
+   "lat": 55.4018,
+   "lon": 10.387,
+   "type": "by",
+   "pitch": "Bussen koster 109 kr. pr. person hver vej, og VisitOdense nævner en nytårsfest på Restaurant Bouillon.",
+   "nytaar": {
+    "tekst": "Restaurant Bouillon holder nytår 31.12.2026 for 748 kr. pr. person inkl. billetgebyr, ankomst kl. 17.30 til 18.00 og slut kl. 22. Grand Odenses galla kl. 17.30 til 02.00 koster 3.195 kr. pr. person uden overnatning. Ledige pladser er ikke set. Offentligt fyrværkeri er ikke fundet.",
+    "kilde": "https://madbillet.dk/show/event/nytaarsaften-paa-bouillon2"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet fundet for 1. januar.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Bord på Nomad-værelset er ikke set. Odense Hovedbibliotek er ikke tjekket. Cabinn Odense ved siden af er et alternativ, men prisen er ikke set.",
+    "steder": [
+     {
+      "navn": "Cabinn Odense (alternativ)",
+      "url": "https://www.cabinn.com/hotel/cabinn-odense",
+      "aabent_29_31_dec": "åbent alle dage ifølge VisitOdense",
+      "pris": "ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Heat Space, saunagus på Odense Havn",
+     "tekst": "Sauna og isbad ved vandet.",
+     "pris": "ikke angivet",
+     "aabent": "ikke angivet for 29. dec. til 1. jan.",
+     "url": "https://www.visitodense.dk/heat-space-gdk1154223"
+    },
+    {
+     "navn": "Saunagus Odense",
+     "tekst": "Saunagus med æteriske olier og kolde bade.",
+     "pris": "ikke angivet",
+     "aabent": "ikke angivet",
+     "url": "https://www.visitodense.dk/saunagus-odense-gdk1147533"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Nomad City Hotel Odense, Østre Stationsvej 31",
+     "url": "https://nomadcityhotels.com/",
+     "booking_url": "https://booking.nomadcityhotels.dk/en/properties?city=Odense&country=Denmark&minOccupancy=2&adults=2&checkIn=2026-12-30&checkOut=2027-01-02",
+     "vaerelse": "Charming Twin Room for 2, separate senge",
+     "naetter": "30.12-2.1",
+     "pris_total": 3147,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 3147,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.46",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 29 29 04 36",
+     "note": "Ved Odense Banegård på Danhostel Odense Citys gamle adresse. Gæsternes karakter på siden er lav (3,1 for twin). Bord, morgenmad og afbestilling ikke set. Dobbeltværelse koster det samme."
+    },
+    {
+     "navn": "Nomad City Hotel Odense, Østre Stationsvej 31",
+     "url": "https://nomadcityhotels.com/",
+     "booking_url": "https://booking.nomadcityhotels.dk/en/properties?city=Odense&country=Denmark&minOccupancy=2&adults=2&checkIn=2026-12-29&checkOut=2027-01-02",
+     "vaerelse": "Charming Twin Room for 2, separate senge",
+     "naetter": "29.12-2.1",
+     "pris_total": 3846,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 3846,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.46",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 29 29 04 36",
+     "note": "Ved Odense Banegård på Danhostel Odense Citys gamle adresse. Gæsternes karakter på siden er lav (3,1 for twin). Bord, morgenmad og afbestilling ikke set. Dobbeltværelse koster det samme."
+    },
+    {
+     "navn": "Cabinn Odense, Østre Stationsvej 7",
+     "url": "https://www.cabinn.com/hotel/cabinn-odense",
+     "booking_url": "https://bookings.cabinn.com/search-rates",
+     "vaerelse": "ikke set",
+     "naetter": "29.12-2.1 og 30.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T04:05:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 63 14 57 00",
+     "note": "Pris ikke set, fordi Cabinns bookingmotor forbyder automatik i robots.txt. Tjek selv på linket (vælg Odense, datoerne og 2 voksne). Åbent alle dage ifølge VisitOdense."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Odense og retur 2.1",
+     "afgang": "Ud 29.12 eller 30.12 kl. 07.30 til 09.20 (218 kr. for to). Hjem 2.1 kl. 08.40 til 10.35 og flere til 218 kr. for to.",
+     "pris_for_to_tur_retur_dkk": 436,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e17ad1-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Direkte, ledige pladser ved tjek. Hjemrejse link, https://shop.flixbus.dk/search?departureCity=40e17ad1-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": null,
+     "straekning": "København H til Odense",
+     "afgang": "ikke set",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.dsb.dk/alle-billetter/orange",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "note": "DSB Orange er afgangsbundet. DSB oplyser fra 119 kr. København H til Aarhus H og fra 88 kr. Konkrete priser for 29.12, 30.12 og 2.1 er ikke set, fordi DSB forbyder automatisk søgning i robots.txt."
+    },
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Odense over Storebælt",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 744,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Egen bil, antaget ca. 165 km hver vej (ikke målt). 330 km x 6,5 l/100 km = 21 l x 15,59 kr. = 334 kr. Storebælt 2 x 205 kr. = 410 kr. I alt 744 kr. for bilen, 372 kr. pr. person plus parkering (ikke tjekket). Dyrere end FlixBus."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1792,
+   "regnestykke": "3 nætter 30.12 til 2.1, Nomad 3.147 kr. + FlixBus 436 kr. = 3.583 kr. for to, 1.792 kr. pr. person (afrundet). 4 nætter 29.12 til 2.1, 3.846 + 436 = 4.282 kr., 2.141 kr. pr. person.",
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Kun bussen er billig.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Billigste transport (218 kr. pr. person tur/retur)",
+    "Ved banegården",
+    "Saunagus på havnen"
+   ],
+   "ulemper": [
+    "Lav gæstekarakter på Nomad",
+    "Bord ikke bekræftet",
+    "Nytårsliv kun delvist undersøgt",
+    "Dyrere end Aarhus"
+   ],
+   "vurdering": 5
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Aalborg (Jomfru Ane Gade)",
+   "grund": "Danhostel Aalborg og Prinsen Hotel viser ingen ledige værelser online for begge varianter (tjek 03.45 til 03.49), selvom motoren viser ledigt i januar. Cabinn Aalborg ikke set (robots.txt). FlixBus 856 kr. for to tur/retur. Ring selv til Danhostel 8872 3188 eller Prinsen 9813 3733."
+  },
+  {
+   "navn": "Esbjerg og Fanø",
+   "grund": "Cabinn Esbjerg ikke set (robots.txt forbyder automatik). Danhostel Esbjerg uden ledige værelser online på datoerne (telefon 75 12 42 58). Fanø Krogaard ikke bekræftet for datoerne (vinterprisliste ca. 3.800 kr. for 3 nætter i dobbelt med morgenmad). Færgen til Fanø koster 100 kr. for to tur/retur."
+  },
+  {
+   "navn": "Ærøskøbing og Skagen",
+   "grund": "Danhostel Ærøskøbing findes ikke længere, Villa Blomberg har kun priser maj til oktober. Danhostel Skagen har ingen ledige værelser på datoerne."
+  },
+  {
+   "navn": "Højskolernes nytårskurser",
+   "grund": "Fuld kost og nytårsfest, men langt over budget. Roskilde Festival Højskole 28.12 til 1.1 koster 5.375 kr. pr. person i dobbeltværelse (rofh.dk/nytaarskursus). Rude Strand 7.250 kr. og venteliste. Liselund og Mors har ledige pladser, pris ikke set. Program hele dagen giver ikke lock in."
+  },
+  {
+   "navn": "Sweetdeal",
+   "grund": "Gennemgået alle 50 ophold og rejser kl. 04.00. Mange spærrer nytår, fx Hôtel de Ville, Hotel Kirstine, The Falcon Hotel, Christie's Sdr. Hostrup Kro, Slukefter Kro, Kommandørgården, Hotel Birksø og Malling Kro. Uden nytårsspærring er Nilles Kro (taget med), Skrøbelev Gods på Langeland (2 nætter 998 kr. pr. person mod normalt 2.786 kr., Spar 64 %, langt fra liv) og Hørby Færgekro ved Holbæk (870 kr. pr. person mod 1.072 kr.). Ledighed 31.12 er ikke set nogen steder. https://www.sweetdeal.dk/deals/kobenhavn/skrobelev-gods/romantisk-godsophold-pa-langeland-med12-overnatninger-og-middag-inkl-rundvisning-der-fuldender-oplevelsen-november2026-kobenhavn/"
+  },
+  {
+   "navn": "Take Offer",
+   "grund": "takeoffer.dk forbyder al automatik i robots.txt, så ikke gennemgået. Tjek selv på takeoffer.dk med søgningen nytår."
+  },
+  {
+   "navn": "Groupon og Let's Deal",
+   "grund": "groupon.dk sender videre til groupon.de, og letsdeal.dk svarer ikke. Begge ser ud til at være lukket i Danmark."
+  },
+  {
+   "navn": "Rejsetilbud.dk",
+   "grund": "Søgning på nytår gav kun udlandsrejser, intet dansk nytårsophold."
+  },
+  {
+   "navn": "Danhostels tilbudsside",
+   "grund": "Kun juletilbud (fx juleovernatning i Esbjerg fra 400 kr.), intet nytårstilbud."
+  },
+  {
+   "navn": "Zleep og Wakeup Aarhus",
+   "grund": "Zleep findes ikke længere i Danmark (nu Four Points Flex, Marriott forbyder automatik). Wakeup Aarhus afviser automatiske kald. Ring selv til Wakeup 4480 0030 og Cabinn Aarhus 8675 7000."
+  },
+  {
+   "navn": "Egen bil til Aarhus eller Odense",
+   "grund": "Brændstof og Storebælt koster 509 kr. pr. person til Aarhus og 372 kr. til Odense, mod 298 og 218 kr. med FlixBus. Bilen giver kun mening til steder uden bus."
+  },
+  {
+   "navn": "Shelters og sommerhuse",
+   "grund": "Shelters har hverken strøm eller wifi i vinterkulden. Sommerhuse til restpris over nytår er ikke nået."
+  },
+  {
+   "navn": "Cabinn generelt",
+   "grund": "bookings.cabinn.com forbyder automatik undtagen søgesiden, og priserne hentes ikke der. Tjek selv Cabinn Aarhus, Aalborg, Odense og Esbjerg på bookings.cabinn.com/search-rates."
+  },
+  {
+   "navn": "Andre Danhostels i Jylland og på Fyn",
+   "grund": "Kolding er den eneste af de tjekkede med plads."
+  }
+ ],
+ "unge_siger": []
+}

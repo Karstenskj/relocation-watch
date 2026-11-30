@@ -1,0 +1,996 @@
+{
+ "tjekket": "2026-11-29T09:10:28+01:00",
+ "konklusion": "Fem nye kandidater er dokumenteret i forskellig grad. Ingen er klar til valg med bekræftet samlet pris og ledighed. Falsterbo er reserve, fordi to stole ikke er dokumenteret. Ingen usædvanlig nytårsrabat er fundet inden for budgettet",
+ "forudsaetninger": {
+  "valuta": null,
+  "bil": "Afstande og tider er afrundede skøn inklusive lokal kørsel. Ingen bropasaftale forudsat",
+  "priser": "Ukendt slutpris er ukendt. Offentlige takster er kun regneeksempler, medmindre andet er udtrykkeligt angivet. Mad og valgfrie aktiviteter er særskilt. Kalenderuger er ikke en accepteret booking",
+  "tjek": "Alle tider vises i dansk tid. Der er kun læst offentlige sider og data, som robots.txt tillader. Ingen browser, booking, formularudfyldning eller kontakt til udlejere",
+  "pris_total": null
+ },
+ "muligheder": [
+  {
+   "id": "rt2-svedala-fiber",
+   "titel": "Svedala med stort arbejdsbord og fiber",
+   "land": "SE",
+   "by": "Svedala",
+   "lat": null,
+   "lon": null,
+   "type": "hytte",
+   "pitch": "Eget hus på 100 m² i beskrevet uforstyrrede omgivelser mellem marker. Gratis fiber. Et billede i annoncen viser stort køkkenbord og seks stole. Hastighed ikke oplyst",
+   "status": "Kandidat med dokumenteret arbejdssted. Endelig datopris kræver egen kontrol",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Svedala",
+     "naetter": "29.12.2026-02.01.2027",
+     "koretid_fra_forrige": "1 t 15",
+     "km": null,
+     "hvorfor": "Arbejde i eget lejemål og en tur i naturen"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01.2027",
+     "koretid_fra_forrige": "1 t 15",
+     "km": null,
+     "hvorfor": "Hjemrejse med lokale ture medregnet i biloverslaget"
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Eget hus på 100 m² i beskrevet uforstyrrede omgivelser mellem marker. Gratis fiber. Et billede i annoncen viser stort køkkenbord og seks stole. Hastighed ikke oplyst",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 260,
+    "braendstof_dkk": 263.47,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Øresundsbroens normalpris 470 DKK ud og 480 DKK hjem. Ingen aftale forudsat. Eventuel parkering under udflugter skal afklares"
+   },
+   "hvorfor_billigt": "Ingen usædvanlig rabat dokumenteret. Offentlig døgnsats og eget køkken kan holde udgiften nede",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Babel i Malmö har et dateret nytårsarrangement efter midnat. Ca. 25 til 35 minutters bilkørsel fra området er et ruteskøn. Billetpris og pladser er ikke set. Vælg chauffør før turen",
+    "kilde": "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "tjekket": "2026-11-29T09:03:11+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Pude håla og kysten ved Trelleborg. Egen udendørs tur 01.01. Intet organiseret nytårsarrangement hævdes",
+    "kilde": "https://www.stugnet.se/objekt.asp?id=26370",
+    "tjekket": "2026-11-29T09:03:11+01:00"
+   },
+   "lockin": {
+    "tekst": "Eget hus på 100 m² i beskrevet uforstyrrede omgivelser mellem marker. Gratis fiber. Et billede i annoncen viser stort køkkenbord og seks stole. Hastighed ikke oplyst. Arbejd i lejemålet under et bekræftet ophold. Ved tre nætter ligger arbejdsdagen 29.12 hjemme",
+    "steder": [
+     {
+      "navn": "Svedala",
+      "url": "https://www.stugnet.se/objekt.asp?id=26370",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Begge ønskede perioder er undersøgt, men slutpris er ikke set",
+      "pris": "Med i lejen, hvis opholdet bekræftes",
+      "tjekket": "2026-11-29T09:03:11+01:00"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Pude håla og kysten ved Trelleborg",
+     "tekst": "Pude håla og kysten ved Trelleborg",
+     "pris": "Egen gåtur uden købt aktivitet. Eventuel parkering er ukendt",
+     "aabent": "Udendørs i dagslys efter vejrforhold. Ingen sæsonattraktion forudsat åben",
+     "url": "https://www.stugnet.se/objekt.asp?id=26370",
+     "tjekket": "2026-11-29T09:03:11+01:00"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Svedala",
+     "url": "https://www.stugnet.se/objekt.asp?id=26370",
+     "booking_url": "https://www.stugnet.se/objekt.asp?id=26370",
+     "vaerelse": "Separate sovepladser på billederne. Et soveværelse har to senge ved siden af hinanden og et andet har separate madrasser",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 28.12 til 4.1 (hel uge) på kalenderen, mindst tre dage, ring",
+     "tjekket": "2026-11-29T09:14:00+01:00",
+     "kilde": "egen annonce",
+     "telefon": "+46 70 534 18 84",
+     "email": null,
+     "note": "Genkontrolleret 29. nov. kl. 09.14. Ugerne 21.12 til 28.12 og 28.12 til 4.1 står Ledig, ugen 4.1 til 11.1 er Bokad. Lavsæson 4.500 SEK pr. uge eller 1.050 SEK pr. døgn, mindst tre dage, valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 4.500 SEK, kun 300 SEK mere end fire nætter. El inkluderet. Linned og rengøring ikke nævnt. Gratis fiber uden hastighed. Ring. Ingen formular udfyldt.",
+     "handling": "ring",
+     "kalender": {
+      "status": "ledig uge",
+      "tjekket": "2026-11-29T09:14:00+01:00",
+      "uger_ledige": [
+       "2026-12-21 til 2026-12-28",
+       "2026-12-28 til 2027-01-04"
+      ],
+      "uger_bokede": [
+       "2027-01-04 til 2027-01-11"
+      ],
+      "ugepris_SEK": 4500,
+      "doegnpris_SEK": 1050,
+      "minimum_naetter": 3,
+      "skiftedag": "valgfri"
+     },
+     "offentliggjort_prisberegning": {
+      "beloeb": 4200,
+      "valuta": "SEK",
+      "dkk": 2800.56,
+      "grundlag": "4 x 1050 plus 0 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     },
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ],
+     "alternativ_uge": {
+      "naetter": "28.12-04.01",
+      "pris_SEK": 4500,
+      "dkk": 3000.6,
+      "note": "Ugepris fra kalenderen. Linned og rengøring ukendt"
+     }
+    },
+    {
+     "navn": "Svedala",
+     "url": "https://www.stugnet.se/objekt.asp?id=26370",
+     "booking_url": "https://www.stugnet.se/objekt.asp?id=26370",
+     "vaerelse": "Separate sovepladser på billederne. Et soveværelse har to senge ved siden af hinanden og et andet har separate madrasser",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 28.12 til 4.1 (hel uge) på kalenderen, mindst tre dage, ring",
+     "tjekket": "2026-11-29T09:14:00+01:00",
+     "kilde": "egen annonce",
+     "telefon": "+46 70 534 18 84",
+     "email": null,
+     "note": "Genkontrolleret 29. nov. kl. 09.14. Ugerne 21.12 til 28.12 og 28.12 til 4.1 står Ledig, ugen 4.1 til 11.1 er Bokad. Lavsæson 4.500 SEK pr. uge eller 1.050 SEK pr. døgn, mindst tre dage, valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 4.500 SEK, kun 300 SEK mere end fire nætter. El inkluderet. Linned og rengøring ikke nævnt. Gratis fiber uden hastighed. Ring. Ingen formular udfyldt.",
+     "handling": "ring",
+     "kalender": {
+      "status": "ledig uge",
+      "tjekket": "2026-11-29T09:14:00+01:00",
+      "uger_ledige": [
+       "2026-12-21 til 2026-12-28",
+       "2026-12-28 til 2027-01-04"
+      ],
+      "uger_bokede": [
+       "2027-01-04 til 2027-01-11"
+      ],
+      "ugepris_SEK": 4500,
+      "doegnpris_SEK": 1050,
+      "minimum_naetter": 3,
+      "skiftedag": "valgfri"
+     },
+     "offentliggjort_prisberegning": {
+      "beloeb": 3150,
+      "valuta": "SEK",
+      "dkk": 2100.42,
+      "grundlag": "3 x 1050 plus 0 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     },
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ],
+     "alternativ_uge": {
+      "naetter": "28.12-04.01",
+      "pris_SEK": 4500,
+      "dkk": 3000.6,
+      "note": "Ugepris fra kalenderen. Linned og rengøring ukendt"
+     }
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København H til Svedala og retur med lokale ture",
+     "afgang": "29.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T09:03:11+01:00",
+     "note": "Brændstof 263.47 DKK og bro 950.00 DKK. Parkering og eventuel ekstra transport er ikke endeligt afklaret"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag for de viste 4 nætter 29.12 til 2.1. 4 x 1.050 SEK x 0,6668 = 2.800,56 kr. plus brændstof 263,47 kr. og bro 950 kr., delt på to = 2.007 kr. pr. person. Hele ugen 28.12 til 4.1 koster 4.500 SEK. Ikke en slutpris. Ukendte tillæg, parkering, mad og nytårsaktivitet kommer oveni",
+   "fordele": [
+    "Eget sted at arbejde og kortere rejse end de fjerne svenske spor",
+    "Pude håla og kysten ved Trelleborg"
+   ],
+   "ulemper": [
+    "Endelig pris og ledighed kræver egen kontrol",
+    "Ingen usædvanlig nytårsrabat dokumenteret"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "beslutningsklar": false,
+   "tjekket": "2026-11-29T09:14:00+01:00",
+   "kontakt": {
+    "telefon": "+46 70 534 18 84",
+    "email": null,
+    "handling": "ring",
+    "note": "Ikke offentliggjort kontakt er ukendt. Ingen kontakt er taget",
+    "url": "https://www.stugnet.se/objekt.asp?id=26370",
+    "tjekket": "2026-11-29T09:03:11+01:00"
+   },
+   "kilder": [
+    "https://www.stugnet.se/objekt.asp?id=26370",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "https://www.stugnet.se/DRead/bilder/26370_0_755.JPG",
+    "https://www.stugnet.se/DRead/bilder/26370_4.JPG"
+   ],
+   "regneeksempel_pr_person_dkk": 2007.02
+  },
+  {
+   "id": "rt2-helsingor-vandrerhjem",
+   "titel": "Helsingør med eget værelse ved vandet",
+   "land": "DK",
+   "by": "Helsingør",
+   "lat": 56.05,
+   "lon": 12.6,
+   "type": "roadtrip",
+   "pitch": "Værelsesbeskrivelsen angiver bord, stole og gratis wifi på værelset. Beliggenhed direkte ved Øresund. Hastighed og stabilitet ikke dokumenteret",
+   "status": "Kandidat med dokumenteret arbejdssted. Endelig datopris kræver egen kontrol",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Helsingør",
+     "naetter": "30.12.2026-02.01.2027",
+     "koretid_fra_forrige": "0 t 55",
+     "km": null,
+     "hvorfor": "Arbejde i eget lejemål og en tur i naturen"
+    },
+    {
+     "sted": "Helsingborg til fods via færgen",
+     "naetter": "Aftentur 31.12, retur 01.01",
+     "koretid_fra_forrige": "20 min færge plus gang og ventetid",
+     "km": 0,
+     "hvorfor": "Nytårsfest uden at flytte bilen. Den konkrete færgeafgang skal kontrolleres"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01.2027",
+     "koretid_fra_forrige": "0 t 55",
+     "km": null,
+     "hvorfor": "Hjemrejse med lokale ture medregnet i biloverslaget"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Værelsesbeskrivelsen angiver bord, stole og gratis wifi på værelset. Beliggenhed direkte ved Øresund. Hastighed og stabilitet ikke dokumenteret",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 140,
+    "braendstof_dkk": 141.87,
+    "broer_faerger_dkk": 0,
+    "parkering_dkk": 0,
+    "note": "Ingen broafgift på kørslen fra København. Eventuel parkering under udflugter skal afklares"
+   },
+   "hvorfor_billigt": "Ingen usædvanlig rabat dokumenteret. Datopris er ikke set, så stedet kan ikke erklæres billigt",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Lad bilen stå og gå til færgen til Helsingborg. Bollbrolyckan annoncerer nytårsfest 31.12.2026 med sent indslip til 140 SEK i døren. Show og fejring koster 495 SEK. Afgangstid og plads på returfærgen 01.01 er ikke set. Almindelig gående standardtakst 56 DKK ud i 2026 og 59 DKK hjem i 2027",
+    "kilde": "https://bollbrolyckan.com/event/%e2%9c%a8-nyarsafton-pa-bollbrolyckan-%e2%9c%a8/",
+    "tjekket": "2026-11-29T09:04:34+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Strandpromenaden og Kronborgs ydre område. Egen udendørs tur 01.01. Intet organiseret nytårsarrangement hævdes",
+    "kilde": "https://danhostelhelsingor.dk/priser/",
+    "tjekket": "2026-11-29T08:55:28+01:00"
+   },
+   "lockin": {
+    "tekst": "Værelsesbeskrivelsen angiver bord, stole og gratis wifi på værelset. Beliggenhed direkte ved Øresund. Hastighed og stabilitet ikke dokumenteret Arbejd i lejemålet under et bekræftet ophold. Ved tre nætter ligger arbejdsdagen 29.12 hjemme",
+    "steder": [
+     {
+      "navn": "Helsingør",
+      "url": "https://danhostelhelsingor.dk/priser/",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Begge ønskede perioder er undersøgt, men slutpris er ikke set",
+      "pris": "Med i lejen, hvis opholdet bekræftes",
+      "tjekket": "2026-11-29T08:55:28+01:00"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Strandpromenaden og Kronborgs ydre område",
+     "tekst": "Strandpromenaden og Kronborgs ydre område",
+     "pris": "Egen gåtur uden købt aktivitet. Eventuel parkering er ukendt",
+     "aabent": "Udendørs i dagslys efter vejrforhold. Ingen sæsonattraktion forudsat åben",
+     "url": "https://danhostelhelsingor.dk/priser/",
+     "tjekket": "2026-11-29T08:55:28+01:00"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Helsingør",
+     "url": "https://danhostelhelsingor.dk/priser/",
+     "booking_url": "https://danhostelhelsingor.dk/priser/",
+     "vaerelse": "To enkeltsenge kan skilles ad. Privat værelse med delt bad er billigste mulighed. Eget bad koster mere",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:28+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 49 28 49 49",
+     "email": "helsingor@danhostel.dk",
+     "note": "Prisen for to på eget værelse med delt bad er 475 DKK pr. nat i 2026 og 520 DKK i 2027. Eget bad koster 575 og 620 DKK. Prissiden siger linnedpakke 75 DKK pr. person, mens FAQ siger inkluderet. Rengøring er ikke særskilt prissat. Begge konkrete ophold og den modstridende linnedoplysning skal bekræftes. Ingen læsbar datoberegning fra formularen. Ring",
+     "handling": "ring",
+     "offentliggjort_prisberegning": {
+      "beloeb": 2095,
+      "valuta": "DKK",
+      "dkk": 2095,
+      "grundlag": "3 nætter i 2026 a 475 og én nat i 2027 a 520 plus budgetteret linnedpakke 150. Linned kan allerede være inkluderet ifølge FAQ. Slutpris ikke bekræftet"
+     }
+    },
+    {
+     "navn": "Helsingør",
+     "url": "https://danhostelhelsingor.dk/priser/",
+     "booking_url": "https://danhostelhelsingor.dk/priser/",
+     "vaerelse": "To enkeltsenge kan skilles ad. Privat værelse med delt bad er billigste mulighed. Eget bad koster mere",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:28+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 49 28 49 49",
+     "email": "helsingor@danhostel.dk",
+     "note": "Prisen for to på eget værelse med delt bad er 475 DKK pr. nat i 2026 og 520 DKK i 2027. Eget bad koster 575 og 620 DKK. Prissiden siger linnedpakke 75 DKK pr. person, mens FAQ siger inkluderet. Rengøring er ikke særskilt prissat. Begge konkrete ophold og den modstridende linnedoplysning skal bekræftes. Ingen læsbar datoberegning fra formularen. Ring",
+     "handling": "ring",
+     "offentliggjort_prisberegning": {
+      "beloeb": 1620,
+      "valuta": "DKK",
+      "dkk": 1620,
+      "grundlag": "2 nætter i 2026 a 475 og én nat i 2027 a 520 plus budgetteret linnedpakke 150. Linned kan allerede være inkluderet ifølge FAQ. Slutpris ikke bekræftet"
+     }
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København H til Helsingør og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://danhostelhelsingor.dk/priser/",
+     "tjekket": "2026-11-29T08:55:28+01:00",
+     "note": "Brændstof 141.87 DKK og bro 0.00 DKK. Parkering og eventuel ekstra transport er ikke endeligt afklaret"
+    },
+    {
+     "maade": "Færge som gående",
+     "straekning": "Helsingør til Helsingborg og retur",
+     "afgang": "31.12.2026 ud og 01.01.2027 hjem, konkrete tider ikke set",
+     "pris_for_to_tur_retur_dkk": 230,
+     "url": "https://www.oresundslinjen.dk/priser",
+     "tjekket": "2026-11-29T09:06:38+01:00",
+     "note": "Beregnet efter standardenkeltpriser 56 DKK i 2026 og 59 DKK i 2027. Ikke en datoafhængig bookingpris eller pladsbekræftelse. Lavpris 45 og 49 DKK er ikke forudsat"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Tre nætter med delt bad og budgetteret linned 1.620 DKK for to. Brændstof 141,87 DKK. Fire gående standardenkeltbilletter 2 x 56 plus 2 x 59 = 230 DKK. Overnatning og transport giver 995,94 DKK pr. person før eventuelle gebyrer. Nytårsdørentré 140 SEK giver et eksempel på 1.089,29 DKK pr. person. Færgeafgange, plads og værelsespris kræver bekræftelse",
+   "fordele": [
+    "Eget sted at arbejde og kortere rejse end de fjerne svenske spor",
+    "Strandpromenaden og Kronborgs ydre område"
+   ],
+   "ulemper": [
+    "Endelig pris og ledighed kræver egen kontrol",
+    "Ingen usædvanlig nytårsrabat dokumenteret",
+    "Wifi uden måling",
+    "Returfærgen efter nytårsfesten er ikke tidsmæssigt bekræftet",
+    "Modstridende linnedoplysninger"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "beslutningsklar": false,
+   "tjekket": "2026-11-29T08:55:28+01:00",
+   "kontakt": {
+    "telefon": "+45 49 28 49 49",
+    "email": "helsingor@danhostel.dk",
+    "handling": "ring",
+    "note": "Ikke offentliggjort kontakt er ukendt. Ingen kontakt er taget",
+    "url": "https://danhostelhelsingor.dk/priser/",
+    "tjekket": "2026-11-29T08:55:28+01:00"
+   },
+   "kilder": [
+    "https://danhostelhelsingor.dk/priser/",
+    "https://bollbrolyckan.com/event/%e2%9c%a8-nyarsafton-pa-bollbrolyckan-%e2%9c%a8/",
+    "https://danhostelhelsingor.dk/vaerd-at-vide/",
+    "https://danhostelhelsingor.dk/vaerelser/",
+    "https://www.oresundslinjen.dk/priser",
+    "https://www.oresundslinjen.dk/fartplan"
+   ],
+   "regneeksempel_pr_person_dkk": 1089.29
+  },
+  {
+   "id": "rt2-skivarp-lejlighed",
+   "titel": "Skivarp med privat lejlighed og spiseplads",
+   "land": "SE",
+   "by": "Skivarp",
+   "lat": 55.4291751,
+   "lon": 13.5512086,
+   "type": "hytte",
+   "pitch": "Privat lejlighed på 66 m² med egen indgang og udsigt væk fra værtsboligen. Gratis wifi og spiseplads. Billeder viser to stole ved køkkenbordet. Hastighed og stabilitet ukendt. En hane på grunden kan høres",
+   "status": "Kandidat med dokumenteret arbejdssted. Endelig datopris kræver egen kontrol",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Skivarp",
+     "naetter": "30.12.2026-02.01.2027",
+     "koretid_fra_forrige": "1 t 30",
+     "km": null,
+     "hvorfor": "Arbejde i eget lejemål og en tur i naturen"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01.2027",
+     "koretid_fra_forrige": "1 t 30",
+     "km": null,
+     "hvorfor": "Hjemrejse med lokale ture medregnet i biloverslaget"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Privat lejlighed på 66 m² med egen indgang og udsigt væk fra værtsboligen. Gratis wifi og spiseplads. Billeder viser to stole ved køkkenbordet. Hastighed og stabilitet ukendt. En hane på grunden kan høres",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 330,
+    "braendstof_dkk": 334.41,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Øresundsbroens normalpris 470 DKK ud og 480 DKK hjem. Ingen aftale forudsat. Eventuel parkering under udflugter skal afklares"
+   },
+   "hvorfor_billigt": "Ingen usædvanlig rabat dokumenteret. Offentlig døgnsats og eget køkken kan holde udgiften nede",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Muligt aftenstop i Malmö med Babels daterede nytårsarrangement. Omkring 45 minutter i bil er et ruteskøn. Lokal nytårsmiddag er ikke bekræftet på udbyderens egen side",
+    "kilde": "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "tjekket": "2026-11-29T08:59:21+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Abbekås havn og Mossbystrand. Egen udendørs tur 01.01. Intet organiseret nytårsarrangement hævdes",
+    "kilde": "https://www.stugknuten.com/sv/stuga/36941",
+    "tjekket": "2026-11-29T08:59:21+01:00"
+   },
+   "lockin": {
+    "tekst": "Privat lejlighed på 66 m² med egen indgang og udsigt væk fra værtsboligen. Gratis wifi og spiseplads. Billeder viser to stole ved køkkenbordet. Hastighed og stabilitet ukendt. En hane på grunden kan høres Arbejd i lejemålet under et bekræftet ophold. Ved tre nætter ligger arbejdsdagen 29.12 hjemme",
+    "steder": [
+     {
+      "navn": "Skivarp",
+      "url": "https://www.stugknuten.com/sv/stuga/36941",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Begge ønskede perioder er undersøgt, men slutpris er ikke set",
+      "pris": "Med i lejen, hvis opholdet bekræftes",
+      "tjekket": "2026-11-29T08:59:21+01:00"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Abbekås havn og Mossbystrand",
+     "tekst": "Abbekås havn og Mossbystrand",
+     "pris": "Egen gåtur uden købt aktivitet. Eventuel parkering er ukendt",
+     "aabent": "Udendørs i dagslys efter vejrforhold. Ingen sæsonattraktion forudsat åben",
+     "url": "https://www.stugknuten.com/sv/stuga/36941",
+     "tjekket": "2026-11-29T08:59:21+01:00"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Skivarp",
+     "url": "https://www.stugknuten.com/sv/stuga/36941",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/36941",
+     "vaerelse": "To senge på 200 x 80 cm samt to gæstesenge på 190 x 80 cm. To etager med stejl trappe",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:59:21+01:00",
+     "kilde": "egen annonce",
+     "telefon": null,
+     "email": null,
+     "note": "Lav sæson er øvrige måneder end juni til august med 750 SEK pr. døgn, hvis ledigt. Normalt ugeudlejning søndag til søndag. Kortophold skal aftales. Rengøring kan købes for 500 SEK, og linned med håndklæder for 100 SEK pr. person. Ingen kalenderdata for datoerne. Eget linned og selv at gøre rent kan spare 700 SEK. Slutpris, forbrug og parkeringsbetaling er ikke endeligt afklaret. Telefon og e-mail ikke offentliggjort",
+     "handling": "tjek selv",
+     "offentliggjort_prisberegning": {
+      "beloeb": 3700,
+      "valuta": "SEK",
+      "dkk": 2467.16,
+      "grundlag": "4 x 750 plus 700 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     }
+    },
+    {
+     "navn": "Skivarp",
+     "url": "https://www.stugknuten.com/sv/stuga/36941",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/36941",
+     "vaerelse": "To senge på 200 x 80 cm samt to gæstesenge på 190 x 80 cm. To etager med stejl trappe",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:59:21+01:00",
+     "kilde": "egen annonce",
+     "telefon": null,
+     "email": null,
+     "note": "Lav sæson er øvrige måneder end juni til august med 750 SEK pr. døgn, hvis ledigt. Normalt ugeudlejning søndag til søndag. Kortophold skal aftales. Rengøring kan købes for 500 SEK, og linned med håndklæder for 100 SEK pr. person. Ingen kalenderdata for datoerne. Eget linned og selv at gøre rent kan spare 700 SEK. Slutpris, forbrug og parkeringsbetaling er ikke endeligt afklaret. Telefon og e-mail ikke offentliggjort",
+     "handling": "tjek selv",
+     "offentliggjort_prisberegning": {
+      "beloeb": 2950,
+      "valuta": "SEK",
+      "dkk": 1967.06,
+      "grundlag": "3 x 750 plus 700 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     }
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København H til Skivarp og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:59:21+01:00",
+     "note": "Brændstof 334.41 DKK og bro 950.00 DKK. Parkering og eventuel ekstra transport er ikke endeligt afklaret"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun eksempel for tre nætter. ((3 x 750 + 700) x 0.6668 + 334.41 + 950) / 2 = 1625.73 DKK pr. person. Ikke en slutpris. Ukendte tillæg, parkering, mad og nytårsaktivitet kommer oveni",
+   "fordele": [
+    "Eget sted at arbejde og kortere rejse end de fjerne svenske spor",
+    "Abbekås havn og Mossbystrand"
+   ],
+   "ulemper": [
+    "Endelig pris og ledighed kræver egen kontrol",
+    "Ingen usædvanlig nytårsrabat dokumenteret",
+    "Internet uden måling",
+    "Hane på grunden og stejl trappe",
+    "Nytårsstoppet er cirka 45 minutters kørsel væk"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "beslutningsklar": false,
+   "tjekket": "2026-11-29T08:59:21+01:00",
+   "kontakt": {
+    "telefon": null,
+    "email": null,
+    "handling": "tjek selv",
+    "note": "Ikke offentliggjort kontakt er ukendt. Ingen kontakt er taget",
+    "url": "https://www.stugknuten.com/sv/stuga/36941",
+    "tjekket": "2026-11-29T08:59:21+01:00"
+   },
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/36941",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "https://www.stugknuten.com/img/9b773ab0-e6b7-11ee-8196-dbac37d92751.png"
+   ],
+   "regneeksempel_pr_person_dkk": 1625.73
+  },
+  {
+   "id": "rt2-falsterbo-fiber",
+   "titel": "Falsterbo med fiber og strandsti",
+   "land": "SE",
+   "by": "Falsterbo",
+   "lat": null,
+   "lon": null,
+   "type": "hytte",
+   "pitch": "Egen hytte på 24 m² nær naturreservat og cirka 450 meter fra havet. Fiber via wifi. Foto viser et lille rundt indendørs bord. To stole og plads til to samtidige arbejdspladser er ikke dokumenteret",
+   "status": "Reserve. Bord ses, men to stole og to arbejdspladser mangler dokumentation",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Falsterbo",
+     "naetter": "30.12.2026-02.01.2027",
+     "koretid_fra_forrige": "1 t 20",
+     "km": null,
+     "hvorfor": "Arbejde i eget lejemål og en tur i naturen"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01.2027",
+     "koretid_fra_forrige": "1 t 20",
+     "km": null,
+     "hvorfor": "Hjemrejse med lokale ture medregnet i biloverslaget"
+    }
+   ],
+   "ro": 5,
+   "ro_tekst": "Egen hytte på 24 m² nær naturreservat og cirka 450 meter fra havet. Fiber via wifi. Foto viser et lille rundt indendørs bord. To stole og plads til to samtidige arbejdspladser er ikke dokumenteret",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 260,
+    "braendstof_dkk": 263.47,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Øresundsbroens normalpris 470 DKK ud og 480 DKK hjem. Ingen aftale forudsat. Eventuel parkering under udflugter skal afklares"
+   },
+   "hvorfor_billigt": "Ingen usædvanlig rabat dokumenteret. Offentlig døgnsats og eget køkken kan holde udgiften nede",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "JP i Skanörs havn annoncerer nytårsskål 31.12.2026 kl. 11 til 14. Pris og pladser er ukendte. Dette er fællesskab i dagtimerne. Senere natteliv kræver cirka 40 minutters kørsel til Malmö, hvor Babel annoncerer en dateret fest",
+    "kilde": "https://jpskanorshamn.se/test/om/",
+    "tjekket": "2026-11-29T09:06:38+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Strandstierne og naturreservatet ved Falsterbo. Egen udendørs tur 01.01. Intet organiseret nytårsarrangement hævdes",
+    "kilde": "https://www.stugorskane.se/objekt.php?nr=923",
+    "tjekket": "2026-11-29T09:03:11+01:00"
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 24 m² nær naturreservat og cirka 450 meter fra havet. Fiber via wifi. Foto viser et lille rundt indendørs bord. To stole og plads til to samtidige arbejdspladser er ikke dokumenteret Arbejd i lejemålet under et bekræftet ophold. Ved tre nætter ligger arbejdsdagen 29.12 hjemme",
+    "steder": [
+     {
+      "navn": "Falsterbo",
+      "url": "https://www.stugorskane.se/objekt.php?nr=923",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Begge ønskede perioder er undersøgt, men slutpris er ikke set",
+      "pris": "Med i lejen, hvis opholdet bekræftes",
+      "tjekket": "2026-11-29T09:03:11+01:00"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Strandstierne og naturreservatet ved Falsterbo",
+     "tekst": "Strandstierne og naturreservatet ved Falsterbo",
+     "pris": "Egen gåtur uden købt aktivitet. Eventuel parkering er ukendt",
+     "aabent": "Udendørs i dagslys efter vejrforhold. Ingen sæsonattraktion forudsat åben",
+     "url": "https://www.stugorskane.se/objekt.php?nr=923",
+     "tjekket": "2026-11-29T09:03:11+01:00"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Falsterbo",
+     "url": "https://www.stugorskane.se/objekt.php?nr=923",
+     "booking_url": "https://www.stugorskane.se/objekt.php?nr=923",
+     "vaerelse": "Fælles sovesofa. To separate senge er ikke dokumenteret",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T09:03:11+01:00",
+     "kilde": "egen annonce",
+     "telefon": "+46 70 415 64 91",
+     "email": null,
+     "note": "Kalenderugen 26.12.2026 til 02.01.2027 er ledig i lavsæson til 900 SEK pr. døgn og 4.200 SEK pr. uge. Lørdag er skiftedag. Kortophold skal bekræftes. Linned og ét sæt badehåndklæder er inkluderet, og el er markeret inkluderet. Rengøring og parkering er ikke prissat. E-mail ikke offentliggjort. Alternativ telefon +46 70 850 72 17. Ring",
+     "handling": "ring",
+     "kalender": {
+      "status": "ledig uge",
+      "ankomst": "2026-12-26",
+      "afrejse": "2027-01-02",
+      "doegnpris_SEK": 900,
+      "tjekket": "2026-11-29T09:03:11+01:00"
+     },
+     "offentliggjort_prisberegning": {
+      "beloeb": 3600,
+      "valuta": "SEK",
+      "dkk": 2400.48,
+      "grundlag": "4 x 900 plus 0 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     }
+    },
+    {
+     "navn": "Falsterbo",
+     "url": "https://www.stugorskane.se/objekt.php?nr=923",
+     "booking_url": "https://www.stugorskane.se/objekt.php?nr=923",
+     "vaerelse": "Fælles sovesofa. To separate senge er ikke dokumenteret",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T09:03:11+01:00",
+     "kilde": "egen annonce",
+     "telefon": "+46 70 415 64 91",
+     "email": null,
+     "note": "Kalenderugen 26.12.2026 til 02.01.2027 er ledig i lavsæson til 900 SEK pr. døgn og 4.200 SEK pr. uge. Lørdag er skiftedag. Kortophold skal bekræftes. Linned og ét sæt badehåndklæder er inkluderet, og el er markeret inkluderet. Rengøring og parkering er ikke prissat. E-mail ikke offentliggjort. Alternativ telefon +46 70 850 72 17. Ring",
+     "handling": "ring",
+     "kalender": {
+      "status": "ledig uge",
+      "ankomst": "2026-12-26",
+      "afrejse": "2027-01-02",
+      "doegnpris_SEK": 900,
+      "tjekket": "2026-11-29T09:03:11+01:00"
+     },
+     "offentliggjort_prisberegning": {
+      "beloeb": 2700,
+      "valuta": "SEK",
+      "dkk": 1800.36,
+      "grundlag": "3 x 900 plus 0 i kendte tillæg. Kun et regneeksempel, ukendte tillæg kan komme oveni",
+      "slutpris_bekraeftet": false
+     }
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København H til Falsterbo og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T09:03:11+01:00",
+     "note": "Brændstof 263.47 DKK og bro 950.00 DKK. Parkering og eventuel ekstra transport er ikke endeligt afklaret"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun eksempel for tre nætter. ((3 x 900 + 0) x 0.6668 + 263.47 + 950) / 2 = 1506.91 DKK pr. person. Ikke en slutpris. Ukendte tillæg, parkering, mad og nytårsaktivitet kommer oveni",
+   "fordele": [
+    "Eget sted at arbejde og kortere rejse end de fjerne svenske spor",
+    "Strandstierne og naturreservatet ved Falsterbo"
+   ],
+   "ulemper": [
+    "Endelig pris og ledighed kræver egen kontrol",
+    "Ingen usædvanlig nytårsrabat dokumenteret",
+    "Fælles sovesofa",
+    "To arbejdsstole er ikke dokumenteret",
+    "Kun dagarrangement er bekræftet lokalt"
+   ],
+   "vurdering": 4,
+   "tjek_selv": true,
+   "beslutningsklar": false,
+   "tjekket": "2026-11-29T09:03:11+01:00",
+   "kontakt": {
+    "telefon": "+46 70 415 64 91",
+    "email": null,
+    "handling": "ring",
+    "note": "Ikke offentliggjort kontakt er ukendt. Ingen kontakt er taget",
+    "url": "https://www.stugorskane.se/objekt.php?nr=923",
+    "tjekket": "2026-11-29T09:03:11+01:00"
+   },
+   "kilder": [
+    "https://www.stugorskane.se/objekt.php?nr=923",
+    "https://www.oresundsbron.com/da/priser",
+    "https://jpskanorshamn.se/test/om/",
+    "https://www.stugorskane.se/bild.php?ad=923&bimage=923_0_253.JPG",
+    "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18"
+   ],
+   "regneeksempel_pr_person_dkk": 1506.91
+  },
+  {
+   "id": "rt2-kristianstad-arbejdshytte",
+   "titel": "Kristianstad med målt wifi og arbejdsplads",
+   "land": "SE",
+   "by": "Kristianstad",
+   "lat": null,
+   "lon": null,
+   "type": "hytte",
+   "pitch": "Privat hytte på 65 m² i beskrevet roligt område mellem skov og marker. Spisebord, særskilt arbejdsplads og målt wifi på 274 Mbit/s er angivet. Værterne bor på nabogrunden",
+   "status": "Kandidat med dokumenteret arbejdssted. Endelig datopris kræver egen kontrol",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Kristianstad",
+     "naetter": "30.12.2026-02.01.2027",
+     "koretid_fra_forrige": "2 t 20",
+     "km": null,
+     "hvorfor": "Arbejde i eget lejemål og en tur i naturen"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01.2027",
+     "koretid_fra_forrige": "2 t 20",
+     "km": null,
+     "hvorfor": "Hjemrejse med lokale ture medregnet i biloverslaget"
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Privat hytte på 65 m² i beskrevet roligt område mellem skov og marker. Spisebord, særskilt arbejdsplads og målt wifi på 274 Mbit/s er angivet. Værterne bor på nabogrunden",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 500,
+    "braendstof_dkk": 506.68,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Øresundsbroens normalpris 470 DKK ud og 480 DKK hjem. Ingen aftale forudsat. Eventuel parkering under udflugter skal afklares"
+   },
+   "hvorfor_billigt": "Ingen usædvanlig rabat dokumenteret. Datopris er ikke set, så stedet kan ikke erklæres billigt",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Et muligt aftenstop er The Bishops Arms i Hässleholm, cirka 30 til 40 minutters kørsel som skøn. En eventportal gengiver kommunens arrangement 31.12.2026 kl. 16 til 23 med to retter til 432 SEK og tre til 531 SEK. Arrangørens egen bekræftelse og plads er ikke set. Oplysningen er derfor et spor",
+    "kilde": "https://upptacknu.se/kommun/hassleholm/event/fira-nyarsafton-hos-oss-bab9630c5e",
+    "tjekket": "2026-11-29T08:58:21+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Torsebro og Balsberget. Egen udendørs tur 01.01. Intet organiseret nytårsarrangement hævdes",
+    "kilde": "https://www.airbnb.se/rooms/642703024870292354",
+    "tjekket": "2026-11-29T08:58:21+01:00"
+   },
+   "lockin": {
+    "tekst": "Privat hytte på 65 m² i beskrevet roligt område mellem skov og marker. Spisebord, særskilt arbejdsplads og målt wifi på 274 Mbit/s er angivet. Værterne bor på nabogrunden Arbejd i lejemålet under et bekræftet ophold. Ved tre nætter ligger arbejdsdagen 29.12 hjemme",
+    "steder": [
+     {
+      "navn": "Kristianstad",
+      "url": "https://www.airbnb.se/rooms/642703024870292354",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Begge ønskede perioder er undersøgt, men slutpris er ikke set",
+      "pris": "Med i lejen, hvis opholdet bekræftes",
+      "tjekket": "2026-11-29T08:58:21+01:00"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Torsebro og Balsberget",
+     "tekst": "Torsebro og Balsberget",
+     "pris": "Egen gåtur uden købt aktivitet. Eventuel parkering er ukendt",
+     "aabent": "Udendørs i dagslys efter vejrforhold. Ingen sæsonattraktion forudsat åben",
+     "url": "https://www.airbnb.se/rooms/642703024870292354",
+     "tjekket": "2026-11-29T08:58:21+01:00"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Kristianstad",
+     "url": "https://www.airbnb.se/rooms/642703024870292354",
+     "booking_url": "https://www.airbnb.se/rooms/642703024870292354?check_in=2026-12-29&check_out=2027-01-02&adults=2&guests=2",
+     "vaerelse": "Dobbeltseng og madrasser på loft. Separate almindelige senge er ikke dokumenteret",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T09:02:19+01:00",
+     "kilde": "tredjepart",
+     "telefon": null,
+     "email": null,
+     "note": "Begge datoforespørgsler blev hentet med to voksne i URL. Siden viste stadig datovælger og ingen pris eller ledighed. Der står beløb på 400 til 750 SEK i afsnittet om rengøring. De bruges ikke som husleje. Servicegebyr, linned, rengøring og samlet pris er ukendte. Udlejerens telefon og e-mail er ikke offentliggjort. Kontakt via annoncen. Ingen formular udfyldt",
+     "handling": "tjek selv"
+    },
+    {
+     "navn": "Kristianstad",
+     "url": "https://www.airbnb.se/rooms/642703024870292354",
+     "booking_url": "https://www.airbnb.se/rooms/642703024870292354?check_in=2026-12-30&check_out=2027-01-02&adults=2&guests=2",
+     "vaerelse": "Dobbeltseng og madrasser på loft. Separate almindelige senge er ikke dokumenteret",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T09:02:19+01:00",
+     "kilde": "tredjepart",
+     "telefon": null,
+     "email": null,
+     "note": "Begge datoforespørgsler blev hentet med to voksne i URL. Siden viste stadig datovælger og ingen pris eller ledighed. Der står beløb på 400 til 750 SEK i afsnittet om rengøring. De bruges ikke som husleje. Servicegebyr, linned, rengøring og samlet pris er ukendte. Udlejerens telefon og e-mail er ikke offentliggjort. Kontakt via annoncen. Ingen formular udfyldt",
+     "handling": "tjek selv"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København H til Kristianstad og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:58:21+01:00",
+     "note": "Brændstof 506.68 DKK og bro 950.00 DKK. Parkering og eventuel ekstra transport er ikke endeligt afklaret"
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Datopris mangler, så der oplyses ingen samlet turpris",
+   "fordele": [
+    "Eget sted at arbejde og kortere rejse end de fjerne svenske spor",
+    "Torsebro og Balsberget"
+   ],
+   "ulemper": [
+    "Endelig pris og ledighed kræver egen kontrol",
+    "Ingen usædvanlig nytårsrabat dokumenteret",
+    "Hverken husleje eller nytårsplads er bekræftet",
+    "Nytårsarrangementet er kun set gengivet hos en eventportal"
+   ],
+   "vurdering": 5,
+   "tjek_selv": true,
+   "beslutningsklar": false,
+   "tjekket": "2026-11-29T08:58:21+01:00",
+   "kontakt": {
+    "telefon": null,
+    "email": null,
+    "handling": "tjek selv",
+    "note": "Ikke offentliggjort kontakt er ukendt. Ingen kontakt er taget",
+    "url": "https://www.airbnb.se/rooms/642703024870292354",
+    "tjekket": "2026-11-29T08:58:21+01:00"
+   },
+   "kilder": [
+    "https://www.airbnb.se/rooms/642703024870292354",
+    "https://www.oresundsbron.com/da/priser",
+    "https://upptacknu.se/kommun/hassleholm/event/fira-nyarsafton-hos-oss-bab9630c5e",
+    "https://www.airbnb.se/rooms/642703024870292354?check_in=2026-12-29&check_out=2027-01-02&adults=2&guests=2",
+    "https://www.airbnb.se/rooms/642703024870292354?check_in=2026-12-30&check_out=2027-01-02&adults=2&guests=2"
+   ],
+   "internet_hastighed_mbit": {
+    "download": 274,
+    "upload": null
+   }
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Feddet Lærkehytte",
+   "grund": "Offentlig bookingmotor viser ledige hytter, men tre nætter står til 6.787,50 DKK før rabat og fire til 8.537,50 DKK ved valg af bestemt hytte. 20 procent rabat på lejen bringer det ikke under budget. Strøm og linned kommer oveni",
+   "url": "https://feddet.dk/tilbud/juleferie-nytaarsferie/",
+   "tjekket": "2026-11-29T09:10:28+01:00"
+  },
+  {
+   "navn": "Rødvig Ferieby nytår",
+   "grund": "Nytårssiden er markeret udsolgt. Ingen ny brugbar ledighed dokumenteret",
+   "url": "https://roedvigferieby.dk/nytaar-roedvig-ferieby/",
+   "tjekket": "2026-11-29T08:56:30+01:00"
+  },
+  {
+   "navn": "Ringsjöstrand annonce 21317",
+   "grund": "Stærkt arbejdssted med fiber 100/100 og bord, men huset koster fra 2.800 SEK pr. nat. Den billigere nabolejlighed har ingen tydelig pris for nytår",
+   "url": "https://www.stugknuten.com/sv/stuga/21317",
+   "tjekket": "2026-11-29T08:55:29+01:00"
+  },
+  {
+   "navn": "Båstad annonce 6225 og Strand annonce 41382",
+   "grund": "Aldersgrænserne passer ikke til kravene. Ikke medtaget som mulighed",
+   "tjekket": "2026-11-29T09:10:28+01:00"
+  },
+  {
+   "navn": "Ystad Sandskog annonce 139",
+   "grund": "Ledig nytårsuge til 600 SEK pr. døgn og bord med stole samt fiber er set. Rengøring og linned er ukendte. Et billigt lokalt aftenarrangement er ikke bekræftet på arrangørens egen side. Fritidens nytårsfest er markeret udsolgt, og Continental kræver overnatningspakke eller større selskab",
+   "url": "https://www.stugnet.se/objekt.asp?id=139",
+   "tjekket": "2026-11-29T08:58:03+01:00"
+  }
+ ],
+ "unge_siger": []
+}

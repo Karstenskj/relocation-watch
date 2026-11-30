@@ -1,0 +1,563 @@
+{
+ "tjekket": "2026-11-29T04:06:00+01:00",
+ "muligheder": [
+  {
+   "id": "wroclaw-polsat",
+   "prisgrundlag": [3],
+   "titel": "Wrocław, Polsats nytårskoncert på Plac Wolności (lidt længere væk)",
+   "land": "PL",
+   "by": "Wrocław",
+   "lat": 51.11,
+   "lon": 17.03,
+   "type": "by",
+   "pitch": "Lidt længere væk. Det eneste bekræftede store nytårsshow i vores område er Polsats TV-koncert midt i Wrocław, og julemarkedet på Rynek er åbent til 7. jan.",
+   "nytaar": {
+    "tekst": "Bekræftet for 2026/27. Polsats store TV-koncert Sylwestrowa Moc Przebojów sendes fra Plac Wolności i Wrocław 31. dec. 2026, arrangeret med byen og regionen (wroclaw.pl 5. nov. 2026). Kunstnere, starttid og om det er gratis er endnu ikke offentliggjort. Fyrværkeri ikke nævnt.",
+    "kilde": "https://www.wroclaw.pl/dla-mieszkanca/sylwester-2026-we-wroclawiu-wielki-koncert-z-gwiazdami-na-placu-wolnosci"
+   },
+   "nytaarsdag": {
+    "tekst": "Julemarkedet på Rynek er åbent til 7. jan. 2027 ifølge wroclaw.pl. Åbningstid 1. jan. ikke angivet.",
+    "kilde": "https://www.wroclaw.pl/dla-mieszkanca/jarmark-bozonarodzeniowy-2026-2027-we-wroclawiu-terminy-godziny"
+   },
+   "lockin": {
+    "tekst": "Ingen coworking har angivet åbningstid for 29. til 31. dec. Regnes som værelse med bord eller Regus med dagpas, hvis det har åbent.",
+    "steder": [
+     {
+      "navn": "Regus Wrocław",
+      "url": "https://www.regus.com/en-gb/poland/wroclaw/coworking",
+      "aabent_29_31_dec": "ikke angivet",
+      "pris": "hot desk fra 99 til 119 PLN pr. dag afhængigt af sideversion på regus.com i søgeresultat, tjek selv"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Julemarkedet på Rynek",
+     "tekst": "Et af Polens største julemarkeder, stadig åbent hele nytåret.",
+     "pris": "gratis",
+     "aabent": "20. nov. 2026 til 7. jan. 2027, dagligt 10 til 21 ifølge wroclaw.pl. Særlige tider 31. dec. og 1. jan. ikke angivet.",
+     "url": "https://www.wroclaw.pl/dla-mieszkanca/jarmark-bozonarodzeniowy-2026-2027-we-wroclawiu-terminy-godziny"
+    },
+    {
+     "navn": "Hydropolis (vandmuseum)",
+     "tekst": "Interaktivt museum om vand i et gammelt vandreservoir. Godt indendørs ved kulde.",
+     "pris": "45 PLN på hverdage, 47 PLN i weekender og på helligdage (egen side)",
+     "aabent": "Man til fre 9 til 18, weekend og helligdage 9 til 19. Særlige tider 31. dec. og 1. jan. ikke angivet.",
+     "url": "https://hydropolis.pl/en/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "ibis Styles Wrocław Centrum",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/wroclaw-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-29&nights=4",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": 636,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 4753,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "572 EUR med gratis ALL-medlemspris. 1,1 km fra midtpunktet. ibis Wrocław Centrum og Novotel Wrocław Centrum er udsolgt."
+    },
+    {
+     "navn": "ibis Styles Wrocław Centrum",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/wroclaw-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-30&nights=3",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "30.12-2.1",
+     "pris_total": 502,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3752,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "452 EUR med medlemspris."
+    },
+    {
+     "navn": "ibis budget Wrocław Południe",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/wroclaw-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-29&nights=4",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": 375,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2803,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "337 EUR med medlemspris. 5 km syd for centrum, kræver sporvogn eller taxa nytårsnat."
+    },
+    {
+     "navn": "ibis budget Wrocław Południe",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/wroclaw-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-30&nights=3",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "30.12-2.1",
+     "pris_total": 334,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2496,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "301 EUR med medlemspris."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Fly, kun lille personlig taske",
+     "straekning": "København til Wrocław",
+     "afgang": "29.12 kl. 8.40 SAS SK763 direkte. Hjem 2.1 kl. 21.30 LOT til Warszawa og Ryanair FR8803 til København, lander 3.1 kl. 9.15",
+     "pris_for_to_tur_retur_dkk": 3109,
+     "url": "https://kiwi.com/u/zjtdq7xwk7",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "Hjemrejsen er to billetter med skift i Warszawa (Chopin til Modlin) og nat i lufthavnen. Samme pris ud 30.12 (https://kiwi.com/u/5fbrkbz76z). Med kabinetaske 511 EUR for to (3.819 kr.)."
+    },
+    {
+     "maade": "Egen bil (estimat)",
+     "straekning": "København, Gedser til Rostock med Scandlines, Berlin, Wrocław, ca. 720 km hver vej",
+     "afgang": "selvvalgt, ca. 9 timer hver vej",
+     "pris_for_to_tur_retur_dkk": 2437,
+     "url": "https://www.scandlines.dk/priser/gedser-rostock",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Brændstof ca. 1.440 km gange 6,5 l pr. 100 km gange 15,59 kr. er ca. 1.459 kr. Færge Gedser til Rostock fra 489 kr. pr. vej for bil med op til 9 personer (fra-pris, dato ikke set), 978 kr. tur/retur. Parkering ved hotellet ikke set. Tanker man i Polen, bliver det billigere. Antagelse 6,5 l pr. 100 km og OK's vejledende literpris for blyfri 95 på 15,59 kr. (ok.dk, set 29.11 kl. 04.00). Kilometertal er cirka og ikke målt."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2803,
+   "regnestykke": "Samlet pris gælder ud 30.12 (3 nætter). Fly 416 EUR = 3.109 kr. for to plus ibis budget Wrocław Południe 375 EUR = 2.803 kr. for to (4 nætter) giver 5.912 kr., altså 2.956 kr. pr. person. Ud 30.12 (3 nætter) 3.109 + 2.496 = 5.605 kr., altså 2.803 kr. pr. person. Med egen bil i stedet for fly ca. (2.437 + 2.803) / 2 = 2.620 kr. pr. person for 4 nætter.",
+   "hvorfor_billigt": "Ikke usædvanligt billigt. Koncerten er gratis at stå på pladsen ved (forventet, ikke bekræftet), men flyet koster 73 % mere end en almindelig januaruge (901 kr. pr. person 12. til 16. jan.).",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Bekræftet stor TV-koncert på byens plads nytårsaften (wroclaw.pl 5.11.2026)",
+    "Julemarkedet åbent til 7. jan.",
+    "Billig mad og øl i Polen"
+   ],
+   "ulemper": [
+    "Over budget med fly",
+    "Hjemrejsen med fly er dårlig (nat i Warszawa)",
+    "Billigste hotel ligger 5 km ude, centrumhotellet koster 4.753 kr. for to",
+    "Kunstnere, starttid og fyrværkeri ikke offentliggjort"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "gdansk-ryanair",
+   "prisgrundlag": [3],
+   "titel": "Gdańsk, billigste direkte fly (lidt længere væk)",
+   "land": "PL",
+   "by": "Gdańsk",
+   "lat": 54.35,
+   "lon": 18.65,
+   "type": "by",
+   "pitch": "Lidt længere væk. Billigste direkte fly i vores område (Ryanair begge veje, 930 kr. pr. person), men nytårsaften er der ingen bekræftet byfest.",
+   "nytaar": {
+    "tekst": "Ingen officiel byfest for 2026/27 fundet ved tjek 29. nov. 2026. Byen holdt udendørs nytårsfester i Brzeźno og på Chełm (fandt sted i 2023/24, 2026 ikke bekræftet). Ingen af TV-koncerterne 2026/27 ligger i Gdańsk.",
+    "kilde": "https://www.trojmiasto.pl/rozrywka/Sylwester-202324-imprezy-w-Trojmiescie-n185035.html"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet officielt nytårsdagsarrangement fundet for 2026/27.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Regus Gdańsk har dagpas, men åbningstid 29. til 31. dec. er ikke angivet. Ellers værelse med bord.",
+    "steder": [
+     {
+      "navn": "Regus Gdańsk",
+      "url": "https://www.regus.com/en-gb/poland/gdansk/coworking",
+      "aabent_29_31_dec": "ikke angivet",
+      "pris": "hot desk fra 119 PLN pr. dag ifølge regus.com i søgeresultat, tjek selv"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Julemarkedet på Targ Węglowy",
+     "tekst": "Lukker 23. dec. 2026 og er derfor IKKE åbent på turen.",
+     "pris": "gratis",
+     "aabent": "20. nov. til 23. dec. 2026 ifølge lokale medier og guider",
+     "url": "https://www.se.pl/trojmiasto/gdansk-przygotowuje-sie-do-jarmarku-w-tym-roku-szykuja-sie-zmiany-w-lokalizacjach-aa-pFEt-b6cf-152r.html"
+    },
+    {
+     "navn": "Europæisk Solidaritetscenter (ECS)",
+     "tekst": "Museum om Solidarność ved det gamle værft, gåafstand fra gamlebyen.",
+     "pris": "ikke angivet på forsiden, se bilety.ecs.gda.pl",
+     "aabent": "Billetkontor man til fre 10 til 18, lør og søn 10 til 19. Tider 31. dec. og 1. jan. ikke angivet.",
+     "url": "https://ecs.gda.pl/en/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Mercure Gdańsk Stare Miasto",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/gdansk-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-29&nights=4",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": 524,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3916,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "472 EUR med gratis ALL-medlemspris. 0,6 km fra midtpunktet. Billigste centrale Accor-hotel, billigere end ibis ved siden af."
+    },
+    {
+     "navn": "Mercure Gdańsk Stare Miasto",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/gdansk-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-30&nights=3",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "30.12-2.1",
+     "pris_total": 428,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3199,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "385 EUR med medlemspris."
+    },
+    {
+     "navn": "ibis Styles Gdańsk Amberexpo",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/gdansk-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-29&nights=4",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": 428,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3199,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "407 EUR med medlemspris. 4 km fra centrum, billigst men kræver tog eller sporvogn."
+    },
+    {
+     "navn": "ibis Styles Gdańsk Amberexpo",
+     "url": null,
+     "booking_url": "https://all.accor.com/ssr/app/accor/hotels/gdansk-poland/index.en.shtml?compositions=2&stayplus=false&snu=false&dateIn=2026-12-30&nights=3",
+     "vaerelse": "2 voksne i ét værelse, sengetype ikke set",
+     "naetter": "30.12-2.1",
+     "pris_total": 344,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2571,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "327 EUR med medlemspris."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Fly, kun lille personlig taske",
+     "straekning": "København til Gdańsk",
+     "afgang": "29.12 kl. 9.35 Ryanair FR6845 direkte. Hjem 2.1 kl. 12.15 Ryanair FR6844 direkte, lander 13.25",
+     "pris_for_to_tur_retur_dkk": 1861,
+     "url": "https://kiwi.com/u/hnjbvn9gmx",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "Kun Ryanairs lille gratis taske under sædet. Med kabinetaske (Priority) 344 EUR for to (2.573 kr.), https://kiwi.com/u/dhzd4m34hq. Ud 30.12 med Wizz Air 13.15 koster 281 EUR for to (2.100 kr.), https://kiwi.com/u/dfzfkmvbfp. Hjem 1.1 i stedet for 2.1 koster 179 EUR for to (669 kr. pr. person), https://kiwi.com/u/cfutjgr7fp, men overnatning 29.12 til 1.1 er ikke tjekket."
+    },
+    {
+     "maade": "Fly fra Billund, kun lille personlig taske",
+     "straekning": "Billund til Gdańsk",
+     "afgang": "30.12 kl. 17.35 Wizz Air direkte. Hjem 2.1 kl. 15.35 Wizz Air direkte",
+     "pris_for_to_tur_retur_dkk": 2063,
+     "url": "https://kiwi.com/u/t84wsxpkux",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "Billigere end København ud 30.12, men kørsel København til Billund og parkering skal lægges til, så det betaler sig ikke."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2336,
+   "regnestykke": "Samlet pris gælder ud 30.12 (3 nætter). Fly 249 EUR = 1.861 kr. for to plus ibis Styles Gdańsk Amberexpo 428 EUR = 3.199 kr. for to (4 nætter, 4 km fra centrum) giver 5.060 kr., altså 2.530 kr. pr. person. Ud 30.12 (3 nætter) 2.100 + 2.571 = 4.671 kr., altså 2.336 kr. pr. person. Mercure i gamlebyen i stedet giver 2.889 kr. pr. person (4 nætter).",
+   "hvorfor_billigt": "Ikke usædvanligt billigt. Flyet er 24 % dyrere end en almindelig januaruge (751 kr. pr. person 12. til 16. jan.), men stadig det billigste i området.",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Direkte fly begge veje på gode tider",
+    "Kort flyvetid (1 time 5 min)"
+   ],
+   "ulemper": [
+    "Ingen bekræftet nytårsfest i 2026",
+    "Julemarkedet lukker 23. dec.",
+    "Hostelpriser ikke set, kun Accor-hoteller"
+   ],
+   "vurdering": 5
+  },
+  {
+   "id": "tallinn-economy",
+   "titel": "Tallinn, gratis koncert og lysshow på Vabaduse väljak (lidt længere væk, lidt dyrere)",
+   "land": "EE",
+   "by": "Tallinn",
+   "lat": 59.437,
+   "lon": 24.745,
+   "type": "by",
+   "pitch": "Lidt længere væk og lidt dyrere. Bekræftet gratis nytårskoncert med lysshow og et billigt twin med skrivebord i centrum, men flyet er dyrt i nytårsugen.",
+   "nytaar": {
+    "tekst": "Bekræftet for 2026. Visit Estonia lister \"31 December 2026\" med gratis koncert på Vabaduse väljak med kendte estiske kunstnere, der slutter med et lysshow. Tidspunkter og navne er ikke angivet. Fyrværkeri nævnes ikke, og byen har ikke selv haft fyrværkeri de seneste år (ERR om 2024/25, lysshow i stedet).",
+    "kilde": "https://visitestonia.com/en/new-years-eve-concert-and-light-show-on-freedom-square"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet officielt arrangement fundet. Julemarkedet på Rådhuspladsen (Raekoja plats) står ifølge Visit Estonia til 6. jan. 2027.",
+    "kilde": "https://visitestonia.com/tallinn-christmas-market"
+   },
+   "lockin": {
+    "tekst": "Economy Hotels twin har arbejdsplads. Coworking ikke nået. Centralbiblioteket har ingen notits om jul og nytår.",
+    "steder": [
+     {
+      "navn": "Tallinns Centralbibliotek, Südalinna raamatukogu (Estonia pst 8)",
+      "url": "https://tallinnaraamatukogud.ee/libraries/",
+      "aabent_29_31_dec": "Siden har ingen notits om jul og nytår (tjekket 29. nov. kl. 03.46). Normale tider man-fre 10-20, lør 10-17, søn lukket. 29., 30. og 31. dec. er tirsdag til torsdag, men 31. dec. kan være forkortet, så ring først.",
+      "pris": "ikke angivet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Tallinns julemarked på Raekoja plats",
+     "tekst": "Julemarked på rådhuspladsen i gamlebyen, 20. nov. 2026 til 6. jan. 2027 ifølge Visit Estonia.",
+     "pris": "gratis adgang",
+     "aabent": "ca. 10-20 ifølge guides, drikkeboder senere. Tider for 29. dec. til 1. jan. ikke angivet",
+     "url": "https://visitestonia.com/tallinn-christmas-market"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Economy Hotel",
+     "url": "https://www.economyhotel.ee",
+     "booking_url": "https://bouk.io/booking/economy/347/rooms?language=en&adults=2&checkin=2026-12-29&checkout=2027-01-02",
+     "vaerelse": "Economy twin, to enkeltsenge, arbejdsplads, 10-15 m²",
+     "naetter": "29.12-2.1",
+     "pris_total": 261.0,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1950.64,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+372 529 3249",
+     "note": "Motoren viser \"from 65,25 € per night\" for opholdet, 4 x 65,25 = 261 €. Totalen vises først ved klik, så den kan afvige lidt. Economy double koster det samme. Kopli 2a, hotellet kalder sig \"next to Tallinn's Old Town\". Kun trapper til øverste etager."
+    },
+    {
+     "navn": "Economy Hotel",
+     "url": "https://www.economyhotel.ee",
+     "booking_url": "https://bouk.io/booking/economy/347/rooms?language=en&adults=2&checkin=2026-12-30&checkout=2027-01-02",
+     "vaerelse": "Economy twin, to enkeltsenge, arbejdsplads, 10-15 m²",
+     "naetter": "30.12-2.1",
+     "pris_total": 216.0,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 1614.32,
+     "ledighed": "ledig",
+     "tjekket": "2026-11-29T03:51:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+372 529 3249",
+     "note": "\"from 72,00 € per night\", 3 x 72 = 216 €. Samme forbehold som ovenfor."
+    },
+    {
+     "navn": "Go Hotel Shnelli",
+     "url": "https://www.gohotels.ee",
+     "booking_url": "https://app.mews.com/distributor/48a0656b-28a8-433b-8b71-b1d900660188?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2",
+     "vaerelse": "ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T03:48:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Egen bookingmotor (Mews) med datoerne i linket, viste kun et cookiebanner uden rigtig browser. Tjek selv."
+    },
+    {
+     "navn": "Go Hotel Shnelli",
+     "url": "https://www.gohotels.ee",
+     "booking_url": "https://app.mews.com/distributor/48a0656b-28a8-433b-8b71-b1d900660188?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2",
+     "vaerelse": "ikke set",
+     "naetter": "30.12-2.1",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T03:48:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Som ovenfor. Tjek selv."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Fly, kun lille personlig taske",
+     "straekning": "København til Tallinn",
+     "afgang": "30.12 kl. 6.05 Finnair via Helsinki, lander 11.30. Hjem 2.1 kl. 8.30 Ryanair til Stockholm og SAS via Göteborg, lander 16.15",
+     "pris_for_to_tur_retur_dkk": 4043,
+     "url": "https://kiwi.com/u/gzufhz7dtb",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "Hjemrejsen er to skift på separate billetter. Ud 29.12 med SAS direkte 8.00 koster 642 EUR for to (4.798 kr.), https://kiwi.com/u/xmy8k79z2c. Med kabinetasker og airBaltic via Riga begge veje 701 EUR for to."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2829,
+   "regnestykke": "Samlet pris gælder ud 30.12 (3 nætter). Fly 541 EUR = 4.043 kr. for to plus Economy Hotel 216 EUR = 1.614 kr. for to giver 5.657 kr., altså 2.829 kr. pr. person. Ud 29.12 (4 nætter) 4.798 + 1.951 = 6.749 kr., altså 3.375 kr. pr. person.",
+   "hvorfor_billigt": "Hotellet er billigt for nytår (twin med arbejdsplads til 54 til 72 EUR pr. nat), men flyet koster 146 til 192 % mere end en almindelig januaruge (822 kr. pr. person 12. til 16. jan.).",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Bekræftet gratis koncert og lysshow 31.12.2026 (Visit Estonia)",
+    "Twin med to senge og arbejdsplads",
+    "Julemarked til 6. jan."
+   ],
+   "ulemper": [
+    "Over budget på grund af flyet",
+    "Hjemrejse med to skift",
+    "Intet fyrværkeri nævnt"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "warszawa-ao",
+   "titel": "Warszawa, billigst samlet men uden byfest (lidt længere væk)",
+   "land": "PL",
+   "by": "Warszawa",
+   "lat": 52.23,
+   "lon": 21.01,
+   "type": "by",
+   "pitch": "Lidt længere væk. Billigste samlede pris i området med hostel-twin og Ryanair, men byen holder ingen nytårsfest, så livet er barer og klubber med billet.",
+   "nytaar": {
+    "tekst": "Ingen officiel fest. Byens presseafdeling siger til se.pl 19.11.2026, at Warszawa som tidligere år ikke holder nogen massefest nytårsaften. Ingen TV-koncert i Warszawa i 2026; Polsat er i Wrocław og TVP2 i Katowice, TVN er ikke nævnt. Barer, klubber og kulturhuse har egne arrangementer med billet.",
+    "kilde": "https://www.se.pl/warszawa/bedzie-wielki-powrot-miejskiego-sylwestra-w-warszawie-mamy-komentarz-ratusza-aa-ajKy-HGhx-kaVM.html"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet officielt arrangement fundet. Julemarkedet på Plac Defilad har åbent 1.1.2027 kl. 14 til 22 ifølge pik.warszawa.pl.",
+    "kilde": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-warszawie/"
+   },
+   "lockin": {
+    "tekst": "a&o har lobby med wifi. WeWork dagpas fra 145 zł, juleåbning ikke angivet.",
+    "steder": [
+     {
+      "navn": "WeWork Warszawa (flere adresser)",
+      "url": "https://www.wework.com/pl-PL/l/coworking-space/warsaw",
+      "aabent_29_31_dec": "ikke angivet",
+      "pris": "dagpas fra 145 zł pr. dag (ca. 243 kr.)"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Jarmark Warszawski på Plac Defilad",
+     "tekst": "Julemarked ved Kulturpaladset, anden udgave. Siden har dog også en FAQ, der siger at datoen ikke er meldt ud, så tjek før.",
+     "pris": "gratis adgang",
+     "aabent": "20.11.2026 til 6.1.2027, dagligt kl. 11 til 22, 31.12 kl. 11 til 18, 1.1.2027 kl. 14 til 22",
+     "url": "https://pik.warszawa.pl/inne/jarmark-bozonarodzeniowy-w-warszawie/"
+    },
+    {
+     "navn": "Skøjtebane på Rynek Starego Miasta",
+     "tekst": "Gratis bane på den gamle bys torv. Fandt sted i 2025/26 med 31.12 kl. 10 til 21 og 1.1 kl. 16 til 21, 2026/27 ikke bekræftet.",
+     "pris": "gratis, skøjteleje 15 zł første time (2025/26)",
+     "aabent": "2026/27 ikke bekræftet",
+     "url": "https://pik.warszawa.pl/sport/lodowisko-na-rynku-starego-miasta"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "a&o Warszawa Wola (hostel)",
+     "url": "https://www.aohostels.com/en/warsaw/",
+     "booking_url": "https://www.aohostels.com/en/bookingtool/step15/?house_id=41&arrival=29.12.2026&departure=02.01.2027&number_children=0&number_parents=2",
+     "vaerelse": "twin med eget bad",
+     "naetter": "29.12-2.1",
+     "pris_total": 348.97,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2608,
+     "ledighed": "ledig ved tjek kl. 03.46, kun 2 twin tilbage",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+48 225 24 41 60",
+     "note": "'Club Fix' uden refusion. Flex med gratis afbestilling 387,75 EUR (2898 kr.)."
+    },
+    {
+     "navn": "a&o Warszawa Wola (hostel)",
+     "url": "https://www.aohostels.com/en/warsaw/",
+     "booking_url": "https://www.aohostels.com/en/bookingtool/step15/?house_id=41&arrival=30.12.2026&departure=02.01.2027&number_children=0&number_parents=2",
+     "vaerelse": "twin med eget bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 302.63,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2262,
+     "ledighed": "ledig ved tjek kl. 03.46, kun 2 twin tilbage",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+48 225 24 41 60",
+     "note": "'Club Fix' uden refusion. Flex 336,26 EUR (2513 kr.)."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Fly, kun lille personlig taske",
+     "straekning": "København til Warszawa Modlin",
+     "afgang": "29.12 kl. 22.20 Ryanair FR8804 direkte. Hjem 2.1 kl. 23.20 Ryanair FR8803, lander 3.1 kl. 0.45",
+     "pris_for_to_tur_retur_dkk": 2399,
+     "url": "https://kiwi.com/u/2tvk5w83jh",
+     "tjekket": "2026-11-29T03:56:00+01:00",
+     "note": "Modlin ligger ca. 40 km fra centrum. Med kabinetaske 417 EUR for to. Ud 30.12 kl. 10.35 koster 308 EUR for to (2.302 kr.), https://kiwi.com/u/qzxkpj47fu."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2282,
+   "regnestykke": "Samlet pris gælder ud 30.12 (3 nætter). Fly 308 EUR = 2.302 kr. for to plus a&o Warszawa Wola twin 302,63 EUR = 2.262 kr. for to giver 4.564 kr., altså 2.282 kr. pr. person. Ud 29.12 (4 nætter) 2.399 + 2.608 = 5.007 kr., altså 2.504 kr. pr. person. Bus eller tog fra Modlin er ikke regnet med.",
+   "hvorfor_billigt": "Ikke usædvanligt billigt. Flyet koster 116 til 125 % mere end en almindelig januaruge (534 kr. pr. person 12. til 16. jan.).",
+   "normalpris_pr_person_dkk": null,
+   "fordele": [
+    "Billigst samlet i området",
+    "Twin med eget bad",
+    "Julemarkedet på Plac Defilad åbent 1. jan. kl. 14 til 22"
+   ],
+   "ulemper": [
+    "Byen holder ingen nytårsfest (rådhuset til se.pl 19.11.2026)",
+    "Kun 2 twin tilbage og uden refusion",
+    "Modlin ligger langt ude"
+   ],
+   "vurdering": 4
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Kraków",
+   "grund": "Fly 433 EUR for to ud 30.12 (Ryanair direkte begge veje, hjem 2.1 kl. 22.05, https://kiwi.com/u/njvjhbqmxx) og billigste ledige hotel ibis Styles Kraków Centrum 481 EUR for 3 nætter giver ca. 3.416 kr. pr. person. Budgethotellerne i gamlebyen er udsolgt, ingen byfest er bekræftet, TV-koncerterne ligger i Wrocław og Katowice, og saltminen er lukket 1. jan."
+  },
+  {
+   "navn": "Prag",
+   "grund": "Fly 436 EUR for to (ud 29.12 SAS direkte, hjem 2.1 via Gdańsk, https://kiwi.com/u/578fmq23w6) og a&o Praha Rhea 716 EUR for 4 nætter giver ca. 4.306 kr. pr. person. Intet byfyrværkeri og intet officielt program for 2026/27, og privat fyrværkeri er forbudt hele året i Praha 1 og 34 andre bydele (praha.eu)."
+  },
+  {
+   "navn": "Riga",
+   "grund": "Fly fra 618 EUR for to (4.619 kr.) 29.12 til 2.1 (https://kiwi.com/u/fujtsn6f8u). Ingen overnatningspris set, fordi bookingmotorerne kræver en almindelig browser. Nytårsfesten fandt sted i 2025, 2026 ikke bekræftet. Nationalbiblioteket er lukket 28.12 til 3.1."
+  },
+  {
+   "navn": "Vilnius",
+   "grund": "Fly 511 EUR for to ud 30.12 (SAS 22.55, hjem 2.1 via Helsinki, https://kiwi.com/u/bzqk2cy4c6) eller 472 EUR ud 29.12 med tre skift hjem. Med Panorama Hotel bliver det 2.813 til 3.046 kr. pr. person. Kun en projektion på klokketårnet er bekræftet for 2026, og julemarkedet lukker 27.12. Tallinn giver mere for næsten samme pris."
+  },
+  {
+   "navn": "Szczecin og Świnoujście med egen bil eller nattefærge",
+   "grund": "Ingen nytårsfest eller TV-koncert i 2026, julemarkedet lukker 22.12, og hotelpris er ikke set. Bilen er realistisk, ca. 400 km hver vej via Gedser til Rostock og ca. 5 timer. Brændstof ca. 811 kr. (800 km, 6,5 l pr. 100 km, 15,59 kr. pr. liter hos OK) plus Scandlines Gedser til Rostock fra 489 kr. pr. vej, i alt ca. 1.789 kr. for to eller ca. 895 kr. pr. person (estimat, parkering ikke set). Unity Line har Black Weeks med 25 % rabat på kahytter ved onlinekøb til og med i dag 29.11.2026 på alle afgange (https://www.unityline.pl/oferty/oferty-indywidualne/black-weeks), og dagsejlads koster fra 100 PLN pr. vej til fods eller fra 400 PLN for bil med fører (https://www.unityline.pl/oferty/oferty-indywidualne/w-dzien-taniej). Pris for de konkrete datoer er ikke set. Polferries afviser automatiske opslag, så tjek selv på https://polferries.pl/."
+  },
+  {
+   "navn": "Katowice",
+   "grund": "TVP2's nytårskoncert Sylwester z Dwójką 2026/27 ligger i Katowice (https://www.tvp.info/95662430/sylwester-z-dwojka-202627-gdzie-sie-odbedzie-impreza-sylwestrowa-telewizji-polskiej-w-katowicach). Wizz Air fra Billund 28.12 til 1.1 koster 273 EUR for to (1.020 kr. pr. person, https://kiwi.com/u/tuvu3zg5m4), men overnatning er ikke tjekket, og kørsel til Billund kommer oveni. Ikke nået, men værd at se på."
+  },
+  {
+   "navn": "Nattefærge til Gdynia (Stena Line fra Karlskrona)",
+   "grund": "Fra 689 kr. pr. vej for bil og chauffør (https://www.stenaline.dk/til-polen), kahyt og ekstra passager ikke set. Med Øresundsbroen (420 kr. pr. vej online, oresundsbron.com) og kørsel til Karlskrona bliver det dyrere end Ryanair til Gdańsk."
+  },
+  {
+   "navn": "Budapest",
+   "grund": "Billigste fly var kun 31.12 til 1.1 (316 EUR for to). Ikke billigt nok til at gå videre."
+  },
+  {
+   "navn": "Fly til næsten ingenting",
+   "grund": "Ingen fly under 400 kr. pr. person tur/retur fra København, Billund eller Hamborg 28.12 til 3.1 med mindst 2 nætter (Kiwi kl. 03.56). Billigst var København til Warszawa Modlin 151 EUR for to (564 kr. pr. person) ud 30.12 og hjem 1.1 kl. 6.45 (https://kiwi.com/u/mr3dpu9r6n), Poznań 174 EUR (650 kr.) 29.12 til 1.1 og Gdańsk 179 EUR (669 kr.) 29.12 til 1.1. Billund og Hamborg var ikke billigere, når kørsel og parkering lægges til (Hamborg til Gdańsk 195 EUR for to). En bred søgning til ca. 50 byer i Europa gav intet under ca. 945 kr. pr. person (Hamborg til Dublin), og halvdelen af den liste gav ingen svar fra Kiwi. Nytårsugen ligger 24 til 192 % over en almindelig januaruge (Kiwi 12. til 16. jan.)."
+  },
+  {
+   "navn": "Travelzoo og Secret Escapes",
+   "grund": "Travelzoos tyske samling med jule- og nytårstilbud viste ingen tilbud i Polen, Baltikum eller Prag ved tjek kl. 04.03. Secret Escapes kræver login og er derfor ikke tjekket."
+  }
+ ],
+ "unge_siger": []
+}

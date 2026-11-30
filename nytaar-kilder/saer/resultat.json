@@ -1,0 +1,755 @@
+{
+ "tjekket": "2026-11-29T04:08:00+01:00",
+ "muligheder": [
+  {
+   "id": "gonordic-takeoffer-30dec",
+   "titel": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
+   "land": "DK/NO",
+   "by": "København og Oslo",
+   "lat": 59.9,
+   "lon": 10.74,
+   "type": "krydstogt",
+   "pitch": "To nætter på krydstogtskibet København Oslo for 169 kr. pr. person for kahytten, og nytårsaften på havet på hjemvejen sammen med et skib fuld af nytårsgæster.",
+   "hvorfor_billigt": "Black Month-kampagne. Take Offer sælger en kode til en indvendig standardkahyt med køjesenge for 198 kr. for to, og Go Nordic lægger kun klimaafgiften (ETS) på 70 kr. pr. person oven i. Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026. Man betaler kun for kahytten. Mad, wifi og nytårspakke er ikke med, og koden kan ikke kombineres med events. Normalprisen er ukendt, fordi den laveste almindelige pris, fra 259 kr. pr. person, gælder andre datoer. Prisen på en almindelig kahyt på nytårsafgangen er ikke set. Nytårspakken med middag, fri øl og vin og morgenbuffet koster fra 2.188 kr. pr. person, men det er en anden vare. Take Offers kampagneside viste 29.11 tallet 332 køb og teksten Slutter om 1 dag, og prisen er uden gebyrer.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Skibet er fyldt med gæster på Go Nordics NytårsCruise med maritim maskerade. Program 31.12 ifølge egen side nytårsbanko 16.15, musikquiz 17.00, kongens nytårstale 18.00, livemusik 22.00, nedtælling med champagne og kransekage 23.45 i Club Liva, Anker og Natt, DJ fra 00.15 i Natt på Nordic Crown og fra 01.00 i Club Liva på Nordic Pearl, og natmad 01.00 til 02.00. Middag, champagne og kransekage hører til nytårspakken. Om barerne og Club Liva er åbne for gæster uden pakke, står ikke på siden. Spørg kundeservice.",
+    "kilde": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/"
+   },
+   "nytaarsdag": {
+    "tekst": "Ankomst København 1.1 kl. 10.00 (generel sejlplan). Resten af nytårsdagen hjemme.",
+    "kilde": "https://www.gonordiccruiseline.dk/kundeservice/sejlplaner/"
+   },
+   "lockin": {
+    "tekst": "Svag. Arbejd hjemme 29.12 og 30.12 indtil afgang. Normal boarding for standardkahytter er kl. 15.15 til 16.15, og skibet sejler kl. 16.30. Om bord er der kun kahyt og barer. Wifi koster 39 kr. for 1 time, 79 kr. for 5 timer, 119 kr. for 24 timer og 199 kr. for 44 timer. Køjekahytten har ikke skrivebord nævnt. Tænk det som en fest og to nætter væk, ikke en arbejdsuge.",
+    "steder": [
+     {
+      "navn": "Go Nordic om bord (barer og kahyt)",
+      "url": "https://www.gonordiccruiseline.dk/kundeservice/faq/",
+      "aabent_29_31_dec": "om bord 30.12 fra ca. 16.30 og 31.12",
+      "pris": "wifi fra 39 kr. for 1 time, 199 kr. for 44 timer"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "5 timer i Oslo nytårsaftensdag",
+     "tekst": "Skibet ligger i Oslo 31.12 fra 10.00 til afgang 15.00 (afgangen er rykket 1,5 time frem på nytårsaften).",
+     "pris": "gratis at gå i land",
+     "aabent": "31.12 kl. 10.00 til 15.00",
+     "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/"
+    },
+    {
+     "navn": "Pool og udendørs jacuzzi om bord",
+     "tekst": "Indendørs pool og jacuzzi under åben himmel står på siden om bord.",
+     "pris": "ikke set",
+     "aabent": "ikke set for 30.12 og 31.12",
+     "url": "https://www.gonordiccruiseline.dk/om-bord/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Go Nordic Cruiseline, Deal 1 via Take Offer",
+     "url": "https://www.gonordiccruiseline.dk/partner/takeoffer/blackmonth",
+     "booking_url": "https://www.meyou.dk/takeoffer/kampagner/153792",
+     "vaerelse": "2-sengs indvendig standardkahyt med køjesenge",
+     "naetter": "30.12-1.1",
+     "pris_total": 338,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 338,
+     "ledighed": "ikke set. Nytårspakken på afgangen 30.12 er udsolgt ved tjek kl. 03.45. Om der er almindelige kahytter tilbage på koden, kan ikke ses, fordi robots.txt forbyder automatik i /booking. Tjek selv.",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": "72 62 16 17 (Go Nordic grupperejser, hverdage 9 til 15; almindelig kundeservice findes via kundeservice-siden)",
+     "note": "Koden købes på Take Offers kampagneside (linket ovenfor), som 29.11 viste Slutter om 1 dag. Koden indløses bagefter på Go Nordics partnerside. 198 kr. for kahytten købes hos Take Offer, og ETS 2 x 70 kr. betales ved booking hos Go Nordic. Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events. Take Offers egen side må ikke hentes automatisk (robots.txt), så om koden stadig kan købes, er ikke set. Tjek selv på takeoffer.dk. Alternativ Go Nordics egen Black November (op til 70 procent) med booking senest 30.11.2026."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "metro eller bus til Go Nordic-terminalen i Nordhavn",
+     "straekning": "København H til terminalen tur/retur",
+     "afgang": "30.12 normal boarding kl. 15.15 til 16.15, afgang 16.30. Følg altid bekræftelsen.",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "note": "Lokal billet, pris ikke tjekket. Kører de i egen bil, koster parkering ved terminalen 390 kr. (om bord 450 kr.) ifølge siden om bord."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 169,
+   "regnestykke": "Kahyt 198 kr. + ETS 2 x 70 kr. = 338 kr. for to = 169 kr. pr. person. Det dækker kun kahytten og klimaafgiften. Lokal transport til terminalen, mad, wifi og eventuelle gebyrer hos Take Offer kommer oveni.",
+   "fordele": [
+    "Klart billigst af alt fundet og mindst 35 % under den laveste almindelige pris på andre datoer",
+    "Nytårsaften på et skib, der er booket som nytårsfest",
+    "Ingen fly eller lange rejser, afgang fra Københavns egen havn",
+    "Køjekahyt passer til to venner"
+   ],
+   "ulemper": [
+    "Uvist om afgangen 30.12 stadig har kahytter på koden, og Take Offers salg slutter ca. 30.11",
+    "Ingen middag eller champagne, og det er uvist, om festen i barerne er for alle",
+    "Kun to nætter, og lock in er svag (betalt wifi, lille kahyt)",
+    "Afgangen 29.12 er også med på koden, men så er man hjemme 31.12 om morgenen"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "vikingline-helsingfors-nytaar",
+   "titel": "Viking Line nytårskrydstogt Stockholm til Helsinki 30.12 til 1.1",
+   "land": "SE/FI",
+   "by": "Stockholm og Helsinki",
+   "lat": 60.17,
+   "lon": 24.95,
+   "type": "krydstogt",
+   "pitch": "Nytårsaften på et svensk festskib med liveband og DJ og hele nytårsaftensdag i Helsinki, for ca. 1.850 kr. pr. person med fly og lufthavnsbus.",
+   "hvorfor_billigt": "Viking Line sælger kun en plads i en indvendig kahyt til to (inkl. brændstof- og ETS-tillæg) for 910 SEK pr. person (607 kr.), eller 760 SEK med Clubpris. Mad er tilvalg. Det er normalprisen, ikke en kampagne, men langt under Go Nordics og Siljas nytårspakker.",
+   "normalpris_pr_person_dkk": 607,
+   "nytaar": {
+    "tekst": "Cinderella og Gabriella har liveband og DJ nytårsaften. Festbuffet med vin, øl, sodavand og kaffe koster 539 SEK pr. person, og 3-retters nytårsmiddag med vinpakke 1.082 SEK. Nytårsaften er på hjemturen fra Helsinki.",
+    "kilde": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/"
+   },
+   "nytaarsdag": {
+    "tekst": "Tilbage i Stockholm 1.1 om morgenen (krydstogtet tager 41 timer), fly hjem samme eftermiddag.",
+    "kilde": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/"
+   },
+   "lockin": {
+    "tekst": "Svag. Arbejd hjemme 29.12. Om bord kahyt og caféer, wifi ikke tjekket. 7 timer i Helsinki 31.12.",
+    "steder": []
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsaftensdag i Helsinki",
+     "tekst": "Skibet ligger i Helsinki 31.12 fra 10.10 til 17.15.",
+     "pris": "gratis at gå i land",
+     "aabent": "31.12 kl. 10.10 til 17.15",
+     "url": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/"
+    },
+    {
+     "navn": "Spa og sauna om bord",
+     "tekst": "Spa, bad og bastu står på siden.",
+     "pris": "ikke set",
+     "aabent": "ikke set",
+     "url": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Viking Line, Gabriella eller Cinderella (41 timer)",
+     "url": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/",
+     "booking_url": "https://www.vikingline.se/kryssningar/nyarskryssningar/nyarskryssning-helsingfors/",
+     "vaerelse": "plads i indvendig kahyt til to",
+     "naetter": "30.12-1.1",
+     "pris_total": 1520,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1014,
+     "ledighed": "ikke set. Prisen er et prisexempel på egen side, bookingmotoren er ikke hentet.",
+     "tjekket": "2026-11-29T04:03:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Ordinært prisexempel 910 SEK pr. person, Clubpris 760 SEK. Viking Line Club er gratis at melde sig ind i ifølge egen side. Afgang Stockholm 30.12 kl. 16.30 (eller 31.12). Fri om- og afbestilling til 24 timer før afgang. Også nytårskrydstogt til Åbo med Viking Glory 31.12 kl. 20.00 til 1.1 kl. 18.55 fra 1.425 SEK (Clubpris 1.160 SEK)."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "fly SAS direkte med håndbagage",
+     "straekning": "København til Stockholm Arlanda tur/retur",
+     "afgang": "30.12 kl. 08.55, hjem 1.1 kl. 17.00",
+     "pris_for_to_tur_retur_dkk": 2339,
+     "url": "https://kiwi.com/u/xkypp9zqbv",
+     "tjekket": "2026-11-29T03:54:00+01:00",
+     "note": "Kiwi.com."
+    },
+    {
+     "maade": "Vy Flygbussarna",
+     "straekning": "Arlanda T5 til Stockholm C (Cityterminalen) tur/retur",
+     "afgang": "efter landing 30.12 og før fly 1.1",
+     "pris_for_to_tur_retur_dkk": 344,
+     "url": "https://www.flygbussarna.se/arlanda",
+     "tjekket": "2026-11-29T04:06:00+01:00",
+     "note": "Fra 129 SEK pr. person pr. vej på egen side, 4 x 129 SEK = 516 SEK = 344 kr. for to. Lokal transport fra Cityterminalen til færgen ikke tjekket."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1849,
+   "regnestykke": "Kahytsplads med gratis Clubpris 760 SEK = 507 kr. + fly 2.339 kr. / 2 = 1.170 kr. + Flygbussarna 2 x 129 SEK = 172 kr. = 1849 kr. pr. person. Uden Club 1949 kr. Plus lokal transport til færgen og evt. festbuffet 539 SEK (ca. 359 kr.).",
+   "fordele": [
+    "Under målet på 2.000 kr. med fly",
+    "Festskib med liveband og DJ nytårsaften",
+    "Hele nytårsaftensdag i Helsinki",
+    "Fri afbestilling til 24 timer før"
+   ],
+   "ulemper": [
+    "Kun to nætter og svag lock in",
+    "Ikke en kampagne, prisen kan stige",
+    "Ledighed ikke set"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "gonordic-nytaarscruise-31dec",
+   "titel": "Go Nordic NytårsCruise 31.12 til 2.1 med middag og fest (lidt dyrere)",
+   "land": "DK/NO",
+   "by": "København og Oslo",
+   "lat": 59.9,
+   "lon": 10.74,
+   "type": "krydstogt",
+   "pitch": "Komplet nytårsfest på havet med 4-retters middag og fri øl og vin, nytårsdag i Oslo og hjem 2.1, alt fra Københavns havn.",
+   "hvorfor_billigt": "Ikke et tilbud. Det er normalprisen, men den dækker 2 nætter, middag med fri øl, vin og vand, champagne, kransekage, natmad og morgenbuffet. Med som reserve, fordi oplevelsen er markant bedre end deal-udgaven.",
+   "normalpris_pr_person_dkk": 2188,
+   "nytaar": {
+    "tekst": "Skibet er fyldt med gæster på Go Nordics NytårsCruise med maritim maskerade. Program 31.12 ifølge egen side nytårsbanko 16.15, musikquiz 17.00, kongens nytårstale 18.00, livemusik 22.00, nedtælling med champagne og kransekage 23.45 i Club Liva, Anker og Natt, DJ fra 00.15 og natmad 01.00 til 02.00. Middag, champagne og kransekage hører til nytårspakken. Med pakken er man med i det hele.",
+    "kilde": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/"
+   },
+   "nytaarsdag": {
+    "tekst": "Ankomst Oslo 1.1 kl. 10.00, morgenbuffet i Skagerak, afgang fra Oslo 16.30 (5,5 timer i byen). Hjemme i København 2.1 kl. 10.00.",
+    "kilde": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/"
+   },
+   "lockin": {
+    "tekst": "Arbejd hjemme 29. til 31.12 om formiddagen, boarding 31.12 kl. 13.00 til 14.45 og afgang 15.00. Om bord er der betalt wifi (Nowhere Networks).",
+    "steder": []
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsdag i Oslo",
+     "tekst": "5,5 timer i Oslo 1.1.",
+     "pris": "gratis at gå i land",
+     "aabent": "1.1 kl. 10.00 til 16.30",
+     "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/"
+    },
+    {
+     "navn": "Pool og jacuzzi om bord",
+     "tekst": "Indendørs pool og udendørs jacuzzi.",
+     "pris": "ikke set",
+     "aabent": "ikke set",
+     "url": "https://www.gonordiccruiseline.dk/om-bord/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Go Nordic NytårsCruise (Maritim Maskerade)",
+     "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
+     "booking_url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
+     "vaerelse": "kahyt af eget valg (fraprisen gælder billigste kahyt)",
+     "naetter": "31.12-2.1",
+     "pris_total": 4376,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 4376,
+     "ledighed": "ledig ved tjek kl. 03.45 ifølge siden (afgangen 31.12 kan stadig bookes, 30.12 er udsolgt). Konkret kahytspris ikke set, fordi robots.txt forbyder automatik i /booking.",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Fra 2.188 kr. pr. person. Dynamiske priser. Kan også gøres med Take Offer-koden mod torsdagstillæg, men så uden middag og pakke."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "metro eller bus til terminalen",
+     "straekning": "København H til Nordhavn tur/retur",
+     "afgang": "31.12 kl. 15.00",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "note": "Lokal billet, pris ikke tjekket."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2188,
+   "regnestykke": "2.188 kr. pr. person inkl. 2 nætter, middag med drikkevarer, champagne, natmad og morgenbuffet. Lokal billet oveni.",
+   "fordele": [
+    "Alt er med, også fri øl og vin til middagen",
+    "Nytårsaften og nytårsdag begge med oplevelser",
+    "Ingen transportudgift ud over en lokal billet"
+   ],
+   "ulemper": [
+    "Lige over målet på 2.000 kr.",
+    "Ikke et usædvanligt tilbud",
+    "Lock in kun hjemme før afgang"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "fjordline-aalborg-nytaar",
+   "titel": "Fjord Line nytårscruise fra Aalborg 31.12 til 1.1 (reserve)",
+   "land": "DK/NO",
+   "by": "Aalborg, Kristiansand og Hirtshals",
+   "lat": 57.05,
+   "lon": 9.92,
+   "type": "krydstogt",
+   "pitch": "Nytårsfest med middag, show, bobler på dækket og udsyn til fyrværkeriet over Skagen, en nat i kahyt og bus tilbage til Aalborg, fra 1.790 kr.",
+   "hvorfor_billigt": "Ikke et tilbud, men normalprisen inkluderer kahyt, nytårsmiddag, bobler, kransekage, natmad og bus, så det er billigt for en komplet nytårsaften. Egen bil gør Aalborg billig at nå.",
+   "normalpris_pr_person_dkk": 1790,
+   "nytaar": {
+    "tekst": "Afgang Aalborg 31.12 kl. 17.00. Velkomst 17.30 og middag (Oasis Garden er med), kongens nytårstale på storskærm 18.00, nytårsshow og livemusik fra 22.00, nedtælling med bobler og kransekage på dæk 10 kl. 23.30, fyrværkeri over Skagen kan ses fra dæk 10 ca. 00.05, hvis vejret tillader det, natmad 01.00 til 02.00.",
+    "kilde": "https://fjordline.com/da/vores-tilbud/nytarscruise-fra-aalborg-retur-til-hirtshals"
+   },
+   "nytaarsdag": {
+    "tekst": "Ankomst Kristiansand 1.1 kl. 12.30 og Hirtshals kl. 18.15, derefter bus til Aalborg centrum.",
+    "kilde": "https://fjordline.com/da/vores-tilbud/nytarscruise-fra-aalborg-retur-til-hirtshals"
+   },
+   "lockin": {
+    "tekst": "Ingen egentlig arbejdsplads. Mulig overnatning om bord i Aalborg 30.12 for 300 kr. pr. person. Arbejd hjemme 29. og 30.12.",
+    "steder": []
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsdag i Kristiansand",
+     "tekst": "Skibet anløber Kristiansand 1.1 kl. 12.30. Om man kan gå i land, står ikke på siden.",
+     "pris": "ikke set",
+     "aabent": "1.1",
+     "url": "https://fjordline.com/da/vores-tilbud/nytarscruise-fra-aalborg-retur-til-hirtshals"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Fjord Line nytårscruise",
+     "url": "https://fjordline.com/da/vores-tilbud/nytarscruise-fra-aalborg-retur-til-hirtshals",
+     "booking_url": "https://fjordline.com/da/vores-tilbud/nytarscruise-fra-aalborg-retur-til-hirtshals",
+     "vaerelse": "indvendig standardkahyt til 2",
+     "naetter": "31.12-1.1",
+     "pris_total": 3580,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 3580,
+     "ledighed": "ikke set. Siden viser kun frapris, ikke ledighed.",
+     "tjekket": "2026-11-29T03:47:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Fra 1.790 kr. pr. person ved 2 til 4 i kahyt. Siden nævner også Oasis Garden-pakken til 1.590 kr., så den præcise dagspris skal tjekkes. 18-årsgrænse, pasnummer ved booking, bil kan ikke komme med fra Aalborg."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København til Aalborg tur/retur, ca. 820 km (antaget)",
+     "afgang": "31.12 senest ombord kl. 15.00",
+     "pris_for_to_tur_retur_dkk": 1301,
+     "url": "https://storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T03:53:00+01:00",
+     "note": "Brændstof 53.3 l x 15,59 kr. (OK blyfri 95, ok.dk, 6,5 l pr. 100 km) = 831 kr. + Storebælt 2 x 235 kr. (personbil 3 til 6 m, 205 kr. med BroPas). Parkering i Aalborg 31.12 til 1.1 ikke set."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2440,
+   "regnestykke": "Cruise 1.790 kr. pr. person + bil 1301 kr. / 2 = 650 kr. = 2440 kr. pr. person. Plus parkering. Med ekstra nat om bord 30.12 + 300 kr. pr. person.",
+   "fordele": [
+    "Hele nytårsaftenen er arrangeret og med i prisen",
+    "Fyrværkeri over Skagen fra dækket",
+    "Bilen gør det billigt at komme dertil"
+   ],
+   "ulemper": [
+    "Over målet, når bilen regnes med",
+    "Ingen lock in",
+    "Lang køretur hjem om aftenen 1.1"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "housesit-trustedhousesitters-nytaar",
+   "titel": "Housesitting over nytår via TrustedHousesitters (Malmö, Hamburg, Berlin, Stockholm, Göteborg)",
+   "land": "SE/DE",
+   "by": "Malmö / Hamburg / Berlin / Stockholm / Göteborg",
+   "lat": 53.5511,
+   "lon": 9.9937,
+   "type": "sommerhus",
+   "pitch": "Gratis bolig mod at passe dyr. Ved tjek lå der 8 åbne, offentligt synlige opslag i Malmö, Hamburg, Berlin, Stockholm, Göteborg og Bonn, der dækker nytårsaften, men de fleste kræver at man kommer omkring 21. til 23.12.",
+   "nytaar": {
+    "tekst": "Afhænger af byen. Hamburg, Berlin, Stockholm og Malmö har stort nytårsliv, men det er ikke tjekket her, men byerne står som egne fund på siden.",
+    "kilde": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/"
+   },
+   "nytaarsdag": {
+    "tekst": "Ikke undersøgt for housesitting, se byernes egne fund.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Man bor i en privat lejlighed eller et hus. Bord og wifi står ikke i oversigten. Kun Fjerritslev-opslaget nævner 'Fast Wifi' i titlen. Dyrene binder én person hjemme en del af tiden.",
+    "steder": []
+   },
+   "oplevelser": [],
+   "overnatning": [
+    {
+     "navn": "Cat sitter needed for 2 lovable cats in Malmö, Sweden. (Malmö)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/skane/malmo/l/1152450/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/skane/malmo/l/1152450/",
+     "vaerelse": "Hele boligen, pasning af 2 katte",
+     "naetter": "22.12.2026-4.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (2 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Sitter needed for cuddly, energetic cat in the heart of Hamburg (Hamburg)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/1002375/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/1002375/",
+     "vaerelse": "Hele boligen, pasning af 1 kat",
+     "naetter": "21.12.2026-2.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (1 ansøger)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Two adorable dogs in a cozy apartment in one of Europe's coolest cities (Hamburg)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/2264830/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/2264830/",
+     "vaerelse": "Hele boligen, pasning af 2 hunde",
+     "naetter": "21.12.2026-5.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (0 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Enjoy your stay in a comfy flat in HH-Eppendorf while caring about our cats (Hamburg (Eppendorf))",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/3179055/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/hamburg/hamburg/l/3179055/",
+     "vaerelse": "Hele boligen, pasning af 2 katte",
+     "naetter": "26.12.2026-9.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (3 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Cozy Berlin Flat with Sweet Cat to Care For (Berlin)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/berlin/berlin/l/2626534/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/berlin/berlin/l/2626534/",
+     "vaerelse": "Hele boligen, pasning af 1 kat",
+     "naetter": "23.12.2026-5.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (3 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Two cuddly cats & a cosy Stockholm flat over Christmas (Stockholm)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/stockholm/stockholm/l/3180758/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/stockholm/stockholm/l/3180758/",
+     "vaerelse": "Hele boligen, pasning af 2 katte",
+     "naetter": "21.12.2026-5.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (2 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "Christmas and New Year in cozy Landvetter surrounded by beautiful nature (Göteborg (Landvetter))",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/vaestra-goetaland/goteborg/l/907020/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/sweden/vaestra-goetaland/goteborg/l/907020/",
+     "vaerelse": "Hele boligen, pasning af 1 hund og 2 katte",
+     "naetter": "21.12.2026-4.1.2027",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (1 ansøger)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    },
+    {
+     "navn": "START DATE FLEXIBLE! Join Rey and Leia in welcoming 2027 in beautiful BONN! (Bonn)",
+     "url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/north-rhine-westphalia/bonn/l/3115856/",
+     "booking_url": "https://www.trustedhousesitters.com/house-and-pet-sitting-assignments/germany/north-rhine-westphalia/bonn/l/3115856/",
+     "vaerelse": "Hele boligen, pasning af 2 hunde",
+     "naetter": "29.12.2026-10.1.2027, startdato fleksibel",
+     "pris_total": 0,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 0,
+     "ledighed": "åben for ansøgning ved tjek kl. 03.46 (3 ansøgere)",
+     "tjekket": "2026-11-29T03:46:00+01:00",
+     "kilde": "egen side (oversigtssider for land og region, set uden login)",
+     "telefon": null,
+     "note": "Værten vælger selv blandt ansøgere. Detaljesiden er ikke hentet, fordi robots.txt forbyder automatisk hentning af /l/-sider. Tjek selv."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "ikke beregnet",
+     "straekning": "København H til den valgte by",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": null,
+     "url": null,
+     "tjekket": null,
+     "note": "Byernes egne fund har transportpriser til Berlin og Stockholm. Datoerne skal følge værtens periode, ikke 29.12 til 2.1."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Bolig 0 kr. Sitter-medlemskab hos TrustedHousesitters koster ca. 119 EUR (Basic) eller 149 EUR (Standard) om året ifølge tredjepart (Irish Times rabatside og brugerforum), ikke set på egen side, fordi prissiden henter prisen med JavaScript. 119 EUR x 7,4737 = 889 kr. om året, ca. 445 kr. hver, hvis de deler én profil (ikke bekræftet at det er tilladt). Medlemskabet er ikke en turpris. Dertil transport. Samlet pris er ukendt, fordi perioderne er 12 til 48 nætter og ikke passer til 29.12 til 2.1. HouseSitMatch og Nomador gav ingen ekstra opslag eller priser (se ulemper).",
+   "fordele": [
+    "Gratis bolig i storby over nytår",
+    "Opslagene kan ses uden login, og 8 er åbne for ansøgning nu",
+    "Malmö (22.12-4.1, 2 katte) er 35 minutter fra København",
+    "Hamburg har 3 åbne opslag, heraf ét der slutter præcis 2.1 (21.12-2.1, 1 kat)"
+   ],
+   "ulemper": [
+    "Intet opslag passer til præcis 29.12 til 2.1. De fleste starter 21. til 23.12 og slutter 2. til 10.1",
+    "Kræver betalt medlemskab, profil og helst anmeldelser. Nye profiler uden anmeldelser vælges sjældent med en måned til",
+    "Værten vælger blandt ansøgerne, så pladsen er ikke bekræftet før en aftale",
+    "Dyrene skal passes, også nytårsaften, hvor katte og hunde ofte er bange for fyrværkeri",
+    "Oversigtssiderne viser kun de første ca. 12 opslag pr. side, så der kan være flere",
+    "HouseSitMatch viste ved tjek kl. 03.52 ingen offentlige opslag i DK, SE eller DE over nytår (kun UK, Irland, Cypern og Spanien), og medlemsprisen hentes med JavaScript, så den er ikke set. Nomador afviser automatik (403), tjek selv på nomador.com."
+   ],
+   "vurdering": 5,
+   "tjekket": "2026-11-29T03:37:00+01:00",
+   "hvorfor_billigt": "Gratis bolig mod at passe dyr og hus. Eneste udgift er medlemskabet.",
+   "normalpris_pr_person_dkk": null,
+   "tjek_selv": true
+  },
+  {
+   "id": "tallink-stockholm-helsinki-nytaar",
+   "titel": "Silja Line nytårskrydstogt Stockholm til Helsinki 30.12 (reserve)",
+   "land": "SE/FI",
+   "by": "Stockholm og Helsinki",
+   "lat": 59.35,
+   "lon": 18.1,
+   "type": "krydstogt",
+   "pitch": "Klassisk svensk nytårskrydstogt med buffet og drikkevarer fra 139 euro, men flyet til Stockholm gør det dyrere end målet.",
+   "hvorfor_billigt": "Ikke et tilbud. Fraprisen 139 euro inkluderer krydstogt og Grande Buffet med øl, vin og sodavand.",
+   "normalpris_pr_person_dkk": 1039,
+   "nytaar": {
+    "tekst": "Tallinks side for nytår 2026/2027 lister Stockholm til Helsinki 30. og 31.12 med Silja Symphony og Silja Serenade. Vokalgrupper, shows, livemusik på promenaden, flere nedtællinger og showet Dance The Night Away.",
+    "kilde": "https://www.tallink.com/travelling/cruises/new-year-cruises"
+   },
+   "nytaarsdag": {
+    "tekst": "Ankomsttid i Stockholm 1.1 ikke set på siden.",
+    "kilde": "https://www.tallink.com/travelling/cruises/new-year-cruises"
+   },
+   "lockin": {
+    "tekst": "Ikke undersøgt. Arbejd hjemme før afrejse.",
+    "steder": []
+   },
+   "oplevelser": [],
+   "overnatning": [
+    {
+     "navn": "Silja Line nytårskrydstogt",
+     "url": "https://www.tallink.com/travelling/cruises/new-year-cruises",
+     "booking_url": "https://travel.tallink.com/book?voyageType=CRUISE&from=sto&to=hel&locale=en&country=XZ&date=2026-12-30",
+     "vaerelse": "ikke set (fraprisen pr. person)",
+     "naetter": "30.12-1.1",
+     "pris_total": 278,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2078,
+     "ledighed": "ikke set. Bookingmotoren er ikke hentet.",
+     "tjekket": "2026-11-29T03:48:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Fra 139 euro pr. person inkl. buffet med drikkevarer. Også Stockholm til Tallinn 30.12 (Baltic Queen) fra 136 euro, og et 22-timers nytårskrydstogt fra Stockholm 31.12 med Baltic Princess fra 103 euro (afgangstid ikke set). Fly 31.12 til 1.1 koster 2.877 kr. for to (Kiwi kl. 04.01), så den variant bliver ikke billigere."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "fly SAS direkte med håndbagage",
+     "straekning": "København til Stockholm Arlanda tur/retur",
+     "afgang": "30.12 kl. 08.55, hjem 1.1 kl. 17.00",
+     "pris_for_to_tur_retur_dkk": 2339,
+     "url": "https://kiwi.com/u/xkypp9zqbv",
+     "tjekket": "2026-11-29T03:54:00+01:00",
+     "note": "Kiwi.com."
+    },
+    {
+     "maade": "Vy Flygbussarna",
+     "straekning": "Arlanda T5 til Stockholm C (Cityterminalen) tur/retur",
+     "afgang": "efter landing 30.12 og før fly 1.1",
+     "pris_for_to_tur_retur_dkk": 344,
+     "url": "https://www.flygbussarna.se/arlanda",
+     "tjekket": "2026-11-29T04:06:00+01:00",
+     "note": "Fra 129 SEK pr. person pr. vej på egen side, 4 x 129 SEK = 516 SEK = 344 kr. for to. Lokal transport fra Cityterminalen til færgen ikke tjekket."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2381,
+   "regnestykke": "Krydstogt 139 euro = 1039 kr. + fly 2.339 kr. / 2 = 1.170 kr. + Flygbussarna 172 kr. = 2381 kr. pr. person plus lokal transport til færgen.",
+   "fordele": [
+    "Stor nytårsfest om bord",
+    "Middag med drikkevarer i fraprisen"
+   ],
+   "ulemper": [
+    "Over målet",
+    "Ikke et tilbud",
+    "Afgangstider og kahytspris ikke set",
+    "Viking Line er billigere på samme strækning"
+   ],
+   "vurdering": 5
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Color Line Kiel til Oslo nytår",
+   "grund": "Intet nytårskrydstogt i Color Lines sitemaps (colorline.dk og colorline.com), priserne vises kun med JavaScript, og robots.txt forbyder /booking. Tilbuddene er 10 procent på returrejsen og 50 procent på kahytsopgradering for Color Club. Ingen brøkdelspris, og Kiel kræver lang kørsel."
+  },
+  {
+   "navn": null,
+   "grund": "Eneste tilbud er Black Week på endagsture for gående, 117 kr. mod normalt 172 kr., booking 23. til 29.11.2026. Ingen nat og ingen nytårssejlads fundet blandt Stena Lines særtilbud."
+  },
+  {
+   "navn": "Viking Line nytårskrydstogt til Åland med Birka",
+   "grund": "Prisexempel 2.749 SEK pr. person for døgnkrydstogtet 31.12. Dyrere end Helsinki-turen."
+  },
+  {
+   "navn": "Go Nordic NytårsCruise 30.12",
+   "grund": "Nytårspakken på afgangen 30.12 er udsolgt ifølge egen side ved tjek kl. 03.45."
+  },
+  {
+   "navn": "Fjord Line Black Week, 2-døgnscruise Hirtshals til Bergen",
+   "grund": "50 procent, fra 262 kr. pr. person mod før 523 kr. (plus EU-miljøafgift), 2 nætter i indvendig kahyt, udvalgte afgange 20.11.2026 til 18.3.2027, ingen refusion. Skal bookes senest 29.11.2026, altså i dag dansk tid. Om nytårsdatoerne er med, og om der er fest om bord, står ikke på siden. Tjek selv i dag på fjordline.com/da/vores-tilbud/black-week-cruise-hirtshals-bergen, hvis I vil satse."
+  },
+  {
+   "navn": "Fjord Line Black Week, bil Hirtshals til Kristiansand",
+   "grund": "Overfart med bil fra 229 kr. (50 procent), book senest 29.11.2026. Kun overfarten, og ophold i Norge over nytår er ikke tjekket."
+  },
+  {
+   "navn": "TT-Line og Polferries",
+   "grund": "Siderne afviser automatik (403). Tjek selv på ttline.com og polferries.se."
+  },
+  {
+   "navn": "Finnlines",
+   "grund": "Intet nytårsarrangement i Finnlines' egen event-oversigt (sitemap tjekket kl. 04.00)."
+  },
+  {
+   "navn": "Coconat, workation-retreat i Brandenburg",
+   "grund": "For dyrt, ca. 4963 kr. pr. person i 4 nætter (billigst 3.677 kr. i sovesal). Ledighed ikke set."
+  },
+  {
+   "navn": "STF Vallåsens Värdshus og skibakken Vallåsen",
+   "grund": "Værelsespris og togpris ikke set, og intet nytårsliv i nærheden. Liftkort 420 SEK pr. dag uden angivet sæson. Tjek selv på vallasensvardshus.se/boka."
+  },
+  {
+   "navn": "KoDorf Wiesenburg (Brandenburg)",
+   "grund": "Et andelsboligprojekt for nye beboere, ikke et gæstested. kodorf.de viderestiller til neulandia.de/kodoerfer uden prøveboning, gæsteophold eller coworking at booke, kun kontaktformular og nyhedsbrev (tjekket kl. 03.38)."
+  },
+  {
+   "navn": "Vrads Sande (Bryrup, Midtjylland)",
+   "grund": "Et Heartfulness-meditationscenter (ashram), ikke en workation. Kalenderen viser et 'New Years Seminar' 1.1.2027, men teksten på siden nævner stadig 28.12.2025 til 2.1.2026. Ingen priser, ingen wifi-oplysning, sovesal eller delte lejligheder, og intet liv nytårsaften. Tættest på er Silkeborg (tjekket kl. 03.37)."
+  },
+  {
+   "navn": "Kragerup Gods nytårsophold (Vestsjælland)",
+   "grund": "Fra 3.998 kr. pr. person for én nat 31.12 til 1.1 med femretters middag, vinmenu, fest med DJ og morgenmad, men intet fyrværkeri og ingen arbejdsnætter. Dobbelt budget for én nat. Prisen er set i kragerup.dk's søgeresultat; siden afviste automatisk læsning (403), så tjek selv på https://kragerup.dk/en/arrangement/new-years-stay/."
+  },
+  {
+   "navn": "Ängsbacka New Year's Festival (Molkom, Värmland)",
+   "grund": "29.12 til 2.1, fra 6.600 SEK (4.401 kr.) pr. person inkl. simpel overnatning og alle måltider. Alkoholfri nytårsaften med bål, trommer, dans og DJ. Over budget før transport, ligger i Värmland og ikke Sydsverige, og wifi eller arbejdsplads nævnes ikke (https://www.angsbacka.com/?p=18667)."
+  },
+  {
+   "navn": "Højskole over nytår (DK)",
+   "grund": "Intet kort højskolekursus fundet hen over 28.12 til 1.1. Rønshoved Højskoles nytårskur er 16. til 22.1.2027, og Askovs nytårskursus ligger midt i januar."
+  },
+  {
+   "navn": "Løgumkloster Refugium",
+   "grund": "Holder jule- og nytårsophold, men ingen datoer eller priser for 2026 fundet. Andre temaophold koster 8.495 kr. for seks dage i dobbeltværelse, så det ligger langt over budget, og målgruppen er ældre."
+  },
+  {
+   "navn": "Coliving og retreat i Skåne",
+   "grund": "Fridhem Coliving-opslaget er væk (410), og Yogi Living Retreat Center ved Trelleborg viser ingen nytårsophold eller priser. Intet andet coliving med nytårspriser fundet i Sydsverige."
+  },
+  {
+   "navn": "Stilleretreat over nytår i Nordtyskland",
+   "grund": "Intet fundet med start 29.12 i Schleswig-Holstein, Hamburg eller Mecklenburg. Nærmeste er Naturoase Oberaufham syd for München 30.12 til 2.1, for langt væk."
+  },
+  {
+   "navn": "Comwell Klarskovgaard nytår",
+   "grund": "2.695 kr. pr. person i delt dobbeltværelse for nytårsaften alene ifølge søgeresultat fra comwell.com. Et konferencehotel, ikke et retreat, og over budget for én nat."
+  },
+  {
+   "navn": "TrustedHousesitters-opslag lukket for ansøgning eller hjemme",
+   "grund": "Ved tjek kl. 03.46 var disse lukket for nye ansøgninger eller allerede bekræftet, Lund 29.12-5.1, Hamburg 27.12-3.1, tre Berlin-opslag, Göteborg Majorna, Århus, Sundbyberg og Stockholm centrum. København og Klampenborg er hjemme. Fjerritslev (21.12-7.2) og Billund (14.12-10.1) er åbne men for lange og uden nytårsliv."
+  },
+  {
+   "navn": "Isaberg Mountain Resort (Hestra, Småland), hytte eller lejlighed",
+   "grund": "For dyrt i forhold til målet. Egen prisliste vinter 2026/2027 (hentet kl. 03.38). Hytte Ekorren/Uttern koster 2.540 SEK pr. nat i perioden 18.12.2026 til 6.1.2027, så 4 nætter = 10.160 SEK plus sengetøj 2 x 200 SEK = 10.560 SEK, ca. 7.041 kr. for to eller 3.521 kr. pr. person før liftkort og transport. Lejlighed i Isaberg Base Camp (2 til 3 senge) koster for to personer 2.360 SEK pr. nat inkl. sengetøj, håndklæder og slutrengøring, så 4 nætter = 9.440 SEK (ca. 3.147 kr. pr. person) og 3 nætter 30.12 til 2.1 = 7.080 SEK (ca. 2.360 kr. pr. person). Liftkort 19.12.2026 til 10.1.2027 online 535 SEK for 1 dag og 1.020 SEK for 2 dage pr. voksen (+80 SEK ved køb på stedet). Åbningsdatoen er ikke bekræftet (bookingen af liftkort åbner, når datoen er fastsat). Intet nytårsarrangement nævnt. Rejsen er ca. 4 timer med tog og bus. Kilder, https://www.isaberg.com/media/vj1jzx1l/priser-till-gast-vinter-2026-2027-eng.pdf, https://www.isaberg.com/media/5banikra/priser-lagenheter-vinter-2026-2027-eng.pdf, https://www.isaberg.com/en/winter/skiing/ski-pass/"
+  },
+  {
+   "navn": "First Camp Åhus-Kristianstad og andre campingpladser med hytter i Skåne",
+   "grund": "Åhus er åben hele året ifølge First Camp, men ingen priser vises uden bookingmotoren, og der er ingen skibakke eller nytårsliv i nærheden. Röstånga-Söderåsen er lukket 21.9 til 31.12. Ikke undersøgt videre af tidshensyn."
+  },
+  {
+   "navn": "Hallandsåsens Vandrarhem (Hjärnarp ved Ängelholm)",
+   "grund": "Ingen egen side med pris eller vinteråbning fundet, kun gamle tredjepartspriser. Ängelholm har tidligere aflyst det kommunale nytårsfyrværkeri."
+  },
+  {
+   "navn": "Andre housesitting-sider (Nomador, MindMyHouse, HouseCarers)",
+   "grund": "HouseSitMatch tjekket kl. 03.52, ingen opslag i DK, SE eller DE over nytår blandt de offentlige. Nomador afviser automatik (403), tjek selv. MindMyHouse og HouseCarers ikke nået."
+  },
+  {
+   "navn": "Riga som billigste nytårsby (Hostelworld, TikTok)",
+   "grund": "Direkte fly København til Riga 29.12 til 2.1 koster billigst 5.029 kr. for to med håndbagage (SAS ud kl. 22.55 med landing 01.20, airBaltic hjem kl. 07.10), altså ca. 2.515 kr. pr. person før overnatning. Kiwi, tjekket 29. nov. kl. 03.41 dansk tid, https://kiwi.com/u/uzuh5u6v4x. Over målet."
+  },
+  {
+   "navn": "Kraków som festby",
+   "grund": "Populær hos unge, men intet officielt show eller fyrværkeri fra byen ifølge Hostelworld (nov. 2026). Fly og overnatning er ikke tjekket her."
+  },
+  {
+   "navn": "Generiske YouTube-lister over billige nytårsbyer",
+   "grund": "Fx '10 Cheapest Destinations to Celebrate New Year 2026' (nov. 2025) nævner kun Budapest og Lissabon i Europa og har ingen priser. For tynd til at bygge på."
+  }
+ ],
+ "unge_siger": [
+  {
+   "kilde": "Flashback",
+   "url": "https://www.flashback.org/t2017466",
+   "tekst": "Svensk tråd fra november 2012 om den billigste nytårsby. Svarene peger på Berlin og vandrerhjem frem for Prag og Amsterdam, men advarer om at priserne kan stige op til tre gange over nytår. En Prag-pakke til ca. 10.000 SEK kaldes dyr."
+  },
+  {
+   "kilde": "Flashback",
+   "url": "https://www.flashback.org/t1738505",
+   "tekst": "December 2011. Indvendig kahyt 2.300 SEK og nytårsbuffet 595 SEK pr. person. Én fraråder med 'Kryssningsbåtar är inget för killgäng', en anden svarer at der altid er folk om bord, som kun er der for at feste."
+  },
+  {
+   "kilde": "Flashback",
+   "url": "https://www.flashback.org/t1463260",
+   "tekst": "Tråd fra 2011 til 2014 om hvilken Østersøfærge der har mest fest. Svarene peger på Siljas onsdagskrydstogter (18+) og Viking Line i weekenden, hvor passagererne er yngst. Birka kaldes en båd for ældre. Gælder ikke nytår specifikt."
+  },
+  {
+   "kilde": "TikTok",
+   "url": "https://www.tiktok.com/@nightli/video/7449144983363259670",
+   "tekst": "December 2024. Svensk nattelivskonto tester temakrydstogtet 'Vi som älskar 90-talet' på Viking Glory fra Stockholm og fremhæver 'Viking line kryssning för 10kr'. Viser at festkrydstogter fra Stockholm stadig er de unges billige fest. Kun set via søgeresultat."
+  },
+  {
+   "kilde": "YouTube",
+   "url": "https://www.youtube.com/watch?v=q9OnVe3a6fo",
+   "tekst": "Januar 2024, 'VORES NYTÅR I BERLIN'. Ungt dansk par kører i elbil til Berlin for at holde nytår og spiser på en dyr restaurant nytårsaften. Ikke en billig tur, men den viser Berlin som danskernes nærmeste nytårsby."
+  },
+  {
+   "kilde": "YouTube",
+   "url": "https://www.youtube.com/watch?v=16sR6cu4-Hw",
+   "tekst": "Nytårsnatten 2024/25 i Berlins gader, 'Fireworks Madness & Chaos', 165.000 visninger. Viser fyrværkeri skudt løs i gaderne og kalder det vildt. Godt at vide før Berlin, hvor nogle kvarterer er urolige nytårsnat, og dårligt for den der vil sove eller arbejde i ro."
+  },
+  {
+   "kilde": "YouTube",
+   "url": "https://www.youtube.com/watch?v=c_QUJ8Fy_xY",
+   "tekst": "Lagt op januar 2018, filmet nytårsaften 2016 om bord på Tallinks færge mellem Tallinn og Stockholm. Viser fest og nedtælling om bord. Gammel optagelse, 2026 ikke bekræftet."
+  },
+  {
+   "kilde": "TikTok",
+   "url": "https://www.tiktok.com/@krakowplaces/video/7312439159568747808",
+   "tekst": "December 2023. Kraków-guide med nytårspriser. Pub med fri bar, hovedret og DJ til 299 PLN pr. person, restaurant med DJ fra 200 PLN, klubben Forty Kleparz 450 PLN, og en restaurant uden entré mod 50 PLN i depositum. Fandt sted i 2023, 2026 ikke bekræftet. Kun set via søgeresultat. Hostelworld skriver i november 2026, at Kraków ikke har haft eget fyrværkeri siden 2016 og ikke længere holder den gratis koncert på Rynek."
+  },
+  {
+   "kilde": "Presse (Dagens PS med tal fra rejsebureauet Ticket)",
+   "url": "https://www.dagensps.se/weekend/resor/svenskarna-flyr-landet-over-nyar-denna-stad-rusar-162-procent/",
+   "tekst": "11. december 2025. Svenskernes mest bookede nytårsmål var Gran Canaria, London (op 162 procent), Alicante, Malaga, Amsterdam, Barcelona, Hurghada, Prag, Berlin og Tenerife. Nytårsbookinger steg 38 procent. Gælder alle aldre, ikke kun unge."
+  },
+  {
+   "kilde": "Hostelworld (blog)",
+   "url": "https://www.hostelworld.com/blog/?p=1328739",
+   "tekst": "11. november 2026. Riga er billigst af syv nytårsbyer (to nætter for to til 278 GBP uden fly, juni-priser), fulgt af Vilnius, Kraków, Lissabon, Budapest, Athen og Prag. Rigas nytårsfest var gratis på seks pladser i gamlebyen kl. 21 til 02, men programmet for 2026 var ikke offentliggjort."
+  }
+ ]
+}

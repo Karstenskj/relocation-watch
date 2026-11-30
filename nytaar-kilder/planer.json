@@ -1,0 +1,457 @@
+[
+ {
+  "id": "rt3-skaane-roadtrip-arild-helsingborg",
+  "titel": "Roadtrip med to nætter på Kullaberg og nytår til fods i Helsingborg",
+  "hvorfor": "Roadtrippen, der passer bedst til ønsket. To nætter i en nyrenoveret hytte i Arild med wifi via fiber og Kullaberg i gåafstand, så to nætter i en tagetage med skrivebord og fiber midt i Helsingborg, så ingen kører nytårsnat. Begge er ledige på værtens kalender.",
+  "nat_for_nat": [
+   {
+    "dato": "29.12",
+    "sted": "Arild på Kullaberg",
+    "koersel": "København H til Arild over Øresundsbroen, 137 km, ca. 1 t 54 (OSRM demo 29.11.2026, uden pauser og vinterføre)",
+    "arbejde": "Afgang kl. 8. Arbejde ved spisepladsen i hytten fra ca. kl. 11 til 17",
+    "oplevelse": "Handl ind på vejen, nærmeste købmand ligger ca. 5 km fra hytten. Gåtur til havet og badepladsen, 5 minutter fra hytten, før mørket",
+    "overnatning": "Nyrenoveret hytte i Arild (Stugknuten 39938), soveværelse og loft med to enkeltsenge"
+   },
+   {
+    "dato": "30.12",
+    "sted": "Arild på Kullaberg",
+    "koersel": "Ingen",
+    "arbejde": "Arbejde kl. 8 til 11 og kl. 14 til 18 ved spisepladsen. Soveværelse og loft giver to rum til opkald",
+    "oplevelse": "Vandretur på Kullaberg til Nimis midt på dagen, gratis og i gåafstand ifølge annoncen",
+    "overnatning": "Samme hytte"
+   },
+   {
+    "dato": "31.12",
+    "sted": "Helsingborg",
+    "koersel": "Arild til Helsingborg, 35 km, ca. 38 min (OSRM)",
+    "arbejde": "Arbejde kl. 8 til 12 i Arild. Ryd op og gør rent. Flyt ind i tagetagen om eftermiddagen efter aftale med værten",
+    "oplevelse": "Koldt dyp ved badepladsen i Arild om morgenen på egen risiko",
+    "overnatning": "Tagetage i villa med egen indgang (Stugknuten 10899), to sovekroge og sovesofa"
+   },
+   {
+    "dato": "1.1",
+    "sted": "Helsingborg",
+    "koersel": "Ingen",
+    "arbejde": "Fri formiddag. Arbejde ved skrivebordet og spisebordet om eftermiddagen",
+    "oplevelse": "Gåtur langs Øresund i Helsingborg. Intet arrangement bekræftet",
+    "overnatning": "Samme tagetage"
+   },
+   {
+    "dato": "2.1",
+    "sted": "Hjem",
+    "koersel": "Helsingborg til København H over Øresundsbroen, 106 km, ca. 1 t 22 (OSRM)",
+    "arbejde": "Ingen",
+    "oplevelse": "Ingen",
+    "overnatning": "Hjemme"
+   }
+  ],
+  "nytaarsaften": "Middag i tagetagen og fyrværkeri i Helsingborgs gader til fods. Byen tillader privat fyrværkeri kl. 20 til 01 (siden opdateret 15.9.2026). Gratis. Et officielt show for 2026 er ikke bekræftet. Kilde helsingborg.se/bo-bygga-och-miljo/eldning-och-brandskydd/fyrverkerier",
+  "budget": [
+   {
+    "post": "Hytte i Arild 29.12 til 31.12, 2 x 900 SEK, eget linned og egen rengøring",
+    "pr_person_dkk": 600,
+    "kilde": "stugknuten.com/sv/stuga/39938, lavsæsonpris, ledig 26.12 til 4.1 ved tjek 29.11 kl. 12.10"
+   },
+   {
+    "post": "Tagetage i Helsingborg 31.12 til 2.1, 2 x 800 SEK plus linned 240 SEK og rengøring 500 SEK",
+    "pr_person_dkk": 780,
+    "kilde": "stugknuten.com/sv/stuga/10899, prisliste i annoncen, ledig 26.12 til 4.1 ved tjek 29.11 kl. 12.10"
+   },
+   {
+    "post": "Brændstof 308 km ved 6,5 l pr. 100 km og 15,59 kr. pr. liter",
+    "pr_person_dkk": 156,
+    "kilde": "OSRM demo 29.11.2026, uden pauser og vinterføre, plus 30 km lokalt"
+   },
+   {
+    "post": "Øresundsbroen med ØresundGO ud 29.12 og hjem 2.1",
+    "pr_person_dkk": 370,
+    "kilde": "Praktisk for bilturen, oresundsbron.com/da/priser"
+   },
+   {
+    "post": "Mad lavet selv, Sverige, 4 dage",
+    "pr_person_dkk": 240,
+    "kilde": "Praktisk for bilturen, Konsumentverket og Eurostat"
+   },
+   {
+    "post": "Kullaberg, Nimis og fyrværkeriet i Helsingborg",
+    "pr_person_dkk": 0,
+    "kilde": "Gratis ifølge annoncen og helsingborg.se"
+   }
+  ],
+  "i_alt_pr_person_dkk": 2146,
+  "book": [
+   {
+    "hvad": "Hytten i Arild 29.12 til 31.12",
+    "hvordan": "Send beskeden via kontaktknappen i annoncen og spørg også om rengøring og linned",
+    "url": "https://www.stugknuten.com/sv/stuga/39938",
+    "telefon": null,
+    "senest": "Først, i dag",
+    "besked": "Hej!\n\nVi är två vuxna som gärna vill hyra er stuga över nyår. Vi kommer med egen bil och vill stanna 2 nätter, 29/12 till 31/12. Om de datumen är upptagna hör vi gärna om andra lediga nätter mellan 26/12 och 4/1.\n\nVi undrar över några saker.\n1. Är stugan ledig, och hyr ni ut kortare än en vecka?\n2. Vad blir totalpriset inklusive slutstädning, sänglinne och handdukar?\n3. Finns det ett bord där två personer kan sitta och arbeta vid dator?\n4. Finns det stabilt internet, och vet ni ungefär hur snabbt det är (till exempel fiber eller antal Mbit/s)?\n\nVi är lugna gäster och är rädda om stugan. Tack på förhand för svaret!\n\nVänliga hälsningar\n[navn]"
+   },
+   {
+    "hvad": "Tagetagen i Helsingborg 31.12 til 2.1",
+    "hvordan": "Send beskeden via kontaktknappen samme dag. Siger Arild nej, så bed om alle fire nætter 29.12 til 2.1",
+    "url": "https://www.stugknuten.com/sv/stuga/10899",
+    "telefon": null,
+    "senest": "Samme dag som Arild",
+    "besked": "Hej!\n\nVi är två vuxna som gärna vill hyra ert boende över nyår. Vi kommer med egen bil och vill stanna 2 nätter, 31/12 till 2/1, eller eventuellt 4 nätter, 29/12 till 2/1. Om de datumen är upptagna hör vi gärna om andra lediga nätter mellan 26/12 och 4/1.\n\nVi undrar över några saker.\n1. Är boendet ledigt, och hyr ni ut kortare än en vecka?\n2. Vad blir totalpriset inklusive slutstädning, sänglinne och handdukar?\n3. Finns det ett bord där två personer kan sitta och arbeta vid dator?\n4. Finns det stabilt internet, och vet ni ungefär hur snabbt det är (till exempel fiber eller antal Mbit/s)?\n\nVi är lugna gäster och är rädda om boendet. Tack på förhand för svaret!\n\nVänliga hälsningar\n[navn]"
+   },
+   {
+    "hvad": "ØresundGO til bilen",
+    "hvordan": "Tilmeld bilen på broens side. 370 kr. om året plus 182 kr. pr. tur (187 kr. fra 2027). Ud og hjem koster 739 kr. mod 848 kr. online og 950 kr. i betalingsanlægget",
+    "url": "https://www.oresundsbron.com/da/priser",
+    "telefon": null,
+    "senest": "I god tid før afrejse"
+   }
+  ],
+  "forbehold": [
+   "Kalenderne er værternes egne på Stugknuten og ikke en booking. Værten skal bekræfte.",
+   "Priserne er annoncerede lavsæsonpriser, ikke nytårstilbud. Rengøring og linned i Arild er ikke prissat, derfor eget linned og egen rengøring.",
+   "Arild har wifi via fiber og spiseplads, men intet skrivebord eller hastighed. Tagetagen har skrivebord og fiber uden oplyst hastighed. Tag mobilt bredbånd med som reserve.",
+   "Officielt fyrværkeri i Helsingborg 2026 er ikke bekræftet, kun reglen for privat fyrværkeri.",
+   "Vinterdæk kræves i Sverige ved vinterføre fra 1.12. Stejl trappe til loftet i Arild.",
+   "Reserve med samme vært er alle fire nætter i tagetagen (fundet Helsingborg med skrivebord, fiber og byens nytårsnat), ca. 2076 kr. pr. person med mad, bro og en dagstur til Kullaberg. Planen bruger OSRM's 106 km hver vej, i alt 301 km med 90 km lokalt, og ØresundGO til 739 kr. ud og hjem. Fundet bruger skønnede 93 km hver vej, i alt 276 km, 950 kr. ved bommen og ingen mad og står derfor til 1928 kr. pr. person.",
+   "Fundet for samme tur bruger skønnede afstande 128, 34 og 93 km plus 30 km lokalt, i alt 285 km, og 950 kr. ved bommen og står derfor til ca. 2000 kr. pr. person uden mad.",
+   "Uden mad koster turen 1906 kr. pr. person."
+  ]
+ },
+ {
+  "id": "rt3-falkenberg-skrivebord",
+  "titel": "Falkenberg med skrivebord og 1 Gb net, nytår i Tylösand",
+  "hvorfor": "Den bedst dokumenterede arbejdsplads blandt de ledige. Skrivebord, spiseplads, hurtigt wifi og netstik på 1 Gb i en fritliggende lejlighed på en rolig gade, og hver sit rum. Ledig 29.12 til 4.1. Skrea strand ligger 2,5 km væk, og Tylösand har fyrværkeri ved midnat.",
+  "nat_for_nat": [
+   {
+    "dato": "29.12",
+    "sted": "Falkenberg",
+    "koersel": "København H til Falkenberg over Øresundsbroen og E6, 221 km, ca. 2 t 39 (OSRM demo 29.11.2026, uden pauser og vinterføre)",
+    "arbejde": "Afgang kl. 8. Arbejde fra ca. kl. 12 til 18. Indflytningstid aftales med værten",
+    "oplevelse": "Handl ind til fire dage i Sverige på vejen",
+    "overnatning": "Fritliggende lejlighed på 62 m² (Stugknuten 6490), dobbeltseng i soveværelset og sovesofa i stuen"
+   },
+   {
+    "dato": "30.12",
+    "sted": "Falkenberg",
+    "koersel": "Ingen",
+    "arbejde": "Arbejde kl. 8 til 11.30 og kl. 13.30 til 18, én ved skrivebordet med netkabel og én ved spisepladsen",
+    "oplevelse": "Gåtur på Skrea strand midt på dagen, gratis",
+    "overnatning": "Samme lejlighed"
+   },
+   {
+    "dato": "31.12",
+    "sted": "Falkenberg",
+    "koersel": "Om aftenen til Tylösand og retur, 50 km hver vej, ca. 45 min (OSRM)",
+    "arbejde": "Arbejde kl. 8 til 14",
+    "oplevelse": "Fyrværkeri ved midnat på Tylösands strand",
+    "overnatning": "Samme lejlighed"
+   },
+   {
+    "dato": "1.1",
+    "sted": "Falkenberg",
+    "koersel": "Valgfri tur til Tylösand",
+    "arbejde": "Fri formiddag. Arbejde om eftermiddagen",
+    "oplevelse": "Stora Pizzadagen hos Leif's Pizzeria i Tylösand kl. 12 til 21, pris ikke set. Ellers Skrea strand",
+    "overnatning": "Samme lejlighed"
+   },
+   {
+    "dato": "2.1",
+    "sted": "Hjem",
+    "koersel": "Falkenberg til København H, 221 km, ca. 2 t 39 (OSRM)",
+    "arbejde": "Gør rent inden afrejse",
+    "oplevelse": "Ingen",
+    "overnatning": "Hjemme"
+   }
+  ],
+  "nytaarsaften": "Middag i lejligheden. Kør ca. kl. 23 til Tylösand (50 km, ca. 45 min). Hotel Tylösands nytårsprogram 2026/2027 nævner fyrværkeri ved midnat, og stranden er et udsigtssted. Gratis at se. Hjem ca. kl. 01. Den der kører drikker ikke. Kilde www.tylosand.se/paket-nojen/nyarsprogram",
+  "budget": [
+   {
+    "post": "Lejlighed 29.12 til 2.1, 4 x 800 SEK plus sengetøj 2 x 150 SEK, egen rengøring",
+    "pr_person_dkk": 1167,
+    "kilde": "stugknuten.com/sv/stuga/6490, ledig 29.12 til 4.1 ved tjek 29.11 kl. 12.21"
+   },
+   {
+    "post": "Brændstof 542 km ved 6,5 l pr. 100 km og 15,59 kr. pr. liter",
+    "pr_person_dkk": 275,
+    "kilde": "OSRM demo 29.11.2026, uden pauser og vinterføre, med turen til Tylösand og retur"
+   },
+   {
+    "post": "Øresundsbroen med ØresundGO ud 29.12 og hjem 2.1",
+    "pr_person_dkk": 370,
+    "kilde": "Praktisk for bilturen, oresundsbron.com/da/priser"
+   },
+   {
+    "post": "Mad lavet selv, Sverige, 4 dage",
+    "pr_person_dkk": 240,
+    "kilde": "Praktisk for bilturen, Konsumentverket og Eurostat"
+   },
+   {
+    "post": "Fyrværkeri på Tylösands strand og Skrea strand",
+    "pr_person_dkk": 0,
+    "kilde": "Gratis at se, tylosand.se/paket-nojen/nyarsprogram"
+   },
+   {
+    "post": "Parkering i Tylösand nytårsnat",
+    "pr_person_dkk": null,
+    "kilde": "Ikke set"
+   }
+  ],
+  "i_alt_pr_person_dkk": 2052,
+  "book": [
+   {
+    "hvad": "Lejligheden 29.12 til 2.1",
+    "hvordan": "Ring og bekræft 800 SEK pr. døgn, sengetøj og nøgletid. Send ellers beskeden via annoncen",
+    "url": "https://www.stugknuten.com/sv/stuga/6490",
+    "telefon": "+46 70 590 20 02",
+    "senest": "Først, i dag",
+    "besked": "Hej!\n\nVi är två vuxna som gärna vill hyra ert boende över nyår. Vi kommer med egen bil och vill stanna 3 eller 4 nätter, till exempel 29/12 till 2/1 eller 30/12 till 2/1. Om de datumen är upptagna hör vi gärna om andra lediga nätter mellan 26/12 och 4/1.\n\nVi undrar över några saker.\n1. Är boendet ledigt, och hyr ni ut kortare än en vecka?\n2. Vad blir totalpriset inklusive slutstädning, sänglinne och handdukar?\n3. Finns det ett bord där två personer kan sitta och arbeta vid dator?\n4. Finns det stabilt internet, och vet ni ungefär hur snabbt det är (till exempel fiber eller antal Mbit/s)?\n\nVi är lugna gäster och är rädda om boendet. Tack på förhand för svaret!\n\nVänliga hälsningar\n[navn]"
+   },
+   {
+    "hvad": "ØresundGO til bilen",
+    "hvordan": "Tilmeld bilen på broens side. 370 kr. om året plus 182 kr. pr. tur (187 kr. fra 2027). Ud og hjem koster 739 kr. mod 848 kr. online og 950 kr. i betalingsanlægget",
+    "url": "https://www.oresundsbron.com/da/priser",
+    "telefon": null,
+    "senest": "I god tid før afrejse"
+   }
+  ],
+  "forbehold": [
+   "Prisen 800 SEK stod i annoncens tabel for 17.8.2025 til 26.6.2026. Stugknutens lavsæsonfelt står stadig til 800 SEK. Nytårsprisen skal bekræftes.",
+   "Kalenderen er værtens egen og ikke en booking.",
+   "Slutrengøring gøres selv. Ellers koster den 1.000 SEK, ca. 333 kr. pr. person mere.",
+   "Fyrværkeriet står i hotellets program. Adgang til stranden og parkering er ikke tjekket. Det fælles havbad kl. 16 er ikke bekræftet uden hotelpakke.",
+   "Nytårsnat køres 45 minutter hver vej i vintermørke.",
+   "Vinterdæk kræves i Sverige ved vinterføre fra 1.12.",
+   "Fundet for samme tur bruger skønnede 235 km hver vej plus 100 km lokalt, i alt 570 km, og 950 kr. ved bommen og står derfor til ca. 1931 kr. pr. person uden mad. Planen bruger OSRM's 221 km hver vej og 50 km hver vej til Tylösand, i alt 542 km, og ØresundGO til 739 kr. ud og hjem.",
+   "Uden mad koster turen 1812 kr. pr. person."
+  ]
+ },
+ {
+  "id": "rt3-skaane-sekvoja-nordana",
+  "titel": "Gæstehus ved Malmö med kallbad og Babels nytårsfest",
+  "hvorfor": "Billigst af de fire og kun ca. 45 minutter fra København, så næsten al tid går til arbejde. Fritliggende gæstehus med egen indgang, hurtigt wifi, spiseplads og linned. Ledig 29.12 til 4.1. Nytårsaften er en dateret fest i Malmö med bus, så ingen kører.",
+  "nat_for_nat": [
+   {
+    "dato": "29.12",
+    "sted": "Nordanå mellem Malmö og Lund",
+    "koersel": "København H til Nordanå over Øresundsbroen, 49 km, ca. 44 min (OSRM demo 29.11.2026, uden pauser og vinterføre)",
+    "arbejde": "Afgang kl. 9. Arbejde ved spisepladsen fra ca. kl. 11 til 18",
+    "oplevelse": "Handl ind i Sverige på vejen",
+    "overnatning": "Sekvoja Guesthouse (Stugknuten 38684), 43 m², alkove med 160 cm seng og sovesofa på 140 cm"
+   },
+   {
+    "dato": "30.12",
+    "sted": "Nordanå",
+    "koersel": "Til Malmö og retur, ca. 11 km hver vej, ca. 14 min (OSRM til Malmö C)",
+    "arbejde": "Arbejde kl. 8 til 12 og kl. 16 til 18",
+    "oplevelse": "Sauna og havbad i Ribersborgs Kallbadhus, åbent 29. og 30.12 kl. 10 til 19 efter julens åbningstider ved et tidligere tjek",
+    "overnatning": "Samme gæstehus"
+   },
+   {
+    "dato": "31.12",
+    "sted": "Nordanå",
+    "koersel": "Ingen. Bus til Malmö om aftenen",
+    "arbejde": "Arbejde kl. 8 til 15",
+    "oplevelse": "Tur på værtens gratis elcykler, 70 km rækkevidde, fx mod Lund",
+    "overnatning": "Samme gæstehus"
+   },
+   {
+    "dato": "1.1",
+    "sted": "Nordanå",
+    "koersel": "Ingen",
+    "arbejde": "Sov længe. Arbejde om eftermiddagen",
+    "oplevelse": "Gåtur ved Lommas strand, 13 km væk ifølge annoncen",
+    "overnatning": "Samme gæstehus"
+   },
+   {
+    "dato": "2.1",
+    "sted": "Hjem",
+    "koersel": "Nordanå til København H, 49 km, ca. 44 min",
+    "arbejde": "Arbejde hjemme om eftermiddagen, hvis I vil",
+    "oplevelse": "Ingen",
+    "overnatning": "Hjemme"
+   }
+  ],
+  "nytaarsaften": "Middag i gæstehuset. Bus til Malmö ca. kl. 23, stoppestedet ligger 10 minutters gang væk og turen tager ca. 15 minutter ifølge annoncen. Privat fyrværkeri er tilladt på offentlig plads i Malmö kl. 22 til 02. Babel holder NYÅRSAFTON I MALMÖ natten til 1.1 kl. 00.15 til 04.00, 18+, kun forsalg, billetpris ikke vist. Kilde www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18 og malmo.se/fyrverkeri",
+  "budget": [
+   {
+    "post": "Gæstehus 29.12 til 2.1, 4 x 800 SEK med linned og håndklæder",
+    "pr_person_dkk": 1067,
+    "kilde": "stugknuten.com/sv/stuga/38684, ledig 29.12 til 4.1 ved tjek 29.11 kl. 12.10"
+   },
+   {
+    "post": "Slutrengøring",
+    "pr_person_dkk": null,
+    "kilde": "Ikke nævnt i annoncen"
+   },
+   {
+    "post": "Brændstof 139 km ved 6,5 l pr. 100 km og 15,59 kr. pr. liter",
+    "pr_person_dkk": 70,
+    "kilde": "OSRM demo 29.11.2026, uden pauser og vinterføre, plus 40 km lokalt"
+   },
+   {
+    "post": "Øresundsbroen med ØresundGO ud 29.12 og hjem 2.1",
+    "pr_person_dkk": 370,
+    "kilde": "Praktisk for bilturen, oresundsbron.com/da/priser"
+   },
+   {
+    "post": "Mad lavet selv, Sverige, 4 dage",
+    "pr_person_dkk": 240,
+    "kilde": "Praktisk for bilturen, Konsumentverket og Eurostat"
+   },
+   {
+    "post": "Billet til Babels nytårsfest",
+    "pr_person_dkk": null,
+    "kilde": "Pris ikke vist, tickster.com"
+   },
+   {
+    "post": "Entré i Ribersborgs Kallbadhus",
+    "pr_person_dkk": null,
+    "kilde": "Almindelig entré ikke vist, ribersborgskallbadhus.se"
+   },
+   {
+    "post": "Bus til og fra Malmö nytårsnat",
+    "pr_person_dkk": null,
+    "kilde": "Ikke set"
+   }
+  ],
+  "i_alt_pr_person_dkk": 1747,
+  "book": [
+   {
+    "hvad": "Gæstehuset 29.12 til 2.1 med sovesofaen",
+    "hvordan": "Send beskeden via annoncen. Bed om sovesofaen, som skal bestilles, og spørg om rengøring og bedste pris, som værten selv tilbyder på mail",
+    "url": "https://www.stugknuten.com/sv/stuga/38684",
+    "telefon": null,
+    "senest": "Først, i dag",
+    "besked": "Hej!\n\nVi är två vuxna som gärna vill hyra ert boende över nyår. Vi kommer med egen bil och vill stanna 3 eller 4 nätter, till exempel 29/12 till 2/1 eller 30/12 till 2/1. Om de datumen är upptagna hör vi gärna om andra lediga nätter mellan 26/12 och 4/1.\n\nVi undrar över några saker.\n1. Är boendet ledigt, och hyr ni ut kortare än en vecka?\n2. Vad blir totalpriset inklusive slutstädning, sänglinne och handdukar?\n3. Finns det ett bord där två personer kan sitta och arbeta vid dator?\n4. Finns det stabilt internet, och vet ni ungefär hur snabbt det är (till exempel fiber eller antal Mbit/s)?\n\nVi är lugna gäster och är rädda om boendet. Tack på förhand för svaret!\n\nVänliga hälsningar\n[navn]"
+   },
+   {
+    "hvad": "To billetter til Babel nytårsaften",
+    "hvordan": "Køb online, når huset er bekræftet. Kun forsalg",
+    "url": "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "telefon": null,
+    "senest": "Lige efter huset, før det sælger ud"
+   },
+   {
+    "hvad": "ØresundGO til bilen",
+    "hvordan": "Tilmeld bilen på broens side. 370 kr. om året plus 182 kr. pr. tur (187 kr. fra 2027). Ud og hjem koster 739 kr. mod 848 kr. online og 950 kr. i betalingsanlægget",
+    "url": "https://www.oresundsbron.com/da/priser",
+    "telefon": null,
+    "senest": "I god tid før afrejse"
+   }
+  ],
+  "forbehold": [
+   "Kalenderen er værtens egen og ikke en booking. 26. til 28.12 er ikke ledige.",
+   "Rengøring står ikke i annoncen og kan komme oveni.",
+   "Der er ikke to soveværelser, men en alkove og en sovesofa i stuen.",
+   "Babels billetpris er ikke vist. Bus og taxa hjem efter kl. 04 er ikke tjekket.",
+   "Kallbadhusets åbningstid for 31.12 og 1.1 er ikke angivet. 30.12 er sikrest.",
+   "Oplevelsen er mere by end natur.",
+   "Fundet for samme tur bruger skønnede 44 km hver vej plus 40 km lokalt, i alt 128 km, og 950 kr. ved bommen og står derfor til ca. 1607 kr. pr. person uden mad. Planen bruger OSRM's afstand på ca. 49 km hver vej plus 40 km lokalt, i alt 139 km, og ØresundGO til 739 kr. ud og hjem.",
+   "Uden mad koster turen 1507 kr. pr. person før billet og bus."
+  ]
+ },
+ {
+  "id": "rt3-de-fehmarn-burg-seeadler",
+  "titel": "Fehmarn med to soveværelser og gratis nytårsfest i Burg",
+  "hvorfor": "Den eneste af de fire med pris pr. dato og rengøring med på udbyderens egen side, og den stærkeste nytårsaften med gratis fest, DJ og lasershow i samme by. To soveværelser, spisebord og brændeovn, meget stille i udkanten af Burg. Ca. 300 kr. over målet.",
+  "nat_for_nat": [
+   {
+    "dato": "30.12",
+    "sted": "Burg auf Fehmarn",
+    "koersel": "København H til Rødby, færgen til Puttgarden og videre til Burg, 189 km og ca. 2 t 55 med færgen (OSRM demo 29.11.2026, uden pauser og vinterføre)",
+    "arbejde": "Afgang kl. 7.30 med en færge valgt ved booking. Arbejde ved spisebordet fra ca. kl. 12 til 18",
+    "oplevelse": "Handl ind i Tyskland, det er billigere end i Danmark",
+    "overnatning": "Ferienwohnung Seeadler, Reiterkoppel 54b (Traum 235097), 75 m², to soveværelser og to bad"
+   },
+   {
+    "dato": "31.12",
+    "sted": "Burg auf Fehmarn",
+    "koersel": "Ingen",
+    "arbejde": "Arbejde kl. 8 til 15, én i hvert soveværelse",
+    "oplevelse": "Tur til Südstrand og marinaen i Burgtiefe, ca. 10 minutter på cykel ifølge udlejer",
+    "overnatning": "Samme lejlighed"
+   },
+   {
+    "dato": "1.1",
+    "sted": "Burg auf Fehmarn",
+    "koersel": "Ingen",
+    "arbejde": "Fri formiddag. Arbejde ved brændeovnen om eftermiddagen",
+    "oplevelse": "Gåtur ved Südstrand. Intet nytårsbad fundet",
+    "overnatning": "Samme lejlighed"
+   },
+   {
+    "dato": "2.1",
+    "sted": "Hjem",
+    "koersel": "Burg til København H via Puttgarden og Rødby, 189 km, ca. 2 t 55 med færgen",
+    "arbejde": "Ingen",
+    "oplevelse": "Ingen",
+    "overnatning": "Hjemme"
+   }
+  ],
+  "nytaarsaften": "Middag i lejligheden. Silvesterparty am Reitsportzentrum, Am Reitsportzentrum 4, Burg, 31.12.2026 kl. 22 til 02, gratis, med DJ og lasershow. Lejligheden ligger i samme by, gåafstand men ikke målt. Kilde www.fehmarn.de/event/silvesterparty-fehmarn",
+  "budget": [
+   {
+    "post": "Lejlighed 30.12 til 2.1, 417 EUR med rengøring, strøm, varme, internet og parkering",
+    "pr_person_dkk": 1558,
+    "kilde": "traum-ferienwohnungen.de/235097, Verfügbar med pris for datoerne ved tjek 29.11 kl. 12.15"
+   },
+   {
+    "post": "Kurtaxe, skøn 2 x 3 x 1,50 EUR",
+    "pr_person_dkk": 34,
+    "kilde": "Gammel sats i annoncen, 2026-satsen er ikke set"
+   },
+   {
+    "post": "Linned medbringes",
+    "pr_person_dkk": 0,
+    "kilde": "Udlejer skriver medbring linned eller tilkøb til ukendt pris"
+   },
+   {
+    "post": "Brændstof 360 km ved 6,5 l pr. 100 km og 15,59 kr. pr. liter",
+    "pr_person_dkk": 182,
+    "kilde": "OSRM demo 29.11.2026, uden pauser og vinterføre, 189 km hver vej minus ca. 19 km færge (skøn), plus 20 km lokalt"
+   },
+   {
+    "post": "Scandlines Rødby til Puttgarden, Low Price 2 x 359 kr.",
+    "pr_person_dkk": 359,
+    "kilde": "Praktisk for bilturen og scandlines.dk, fra-pris, afgange ikke set"
+   },
+   {
+    "post": "Mad lavet selv, Tyskland, 3 dage",
+    "pr_person_dkk": 184,
+    "kilde": "Praktisk for bilturen, Konsumentverket og Eurostat"
+   },
+   {
+    "post": "Silvesterparty am Reitsportzentrum",
+    "pr_person_dkk": 0,
+    "kilde": "Gratis, fehmarn.de/event/silvesterparty-fehmarn"
+   }
+  ],
+  "i_alt_pr_person_dkk": 2317,
+  "book": [
+   {
+    "hvad": "Lejligheden 30.12 til 2.1",
+    "hvordan": "Send en uforpligtende forespørgsel på siden med datoerne udfyldt og den tyske besked. Udlejer bekræfter",
+    "url": "https://www.traum-ferienwohnungen.de/235097/?arrival=2026-12-30&departure=2027-01-02&adults=2",
+    "telefon": null,
+    "senest": "Først, i dag",
+    "besked": "Hallo,\n\nwir sind zwei Erwachsene und würden gern Ihre Unterkunft über Silvester mieten. Wir reisen mit dem eigenen Auto an und möchten 3 Nächte bleiben, vom 30.12. bis zum 2.1. (gern auch 4 Nächte ab dem 29.12.). Falls diese Tage schon belegt sind, freuen wir uns über ein Angebot für andere freie Nächte zwischen dem 26.12. und dem 4.1.\n\nWir hätten ein paar Fragen.\n1. Ist die Unterkunft frei, und vermieten Sie auch für weniger als eine Woche?\n2. Wie hoch ist der Gesamtpreis inklusive Endreinigung, Bettwäsche, Handtüchern und gegebenenfalls Kurtaxe?\n3. Gibt es einen Tisch, an dem zwei Personen am Laptop arbeiten können?\n4. Gibt es stabiles Internet, und wissen Sie ungefähr, wie schnell es ist (zum Beispiel Glasfaser oder Mbit/s)?\n\nWir sind ruhige Gäste und gehen sorgsam mit der Unterkunft um. Vielen Dank im Voraus für Ihre Antwort!\n\nViele Grüße\n[navn]"
+   },
+   {
+    "hvad": "Færgen Rødby til Puttgarden 30.12 og retur 2.1",
+    "hvordan": "Book Low Price online, når lejligheden er bekræftet. Aldrig i havnen, hvor Standard koster fra 829 kr.",
+    "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+    "telefon": null,
+    "senest": "Lige efter lejligheden, Low Price findes kun på få afgange"
+   }
+  ],
+  "forbehold": [
+   "Over målet på 2.000 kr. pr. person.",
+   "Low Price findes kun på få afgange. Standard fra 459 kr. pr. vej online giver 100 kr. mere pr. person.",
+   "Forespørgslen er uden binding. Udlejer skal bekræfte.",
+   "Linned skal medbringes. Kurtaxe er en gammel sats.",
+   "WLAN er med, men hastighed og skrivebord er ikke oplyst.",
+   "Tyskland kræver vinterdæk med Alpine-symbolet ved vinterføre. M+S alene tæller ikke.",
+   "Fire nætter fra 29.12 koster 531 EUR, ca. 2816 kr. pr. person med mad.",
+   "Fundet for samme tur bruger skønnede 168 km hver vej, i alt 346 km, og samme færgepris (Low Price 2 x 359 kr.) og står derfor til ca. 2126 kr. pr. person uden mad for 30.12 til 2.1. Planen bruger OSRM's 189 km hver vej minus ca. 19 km færge plus 20 km lokalt, i alt 360 km.",
+   "Uden mad koster turen 2133 kr. pr. person."
+  ]
+ }
+]

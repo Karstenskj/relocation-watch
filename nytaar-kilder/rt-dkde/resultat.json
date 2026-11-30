@@ -1,0 +1,810 @@
+{
+ "tjekket": "2026-11-29T08:40:13+01:00",
+ "status": "Fire konkrete ruter, ingen fuldt verificeret bookingmulighed",
+ "konklusion": "Ingen dokumenteret usædvanlig nytårsrabat. Ledighed og bindende totalpriser er ikke set. Alle fire ruter kræver afklaring før valg.",
+ "forudsaetninger": {
+  "datoer": "29.12.2026 til 02.01.2027, Fehmarn forkortet til 30.12.2026 til 02.01.2027",
+  "personer": 2,
+  "eur_dkk": 7.4737,
+  "valutakilde": null,
+  "bil": "Egen personbil på 3 til 6 meter. Kun brændstof, broer, færger og parkering indgår.",
+  "bro": "235 kr. pr. retning ved kortbetaling efter 2026-listen. Returprisen i 2027 er ikke verificeret. 470 kr. bruges kun som budget. Aktiv nummerpladebetaling giver efter 2026-listen 205 kr. pr. retning.",
+  "afgraensning": "Mad og frivillige oplevelser ligger uden for turbudgettet. Overslag er beregninger fra offentlige takster, aldrig bekræftede bookingpriser. Ukendte faktiske priser er ukendt. Kilometer og køretider er skøn, ikke live ruteplanlægning.",
+  "adgang": "Ingen browser, login, kontakt, formularudfyldning eller booking brugt. Direkte hentning med generisk ResearchBot og kontrol af robots.txt. Afviste sider blev ikke omgået."
+ },
+ "muligheder": [
+  {
+   "id": "rt-fehmarn-strandluke",
+   "titel": "Fehmarn med strandbase og gratis laserfest",
+   "land": "DE",
+   "by": "Burgtiefe og Burg",
+   "lat": 54.41,
+   "lon": 11.201,
+   "type": "roadtrip",
+   "pitch": "Tre nætter ved havnen med eget køkken og nytårsliv cirka 15 minutters kørsel væk.",
+   "status": "Dateret pris med alle oplyste tillæg beregnet. Ledighed kræver opkald",
+   "alle_krav_bekraeftet": false,
+   "ro": 6,
+   "ro_tekst": "Egen studiolejlighed på 25 m² med personligt wifi. Eget foto viser spisebord og tre polstrede stole. Bordet er lille til to computere. Hastighed og stabilitet er ikke oplyst. Ferieanlæg tæt på strand og havn kan give støj ved nytår.",
+   "oplevelse_score": 8,
+   "hvorfor_billigt": "Ingen særlig rabat. Tre nætter koster beregnet 419 EUR med lejet linned og gæsteafgift. Fire nætter koster 487 EUR. Eget linned sparer 60 EUR pr. ophold",
+   "normalpris_pr_person_dkk": null,
+   "tilbudspris_pr_person_dkk": null,
+   "samlet_pris_pr_person_dkk": null,
+   "tjek_selv": true,
+   "nytaar": {
+    "tekst": "Bekræftet 31.12.2026 kl. 22.00 til 02.00 ved Reitsportzentrum i Burg. Gratis udendørsfest med DJ og lasershow ved midnat. Cirka 7 km fra basen. Det aktuelle sted er ridecentret, ikke Südstrand.",
+    "kilde": "https://www.fehmarn.de/event/silvesterparty-fehmarn"
+   },
+   "nytaarsdag": {
+    "tekst": "Egen gåtur langs Südstrand og havnen. Organiseret nytårsbad 01.01.2027 er ikke bekræftet.",
+    "kilde": "https://www.strandluke-fehmarn.de/ihre-ferienwohnung.html"
+   },
+   "lockin": {
+    "tekst": "Arbejd i lejligheden 30. og 31.12. Ankomsttid og netforbindelse skal bekræftes. Arbejdsdagen 29.12 er hjemme ved tre nætter.",
+    "steder": [
+     {
+      "navn": "Strandluke",
+      "url": "https://www.strandluke-fehmarn.de/ihre-ferienwohnung.html",
+      "aabent_29_31_dec": "Kun under et bekræftet ophold. Ledighed ikke set.",
+      "pris": "Wifi med i offentliggjort lejetakst"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Südstrand og marina",
+     "tekst": "Stranden ligger 90 meter fra lejligheden. Gåtur uden billetkrævende aktivitet.",
+     "pris": "Ingen billet til gåturen. Lokal gæsteafgift kommer oveni.",
+     "aabent": "Udendørs efter vejrforhold.",
+     "url": "https://www.strandluke-fehmarn.de/ihre-ferienwohnung.html"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Strandluke",
+     "url": "https://www.strandluke-fehmarn.de/preise.html",
+     "booking_url": "https://www.strandluke-fehmarn.de/preise.html",
+     "vaerelse": "Boxspringdobbeltseng 160 x 200 cm og sovesofa 120 cm. Ingen prisforskel for separat soveplads oplyst.",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": 487,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3639.69,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:04+01:00",
+     "kilde": "egen side",
+     "telefon": "+49 4371 8898870",
+     "note": "Udlejerens prisliste gælder 2026 og 2027. Nytår 30.12 til 03.01 koster 95 EUR pr. nat. Natten 29.12 koster 65 EUR. Skiftegebyr med slutrengøring 65 EUR pr. ophold. Linned er valgfrit til 30 EUR pr. person. Gæsteafgift 1,50 EUR pr. person pr. nat efter offentlig takst, som også er kontrolleret hos Fehmarn Tourismus. Strøm, vand, varme, wifi og én parkeringsplads er med. Slutbeløbet er egen beregning fra de daterede takster. Ledighed er ikke set. Kalenderens to billedfiler på optimale-praesentation.de afvises af robots.txt. Ring. Internethastighed er ikke oplyst. Ingen formular udfyldt.",
+     "email": "Urlaub@Strandluke.de",
+     "mobil": "+49 151 1790 5221",
+     "pristype": "Beregnet fra udlejerens daterede prisliste, ingen bookingpris",
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 4,
+      "leje": 350,
+      "tillaeg": 137,
+      "beloeb": 487,
+      "valuta": "EUR",
+      "dkk": 3639.69,
+      "grundlag": "1 x 65 plus 3 x 95 EUR i leje plus 65 i skiftegebyr med slutrengøring, 60 i linned til to og 12 i gæsteafgift. Forbrug, wifi og privat parkering er med. Intet kæledyr. Mindst to nætter over nytår",
+      "slutpris_bekraeftet": false
+     },
+     "pris_med_eget_linned": 427,
+     "handling": "ring",
+     "internet_hastighed_mbit": null
+    },
+    {
+     "navn": "Strandluke",
+     "url": "https://www.strandluke-fehmarn.de/preise.html",
+     "booking_url": "https://www.strandluke-fehmarn.de/preise.html",
+     "vaerelse": "Boxspringdobbeltseng 160 x 200 cm og sovesofa 120 cm. Ingen prisforskel for separat soveplads oplyst.",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": 419,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3131.48,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:04+01:00",
+     "kilde": "egen side",
+     "telefon": "+49 4371 8898870",
+     "note": "Udlejerens prisliste gælder 2026 og 2027. Nytår 30.12 til 03.01 koster 95 EUR pr. nat. Natten 29.12 koster 65 EUR. Skiftegebyr med slutrengøring 65 EUR pr. ophold. Linned er valgfrit til 30 EUR pr. person. Gæsteafgift 1,50 EUR pr. person pr. nat efter offentlig takst, som også er kontrolleret hos Fehmarn Tourismus. Strøm, vand, varme, wifi og én parkeringsplads er med. Slutbeløbet er egen beregning fra de daterede takster. Ledighed er ikke set. Kalenderens to billedfiler på optimale-praesentation.de afvises af robots.txt. Ring. Internethastighed er ikke oplyst. Ingen formular udfyldt.",
+     "email": "Urlaub@Strandluke.de",
+     "mobil": "+49 151 1790 5221",
+     "pristype": "Beregnet fra udlejerens daterede prisliste, ingen bookingpris",
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 3,
+      "leje": 285,
+      "tillaeg": 134,
+      "beloeb": 419,
+      "valuta": "EUR",
+      "dkk": 3131.48,
+      "grundlag": "3 x 95 EUR i leje plus 65 i skiftegebyr med slutrengøring, 60 i linned til to og 9 i gæsteafgift. Forbrug, wifi og privat parkering er med. Intet kæledyr. Mindst to nætter over nytår",
+      "slutpris_bekraeftet": false
+     },
+     "pris_med_eget_linned": 359,
+     "handling": "ring",
+     "internet_hastighed_mbit": null
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": "start 30.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang med egen bil."
+    },
+    {
+     "sted": "Burgtiefe via Rødby og Puttgarden",
+     "naetter": "30.12 til 02.01",
+     "koretid_fra_forrige": "ca. 3 t 30 plus check-in og ventetid",
+     "km": 200,
+     "hvorfor": "Rolig arbejdsbase ved havet."
+    },
+    {
+     "sted": "Burg, Reitsportzentrum og retur til Burgtiefe",
+     "naetter": "dagstur 31.12",
+     "koretid_fra_forrige": "ca. 15 min hver vej",
+     "km": 14,
+     "hvorfor": "Gratis nytårsfest."
+    },
+    {
+     "sted": "København H via Puttgarden og Rødby",
+     "naetter": "hjem 02.01",
+     "koretid_fra_forrige": "ca. 3 t 30 plus check-in og ventetid",
+     "km": 200,
+     "hvorfor": "Retur. Hertil 26 km lokal kørsel i budgettet."
+    }
+   ],
+   "bil": {
+    "km_i_alt": 440,
+    "braendstof_dkk": 445.87,
+    "broer_faerger_dkk": null,
+    "parkering_dkk": 0,
+    "note": "Færgepris for datoerne ikke set. Generel Low Price starter ved 359 kr. hver vej og er kun på udvalgte afgange. Ingen Storebælt på denne rute.",
+    "broer_faerger_budget_dkk": 718
+   },
+   "transport": [
+    {
+     "maade": "Bil og Scandlines",
+     "straekning": "København til Burgtiefe tur og retur via Rødby",
+     "afgang": "30.12 ud og 02.01 hjem. Afgange ikke set.",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T08:30:44+01:00",
+     "note": "718 kr. er kun summen af to annoncerede fra-priser, ikke en verificeret returbillet. En dagsbillet eller weekendbillet er ikke anvendt."
+    }
+   ],
+   "regnestykke": "Tre nætter med lejet linned 419 EUR x 7,4737 = 3.131,48 DKK for to. Fire nætter 487 EUR x 7,4737 = 3.639,69 DKK for to. Brændstof 445,87 DKK. Færgepris mangler, så samlet turpris er ukendt",
+   "overslag_pr_person_dkk": 1935,
+   "overslag_betinget_af": "To færgebilletter til fra-prisen og gæsteafgift som i den offentliggjorte takst. Ingen linnedpakke.",
+   "fordele": [
+    "Konkrete nytårstakster og bekræftet gratis fest",
+    "Køkken og gratis egen parkeringsplads"
+   ],
+   "ulemper": [
+    "Ingen bekræftet ledighed",
+    "Lille arbejdsbord og ukendt internethastighed",
+    "Fire nætter er dyrere. 29.12 til 02.01 giver lejetakst 415 EUR før gæsteafgift og transport."
+   ],
+   "vurdering": 6,
+   "kilder": [
+    "https://www.strandluke-fehmarn.de/preise.html",
+    "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+    "https://www.strandluke-fehmarn.de/ihre-ferienwohnung.html",
+    "https://www.fehmarn.de/event/silvesterparty-fehmarn",
+    "https://www.strandluke-fehmarn.de/media/images/thumbnails/6-joop-dinner-sessel-laden-zum-verweilen-ein-353.jpg",
+    "https://www.fehmarn.de/service/ostseecard",
+    "https://www.strandluke-fehmarn.de/belegungskalender.html"
+   ],
+   "mangler_foer_valg": [
+    "Bekræftet totalpris og ledighed på datoerne",
+    "Bekræftet internethastighed og to brugbare arbejdspladser"
+   ],
+   "tjekket": "2026-11-29T08:55:04+01:00",
+   "tidligere_status": "foreløbigt spor",
+   "kontakt": {
+    "telefon": "+49 4371 8898870",
+    "email": "Urlaub@Strandluke.de",
+    "email_note": "Offentlig kontakt på udlejerens prisside",
+    "handling": "ring",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://www.strandluke-fehmarn.de/preise.html",
+    "mobil": "+49 151 1790 5221"
+   },
+   "regneeksempel_pr_person_dkk": null
+  },
+  {
+   "id": "rt-fjaltring-refugium",
+   "titel": "Fjaltring med skrivebord og vinterhav",
+   "land": "DK",
+   "by": "Fjaltring og Lemvig",
+   "lat": 56.469,
+   "lon": 8.126,
+   "type": "roadtrip",
+   "pitch": "Fire nætter i et lille gæstehus ved Vesterhavet med eget tekøkken og skrivebord.",
+   "status": "Offentlig takst kontrolleret. Begge konkrete kortophold og alle tillæg kræver bekræftelse",
+   "alle_krav_bekraeftet": false,
+   "ro": 8,
+   "ro_tekst": "Egen side oplyser skrivebord på alle værelsestyper, helårsåbent og ro til kreative projekter. STOR har egen indgang, bad og tekøkken. Danhostels facilitetsliste oplyser gratis wifi. Hastighed, to arbejdsstole og plads til to computere er ikke bekræftet.",
+   "oplevelse_score": 8,
+   "hvorfor_billigt": "Frivilligt drevet gæstehus. Offentlig vintertakst på 600 kr. pr. værelse pr. nat mod sommerens 650 kr. Det er sæsonforskel, ikke en dokumenteret nytårsrabat.",
+   "normalpris_pr_person_dkk": null,
+   "tilbudspris_pr_person_dkk": null,
+   "samlet_pris_pr_person_dkk": null,
+   "tjek_selv": true,
+   "nytaar": {
+    "tekst": "Lemvig ligger cirka 20 til 25 minutter væk. Ingen bekræftet offentlig fest 31.12.2026 fundet. Restaurant Isværkets program og fyrværkeri fandt sted i 2025, 2026 ikke bekræftet. Turen er derfor en reserve, der endnu ikke opfylder kravet om nytårsliv.",
+    "kilde": "https://restaurantisvaerket.dk/kalender/"
+   },
+   "nytaarsdag": {
+    "tekst": "Egen strandtur ved Høfde Q. Intet organiseret nytårsbad bekræftet.",
+    "kilde": "https://www.danhostel.dk/hostel/danhostel-fjaltring/faciliteter"
+   },
+   "lockin": {
+    "tekst": "Eget skrivebord på værelset. Arbejd 29. til 31.12 og lav mad i tekøkkenet. Ingen afhængighed af bibliotekers ferieåbning.",
+    "steder": [
+     {
+      "navn": "Fjaltring Gæstehus, STOR",
+      "url": "https://fjaltringgaestehus.dk/vaerelser/",
+      "aabent_29_31_dec": "Helårsåbent generelt. De konkrete nætter er ikke set.",
+      "pris": "Offentlig vintertakst 600 kr. pr. nat."
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Høfde Q og vinterkysten",
+     "tekst": "Omkring 700 meter fra gæstehuset til Vesterhavet.",
+     "pris": "Gratis gåtur.",
+     "aabent": "Udendørs efter vejrforhold.",
+     "url": "https://fjaltringgaestehus.dk/natur-2/"
+    },
+    {
+     "navn": "Bovbjergs kystlandskab",
+     "tekst": "Egen tur langs kysten. Tårn og café er ikke medregnet.",
+     "pris": "Gratis udendørs gåtur.",
+     "aabent": "Tårn og café ikke kontrolleret for feriedagene.",
+     "url": "https://fjaltringgaestehus.dk/natur-2/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Fjaltring Gæstehus",
+     "url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+     "booking_url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+     "vaerelse": "STOR med fire sovepladser. Konkret fordeling og to separate senge skal bekræftes.",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:04+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 9788 7700",
+     "note": "Vintertakst 600 DKK pr. nat fra 01.10 til 15.06. Linned med badehåndklæde 75 DKK pr. person, eller medbring selv. Rengøring og øvrige mulige gebyrer er ikke udtrykkeligt afklaret. Ingen pris eller ledighed for det konkrete ophold på egen side eller den læste Danhostel-prisside. Bookingindgangen viser ingen læsbar kalender i den hentede side. Wifi er angivet hos Danhostel, hastighed er ikke oplyst. Ring og få begge datoer samt alle tillæg bekræftet. Ingen formular udfyldt.",
+     "email": "fjaltring@danhostel.dk",
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 4,
+      "leje": 2400,
+      "tillaeg": 150,
+      "beloeb": 2550,
+      "valuta": "DKK",
+      "dkk": 2550,
+      "grundlag": "4 x offentlig vintertakst 600 DKK plus to linnedpakker a 75 DKK. Rengøring og eventuelle øvrige gebyrer er ikke udtrykkeligt afklaret. Ingen datoberegnet slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null
+    },
+    {
+     "navn": "Fjaltring Gæstehus",
+     "url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+     "booking_url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+     "vaerelse": "STOR med fire sovepladser. Konkret fordeling og to separate senge skal bekræftes.",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:55:04+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 9788 7700",
+     "note": "Vintertakst 600 DKK pr. nat fra 01.10 til 15.06. Linned med badehåndklæde 75 DKK pr. person, eller medbring selv. Rengøring og øvrige mulige gebyrer er ikke udtrykkeligt afklaret. Ingen pris eller ledighed for det konkrete ophold på egen side eller den læste Danhostel-prisside. Bookingindgangen viser ingen læsbar kalender i den hentede side. Wifi er angivet hos Danhostel, hastighed er ikke oplyst. Ring og få begge datoer samt alle tillæg bekræftet. Ingen formular udfyldt.",
+     "email": "fjaltring@danhostel.dk",
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 3,
+      "leje": 1800,
+      "tillaeg": 150,
+      "beloeb": 1950,
+      "valuta": "DKK",
+      "dkk": 1950,
+      "grundlag": "3 x offentlig vintertakst 600 DKK plus to linnedpakker a 75 DKK. Rengøring og eventuelle øvrige gebyrer er ikke udtrykkeligt afklaret. Ingen datoberegnet slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": "start 29.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang med egen bil."
+    },
+    {
+     "sted": "Fjaltring via Storebælt, Vejle og Herning",
+     "naetter": "29.12 til 02.01",
+     "koretid_fra_forrige": "ca. 5 t",
+     "km": 420,
+     "hvorfor": "Arbejdsro ved havet."
+    },
+    {
+     "sted": "Lemvig og retur til Fjaltring",
+     "naetter": "mulig aftentur 31.12",
+     "koretid_fra_forrige": "ca. 25 min hver vej",
+     "km": 40,
+     "hvorfor": "Kun hvis nytårsliv bliver bekræftet."
+    },
+    {
+     "sted": "København H",
+     "naetter": "hjem 02.01",
+     "koretid_fra_forrige": "ca. 5 t",
+     "km": 420,
+     "hvorfor": "Retur. Hertil 30 km lokal naturkørsel i budgettet."
+    }
+   ],
+   "bil": {
+    "km_i_alt": 910,
+    "braendstof_dkk": 922.15,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Storebælt budgetteres til 2 x 235 kr. efter 2026-listen. Retur i 2027 er ikke prissat. Gratis parkering ifølge Danhostel. Eventuel parkering i Lemvig er ukendt og ligger uden for overslaget."
+   },
+   "transport": [
+    {
+     "maade": "Egen bil",
+     "straekning": "København til Fjaltring og retur via Storebælt",
+     "afgang": "29.12 ud og 02.01 hjem.",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T08:29:49+01:00",
+     "note": "Budget 1.392,15 kr. for bilen. Kilometer er overslag og broens returpris i 2027 er ikke set."
+    }
+   ],
+   "regnestykke": "Vejledende fire nætter 2.400 kr. plus linned 150 kr., brændstof 922,15 kr. og brobudget 470 kr. giver 1.971,08 kr. pr. person. Fest, mad og eventuel parkering i Lemvig er ikke inkluderet. Tre nætter 30.12 til 02.01 sparer vejledende 300 kr. pr. person.",
+   "overslag_pr_person_dkk": 1971,
+   "overslag_betinget_af": "Vintertaksten gælder nytår, ingen særtillæg og broens 2027-pris uændret. Nytårsliv er endnu ikke løst.",
+   "fordele": [
+    "Skrivebord og naturro dokumenteret på egen side",
+    "Eget tekøkken og kort til Vesterhavet"
+   ],
+   "ulemper": [
+    "Nytårsliv ikke bekræftet",
+    "Ingen datopris eller ledighed",
+    "Internet er wifi uden oplyst hastighed"
+   ],
+   "vurdering": 5,
+   "kilder": [
+    "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+    "https://www.storebaelt.dk/priser-rabatter/privat/",
+    "https://fjaltringgaestehus.dk/natur-2/",
+    "https://restaurantisvaerket.dk/kalender/",
+    "https://www.danhostel.dk/hostel/danhostel-fjaltring/faciliteter",
+    "https://fjaltringgaestehus.dk/vaerelser/"
+   ],
+   "mangler_foer_valg": [
+    "Bekræftet totalpris og ledighed på datoerne",
+    "Bekræftet internethastighed og to brugbare arbejdspladser",
+    "Bekræftet nytårsliv i Lemvig eller anden nærliggende by"
+   ],
+   "tjekket": "2026-11-29T08:55:04+01:00",
+   "tidligere_status": "foreløbigt spor",
+   "kontakt": {
+    "telefon": "+45 9788 7700",
+    "email": "fjaltring@danhostel.dk",
+    "email_note": "Offentlig kontakt på gæstehusets egen side",
+    "handling": "ring",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/"
+   }
+  },
+  {
+   "id": "rt-harz-hinterstuebchen",
+   "titel": "Harzen med egen lejlighed og fakkelnat i Altenau",
+   "land": "DE",
+   "by": "Sankt Andreasberg og Altenau",
+   "lat": 51.712,
+   "lon": 10.519,
+   "type": "roadtrip",
+   "pitch": "Fire nætter med eget spiseområde, skovture og gratis nytårsfest i nabobyen.",
+   "status": "foreløbigt spor",
+   "alle_krav_bekraeftet": false,
+   "ro": 7,
+   "ro_tekst": "Egen lejlighed på 55 m² med stue og spiseområde, separat køkken og gratis wifi. Soveværelse og separat værelse med sovesofa. Ingen hastighed, kontorstole eller målt netstabilitet oplyst.",
+   "oplevelse_score": 9,
+   "hvorfor_billigt": "Ingen dokumenteret stor rabat på nytårsdatoerne. Selvforplejning kan holde madudgiften nede.",
+   "normalpris_pr_person_dkk": null,
+   "tilbudspris_pr_person_dkk": null,
+   "samlet_pris_pr_person_dkk": null,
+   "tjek_selv": true,
+   "nytaar": {
+    "tekst": "Bekræftet gratis nytårsfest i Marktgarten Altenau 31.12.2026 kl. 21.00 til 01.00 med DJ. Fakkelvandring starter kl. 21.00 ved Kurgastzentrum. Fakkel koster ekstra, beløb ikke set. Returtid for vandringen er modstridende i programmet. Cirka 25 km og 30 til 40 minutter fra basen hver vej.",
+    "kilde": "https://www.reiseland-niedersachsen.de/event/altenauer-wintermarkt"
+   },
+   "nytaarsdag": {
+    "tekst": "Altenauer Wintermarkt løber til 02.01.2027. Turistinformationen angiver normalt kl. 14.00 til 21.00. Egen kort skovtur er et gratis alternativ.",
+    "kilde": "https://www.oberharz.de/veranstaltungen/altenauer-wintermarkt"
+   },
+   "lockin": {
+    "tekst": "Arbejd i lejlighedens spiseområde 29. til 31.12. Ankomst fra kl. 14.00, udtjekning kl. 11.00 efter almindelige vilkår.",
+    "steder": [
+     {
+      "navn": "Hinterstübchen",
+      "url": "https://www.lambertz-harz.de/",
+      "aabent_29_31_dec": "Kun hvis opholdet bekræftes. Ingen datokalender set.",
+      "pris": "Wifi indgår i offentlig takst."
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Vintervandring fra Sankt Andreasberg",
+     "tekst": "Gå kortere ture i det omkringliggende bjerglandskab. Sne og fremkommelighed kan ikke loves.",
+     "pris": "Gratis egen gåtur.",
+     "aabent": "Udendørs efter vejrforhold.",
+     "url": "https://www.lambertz-harz.de/"
+    },
+    {
+     "navn": "Altenauer Wintermarkt",
+     "tekst": "Boder og musik efter arbejdsdagen.",
+     "pris": "Gratis adgang. Køb ved boder ekstra.",
+     "aabent": "18.12.2026 til 02.01.2027, generelt kl. 14.00 til 21.00. Nytårsfest har særskilt tid.",
+     "url": "https://www.reiseland-niedersachsen.de/event/altenauer-wintermarkt"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Hinterstübchen",
+     "url": "https://www.lambertz-harz.de/",
+     "booking_url": "https://www.lambertz-harz.de/",
+     "vaerelse": "Dobbeltseng og separat værelse med sovesofa 140 x 200 cm. To separate sovepladser mulige, vilkår for sengetøj skal bekræftes.",
+     "naetter": "29.12.2026 til 02.01.2027",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:30:25+01:00",
+     "kilde": "egen side",
+     "telefon": "+49 170 8251480",
+     "note": "Egen prisliste angiver jul og nytår 20.12 til 06.01 til 75 EUR for to pr. nat, men uden årstal. Ingen bindende datopris eller ledighed set. Tjek selv. Fire nætter undgår den uklart beskrevne kortrejseafgift.",
+     "offentliggjort_prisberegning": {
+      "beloeb": 350,
+      "valuta": "EUR",
+      "dkk": 2615.8,
+      "grundlag": "4 x 75 EUR og 50 EUR slutrengøring. Linned, energi, wifi og parkering inkluderet. Gæsteafgift oveni."
+     }
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": "start 29.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang med egen bil."
+    },
+    {
+     "sted": "Sankt Andreasberg via Storebælt, Padborg, Hamburg og Hannover",
+     "naetter": "29.12 til 02.01",
+     "koretid_fra_forrige": "ca. 9 t plus pauser",
+     "km": 800,
+     "hvorfor": "Egen arbejdsbase i bjergene."
+    },
+    {
+     "sted": "Altenau og retur til Sankt Andreasberg",
+     "naetter": "aftentur 31.12",
+     "koretid_fra_forrige": "ca. 30 til 40 min hver vej",
+     "km": 50,
+     "hvorfor": "Gratis fest og fakkelvandring."
+    },
+    {
+     "sted": "København H",
+     "naetter": "hjem 02.01",
+     "koretid_fra_forrige": "ca. 9 t plus pauser",
+     "km": 800,
+     "hvorfor": "Retur. Hertil 30 km lokal kørsel i budgettet."
+    }
+   ],
+   "bil": {
+    "km_i_alt": 1680,
+    "braendstof_dkk": 1702.43,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": null,
+    "note": "Gratis parkering ved boligen. Parkering i Altenau er ikke prissat. Brobudget 470 kr. som efter 2026-listen, retur i 2027 ikke verificeret."
+   },
+   "transport": [
+    {
+     "maade": "Egen bil via Jylland",
+     "straekning": "København til Sankt Andreasberg tur og retur",
+     "afgang": "29.12 ud og 02.01 hjem.",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T08:29:49+01:00",
+     "note": "Færgefri rute. Budget til brændstof 1.702,43 kr. og bro 470 kr. Parkering ved festen ukendt."
+    }
+   ],
+   "regnestykke": "Vejledende leje og rengøring 350 EUR plus 2 x 4 x 3,05 EUR gæsteafgift giver 374,40 EUR eller 2.798,15 kr. Hertil brændstof 1.702,43 kr. og brobudget 470 kr. giver cirka 2.485 kr. pr. person før parkering i Altenau. Gæsteafgiften på 3,05 EUR er den nu viste sats, ikke særskilt verificeret for 2027.",
+   "overslag_pr_person_dkk": 2485,
+   "overslag_betinget_af": "Den årsløse nytårstakst gælder og 2027-afgifter ændres ikke. Parkering ved festen kommer oveni.",
+   "fordele": [
+    "Bekræftet gratis nytårsprogram",
+    "To separate rum og eget køkken",
+    "Stærk naturoplevelse"
+   ],
+   "ulemper": [
+    "Over budgetmålet og lang kørsel",
+    "Nytårskørsel på vinterveje",
+    "Ingen ledighed eller årsspecifik lejepris set"
+   ],
+   "vurdering": 6,
+   "kilder": [
+    "https://www.lambertz-harz.de/",
+    "https://www.storebaelt.dk/priser-rabatter/privat/",
+    "https://www.reiseland-niedersachsen.de/event/altenauer-wintermarkt",
+    "https://www.oberharz.de/veranstaltungen/altenauer-wintermarkt"
+   ],
+   "mangler_foer_valg": [
+    "Bekræftet totalpris og ledighed på datoerne",
+    "Bekræftet internethastighed og to brugbare arbejdspladser"
+   ]
+  },
+  {
+   "id": "rt-travemuende-studio",
+   "titel": "Travemünde med stille studio og gratis strandfest",
+   "land": "DE",
+   "by": "Travemünde",
+   "lat": 53.954,
+   "lon": 10.859,
+   "type": "roadtrip",
+   "pitch": "Egen lejlighed ved fiskerihavnen med spisebord og nytårsfest i gåafstand.",
+   "status": "foreløbigt spor",
+   "alle_krav_bekraeftet": false,
+   "ro": 7,
+   "ro_tekst": "Udlejningsbureauets egen side beskriver rolig beliggenhed, spisebord, køkken, wifi og forbud mod fester i lejligheden. Ejeren beskriver stabilt wifi, men ingen måling eller hastighed. Stole til to arbejdspladser skal bekræftes.",
+   "oplevelse_score": 8,
+   "hvorfor_billigt": "Ingen dokumenteret stor rabat på nytårsdatoerne. Selvforplejning kan holde madudgiften nede.",
+   "normalpris_pr_person_dkk": null,
+   "tilbudspris_pr_person_dkk": null,
+   "samlet_pris_pr_person_dkk": null,
+   "tjek_selv": true,
+   "nytaar": {
+    "tekst": "Bekræftet Silvester am Meer 31.12.2026 fra kl. 19.00 i Brügmanngarten. Gratis overdækket udendørs dansegulv og DJ. Arrangøren omtaler udsigt til hotellernes fyrværkeri. Cirka 2 km og 25 til 30 minutters gang fra boligen, så bilen kan stå.",
+    "kilde": "https://www.farcecrew.de/unsere-events/silvester-am-meer/"
+   },
+   "nytaarsdag": {
+    "tekst": "Bekræftet gratis Neujahrsfrühschoppen med DJ 01.01.2027 kl. 12.30 til 15.30 i Brügmanngarten. Winterzauber er åben kl. 12.00 til 17.00. Arrangøren har erstattet den tidligere nytårskoncert med dette program.",
+    "kilde": "https://www.farcecrew.de/unsere-events/neujahrsgarten-travemuende/"
+   },
+   "lockin": {
+    "tekst": "Arbejd ved lejlighedens spisebord 29. til 31.12. Ejer og bureau skal afklare opholdet hen over deres annoncerede skift i bookingansvar fra januar 2027.",
+    "steder": [
+     {
+      "navn": "Haus Lisa, Studio 277",
+      "url": "https://ferienwohnungen-iske.de/unterkuenfte/objekt-nr-277-ort-st-juergen-strasse/",
+      "aabent_29_31_dec": "Helårsudlejning generelt. De konkrete nætter er ikke set.",
+      "pris": "Wifi og første sæt linned og håndklæder oplyses inkluderet af bureauet."
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Fiskerihavn og promenade",
+     "tekst": "Ejer angiver cirka syv minutters gang til fiskerihavnen. Gå videre til stranden.",
+     "pris": "Gratis egen gåtur. Gæsteafgift kan komme oveni opholdet.",
+     "aabent": "Udendørs efter vejrforhold.",
+     "url": "https://hauslisa.de/"
+    },
+    {
+     "navn": "Brodtener kyst",
+     "tekst": "Egen tur ud til kysten mellem Travemünde og Niendorf.",
+     "pris": "Gratis gåtur. Eventuel parkering ikke set.",
+     "aabent": "Udendørs efter vejrforhold.",
+     "url": "https://hauslisa.de/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Haus Lisa Studio, objekt 277",
+     "url": "https://ferienwohnungen-iske.de/unterkuenfte/objekt-nr-277-ort-st-juergen-strasse/",
+     "booking_url": "https://ferienwohnungen-iske.de/unterkuenfte/objekt-nr-277-ort-st-juergen-strasse/#buchung",
+     "vaerelse": "Ét rum med dobbeltseng. Ingen separat seng dokumenteret. Prissammenligning mod twin ikke mulig.",
+     "naetter": "29.12.2026 til 02.01.2027",
+     "pris_total": null,
+     "valuta": "EUR",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:32:10+01:00",
+     "kilde": "egen side",
+     "telefon": "+49 4502 777990",
+     "note": "Bookingdelen er et JavaScript-element uden læsbar datopris eller ledighed ved hentning. Tjek selv. Ejer angiver 21 m², bureau 30 m², så størrelsen skal afklares. Generelt eksempel på 6 nætter til 450 EUR er ikke en nytårspris og er ikke anvendt i budgettet.",
+     "offentliggjort_prisberegning": null
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": "start 29.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang med egen bil."
+    },
+    {
+     "sted": "Travemünde via Storebælt, Padborg og Lübeck",
+     "naetter": "29.12 til 02.01",
+     "koretid_fra_forrige": "ca. 6 t 30 plus pauser",
+     "km": 560,
+     "hvorfor": "Egen studiolejlighed væk fra strandfesten."
+    },
+    {
+     "sted": "Brügmanngarten",
+     "naetter": "aftentur til fods 31.12",
+     "koretid_fra_forrige": "ca. 25 til 30 min til fods",
+     "km": 0,
+     "hvorfor": "Gratis nytårsfest uden nattelig bilkørsel."
+    },
+    {
+     "sted": "København H",
+     "naetter": "hjem 02.01",
+     "koretid_fra_forrige": "ca. 6 t 30 plus pauser",
+     "km": 560,
+     "hvorfor": "Retur. Hertil 40 km lokal kørsel i budgettet."
+    }
+   ],
+   "bil": {
+    "km_i_alt": 1160,
+    "braendstof_dkk": 1175.49,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Egen parkeringsplads er gratis ifølge bureauet, men kontingentet er begrænset. Skal sikres. Brobudget 470 kr. efter 2026-listen, retur i 2027 ikke set."
+   },
+   "transport": [
+    {
+     "maade": "Egen bil via Jylland",
+     "straekning": "København til Travemünde tur og retur",
+     "afgang": "29.12 ud og 02.01 hjem.",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+     "tjekket": "2026-11-29T08:29:49+01:00",
+     "note": "Bilbudget 1.645,49 kr. med gratis boligparkering. Scandlines kan spare vejtid, men datopris er ikke set og færgen indgår ikke i denne rute."
+    }
+   ],
+   "regnestykke": "Brændstof 1.175,49 kr. og brobudget 470 kr. giver cirka 823 kr. pr. person for bilen. Overnatning ukendt. For at holde 2.000 kr. pr. person må bolig, rengøring og gæsteafgift samlet højst koste cirka 2.355 kr. for to, cirka 315 EUR. Ingen dokumentation for at boligen kan fås så billigt over nytår.",
+   "overslag_pr_person_dkk": null,
+   "fordele": [
+    "Egen lejlighed og spisebord dokumenteret",
+    "Gratis fest og mulighed for at gå hjem"
+   ],
+   "ulemper": [
+    "Ingen nytårspris eller ledighed",
+    "Dobbeltseng og ukendt netkapacitet",
+    "Bookingansvar skifter ved årsskiftet"
+   ],
+   "vurdering": 5,
+   "kilder": [
+    "https://ferienwohnungen-iske.de/unterkuenfte/objekt-nr-277-ort-st-juergen-strasse/",
+    "https://www.storebaelt.dk/priser-rabatter/privat/",
+    "https://hauslisa.de/",
+    "https://www.farcecrew.de/unsere-events/silvester-am-meer/",
+    "https://www.farcecrew.de/unsere-events/neujahrsgarten-travemuende/"
+   ],
+   "mangler_foer_valg": [
+    "Bekræftet totalpris og ledighed på datoerne",
+    "Bekræftet internethastighed og to brugbare arbejdspladser"
+   ]
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Klitmøller, hus 3713",
+   "grund": "150/150 fiber er offentliggjort. Nytårsugen står til 5.099 kr. plus rengøring 749 kr., strøm 4 kr. pr. kWh og vand 70 kr. pr. m³ på en portal. Intet eget bookingtilbud for fire nætter set. Ugeprisen kan ikke deles forholdsmæssigt til en miniferie. For dyrt til to, og konkret nytårsfest nær basen ikke bekræftet.",
+   "url": "https://www.sommerhusportalen.dk/sommerhus.asp?ID=3713"
+  },
+  {
+   "navn": "Møn, Saftstationen",
+   "grund": "Egen lejlighed, spiseområde og wifi dokumenteret. Tre nætter står generelt til 1.095 kr. pr. nat i 2026. Ophold ind i 2027 og nytårsliv inden for budgettet ikke bekræftet. Ingen særlig rabat.",
+   "url": "https://www.saftstationen.dk/ferielejligheder/saftstationen-overnatning-og-priser/"
+  },
+  {
+   "navn": "Fehmarn, Sunny",
+   "grund": "Spiseområde og wifi op til 50 Mbit er bedre dokumenteret. Fire nætter er minimum over nytår. 4 x 125 EUR og rengøring 70 EUR giver 570 EUR, cirka 2.130 kr. pr. person før gæsteafgift og transport. For dyr til budgettet.",
+   "url": "https://www.suedstrand203.de/sunny-beschreibung-und-preise/"
+  },
+  {
+   "navn": "Skagen og Rebild vandrerhjem",
+   "grund": "De offentliggjorte normale åbningsperioder slutter henholdsvis 30.11 og 23.12. Ingen nytårsåbning verificeret. En almindelig fra-pris ville derfor være misvisende.",
+   "url": "https://www.danhostel.dk/hostel/danhostel-skagen/faq"
+  },
+  {
+   "navn": "Skærbækcentret ved Rømø",
+   "grund": "Eget nytårsprodukt for 31.12.2026 til 01.01.2027 findes fra 1.888 kr. for to og én nat. Det er ikke prisen for tre eller fire nætter. Ingen datopris eller ledighed set. Middagen leveres til eget hus, og fælles nytårsfest er ikke annonceret. Derfor ingen fuld rute bygget på fra-prisen.",
+   "url": "https://skaerbaekcentret.dk/feriecenter/miniferie-1/nytaarsophold"
+  },
+  {
+   "navn": "Travemündes tilbud på syv nætter for seks",
+   "grund": "Udlejeren undtager udtrykkeligt jul og nytår. Tilbuddet kan ikke bruges på denne tur.",
+   "url": "https://www.luetgens-travemuende.de/preise.html"
+  }
+ ],
+ "unge_siger": [],
+ "kildetjek": [
+  {
+   "url": "https://ferienwohnungen-iske.de/unterkuenfte/objekt-nr-277-ort-st-juergen-strasse/",
+   "tjekket": "2026-11-29T08:32:10+01:00"
+  },
+  {
+   "url": "https://fjaltringgaestehus.dk/natur/",
+   "tjekket": "2026-11-29T08:36:15+01:00"
+  },
+  {
+   "url": "https://fjaltringgaestehus.dk/vaerelse-med-egen-indgang-bad-og-toilet/",
+   "tjekket": "2026-11-29T08:33:44+01:00"
+  },
+  {
+   "url": "https://fjaltringgaestehus.dk/vaerelser/",
+   "tjekket": "2026-11-29T08:35:42+01:00"
+  },
+  {
+   "url": "https://hauslisa.de/",
+   "tjekket": "2026-11-29T08:31:02+01:00"
+  },
+  {
+   "url": "https://www.danhostel.dk/hostel/danhostel-fjaltring/faciliteter",
+   "tjekket": "2026-11-29T08:32:33+01:00"
+  },
+  {
+   "url": "https://www.farcecrew.de/unsere-events/neujahrsgarten-travemuende/",
+   "tjekket": "2026-11-29T08:36:37+01:00"
+  },
+  {
+   "url": "https://www.farcecrew.de/unsere-events/silvester-am-meer/",
+   "tjekket": "2026-11-29T08:29:17+01:00"
+  },
+  {
+   "url": "https://www.fehmarn.de/event/silvesterparty-fehmarn",
+   "tjekket": "2026-11-29T08:32:16+01:00"
+  },
+  {
+   "url": "https://www.lambertz-harz.de/",
+   "tjekket": "2026-11-29T08:30:25+01:00"
+  },
+  {
+   "url": "https://www.oberharz.de/veranstaltungen/altenauer-wintermarkt",
+   "tjekket": "2026-11-29T08:30:39+01:00"
+  },
+  {
+   "url": "https://www.reiseland-niedersachsen.de/event/altenauer-wintermarkt",
+   "tjekket": "2026-11-29T08:34:14+01:00"
+  },
+  {
+   "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+   "tjekket": "2026-11-29T08:30:44+01:00"
+  },
+  {
+   "url": "https://www.storebaelt.dk/priser-rabatter/privat/",
+   "tjekket": "2026-11-29T08:29:49+01:00"
+  },
+  {
+   "url": "https://www.strandluke-fehmarn.de/ihre-ferienwohnung.html",
+   "tjekket": "2026-11-29T08:29:37+01:00"
+  },
+  {
+   "url": "https://www.strandluke-fehmarn.de/preise.html",
+   "tjekket": "2026-11-29T08:29:00+01:00"
+  },
+  {
+   "url": "https://fjaltringgaestehus.dk/natur-2/",
+   "tjekket": "2026-11-29T08:39:33+01:00"
+  }
+ ]
+}

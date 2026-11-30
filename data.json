@@ -3341,6 +3341,20 @@
   ],
   "manualCheck": [
     {
+      "name": "Movacar, 1 euro-ture med rutealarm i appen",
+      "url": "https://www.movacar.com/de-DE/offers",
+      "reason": "Tilbudslisten læses ikke automatisk, fordi Movacars AGB ikke afklarer automatisk udtræk og genudgivelse (læst 29.11), og forsiden giver robotter en Cloudflare-udfordring. Appen har rutealarmer (Route Alerts fra version 3.8.1) med mail eller også push, og hvert tilbud viser den krævede kørekortsklasse (version 3.5.0), ifølge App Store-siden 29.11. Travelbook nævner Hamborg og Berlin blandt afhentningsbyerne.",
+      "workaround": "Hent appen Movacar (https://apps.apple.com/de/app/movacar/id1570421297 eller Google Play) og opret en gratis konto. Opret rutealarmer med Hamborg, Kiel, Lübeck, Flensborg, Rostock, Bremen, Hannover og Berlin som start og igen som mål. Kræver appen et konkret mål, så start med Hamborg og Berlin til og fra Köln, Düsseldorf, Bruxelles og Antwerpen. Vælg mail og push i alarmens indstillinger og perioden 26.12 til 4.1. Tjek dagligt fra 19.12 og straks ved alarm, fordi 1 euro-ture forsvinder hurtigt. Frasortér Movacar Xpress, hvis føreren er under 25 år, for Xpress (Sixt) kræver 25 år, 24 måneders EU-kørekort og Sixt-konto. Xpress giver brændstof til strækningen, reserverer 150 EUR på kreditkort, har 500 EUR selvrisiko, varer højst 24 timer og koster 50 EUR pr. påbegyndt døgn for sent og 50 EUR ved afbud (https://mobility.movacar.de/?p=5267, læst 29.11). Hos andre udlejere står alder og kørekortsår i det enkelte tilbud, så læs dem før booking. En tur fra Hamborg mod Belgien 3. eller 4.1 kan også bruges som vej til plan B.",
+      "impact": "høj"
+    },
+    {
+      "name": "Roadsurfer plan B, Antwerpen til Hamborg og Bruxelles til Berlin 4.1",
+      "url": "https://booking.roadsurfer.com/rally/pick?station=47&end_station=3&pickup_date=2027-01-04&return_date=2027-01-11&currency=EUR&rallyfeed",
+      "reason": "Begge ture stod på rally-siden 29.11 kl. 12.07 dansk tid (Family Finca, 4.1 til 11.1, fra 129 EUR). booking.roadsurfer.com spærrer robotter, så ledighed og slutpris kan kun ses i bookingen.",
+      "workaround": "Åbn linket til Antwerpen til Hamborg og linket til Bruxelles til Berlin (https://booking.roadsurfer.com/rally/pick?station=42&end_station=6&pickup_date=2027-01-04&return_date=2027-01-11&currency=EUR&rallyfeed) og se, om bilen kan vælges, og hvad slutprisen bliver. Reserve er Camper Castle fra Antwerpen til Hamborg 5.1 til 12.1 (samme link med pickup_date=2027-01-05 og return_date=2027-01-12). Tjek dagligt, til en tur er booket, og book først transporten bagefter. Hav et kort klar til depositum på 1.100 EUR. Afhentning er kl. 15 til 16 og aflevering kl. 10 til 11. Hele planen står under Plan B i visningen Nytår, alle fund.",
+      "impact": "høj"
+    },
+    {
       "name": "Roadsurfer, ledighed pr. tur",
       "url": "https://roadsurfer.com/de/camper-mieten/rallye/",
       "reason": "Rallylisten kan læses automatisk. booking.roadsurfer.com forbyder generiske robotter i robots.txt, så ledigheden kan kun bekræftes manuelt.",
@@ -3353,6 +3367,13 @@
       "reason": "Facebook-opslag kan ikke overvåges af denne robot uden adgang til Facebook. Den levende officielle side https://www.budget.dk/tilbud/gratis-transfer henviser stadig til ordningen. Et konkret nytårsopslag er ikke bekræftet.",
       "workaround": "Følg siden og slå notifikationer for opslag til. Kontroller dagligt og reager straks på en relevant transfer i begge retninger mellem Danmark og udlandet. Den officielle vejledning beder om kommentaren Jeg vil gerne køre turen. Chaufføren udvælges blandt svar inden for en time. Udlæg til de aftalte transportudgifter refunderes mod kvitteringer. Almindelige lejebetingelser gælder, men særlige alderskrav, kørekortsår og plads til to skal bekræftes i opslaget.",
       "impact": "høj"
+    },
+    {
+      "name": "FlixBus, datopris til plan B",
+      "url": "https://shop.flixbus.dk/",
+      "reason": "Rutesiderne på flixbus.dk viser kun fra-priser (København til Antwerpen fra 446 kr., København til Bruxelles fra 454 kr., Hamborg til København fra 196 kr., Berlin til København fra 186 kr., set 29.11 kl. 12.10). shop.flixbus.dk forbyder alle robotter i robots.txt, så prisen for datoen kan ikke ses automatisk.",
+      "workaround": "Søg København til Antwerpen 3.1.2027 med natbussen kl. 22.25 og Hamborg til København 11.1.2027 for 2 voksne i shoppen eller appen. Book først, når camperen er bekræftet. Sammenlign med fly, SN2258 4.1 til 1.945 kr. for to og SK650 11.1 til 1.230 kr. for to (Kiwi 29.11).",
+      "impact": "middel"
     },
     {
       "name": "CarlundCarla",
@@ -3395,6 +3416,20 @@
       "reason": "Tjenesten lever. https://www.movacamper.com/terms tillader personlig, ikke kommerciel brug og forbyder kommerciel scraping og genudgivelse. Tilladelse til offentlig genudgivelse på trackeren er ikke afklaret. Det er ikke et generelt teknisk adgangsforbud.",
       "workaround": "Søg fra Hamborg, Berlin, Malmö, Göteborg og Oslo med dato og eventuel destination. Gentag i modsat retning. Brug radius forsigtigt og kontroller selv den præcise stations afstand til Danmark. Tilmeld eventuelt sidens ugentlige mail med nye tilbud. Tjek to til tre gange ugentligt nu og dagligt fra 12. dec. Bekræft altid ledighed, alder og kørekortsår hos udlejeren.",
       "impact": "middel"
+    },
+    {
+      "name": "Private bilflytninger, færdige søgelinks",
+      "url": "https://www.dba.dk/recommerce/forsale/search?q=flytte+bil",
+      "reason": "Annoncer, hvor en privatperson søger en til at køre sin bil et sted hen, er sjældne i dag. DBA's søgning efter flytte bil gav 892 hits, men kun legetøj, trailere og bildele (set én gang 29.11 kl. 12.13). En websøgning fandt på Finn kun et tilbud om privatsjåfør og ingen ønsket tur. Blocket forbyder al automatik og er ikke åbnet. Der bygges ingen læser.",
+      "workaround": "Åbn selv søgningerne en gang om ugen fra 12.12. DBA https://www.dba.dk/recommerce/forsale/search?q=k%C3%B8re+bil+til, Blocket https://www.blocket.se/recommerce/forsale/search?q=k%C3%B6ra+bil+till og https://www.blocket.se/recommerce/forsale/search?q=bilflytt, Finn https://www.finn.no/recommerce/forsale/search?q=kj%C3%B8re+bil og https://www.finn.no/job/search?q=kj%C3%B8re+bil, Kleinanzeigen https://www.kleinanzeigen.de/s-ueberfuehrung-privat/k0. Blocket-, Finn- og Kleinanzeigen-linkene er ikke afprøvet. Svar kun på konkrete ture med dato, forsikring og aftale om brændstof og færge, og kør aldrig uden skriftlig aftale med ejeren.",
+      "impact": "lav"
+    },
+    {
+      "name": "Handyhand, betalte opgaver med at flytte en bil",
+      "url": "https://handyhand.dk/jobs/koersel-transport-levering/chauffoer",
+      "reason": "Handyhand er det danske sted, hvor private faktisk lægger opgaver op om at køre deres bil, og robots.txt tillader læsning. Listen 29.11 kl. 12.13 havde chaufføropgaver, fx en bilkøber der søgte en til at køre bil nummer to hjem, men alle var lokale og ingen gik til udlandet omkring nytår.",
+      "workaround": "Opret en gratis profil som Handyhander i Kørsel, transport og levering og slå besked om nye chaufføropgaver til, hvis profilen tilbyder det. Byd kun på ture over grænsen eller langt i Danmark i perioden 26.12 til 4.1. Opgaverne betaler for kørslen frem for at give en gratis bil, og bilen skal som regel afleveres samme dag.",
+      "impact": "lav"
     },
     {
       "name": "Indie Campers, konkret dato og slutpris",

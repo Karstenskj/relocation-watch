@@ -1,0 +1,1073 @@
+{
+ "tjekket": "2026-11-29T04:20:00+01:00",
+ "muligheder": [
+  {
+   "id": "goteborg-vandrarhem-liseberg",
+   "prisgrundlag": [0],
+   "titel": "Göteborg, fyrværkeri over älven og Liseberg om hjørnet",
+   "land": "SE",
+   "by": "Göteborg",
+   "lat": 57.696,
+   "lon": 11.988,
+   "type": "by",
+   "pitch": "Billigste twin i Göteborg ligger ved Liseberg, så julemarkedet 29. og 30. dec. er gåafstand, og GP-fyrværkeriet kl. 17 nytårsaften er gratis.",
+   "nytaar": {
+    "tekst": "GP's nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. Den officielle eventside på goteborg.com bekræfter 31.12.2026 kl. 17.00. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
+    "kilde": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
+   },
+   "nytaarsdag": {
+    "tekst": "Liseberg har åbent 1. jan. 2027 kl. 11 til 17 (Kaninlandet, skøjtebane, Spelhuset med fri flipper og arkade for 225 SEK). Bastun i Frihamnen er gratis hele året, men vinterpas skal bookes på timecenter.se/jubileumsparken; tider 1. jan. ikke set. Organiseret nytårsdukkert 2027 ikke fundet.",
+    "kilde": "https://www.liseberg.se/oppettider-program"
+   },
+   "lockin": {
+    "tekst": "Twinværelset på Göteborgs Vandrarhem har ifølge hostellets egen bookingmotor (Bookvisit) to enkeltsenge og skrivebord, 8 m², lydisoleret, gratis wifi, linned og håndklæde inkluderet, så der kan arbejdes på værelset. Stadsbiblioteket på Götaplatsen ligger ca. 1 km væk (gratis, wifi); i dag søndag 10 til 18 plus lättöppet 8 til 10, men juleåbningstiden 29. til 31. dec. står ikke på siden endnu. Mindpark Göteborg Central har dagpas til 250 SEK ekskl. moms med hæve-sænkebord og hurtigt wifi; juleåbning ikke angivet.",
+    "steder": [
+     {
+      "navn": "Göteborgs Vandrarhem, twinværelse med skrivebord",
+      "url": "https://www.goteborgsvandrarhem.se/sv",
+      "aabent_29_31_dec": "værelset hele døgnet; reception 8-16, telefon døgnet rundt",
+      "pris": "indeholdt i overnatningen"
+     },
+     {
+      "navn": "Stadsbiblioteket, Götaplatsen",
+      "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/hitta-biblioteken?uri=gbglnk%3Agbg.page.e4ccbf76-f44c-4429-a83c-f13825c43017&id=2401",
+      "aabent_29_31_dec": "ikke set for 29.-31. dec.; i dag søndag 10-18 plus lättöppet 8-10 (tjekket 29.11 kl. 03.44). Tjek siden igen i december.",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Mindpark Göteborg Central (coworking)",
+      "url": "https://mindpark.se/en/goteborg-central-coworking/",
+      "aabent_29_31_dec": "ikke angivet; goteborg@mindpark.se, 031 320 44 84",
+      "pris": "250 SEK ekskl. moms pr. person pr. dag, ca. 313 SEK (209 kr) med 25 % moms"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Jul på Liseberg",
+     "tekst": "Julemarked, lys og forlystelser. Sæsonen er 14. nov. til 30. dec. 2026, så 29. og 30. dec. er de sidste dage.",
+     "pris": "Entré fra 125 SEK online; entré plus åkpass fra 285 SEK",
+     "aabent": "29. og 30. dec. 2026 kl. 12-20; 31. dec. og 1. jan. kl. 11-17 kun Kaninlandet og Spelhuset",
+     "url": "https://www.liseberg.se/oppettider-program"
+    },
+    {
+     "navn": "Bastun i Frihamnen, Jubileumsparken",
+     "tekst": "Offentlig sauna ved Göta älv med dukkert i elven, plads til 25. Gratis. Om vinteren skal man booke et pas på timecenter.se/jubileumsparken (siden står bag Cloudflare-tjek, så ledige tider er ikke set; tjek selv).",
+     "pris": "gratis (ifølge goteborg.com)",
+     "aabent": "hele året; tider 29.12-1.1 ikke set (Göteborgs Stad 031-365 00 00)",
+     "url": "https://goteborg.se/wps/portal/enheter/jubileumsparken/aktiviteter-i-parken/basta"
+    },
+    {
+     "navn": "GP's nytårsfyrværkeri",
+     "tekst": "Sveriges største nytårsfyrværkeri ifølge The Local (2018), kl. 17 over älven, så man kan se det og stadig arbejde om aftenen.",
+     "pris": "gratis",
+     "aabent": "31. dec. 2026 kl. 17.00",
+     "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Göteborgs Vandrarhem (Gothenburg Hostel), twin, delt bad",
+     "url": "https://www.goteborgsvandrarhem.se/sv",
+     "booking_url": "https://www.hostelworld.com/pwa/hosteldetails.php/Gothenburg-Hostel/Gothenburg/40903?from=2026-12-29&to=2027-01-02&guests=2",
+     "vaerelse": "tvåbäddsrum med 2 enkeltsenge og skrivebord, 8 m², bad på gangen, linned og håndklæde inkl. (rumbeskrivelse fra egen Bookvisit-motor), gratis afbestilling",
+     "naetter": "29.12-2.1",
+     "pris_total": 1523,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1523,
+     "ledighed": "ledig ved tjek kl. 03.50 (kun 2 værelser tilbage)",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "+46 31 40 10 50",
+     "note": "Ca. 381 kr. pr. nat, omregnet fra udbyderens pris med ECB's kurs 27.11. Pris set hos tredjepart (Hostelworld). Natpris pr. værelse inkl. skat; samme natpris for 3 og 4 nætter, så det er natpris. Egen bookingmotor kræver datovalg i browseren og er ikke set. Ikke-refunderbar pris ca. 343 kr. pr. nat (4 nætter 1371 kr for to). Mölndalsvägen 23, ved Liseberg og Korsvägen; reception 8-16, telefon døgnet rundt. Egen Bookvisit-motor viser rumtypen, men datoerne kunne ikke sættes via link, så pris og ledighed er kun set hos Hostelworld. Tjek kl. 04.12 i hostellets egen Bookvisit-kalender (1 værelse, 2 gæster) viser laveste pris 365 SEK pr. nat for hver af nætterne 29.12 til 1.1, ingen nytårstillæg. Hvilken rumtype prisen gælder, er ikke bekræftet, og den er lavere end twinprisen hos Hostelworld, så den kan være en sovesalsseng. Egen kalender, https://online.bookvisit.com/accommodation/list?channelId=42b16953-04e0-44d3-b054-16316c3e1e66&langid=1&currency=SEK"
+    },
+    {
+     "navn": "Göteborgs Vandrarhem (Gothenburg Hostel), twin, delt bad",
+     "url": "https://www.goteborgsvandrarhem.se/sv",
+     "booking_url": "https://www.hostelworld.com/pwa/hosteldetails.php/Gothenburg-Hostel/Gothenburg/40903?from=2026-12-30&to=2027-01-02&guests=2",
+     "vaerelse": "tvåbäddsrum med 2 enkeltsenge og skrivebord, 8 m², bad på gangen, linned og håndklæde inkl. (rumbeskrivelse fra egen Bookvisit-motor), gratis afbestilling",
+     "naetter": "30.12-2.1",
+     "pris_total": 1157,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1157,
+     "ledighed": "ledig ved tjek kl. 03.51 (kun 2 værelser tilbage)",
+     "tjekket": "2026-11-29T03:51:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "+46 31 40 10 50",
+     "note": "Ca. 386 kr. pr. nat, omregnet fra udbyderens pris med ECB's kurs 27.11. Pris set hos tredjepart (Hostelworld). Natpris pr. værelse inkl. skat; samme natpris for 3 og 4 nætter, så det er natpris. Egen bookingmotor kræver datovalg i browseren og er ikke set. Ikke-refunderbar pris ca. 347 kr. pr. nat (3 nætter 1041 kr for to). Egen Bookvisit-motor viser rumtypen, men datoerne kunne ikke sættes via link, så pris og ledighed er kun set hos Hostelworld. Tjek kl. 04.12 i hostellets egen Bookvisit-kalender (1 værelse, 2 gæster) viser laveste pris 365 SEK pr. nat for hver af nætterne 29.12 til 1.1, ingen nytårstillæg. Hvilken rumtype prisen gælder, er ikke bekræftet, og den er lavere end twinprisen hos Hostelworld, så den kan være en sovesalsseng. Egen kalender, https://online.bookvisit.com/accommodation/list?channelId=42b16953-04e0-44d3-b054-16316c3e1e66&langid=1&currency=SEK"
+    },
+    {
+     "navn": "Kville Hostel, privat værelse med queen-size seng",
+     "url": "https://kvillehostel.se/sv/billigt-hotell-goteborg",
+     "booking_url": "https://app.mews.com/distributor/def86361-329c-4701-acaf-b40400d724a0?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsRoute=rooms&mewsAdultCount=2&language=sv-SE&currency=SEK",
+     "vaerelse": "dobbeltseng (queen), max 2, ikke twin",
+     "naetter": "29.12-2.1",
+     "pris_total": 6920.12,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 4614,
+     "ledighed": "ledig ved tjek kl. 03.39 (1 værelse tilbage)",
+     "tjekket": "2026-11-29T03:39:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Mews-bookingmotor, fra 1 730,03 SEK pr. værelse pr. nat. Kun to private værelser med dobbeltseng ledige, ingen twin eller sovesal. Ligger på Hisingen tæt på Frihamnen (fyrværkeri og sauna). Dyrt."
+    },
+    {
+     "navn": "Kville Hostel, privat værelse med queen-size seng",
+     "url": "https://kvillehostel.se/sv/billigt-hotell-goteborg",
+     "booking_url": "https://app.mews.com/distributor/def86361-329c-4701-acaf-b40400d724a0?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsRoute=rooms&mewsAdultCount=2&language=sv-SE&currency=SEK",
+     "vaerelse": "dobbeltseng (queen), ikke twin",
+     "naetter": "30.12-2.1",
+     "pris_total": 6020.1,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 4014,
+     "ledighed": "ledig ved tjek kl. 03.40 (1 værelse tilbage)",
+     "tjekket": "2026-11-29T03:40:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "fra 2 006,70 SEK pr. værelse pr. nat"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Göteborg tur/retur, 29.12 til 2.1",
+     "afgang": "Ud 29.12 kl. 7.25 (ankomst 11.50) eller 17.30; hjem 2.1 kl. 7.00 eller 18.05",
+     "pris_for_to_tur_retur_dkk": 796,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e13cde-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 438 kr. og hjem 358 kr. for to. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Göteborg tur/retur, 30.12 til 2.1",
+     "afgang": "Ud 30.12 kl. 16.45 (ankomst 21.10) til 458 kr.; kl. 20.35 til 438 kr. men ankomst kl. 2.25",
+     "pris_for_to_tur_retur_dkk": 816,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e13cde-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 458 kr. og hjem 358 kr. for to. Hjemrejse, https://shop.flixbus.dk/search?departureCity=40e13cde-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": "Egen bil via færgen Helsingør-Helsingborg (Lavpris)",
+     "straekning": "København H til Göteborg tur/retur, ca. 266 km hver vej (anslået)",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 937,
+     "url": "https://www.oresundslinjen.dk/priser",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Brændstof 539 kr. (532 km x 6,5 l/100 km x 15,59 kr./l, OK's vejledende pris for Blyfri 95 29.11.2026) plus færge 2 x 199 kr. Lavpris for bil med alle passagerer (fra-pris, ikke set for datoerne; Standard koster 460 kr. pr. vej). Parkering i Göteborg ikke set. Dyrere end bussen, men giver fri bevægelse."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1160,
+   "regnestykke": "4 nætter, overnatning 1523 kr. for to plus FlixBus 438 + 358 = 796 kr. for to, i alt 2319 kr., 1160 kr. pr. person. 3 nætter (30.12 til 2.1), 1157 + 458 + 358 = 1973 kr., 986 kr. pr. person. Med egen bil i stedet for bus lægges ca. 70 kr. pr. person til, før parkering.",
+   "fordele": [
+    "Twin med to enkeltsenge og skrivebord til omkring 760 kr pr. person for 4 nætter",
+    "Gåafstand til Liseberg (julemarked 29. og 30. dec. kl. 12-20) og ca. 1 km til Stadsbiblioteket på Götaplatsen",
+    "Gratis offentligt fyrværkeri kl. 17 nytårsaften"
+   ],
+   "ulemper": [
+    "Pris kun set hos Hostelworld, ikke på egen side",
+    "Bad på gangen og kun 8 m²",
+    "Bibliotekets og Mindparks juleåbning ikke offentliggjort",
+    "Ingen fælles fest ved midnat, Götaplatsen er aflyst"
+   ],
+   "vurdering": 8,
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Turen er billig, fordi bussen koster 219 kr. ud og 179 kr. hjem pr. person, et twin på vandrerhjem koster ca. 190 til 225 kr. pr. person pr. nat, og de bedste oplevelser er gratis (GP-fyrværkeriet og saunaen i Frihamnen). Liseberg koster fra 125 SEK.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "malmo-billig-transport",
+   "titel": "Malmö, 49 kr. med bussen og billigt vandrerhjem",
+   "land": "SE",
+   "by": "Malmö",
+   "lat": 55.605,
+   "lon": 13.003,
+   "type": "by",
+   "pitch": "Billigste transport af alle (49 kr. pr. person pr. vej med FlixBus), twin fra ca. 1.190 kr. pr. person for 4 nætter og stort bibliotek åbent 29. og 30. dec., men intet bekræftet nytårsprogram.",
+   "nytaar": {
+    "tekst": "Officielt nytårsfyrværkeri eller fest i Malmö 2026 er ikke fundet eller bekræftet. Malmö Stadsbibliotek og Ribersborgs Kallbadhus nævner intet nytårsprogram.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Ikke bekræftet. Ribersborgs Kallbadhus viser kun juleåbning til 30. dec.; 31.12 og 1.1 står ikke på siden.",
+    "kilde": "https://ribersborgskallbadhus.se/"
+   },
+   "lockin": {
+    "tekst": "Malmö Stadsbibliotek er åbent tirsdag 29. og onsdag 30. dec. efter ordinære tider (8.30 til 20) og lukket 31. dec. og 1. jan. Gratis wifi.",
+    "steder": [
+     {
+      "navn": "Malmö Stadsbibliotek",
+      "url": "https://malmo.se/Uppleva-och-gora/Biblioteken/Vara-bibliotek/Stadsbiblioteket/Besok-Stadsbiblioteket/Oppettider.html",
+      "aabent_29_31_dec": "29. og 30. dec. 8.30 til 20 (ordinære tider, ingen afvigelse angivet); 31. dec. lukket; 1. jan. lukket (egen side, tjekket 29.11 kl. 04.04)",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Mindpark Malmö (coworking)",
+      "url": "https://mindpark.se/coworking/",
+      "aabent_29_31_dec": "ikke set",
+      "pris": "250 SEK ekskl. moms pr. dag ifølge tidligere rapport, ikke tjekket igen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Ribersborgs Kallbadhus",
+     "tekst": "Sauna og havbad ved Ribersborgsstranden.",
+     "pris": "ikke angivet på siden for almindelig entré; Mix-Morgondopp 90 SEK",
+     "aabent": "29. og 30. dec. kl. 10 til 19 (Julens öppettider); 31.12 og 1.1 ikke angivet",
+     "url": "https://ribersborgskallbadhus.se/"
+    },
+    {
+     "navn": "First Camp Sibbarp, bastu og havdyp",
+     "tekst": "Campingplads i Limhamn med små stuer til to, sauna om vinteren og Sibbarps kallbadhus 15 minutters gang væk. Kan være et billigt sted at bo med egen bil.",
+     "pris": "ikke set",
+     "aabent": "åben om vinteren ifølge egen side",
+     "url": "https://firstcamp.se/destinationer/sibbarp-malmo"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Hotel N Hostel Malmö City",
+     "url": "https://hotelnhostel.se/",
+     "booking_url": "https://online.bookvisit.com/accommodation/list?channelId=91255fcf-b0ab-4705-b6dd-5361ac5e8f44&langid=1&currency=SEK",
+     "vaerelse": "laveste pris for 1 værelse og 2 gæster i kalenderen; sandsynligvis 2-bäddsrum Hostel med delat badrum (to enkeltsenge, linned og håndklæde), værelsestypen ikke bekræftet",
+     "naetter": "29.12-2.1",
+     "pris_total": 3573,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2382,
+     "ledighed": "pris vist for hver nat ved tjek kl. 04.10; ledighed for hele opholdet ikke bekræftet, fordi datovalget ikke kunne gennemføres automatisk",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 40 655 13 00",
+     "note": "Natpriser i egen bookingmotor 29.12 927 SEK, 30.12 698 SEK, 31.12 1.334 SEK, 1.1 614 SEK. Almindelige januarnætter koster 614 SEK, så nytårsnatten er dobbelt pris."
+    },
+    {
+     "navn": "Hotel N Hostel Malmö City",
+     "url": "https://hotelnhostel.se/",
+     "booking_url": "https://online.bookvisit.com/accommodation/list?channelId=91255fcf-b0ab-4705-b6dd-5361ac5e8f44&langid=1&currency=SEK",
+     "vaerelse": "laveste pris for 1 værelse og 2 gæster i kalenderen; sandsynligvis 2-bäddsrum Hostel med delat badrum (to enkeltsenge, linned og håndklæde), værelsestypen ikke bekræftet",
+     "naetter": "30.12-2.1",
+     "pris_total": 2646,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1764,
+     "ledighed": "pris vist for hver nat ved tjek kl. 04.10; ledighed for hele opholdet ikke bekræftet, fordi datovalget ikke kunne gennemføres automatisk",
+     "tjekket": "2026-11-29T04:10:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 40 655 13 00",
+     "note": "Natpriser i egen bookingmotor 29.12 927 SEK, 30.12 698 SEK, 31.12 1.334 SEK, 1.1 614 SEK. Almindelige januarnætter koster 614 SEK, så nytårsnatten er dobbelt pris."
+    },
+    {
+     "navn": "First Camp Sibbarp-Malmö, campingstue til to",
+     "url": "https://firstcamp.se/destinationer/sibbarp-malmo",
+     "booking_url": "https://firstcamp.se/boka?step=1",
+     "vaerelse": "lille campingstue til to",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set (bookingmotoren kræver browser)",
+     "tjekket": "2026-11-29T04:05:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 40 15 51 65",
+     "note": "Ring eller tjek selv"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København til Malmö tur/retur",
+     "afgang": "Mange afgange, fx 29.12 kl. 7.25, 10.30, 13.10; hjem 2.1 kl. 6.40, 10.10, 11.10",
+     "pris_for_to_tur_retur_dkk": 196,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dda2b5-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "98 kr. for to hver vej, dvs. 49 kr. pr. person pr. vej, både 29.12, 30.12 og 2.1. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "Egen bil over Øresundsbron",
+     "straekning": "København til Malmö tur/retur, ca. 42 km hver vej",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 933,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T04:01:00+01:00",
+     "note": "Onlinepris 420 kr. ud og 428 kr. hjem, som kræver tilmelding til nyhedsbrevet (10 % rabat), plus brændstof 85 kr. Ved bommen 470 og 480 kr. ØresundGO giver 182 og 187 kr. pr. tur, men koster 370 kr. i årsgebyr, i alt 739 kr. Bussen er langt billigere."
+    },
+    {
+     "maade": "Øresundstog (Skånetrafiken)",
+     "straekning": "København H til Malmö C",
+     "afgang": "ikke set",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.skanetrafiken.se/sa-reser-du-med-oss/resor-till-danmark/",
+     "tjekket": "2026-11-29T04:02:00+01:00",
+     "note": "Pris ikke set. Skånetrafiken giver 20 % tillsammansrabatt på en fælles billet for mindst to personer."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1289,
+   "regnestykke": "4 nætter, Hotel N Hostel 3573 SEK = 2382 kr. for to plus FlixBus 98 + 98 = 196 kr., i alt 2578 kr., 1289 kr. pr. person. 3 nætter, 2646 SEK = 1764 kr. plus 196 kr., i alt 1960 kr., 980 kr. pr. person. Priserne er laveste kalenderpris pr. nat, værelsestype ikke bekræftet.",
+   "fordele": [
+    "Billigste transport af alle muligheder",
+    "Stort bibliotek åbent 29. og 30. dec. 8.30 til 20",
+    "Kort rejse, så hele 29. dec. kan bruges"
+   ],
+   "ulemper": [
+    "Intet bekræftet nytårsprogram i Malmö",
+    "Biblioteket er lukket 31.12 og 1.1",
+    "Værelsestypen bag kalenderprisen er ikke bekræftet",
+    "Nytårsnatten koster dobbelt på vandrerhjemmet"
+   ],
+   "hvorfor_billigt": "Ikke et tilbud. Billigt fordi bussen koster 49 kr. pr. person pr. vej, mod 470 kr. for bilen over broen ved bommen, og vandrerhjemmet er billigt uden for nytårsnatten (614 SEK).",
+   "normalpris_pr_person_dkk": null,
+   "vurdering": 6
+  },
+  {
+   "id": "goteborg-slottsskogen-linne",
+   "prisgrundlag": [0],
+   "titel": "Göteborg, Linnéstaden og Andra Långgatan",
+   "land": "SE",
+   "by": "Göteborg",
+   "lat": 57.6935,
+   "lon": 11.9505,
+   "type": "by",
+   "pitch": "Twin på Slottsskogens Hostel midt mellem Haga, Linnégatan og Andra Långgatans billige barer, med samme gratis fyrværkeri og Jul på Liseberg.",
+   "nytaar": {
+    "tekst": "GP's nytårsfyrværkeri (Göteborgs-Posten, ifølge The Local en tradition siden 1982, https://www.thelocal.com/20181228/the-best-places-to-celebrate-new-years-eve-across-sweden-in-2018) skydes 31. dec. kl. 17.00 fra Norra Älvstranden og er gratis at se fra kajen ved GöteborgsOperan mod Stenpiren, Ramberget, Frihamnen, kajerne ved SVT-huset, Hisingsbron og Masthuggskyrkan. Den officielle eventside på goteborg.com bekræfter 31.12.2026 kl. 17.00. Nedtællingen på Götaplatsen er aflyst af sikkerhedshensyn. Ved midnat skyder folk privat. Liseberg har åbent 31. dec. kl. 11 til 17 (Jullov i Kaninlandet). Restauranter har nytårsmenuer, priser ikke samlet.",
+    "kilde": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
+   },
+   "nytaarsdag": {
+    "tekst": "Liseberg har åbent 1. jan. 2027 kl. 11 til 17 (Kaninlandet, skøjtebane, Spelhuset med fri flipper og arkade for 225 SEK). Bastun i Frihamnen er gratis hele året, men vinterpas skal bookes på timecenter.se/jubileumsparken; tider 1. jan. ikke set. Organiseret nytårsdukkert 2027 ikke fundet.",
+    "kilde": "https://www.liseberg.se/oppettider-program"
+   },
+   "lockin": {
+    "tekst": "Stadsbiblioteket på Götaplatsen (gratis, wifi, mange læsepladser) har i dag søndag 29. nov. åbent 10 til 18 med lättöppet 8 til 10, men juleåbningstiden for 29. til 31. dec. står ikke på siden endnu. Mindpark Göteborg Central har dagpas til 250 SEK ekskl. moms med hæve-sænkebord, ergonomisk stol, kaffe og hurtigt wifi; juleåbning ikke angivet. Vandrerhjemmenes værelser har ikke bekræftet skrivebord, så regn med biblioteket eller Mindpark.",
+    "steder": [
+     {
+      "navn": "Stadsbiblioteket, Götaplatsen",
+      "url": "https://goteborg.se/wps/portal/start/uppleva-och-gora/bibliotek/hitta-biblioteken?uri=gbglnk%3Agbg.page.e4ccbf76-f44c-4429-a83c-f13825c43017&id=2401",
+      "aabent_29_31_dec": "ikke set for 29.-31. dec.; i dag søndag 10-18 plus lättöppet 8-10 (tjekket 29.11 kl. 03.44). Tjek siden igen i december.",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Mindpark Göteborg Central (coworking)",
+      "url": "https://mindpark.se/en/goteborg-central-coworking/",
+      "aabent_29_31_dec": "ikke angivet; goteborg@mindpark.se, 031 320 44 84",
+      "pris": "250 SEK ekskl. moms pr. person pr. dag, ca. 313 SEK (209 kr) med 25 % moms"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Jul på Liseberg",
+     "tekst": "Julemarked, lys og forlystelser. Sæsonen er 14. nov. til 30. dec. 2026, så 29. og 30. dec. er de sidste dage.",
+     "pris": "Entré fra 125 SEK online; entré plus åkpass fra 285 SEK",
+     "aabent": "29. og 30. dec. 2026 kl. 12-20; 31. dec. og 1. jan. kl. 11-17 kun Kaninlandet og Spelhuset",
+     "url": "https://www.liseberg.se/oppettider-program"
+    },
+    {
+     "navn": "Bastun i Frihamnen, Jubileumsparken",
+     "tekst": "Offentlig sauna ved Göta älv med dukkert i elven, plads til 25. Gratis. Om vinteren skal man booke et pas på timecenter.se/jubileumsparken (siden står bag Cloudflare-tjek, så ledige tider er ikke set; tjek selv).",
+     "pris": "gratis (ifølge goteborg.com)",
+     "aabent": "hele året; tider 29.12-1.1 ikke set (Göteborgs Stad 031-365 00 00)",
+     "url": "https://goteborg.se/wps/portal/enheter/jubileumsparken/aktiviteter-i-parken/basta"
+    },
+    {
+     "navn": "GP's nytårsfyrværkeri",
+     "tekst": "Sveriges største nytårsfyrværkeri ifølge The Local (2018), kl. 17 over älven, så man kan se det og stadig arbejde om aftenen.",
+     "pris": "gratis",
+     "aabent": "31. dec. 2026 kl. 17.00",
+     "url": "https://www.goteborg.com/en/events/gps-new-years-fireworks"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Slottsskogens Hostel, Standard Twin, delt bad",
+     "url": "https://sov.nu/",
+     "booking_url": "https://www.hostelworld.com/pwa/hosteldetails.php/Slottsskogens-Hostel/Gothenburg/6003?from=2026-12-29&to=2027-01-02&guests=2",
+     "vaerelse": "twin med to senge på gulvet, bad på gangen, tv, wifi",
+     "naetter": "29.12-2.1",
+     "pris_total": 1787,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1787,
+     "ledighed": "ledig ved tjek kl. 03.50 (kun 3 værelser tilbage)",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "+46 31 42 65 20",
+     "note": "Ca. 447 kr. pr. nat, omregnet fra udbyderens pris med ECB's kurs 27.11. Pris set hos tredjepart (Hostelworld). Natpris pr. værelse inkl. skat; samme natpris for 3 og 4 nætter, så det er natpris. Egen bookingmotor kræver datovalg i browseren og er ikke set. Basic Twin med køjeseng ca. 427 kr. pr. nat. Med morgenmad ca. 600 kr. Vegagatan 21, Linnéstaden."
+    },
+    {
+     "navn": "Slottsskogens Hostel, Standard Twin, delt bad",
+     "url": "https://sov.nu/",
+     "booking_url": "https://www.hostelworld.com/pwa/hosteldetails.php/Slottsskogens-Hostel/Gothenburg/6003?from=2026-12-30&to=2027-01-02&guests=2",
+     "vaerelse": "twin med to senge på gulvet, bad på gangen",
+     "naetter": "30.12-2.1",
+     "pris_total": 1340,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1340,
+     "ledighed": "ledig ved tjek kl. 03.51 (kun 3 værelser tilbage)",
+     "tjekket": "2026-11-29T03:51:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "+46 31 42 65 20",
+     "note": "Ca. 447 kr. pr. nat, omregnet fra udbyderens pris med ECB's kurs 27.11. Pris set hos tredjepart (Hostelworld). Natpris pr. værelse inkl. skat; samme natpris for 3 og 4 nætter, så det er natpris. Egen bookingmotor kræver datovalg i browseren og er ikke set. Basic Twin med køjeseng ca. 427 kr. pr. nat."
+    },
+    {
+     "navn": "Backpackers Göteborg, Basic Twin (køjeseng), delt bad",
+     "url": "https://sov.nu/",
+     "booking_url": "https://www.hostelworld.com/pwa/hosteldetails.php/Backpackers-G-teborg/Gothenburg/40919?from=2026-12-29&to=2027-01-02&guests=2",
+     "vaerelse": "køjeseng til to, bad på gangen, wifi",
+     "naetter": "29.12-2.1",
+     "pris_total": 1707,
+     "valuta": "DKK",
+     "pris_dkk_for_to": 1707,
+     "ledighed": "ledig ved tjek kl. 03.50",
+     "tjekket": "2026-11-29T03:50:00+01:00",
+     "kilde": "tredjepart",
+     "telefon": "+46 31 42 65 20",
+     "note": "Ca. 427 kr. pr. nat, omregnet fra udbyderens pris med ECB's kurs 27.11. Pris set hos tredjepart (Hostelworld). Natpris pr. værelse inkl. skat; samme natpris for 3 og 4 nætter, så det er natpris. Egen bookingmotor kræver datovalg i browseren og er ikke set. Vegagatan 19, check-in i Slottsskogens Hostel på Vegagatan 21 (samme ejer ifølge Hostelworld). Ved Andra Långgatans barer."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Göteborg tur/retur, 29.12 til 2.1",
+     "afgang": "Ud 29.12 kl. 7.25 (ankomst 11.50) eller 17.30; hjem 2.1 kl. 7.00 eller 18.05",
+     "pris_for_to_tur_retur_dkk": 796,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e13cde-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 438 kr. og hjem 358 kr. for to. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Göteborg tur/retur, 30.12 til 2.1",
+     "afgang": "Ud 30.12 kl. 16.45 (ankomst 21.10) til 458 kr.; kl. 20.35 til 438 kr. men ankomst kl. 2.25",
+     "pris_for_to_tur_retur_dkk": 816,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e13cde-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 458 kr. og hjem 358 kr. for to. Hjemrejse, https://shop.flixbus.dk/search?departureCity=40e13cde-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": "Egen bil via færgen Helsingør-Helsingborg (Lavpris)",
+     "straekning": "København H til Göteborg tur/retur, ca. 266 km hver vej (anslået)",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 937,
+     "url": "https://www.oresundslinjen.dk/priser",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Brændstof 539 kr. (532 km x 6,5 l/100 km x 15,59 kr./l, OK's vejledende pris for Blyfri 95 29.11.2026) plus færge 2 x 199 kr. Lavpris for bil med alle passagerer (fra-pris, ikke set for datoerne; Standard koster 460 kr. pr. vej). Parkering i Göteborg ikke set. Dyrere end bussen, men giver fri bevægelse."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1292,
+   "regnestykke": "4 nætter, overnatning 1787 kr. for to plus FlixBus 438 + 358 = 796 kr. for to, i alt 2583 kr., 1292 kr. pr. person. 3 nætter (30.12 til 2.1), 1340 + 458 + 358 = 2156 kr., 1078 kr. pr. person. Med egen bil i stedet for bus lægges ca. 70 kr. pr. person til, før parkering.",
+   "fordele": [
+    "Kvarteret med flest billige barer og caféer, godt nytårsaften",
+    "Stort vandrerhjem med 270 senge, fælleskøkken og reception 8-6",
+    "Gratis afbestilling"
+   ],
+   "ulemper": [
+    "Pris kun set hos Hostelworld",
+    "Bad på gangen, intet bekræftet skrivebord",
+    "Lidt dyrere end Göteborgs Vandrarhem"
+   ],
+   "vurdering": 7,
+   "hvorfor_billigt": "Ikke et tilbud under normalpris. Turen er billig, fordi bussen koster 219 kr. ud og 179 kr. hjem pr. person, et twin på vandrerhjem koster ca. 190 til 225 kr. pr. person pr. nat, og de bedste oplevelser er gratis (GP-fyrværkeriet og saunaen i Frihamnen). Liseberg koster fra 125 SEK.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "land": "SE",
+   "by": "Stockholm",
+   "lat": 59.3326,
+   "lon": 18.0649,
+   "type": "by",
+   "nytaar": {
+    "tekst": "Skansen holder nytårsaften 2026 med Tolvslaget, SVT's direkte nedtælling fra Sollidenscenen, og koncerter i Seglora kyrka kl. 21 og 22. Åbent 10 til 16 og 20 til 24. Dag-, aften- og kombibillet sælges online, men ingen nytårsbillet lå i billetshoppen ved tjek kl. 03.44 dansk tid, så pris og udsolgt er ukendt. Fyrværkeri er forbudt inde på Skansen. Gratis udsigt til byens fyrværkeri fra Skinnarviksberget, Monteliusvägen, Fjällgatan, Vita Bergen, Mosebacketerrassen og Vanadislunden (Visit Stockholms guide, publiceret 5. nov. 2026). Et officielt kommunalt fyrværkeri for 2026 er ikke bekræftet. Fest med billet hos HYDE Stockholm på Jakobsbergsgatan 15, som holder nytårsaften 2026 kl. 22 til 05 (bekræftet på egen side, pris ikke vist, https://www.hydestockholm.se/newyear). Södra Teatern og Nostalgiklubben på Debaser Strand holdt nytårsfest i 2025, 2026 ikke bekræftet.",
+    "kilde": "https://www.skansen.se/en/new-years-eve"
+   },
+   "nytaarsdag": {
+    "tekst": "Skansen har åbent 10 til 16 den 1. jan. (juleferieåbning 25. dec. til 10. jan.). Hellasgårdens bastu med isvak har åbent 10.30 til 17.30 på nytårsdag, helligdagspris 190 SEK. Ingen organiseret nytårsdukkert fundet.",
+    "kilde": "https://hellasgarden.se/oppettider-och-pris/"
+   },
+   "lockin": {
+    "tekst": "Kulturbiblioteket i Kulturhuset ved Sergels torg er gratis og 5 minutter fra begge hostels. Siden viser kun ordinære tider, man til fre 11 til 19.30, og ingen afvigelser for jul og nytår ved tjek, så 31. dec. er usikker. Stockholms stadsbibliotek på Odengatan er lukket for renovering til starten af 2028. Coworking med dagpas åbent 29. til 31. dec. er ikke bekræftet.",
+    "steder": [
+     {
+      "navn": "Kulturbiblioteket, Kulturhuset Stadsteatern",
+      "url": "https://kulturhusetstadsteatern.se/bibliotek/kulturbiblioteket",
+      "aabent_29_31_dec": "Ordinært man til fre 11 til 19.30 (29. og 30. dec. er tirsdag og onsdag). Afvigende tider for 31. dec. ikke vist ved tjek.",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Hostellets fællesområder",
+      "url": "https://staygenerator.com/hostels/stockholm",
+      "aabent_29_31_dec": "ikke bekræftet",
+      "pris": "inkluderet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Hellasgården, bastu og isvak",
+     "tekst": "Offentlig sauna med vinterbad i søen i Nackareservatet øst for byen.",
+     "pris": "Hverdage dagtid 110 SEK, man til tors fra 13.45 140 SEK, helligdage 190 SEK",
+     "aabent": "Hverdage 8.45 til 20.45. 31. dec. og 1. jan. 10.30 til 17.30",
+     "url": "https://hellasgarden.se/bastu/"
+    },
+    {
+     "navn": "Vasamuseet",
+     "tekst": "Det bjærgede orlogsskib fra 1628.",
+     "pris": "195 SEK for voksne i okt. til dec. 2026 (museets prisblad 2026)",
+     "aabent": "Sep. til maj 10 til 17, onsdag 10 til 20 (30. dec. er onsdag). 31. dec. 10 til 15",
+     "url": "https://www.vasamuseet.se/globalassets/vasamuseet/dokument/bransch/2026-info--priser/vasa-museum_2026_english_2.pdf"
+    },
+    {
+     "navn": "Skøjter i Kungsträdgården",
+     "tekst": "Udendørs isbane midt i byen, åben for sæsonen 2026 til 2027. Gratis med egne skøjter.",
+     "pris": "Gratis, leje af skøjter 100 kr. pr. time for voksne",
+     "aabent": "Udlejning man til fre 9 til 20, lør og søn 10 til 20, banen lukker 21. Helligdagstider 29. dec. til 1. jan. ikke vist",
+     "url": "https://kungstradgarden.stockholm/isbanan/"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Stockholm tur/retur, 29.12 til 2.1",
+     "afgang": "Ud 29.12 kl. 10.30 direkte (ankomst 20.25); hjem 2.1 kl. 11.45 (ankomst 20.40)",
+     "pris_for_to_tur_retur_dkk": 1436,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 738 kr. og hjem 698 kr. for to. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Stockholm tur/retur, 30.12 til 2.1",
+     "afgang": "Ud 30.12 kl. 8.00 direkte (ankomst 17.30) til 778 kr.; kl. 17.30 med skift til 756 kr. (ankomst 6.50)",
+     "pris_for_to_tur_retur_dkk": 1476,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 778 kr. og hjem 698 kr. for to. Hjemrejse, https://shop.flixbus.dk/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": "Fly (Kiwi.com), direkte, 1 håndbagage pr. person",
+     "straekning": "København til Stockholm Arlanda tur/retur",
+     "afgang": "29.12 kl. 17.00 Norwegian (D83212), hjem 2.1 kl. 6.35 SAS (SK1411)",
+     "pris_for_to_tur_retur_dkk": 2832,
+     "url": "https://www.kiwi.com/",
+     "tjekket": "2026-11-29T03:36:00+01:00",
+     "note": "29.12 til 2.1 koster 2832 kr. for to, 30.12 til 2.1 koster 2834 kr. for to, inkl. kabinetaske. Tog fra lufthavnen er ikke regnet med. Langt dyrere end bussen."
+    },
+    {
+     "maade": "Egen bil via færgen Helsingør-Helsingborg (Lavpris)",
+     "straekning": "København H til Stockholm tur/retur, ca. 602 km hver vej (anslået)",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 1618,
+     "url": "https://www.oresundslinjen.dk/priser",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Brændstof 1220 kr. (1204 km x 6,5 l/100 km x 15,59 kr./l, OK's vejledende pris for Blyfri 95 29.11.2026) plus færge 2 x 199 kr. Lavpris for bil med alle passagerer (fra-pris, ikke set for datoerne; Standard koster 460 kr. pr. vej). Parkering og trængselsskat i Stockholm ikke set. Dyrere end bussen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 1520,
+   "id": "stockholm-generator",
+   "titel": "Stockholm, Generator med eget bad og stor lounge",
+   "pitch": "Twin med eget bad eller meget billig sovesal i et socialt hostel tæt på Centralen.",
+   "overnatning": [
+    {
+     "navn": "Generator Stockholm",
+     "url": "https://staygenerator.com/hostels/stockholm",
+     "booking_url": "https://app.mews.com/distributor/140f2ac5-197a-466f-90b8-2dc80e8dd27e?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "Superior Twin med eget bad",
+     "naetter": "29.12-2.1",
+     "pris_total": 5715.12,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 3811,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "1.428,78 SEK pr. nat. Superior Queen med dobbeltseng er billigere, 1.262,95 SEK pr. nat, i alt 5.051,80 SEK (3.369 kr. for to). Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "Generator Stockholm",
+     "url": "https://staygenerator.com/hostels/stockholm",
+     "booking_url": "https://app.mews.com/distributor/140f2ac5-197a-466f-90b8-2dc80e8dd27e?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "Superior Twin med eget bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 4127.19,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2752,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "1.375,73 SEK pr. nat. Superior Queen med dobbeltseng 1.295,33 SEK pr. nat, i alt 3.885,99 SEK (2.591 kr. for to). Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "Generator Stockholm",
+     "url": "https://staygenerator.com/hostels/stockholm",
+     "booking_url": "https://app.mews.com/distributor/140f2ac5-197a-466f-90b8-2dc80e8dd27e?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "To senge i 6-sengs sovesal med eget bad",
+     "naetter": "29.12-2.1",
+     "pris_total": 2406.64,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1605,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "300,83 SEK pr. seng pr. nat. 4-sengs 342,20. Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "Generator Stockholm",
+     "url": "https://staygenerator.com/hostels/stockholm",
+     "booking_url": "https://app.mews.com/distributor/140f2ac5-197a-466f-90b8-2dc80e8dd27e?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "To senge i 6-sengs sovesal med eget bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 1924.26,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1283,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "320,71 SEK pr. seng pr. nat. 4-sengs 359,12. Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    }
+   ],
+   "regnestykke": "4 nætter, to sovesalssenge 1.605 kr. plus FlixBus 1.436 kr., i alt 3.041 kr., 1520 kr. pr. person. 3 nætter, 1.283 + 778 + 698 = 2.759 kr., 1380 kr. pr. person. Superior Twin med eget bad, 3.811 + 1.436 = 5.247 kr., 2624 kr. pr. person (4 nætter), markeret dyrere.",
+   "fordele": [
+    "Eget bad på værelset",
+    "Sovesal med eget bad er den billigste seng i Stockholm (300 til 321 SEK)",
+    "Socialt hostel med bar og lounge"
+   ],
+   "ulemper": [
+    "Twin er dyrere end City Backpackers",
+    "Arbejdsplads i lounge ikke bekræftet"
+   ],
+   "vurdering": 7,
+   "hvorfor_billigt": "Ikke et tilbud. Billigst med to senge i sovesal og bus. Twin med eget bad koster over målet på 2.000 kr.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "land": "SE",
+   "by": "Stockholm",
+   "lat": 59.3326,
+   "lon": 18.0649,
+   "type": "by",
+   "nytaar": {
+    "tekst": "Skansen holder nytårsaften 2026 med Tolvslaget, SVT's direkte nedtælling fra Sollidenscenen, og koncerter i Seglora kyrka kl. 21 og 22. Åbent 10 til 16 og 20 til 24. Dag-, aften- og kombibillet sælges online, men ingen nytårsbillet lå i billetshoppen ved tjek kl. 03.44 dansk tid, så pris og udsolgt er ukendt. Fyrværkeri er forbudt inde på Skansen. Gratis udsigt til byens fyrværkeri fra Skinnarviksberget, Monteliusvägen, Fjällgatan, Vita Bergen, Mosebacketerrassen og Vanadislunden (Visit Stockholms guide, publiceret 5. nov. 2026). Et officielt kommunalt fyrværkeri for 2026 er ikke bekræftet. Fest med billet hos HYDE Stockholm på Jakobsbergsgatan 15, som holder nytårsaften 2026 kl. 22 til 03 (bekræftet på egen side, pris ikke vist, https://www.hydestockholm.se/newyear). Södra Teatern og Nostalgiklubben på Debaser Strand holdt nytårsfest i 2025, 2026 ikke bekræftet.",
+    "kilde": "https://www.skansen.se/en/new-years-eve"
+   },
+   "nytaarsdag": {
+    "tekst": "Skansen har åbent 10 til 16 den 1. jan. (juleferieåbning 25. dec. til 10. jan.). Hellasgårdens bastu med isvak har åbent 10.30 til 17.30 på nytårsdag, helligdagspris 190 SEK. Ingen organiseret nytårsdukkert fundet.",
+    "kilde": "https://hellasgarden.se/oppettider-och-pris/"
+   },
+   "lockin": {
+    "tekst": "Kulturbiblioteket i Kulturhuset ved Sergels torg er gratis og 5 minutter fra begge hostels. Siden viser kun ordinære tider, man til fre 11 til 19.30, og ingen afvigelser for jul og nytår ved tjek, så 31. dec. er usikker. Stockholms stadsbibliotek på Odengatan er lukket for renovering til starten af 2028. Coworking med dagpas åbent 29. til 31. dec. er ikke bekræftet.",
+    "steder": [
+     {
+      "navn": "Kulturbiblioteket, Kulturhuset Stadsteatern",
+      "url": "https://kulturhusetstadsteatern.se/bibliotek/kulturbiblioteket",
+      "aabent_29_31_dec": "Ordinært man til fre 11 til 19.30 (29. og 30. dec. er tirsdag og onsdag). Afvigende tider for 31. dec. ikke vist ved tjek.",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Hostellets fællesområder",
+      "url": "https://staygenerator.com/hostels/stockholm",
+      "aabent_29_31_dec": "ikke bekræftet",
+      "pris": "inkluderet"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Hellasgården, bastu og isvak",
+     "tekst": "Offentlig sauna med vinterbad i søen i Nackareservatet øst for byen.",
+     "pris": "Hverdage dagtid 110 SEK, man til tors fra 13.45 140 SEK, helligdage 190 SEK",
+     "aabent": "Hverdage 8.45 til 20.45. 31. dec. og 1. jan. 10.30 til 17.30",
+     "url": "https://hellasgarden.se/bastu/"
+    },
+    {
+     "navn": "Vasamuseet",
+     "tekst": "Det bjærgede orlogsskib fra 1628.",
+     "pris": "195 SEK for voksne i okt. til dec. 2026 (museets prisblad 2026)",
+     "aabent": "Sep. til maj 10 til 17, onsdag 10 til 20 (30. dec. er onsdag). 31. dec. 10 til 15",
+     "url": "https://www.vasamuseet.se/globalassets/vasamuseet/dokument/bransch/2026-info--priser/vasa-museum_2026_english_2.pdf"
+    },
+    {
+     "navn": "Skøjter i Kungsträdgården",
+     "tekst": "Udendørs isbane midt i byen, åben for sæsonen 2026 til 2027. Gratis med egne skøjter.",
+     "pris": "Gratis, leje af skøjter 100 kr. pr. time for voksne",
+     "aabent": "Udlejning man til fre 9 til 20, lør og søn 10 til 20, banen lukker 21. Helligdagstider 29. dec. til 1. jan. ikke vist",
+     "url": "https://kungstradgarden.stockholm/isbanan/"
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Stockholm tur/retur, 29.12 til 2.1",
+     "afgang": "Ud 29.12 kl. 10.30 direkte (ankomst 20.25); hjem 2.1 kl. 11.45 (ankomst 20.40)",
+     "pris_for_to_tur_retur_dkk": 1436,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 738 kr. og hjem 698 kr. for to. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Stockholm tur/retur, 30.12 til 2.1",
+     "afgang": "Ud 30.12 kl. 8.00 direkte (ankomst 17.30) til 778 kr.; kl. 17.30 med skift til 756 kr. (ankomst 6.50)",
+     "pris_for_to_tur_retur_dkk": 1476,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 778 kr. og hjem 698 kr. for to. Hjemrejse, https://shop.flixbus.dk/search?departureCity=40dfdbe7-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": "Fly (Kiwi.com), direkte, 1 håndbagage pr. person",
+     "straekning": "København til Stockholm Arlanda tur/retur",
+     "afgang": "29.12 kl. 17.00 Norwegian (D83212), hjem 2.1 kl. 6.35 SAS (SK1411)",
+     "pris_for_to_tur_retur_dkk": 2832,
+     "url": "https://www.kiwi.com/",
+     "tjekket": "2026-11-29T03:36:00+01:00",
+     "note": "29.12 til 2.1 koster 2832 kr. for to, 30.12 til 2.1 koster 2834 kr. for to, inkl. kabinetaske. Tog fra lufthavnen er ikke regnet med. Langt dyrere end bussen."
+    },
+    {
+     "maade": "Egen bil via færgen Helsingør-Helsingborg (Lavpris)",
+     "straekning": "København H til Stockholm tur/retur, ca. 602 km hver vej (anslået)",
+     "afgang": "fri",
+     "pris_for_to_tur_retur_dkk": 1618,
+     "url": "https://www.oresundslinjen.dk/priser",
+     "tjekket": "2026-11-29T04:00:00+01:00",
+     "note": "Brændstof 1220 kr. (1204 km x 6,5 l/100 km x 15,59 kr./l, OK's vejledende pris for Blyfri 95 29.11.2026) plus færge 2 x 199 kr. Lavpris for bil med alle passagerer (fra-pris, ikke set for datoerne; Standard koster 460 kr. pr. vej). Parkering og trængselsskat i Stockholm ikke set. Dyrere end bussen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": 2243,
+   "id": "stockholm-citybackpackers",
+   "prisgrundlag": [0],
+   "titel": "Stockholm, billigt twin ved Centralen og fyrværkeri fra Södermalm",
+   "pitch": "Billigste private twin i Stockholm nytårsugen, 5 minutter fra Centralstationen og Kulturhuset.",
+   "overnatning": [
+    {
+     "navn": "City Backpackers",
+     "url": "https://www.citybackpackers.se/",
+     "booking_url": "https://app.mews.com/distributor/44e61f95-e5df-475f-9f9d-ab5f00fc0cf5?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "2 Bed Twin Room uden vindue, køjeseng, delt bad på gangen",
+     "naetter": "29.12-2.1",
+     "pris_total": 4573.8,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 3050,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.40",
+     "tjekket": "2026-11-29T03:40:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "1.143,45 SEK pr. nat for værelset. Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "City Backpackers",
+     "url": "https://www.citybackpackers.se/",
+     "booking_url": "https://app.mews.com/distributor/44e61f95-e5df-475f-9f9d-ab5f00fc0cf5?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "2 Bed Twin Room uden vindue, køjeseng, delt bad på gangen",
+     "naetter": "30.12-2.1",
+     "pris_total": 3511.8,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2342,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "1.170,60 SEK pr. nat. Twin med vindue 1.225,20 SEK pr. nat (3.675,60 SEK, 2.451 kr. for to). Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "City Backpackers",
+     "url": "https://www.citybackpackers.se/",
+     "booking_url": "https://app.mews.com/distributor/44e61f95-e5df-475f-9f9d-ab5f00fc0cf5?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "To senge i 8-sengs blandet sovesal Basic uden vindue",
+     "naetter": "29.12-2.1",
+     "pris_total": 3182.4,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 2122,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.40",
+     "tjekket": "2026-11-29T03:40:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "397,80 SEK pr. seng pr. nat. Billigste valg, men ingen ro til arbejde på værelset. Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    },
+    {
+     "navn": "City Backpackers",
+     "url": "https://www.citybackpackers.se/",
+     "booking_url": "https://app.mews.com/distributor/44e61f95-e5df-475f-9f9d-ab5f00fc0cf5?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK",
+     "vaerelse": "To senge i 12-sengs blandet sovesal",
+     "naetter": "30.12-2.1",
+     "pris_total": 2498.4,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 1666,
+     "ledighed": "ledig ved tjek 29. nov. kl. 03.43",
+     "tjekket": "2026-11-29T03:43:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "416,40 SEK pr. seng pr. nat. 8-sengs Basic 426,30. Bookingmotoren (Mews) viser 'From' pris pr. nat som snit for de valgte nætter, laveste rate, som kan være uden afbestilling. Total er pr. nat gange nætter."
+    }
+   ],
+   "regnestykke": "4 nætter, twin 3.050 kr. for to plus FlixBus 738 + 698 = 1.436 kr., i alt 4.486 kr., 2243 kr. pr. person. 3 nætter, 2.342 + 778 + 698 = 3.818 kr., 1909 kr. pr. person. Med fly i stedet for bus koster det 2941 kr. pr. person (4 nætter).",
+   "fordele": [
+    "Billigste private twin fundet i Stockholm",
+    "Kort gang til Centralstationen, Kulturhuset og Kungsträdgårdens isbane",
+    "Fælleskøkken holder madbudgettet nede"
+   ],
+   "ulemper": [
+    "Twin uden vindue, køjeseng og delt bad",
+    "Stockholms stadsbibliotek er lukket",
+    "Nytårsbillet til Skansen ikke i salg ved tjek"
+   ],
+   "vurdering": 7,
+   "hvorfor_billigt": "Ikke et tilbud. Bussen koster halvdelen af flyet, og twinværelset er uden vindue med køjeseng. Skansens nytårsaften er det dyre led, og billetprisen er ikke set.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "oslo-bunks-rode",
+   "titel": "Oslo, Bunks at Rode på Grünerløkka",
+   "land": "NO",
+   "by": "Oslo",
+   "lat": 59.926,
+   "lon": 10.768,
+   "type": "by",
+   "pitch": "Socialt hostel med nyistandsatte twinværelser, tagterrasse og gratis sociale arrangementer i gåafstand til Grünerløkka, og dagene kan bruges på Deichman Bjørvika, sauna ved Operaen og Munch.",
+   "nytaar": {
+    "tekst": "Oslo kommune holder ikke officielt fyrværkeri. Det sidste offentlige show var i 2019, og byrådet droppede det i 2022. Privat fyrværkeri er totalt forbudt inden for Ring 2 og i træhusområderne på Vålerenga og Kampen, men tilladt uden for Ring 2 kl. 18 til 02 nytårsaften, så fyrværkeriet ses spredt over byen fra højdedrag. Rove nævner Holmenkollen-hopbakken som udsigtspunkt (guide for 2025/26). Betalte alternativer med udsigt, fx nytårscruise på Oslofjorden 2026, står hos Visit Oslo, men siden afviser automatik, så pris er ikke set. Tjek selv https://www.visitoslo.com/no/hva-skjer/jul/nyttarsaften . Hostellet har en social kalender med gratis arrangementer, men et nytårsprogram er ikke set.",
+    "kilde": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/fyrverkeri-i-oslo/"
+   },
+   "nytaarsdag": {
+    "tekst": "Munch har åbent 1.1 kl. 10 til 18. Oslo Badstuforening skriver åbent hver dag kl. 7 til 23, men særlige tider eller nytårsbad 1.1.2027 står ikke på siden. Sørenga sjøbad er åbent hele året og populært til vinterbad ifølge Oslo kommune. Et organiseret nytårsbad 2027 er ikke fundet.",
+    "kilde": "https://www.munch.no/en/visit-us/opening-hours/"
+   },
+   "lockin": {
+    "tekst": "Hostellet har sociale fællesrum og tagterrasse ifølge egen side, reception kl. 7 til 23 mandag til lørdag. Deichman Bjørvika (gratis, stort bibliotek ved Operaen) havde åbent kl. 10 til 18 ved tjek søndag 29.11. Deichman skrev 22.12.2025, at alle biblioteker holdt åbent i julen, og at mange har meråpent fra morgen til aften, også på helligdage. Visit Oslos juleoversigt 2025/26 viste for Bjørvika tider på 08 til 22, 10 til 18 og 10 til 14 på forskellige dage. Tider for 29. til 31.12.2026 er ikke set.",
+    "steder": [
+     {
+      "navn": "Deichman Bjørvika",
+      "url": "https://deichman.no/bibliotekene/bj%C3%B8rvika",
+      "aabent_29_31_dec": "ikke set for 2026; i 2025 var alle Deichman-biblioteker åbne i julen (pressemeddelelse 22.12.2025)",
+      "pris": "gratis"
+     },
+     {
+      "navn": "Bunks at Rode, fællesrum og tagterrasse",
+      "url": "https://www.bunks.no/ankerhostel",
+      "aabent_29_31_dec": "for gæster; reception kl. 7 til 23 mandag til lørdag",
+      "pris": "med i overnatningen"
+     },
+     {
+      "navn": "Spaces Fredensborg, coworking",
+      "url": "https://workin.space/no/norge/oslo/spaces-oslo-spaces-fredensborg",
+      "aabent_29_31_dec": "ikke set",
+      "pris": "dagpas 490 NOK ekskl. moms ifølge tredjepart (workin.space), ikke set på egen side"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Oslo Badstuforening, fællessauna",
+     "tekst": "Delt sauna på fjorden ved Operaen (Sukkerbiten, Langkaia) og andre steder, billet gælder 1,5 time inkl. 15 min omklædning.",
+     "pris": "260 NOK pr. person (ca. 182 kr.) for ikke-medlemmer",
+     "aabent": "hver dag kl. 7 til 23 ifølge egen side; juledage ikke bekræftet",
+     "url": "https://oslobadstuforening.no/fellesbadstue/"
+    },
+    {
+     "navn": "Munchmuseet",
+     "tekst": "Munch i højhuset i Bjørvika. Undtagelser på egen side 31.12 kl. 10 til 14 og 1.1 kl. 10 til 18 (år ikke angivet, set 29.11.2026). Normalt tirsdag 10 til 18 og onsdag 10 til 21.",
+     "pris": null,
+     "aabent": "29.12 kl. 10 til 18, 30.12 kl. 10 til 21, 31.12 kl. 10 til 14, 1.1 kl. 10 til 18",
+     "url": "https://www.munch.no/en/visit-us/opening-hours/"
+    },
+    {
+     "navn": "Vinterbad på Sørenga sjøbad",
+     "tekst": "Gratis havnebad, åbent hele året og populært til vinterbad ifølge Oslo kommune.",
+     "pris": "gratis",
+     "aabent": "hele året",
+     "url": "https://oslo.kommune.no/natur-kultur-og-fritid/tur-og-friluftsliv/badeplasser-og-temperaturer/sorenga"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Bunks at Rode, twin",
+     "url": "https://www.bunks.no/private",
+     "booking_url": "https://app.mews.com/distributor/f15151a2-66b4-46c3-923a-b11b011945d6?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms",
+     "vaerelse": "Twin, to 90 cm senge (twin studio med eget bad og tekøkken findes også)",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "NOK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+47 22 99 30 00",
+     "note": "Mews-bookingmotoren viste kun et cookiebanner, så pris ikke set. Tjek selv. Siden reklamerer med 35 % rabat (Black November). Datoparametrene i linket er ikke bekræftet. Mail rode@bunks.no."
+    },
+    {
+     "navn": "Bunks at Rode, twin",
+     "url": "https://www.bunks.no/private",
+     "booking_url": "https://app.mews.com/distributor/f15151a2-66b4-46c3-923a-b11b011945d6?mewsStart=2026-12-30&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms",
+     "vaerelse": "Twin, to 90 cm senge",
+     "naetter": "30.12-2.1",
+     "pris_total": null,
+     "valuta": "NOK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T03:45:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+47 22 99 30 00",
+     "note": "Pris ikke set, se ovenfor."
+    },
+    {
+     "navn": "Oslo Hostel Rønningen (alternativ)",
+     "url": "https://www.oslohostel.com/nb",
+     "booking_url": "https://online.bookvisit.com/accommodation/list?channelId=c0bc486f-7013-41f1-8b3b-83013c46d4c0&culture=en-GB",
+     "vaerelse": "ikke set",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "NOK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T03:53:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Bookvisit-motoren ignorerede datoerne i linket, så datoerne skal vælges i kalenderen. Ligger ved skoven nord for Storo, langt fra centrum."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Oslo tur/retur, 29.12 til 2.1",
+     "afgang": "Ud 29.12 kl. 7.25 direkte (ankomst 15.40); hjem 2.1 kl. 23.00 natbus (ankomst 3.1 kl. 7.50) til 638 kr., kl. 14.15 til 798 kr.",
+     "pris_for_to_tur_retur_dkk": 1336,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e18128-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 698 kr. og hjem 638 kr. for to. Pris fra FlixBus' egen søgemotor for 2 voksne, ledig ved tjek. Bagageregler ikke tjekket i denne runde."
+    },
+    {
+     "maade": "FlixBus",
+     "straekning": "København H til Oslo tur/retur, 30.12 til 2.1",
+     "afgang": "Ud 30.12 kl. 20.35 natbus (ankomst 31.12 kl. 6.05) til 718 kr.; kl. 9.50 til 818 kr.",
+     "pris_for_to_tur_retur_dkk": 1356,
+     "url": "https://shop.flixbus.dk/search?departureCity=40de7db1-8646-11e6-9066-549f350fcb0c&arrivalCity=40e18128-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=2&_locale=da",
+     "tjekket": "2026-11-29T03:57:00+01:00",
+     "note": "Ud 718 kr. og hjem 638 kr. for to. Hjemrejse, https://shop.flixbus.dk/search?departureCity=40e18128-8646-11e6-9066-549f350fcb0c&arrivalCity=40de7db1-8646-11e6-9066-549f350fcb0c&rideDate=02.01.2027&adult=2&_locale=da"
+    },
+    {
+     "maade": "Fly (Kiwi.com), direkte, 1 håndbagage pr. person",
+     "straekning": "København til Oslo Gardermoen tur/retur",
+     "afgang": "29.12 kl. 7.20 Norwegian (D83220), hjem 2.1 kl. 7.30 Norwegian (DY932)",
+     "pris_for_to_tur_retur_dkk": 2610,
+     "url": "https://www.kiwi.com/",
+     "tjekket": "2026-11-29T03:36:00+01:00",
+     "note": "29.12 til 2.1 koster 2610 kr. for to, 30.12 til 2.1 koster 2616 kr. for to, inkl. kabinetaske. Tog fra lufthavnen er ikke regnet med. Langt dyrere end bussen."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Transport alene, FlixBus 698 + 638 = 1.336 kr. for to (668 kr. pr. person, natbus hjem) eller fly 2.610 kr. for to. Overnatning er ikke set for nogen af datoerne, så samlet pris er ukendt. Twin på HI Haraldsheim kostede 1.430 NOK pr. nat 8. til 11. dec. Ved det niveau bliver Oslo over 2.000 kr. pr. person, men det er et skøn.",
+   "fordele": [
+    "Socialt hostel med gratis arrangementer og tagterrasse",
+    "Twin med to enkeltsenge",
+    "Saunaer, Munch og bibliotek samlet i Bjørvika"
+   ],
+   "ulemper": [
+    "Intet officielt fyrværkeri og forbud mod privat fyrværkeri i centrum",
+    "Pris og ledighed ikke set",
+    "Norge er dyrt at spise og drikke i, og målet under 2.000 kr. pr. person holder næppe"
+   ],
+   "vurdering": 4,
+   "hvorfor_billigt": "Ikke billigt. Oslo har intet officielt fyrværkeri, og overnatning er dyr.",
+   "normalpris_pr_person_dkk": null
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Kville Hostel som hovedvalg",
+   "grund": "Set på egen bookingmotor 29.11, kun dobbeltseng ledig, 6 920 SEK (4 614 kr) for to i 4 nætter eller 6 020 SEK (4 014 kr) i 3 nætter, mere end dobbelt så dyrt som twin på vandrerhjem. Står som dyrere alternativ under goteborg-vandrarhem-liseberg."
+  },
+  {
+   "navn": "STF Göteborg Stigbergsliden",
+   "grund": "STF's bookingmotor står bag Cloudflare-tjek og er ikke omgået. Hostelworld viser privatværelser fra ca. 415 kr. (4 nætter) og 422 kr. (3 nætter) pr. nat, omregnet fra udbyderens pris, dyrere end Slottsskogen. Tjek selv, +46 10 190 24 80."
+  },
+  {
+   "navn": "STF Göteborg City (Drottninggatan)",
+   "grund": "STF's egen side for stedet giver 404, og stedet er ikke fundet hos STF. Kun tredjepartsomtaler."
+  },
+  {
+   "navn": "Linné Hostel",
+   "grund": "Sirvoy-bookingmotoren virker kun på hostellets eget domæne med datovalg i browseren, så pris er ikke set. Tjek selv på linnehostel.se."
+  },
+  {
+   "navn": "Nedtælling på Götaplatsen",
+   "grund": "Aflyst af sikkerhedshensyn ifølge goteborg.com og SVT; ingen offentlig midnatsfest fundet."
+  },
+  {
+   "navn": "Citybox Stockholm",
+   "grund": "Dyrere end Generator uden at give mere. Twin uden vindue 1.431 SEK pr. nat (4 nætter 5.724 SEK = 3.817 kr. for to) og 1.557 SEK pr. nat (3 nætter 4.671 SEK = 3.115 kr.). Dobbelt 1.393,20 og 1.519,80 SEK pr. nat. Set i Citybox' Mews-bookingmotor kl. 03.48 dansk tid, begge ledige. Link https://app.mews.com/distributor/cacfd502-efbf-4884-9744-b3d901159fea?mewsStart=2026-12-29&mewsEnd=2027-01-02&mewsAdultCount=2&mewsRoute=rooms&language=en-US&currency=SEK"
+  },
+  {
+   "navn": "STF Stockholm Skeppsholmen (af Chapman)",
+   "grund": "Pris ikke set. Bookingsiden afviser automatik med Cloudflare. Priserne kræver, at man vælger datoer i søgeformularen. Tjek selv på https://www.swedishtouristassociation.com/facilities/stf-stockholm-skeppsholmen-hostel/ eller ring +46 8 463 22 80. Hostellet har åbent hele året."
+  },
+  {
+   "navn": "Stockholms stadsbibliotek, Odengatan",
+   "grund": "Lukket for renovering til starten af 2028 ifølge bibliotekets egen side."
+  },
+  {
+   "navn": "Hostel Bed & Breakfast",
+   "grund": "Domænet hostelbedandbreakfast.com sender nu videre til en spamside. Ikke brugt."
+  },
+  {
+   "navn": "HI Oslo Haraldsheim",
+   "grund": "Egen bookingmotor viste ingen værelser for 29.12-2.1 eller 30.12-2.1 ved tjek 29.11 kl. 03.51, mens en kontrolsøgning 8.-11.12 viste priser (twin 4.290 NOK for 3 nætter, to dormsenge 2.550 NOK). Sandsynligvis udsolgt eller lukket for booking over nytår. Frapris på siden er 1.025 NOK pr. nat for twin. Ring +47 22 22 29 65 for at bekræfte."
+  },
+  {
+   "navn": "Anker Hostel, Oslo",
+   "grund": "Lukket permanent til studieboliger ifølge egen side (bunks.no/ankerhostel). Søsterstedet Bunks at Rode tager over."
+  },
+  {
+   "navn": "Citybox Oslo, Smarthotel Oslo, Saga Hotel Oslo",
+   "grund": "Bookingmotorerne er rene JavaScript-apps (Saga bruger Mews), og priser for datoerne kunne ikke ses inden for tiden. Tjek selv på cityboxhotels.com, booking.smarthotel.no og sagahoteloslo.com."
+  },
+  {
+   "navn": "Officielt nytårsfyrværkeri i Oslo",
+   "grund": "Findes ikke. Sidste offentlige show i 2019, droppet af byrådet i 2022 (newsinenglish.no 31.12.2022), og kommunens side nævner intet show."
+  },
+  {
+   "navn": "SALT, Oslo",
+   "grund": "Midlertidigt lukket i efteråret 2026 ifølge Visit Norway (set via søgeresultat, ikke bekræftet på egen side)."
+  },
+  {
+   "navn": "Fly til Stockholm og Oslo",
+   "grund": "Direkte fly med håndbagage koster 2.832 kr. (Stockholm) og 2.610 kr. (Oslo) for to tur/retur ved tjek kl. 03.36, omtrent det dobbelte af FlixBus. Står som alternativ under transport."
+  },
+  {
+   "navn": "Egen bil til storbyerne",
+   "grund": "Bilen er dyrere end FlixBus til alle byer, selv med færgens Lavpris 199 kr. (Göteborg ca. 469 kr. mod 398 kr. pr. person, før parkering). Bilen giver kun mening til steder uden bus, fx en campingstue."
+  },
+  {
+   "navn": "ØresundGO som rabat på broen",
+   "grund": "182 og 187 kr. pr. tur mod 470 og 480 kr. ved bommen, men årsgebyret på 370 kr. gør, at én tur/retur kun sparer ca. 100 til 200 kr. Færgen Helsingør-Helsingborg med Lavpris 199 kr. pr. vej er billigere."
+  },
+  {
+   "navn": "SJ-tog med ungdomsrabat",
+   "grund": "SJ har ingen Black Week-kampagne i 2026 (egen side). Sista minuten-billetter frigives 24 timer før afgang."
+  },
+  {
+   "navn": "Vy-tog",
+   "grund": "Vy's rabatsider kunne ikke læses. Til Oslo er bussen fra København direkte og billig, så tog er ikke undersøgt videre."
+  },
+  {
+   "navn": "Letsdeal.se",
+   "grund": "Siden står bag Cloudflare og afviser automatik. Tjek selv på https://www.letsdeal.se/ under resor."
+  },
+  {
+   "navn": "Hertz Freerider (flyttebiler i Sverige og Norge til 1 SEK)",
+   "grund": "Står under flyttebilerne på samme side."
+  },
+  {
+   "navn": "Billige hytter i Skåne og Småland",
+   "grund": "Ikke nået. Søgebudgettet for hele holdet var brugt op, og bookingmotorerne kræver browser. Spor at ringe på er First Camp Sibbarp i Malmö (+46 40 15 51 65)."
+  }
+ ],
+ "unge_siger": [
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/stockholm/search/?q=new+years+eve",
+   "tekst": "Ikke læst. Reddit afviser automatiske opslag, så tjek selv. Ingen tråde fra r/stockholm dukkede op i websøgningen."
+  },
+  {
+   "kilde": "Reddit",
+   "url": "https://www.reddit.com/r/oslo/comments/1g44rmm/new_years_eve_in_oslo/",
+   "tekst": "Tråd i r/oslo om nytårsaften (2024). Opslaget siger, at alt lukker kl. 3, hvis man ikke har en invitation, og en kommentar peger på Instagram-kontoen @osloomvendt for nattelivsoversigter. Læst via søgeresultat, da reddit afviser automatik."
+  }
+ ]
+}

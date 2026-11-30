@@ -1,0 +1,979 @@
+{
+ "tjekket": "2026-11-29T12:25:00+01:00",
+ "muligheder": [
+  {
+   "id": "rt3-de-fehmarn-burg-panzer",
+   "titel": "Fehmarn, ledig lejlighed i Burg med gratis nytårsfest i byen",
+   "land": "DE",
+   "by": "Burg auf Fehmarn",
+   "lat": 54.43161,
+   "lon": 11.1926,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Billigste bekræftet ledige base i Nordtyskland, 1 t 50 til færgen og gratis DJ og lasershow i samme by nytårsaften.",
+   "hvorfor_billigt": "Ingen rabat. Lavsæsonpris med linned, strøm, varme og internet inkluderet. Rengøring 65 EUR betales på stedet.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Silvesterparty am Reitsportzentrum i Burg 31.12.2026 kl. 22.00 til 02.00, gratis, DJ og lasershow, arrangeret af Tourismus-Service Fehmarn. Alternativ OpenMeer Silvester Party på MeerBühne Großenbrode 31.12.2026 fra kl. 18, ca. 15 km.",
+    "kilde": "https://www.fehmarn.de/event/silvesterparty-fehmarn"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet organiseret nytårsbad 1.1.2027 fundet. Gåtur ad stien langs Burger Binnensee til Südstrand, som udlejer selv anbefaler.",
+    "kilde": "https://www.traum-ferienwohnungen.de/18873/?arrival=2026-12-30&departure=2027-01-02&adults=2"
+   },
+   "lockin": {
+    "tekst": "Arbejd ved spisebordet i stuen. Stuen har sofa, spisebord, stole og W-LAN, soveværelset har dobbeltseng 200x200, lænestol og stole. Den ene kan sove på vægklapsengen i stuen.",
+    "steder": [
+     {
+      "navn": "Ferienwohnung Panzer, Stralsunder Straße 7",
+      "url": "https://www.traum-ferienwohnungen.de/18873/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Binnensee og Südstrand",
+     "tekst": "700 m sti til havnen og 2 km til Südstrand ifølge udlejer.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/18873/"
+    },
+    {
+     "navn": "Nytårsfest med lasershow",
+     "tekst": "Gratis udendørsfest i Burg.",
+     "pris": "Gratis",
+     "aabent": "31.12 kl. 22.00 til 02.00",
+     "url": "https://www.fehmarn.de/event/silvesterparty-fehmarn"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ferienwohnung Panzer (Traum nr. 18873)",
+     "url": "https://www.traum-ferienwohnungen.de/18873/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/18873/?arrival=2026-12-30&departure=2027-01-02&adults=2",
+     "vaerelse": "50 m², soveværelse med dobbeltseng 200x200 plus vægklapdobbeltseng i stuen, ét bad",
+     "naetter": "30.12-2.1",
+     "pris_total": 355,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 2653,
+     "ledighed": "ledig 30.12.2026 til 2.1.2027 (Verfügbar)",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding, udlejer bekræfter. Linned, strøm, varme, internet og parkering med. Rengøring 65 EUR på stedet. Håndklæder 5 EUR pr. person valgfrit. Kurtaxe ikke beløbsat i annoncen."
+    },
+    {
+     "navn": "Ferienwohnung Panzer (Traum nr. 18873)",
+     "url": "https://www.traum-ferienwohnungen.de/18873/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/18873/?arrival=2026-12-29&departure=2027-01-02&adults=2",
+     "vaerelse": "Som ovenfor",
+     "naetter": "29.12-2.1",
+     "pris_total": 445,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3326,
+     "ledighed": "ledig 29.12.2026 til 2.1.2027 (Verfügbar)",
+     "tjekket": "2026-11-29T12:14:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Plus rengøring 65 EUR på stedet. Kalenderen viser fri alle dage 24.12 til 5.1."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Rødby, Puttgarden, Burg og retur",
+     "afgang": "30.12 ud og 2.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1069,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 359 kr. Brændstof 351 kr. for 346 km."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 30.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Burg auf Fehmarn via Rødby og Puttgarden",
+     "naetter": "30.12-2.1",
+     "koretid_fra_forrige": "ca. 2 t 50 med færge",
+     "km": 168,
+     "hvorfor": "Egen lejlighed og fest i byen"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 2.1",
+     "koretid_fra_forrige": "ca. 2 t 50 med færge",
+     "km": 168,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Udlejer skriver stue med couch, spisebord og stole samt W-LAN, og soveværelse med stole. Ruhige, verkehrsberuhigte Stadtrandlage, 600 m til centrum. Ingen hastighed oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 346,
+    "braendstof_dkk": 351,
+    "broer_faerger_dkk": 718,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Rødby til Puttgarden Low Price fra 359 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1069,
+    "pr_person_dkk": 534
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag for 3 nætter 30.12 til 2.1 som i ruten. 355 EUR plus rengøring 65 EUR plus kurtaxe skønnet 2 x 3 x 1,50 EUR, i alt 429 EUR eller 3206 kr. Plus bil 1069 kr. giver 4275 kr. delt på to = 2138 kr. pr. person. 4 nætter fra 29.12 giver ca. 2485 kr. pr. person.",
+   "fordele": [
+    "Bekræftet ledig både 29.12 og 30.12 til 2.1",
+    "Linned inkluderet",
+    "Gratis nytårsfest i samme by"
+   ],
+   "ulemper": [
+    "Kun ét soveværelse, den anden sover i stuen",
+    "Lidt over 2.000 kr. pr. person",
+    "Færgepris for datoerne ikke set"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "rt3-de-fehmarn-burg-seeadler",
+   "titel": "Fehmarn, Burg med to soveværelser, brændeovn og fest ved ridecentret",
+   "land": "DE",
+   "by": "Burg auf Fehmarn",
+   "lat": 54.4289479,
+   "lon": 11.1986102,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Bekræftet ledig 75 m² stuelejlighed med to soveværelser og to bad på Reiterkoppel, samme kvarter som den gratis nytårsfest ved Reitsportzentrum.",
+   "hvorfor_billigt": "Ingen rabat. Rengøring, strøm, vand, varme, internet og parkering er med i prisen.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Silvesterparty am Reitsportzentrum (Am Reitsportzentrum 4, Burg) 31.12.2026 kl. 22.00 til 02.00, gratis, DJ og lasershow. Lejligheden ligger på Reiterkoppel i Burg. Gåafstand, men afstanden er ikke målt.",
+    "kilde": "https://www.fehmarn.de/event/silvesterparty-fehmarn"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet organiseret nytårsbad 1.1.2027 fundet. Südstrand og havnen i Burgtiefe kan nås på cykel på ca. 10 minutter ifølge udlejer.",
+    "kilde": "https://www.traum-ferienwohnungen.de/235097/"
+   },
+   "lockin": {
+    "tekst": "Arbejd ved spisebordet i den åbne køkkenstue med essecke, eller én i hvert soveværelse. Stuen har brændeovn og centralvarme.",
+    "steder": [
+     {
+      "navn": "Ferienwohnung Seeadler, Reiterkoppel 54b",
+      "url": "https://www.traum-ferienwohnungen.de/235097/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Brændeovn og terrasse",
+     "tekst": "Sitzecke med Kaminofen i stuen.",
+     "pris": "I lejen",
+     "aabent": "Under opholdet",
+     "url": "https://www.traum-ferienwohnungen.de/235097/"
+    },
+    {
+     "navn": "Südstrand og marina",
+     "tekst": "Ca. 10 minutter på cykel ifølge udlejer.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/235097/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ferienwohnung Seeadler (Traum nr. 235097)",
+     "url": "https://www.traum-ferienwohnungen.de/235097/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/235097/?arrival=2026-12-29&departure=2027-01-02&adults=2",
+     "vaerelse": "75 m², 2 soveværelser à 16 m², 2 bad, stueetage",
+     "naetter": "29.12-2.1",
+     "pris_total": 531,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3969,
+     "ledighed": "ledig 29.12.2026 til 2.1.2027 (Verfügbar)",
+     "tjekket": "2026-11-29T12:10:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding, udlejer bekræfter. Prisen inkluderer rengøring, strøm, vand, gas, varme, internet og parkering. Medbring linned og håndklæder, eller tilkøb til ukendt pris. Kurabgabe i annoncen er en gammel sats på 1,50 EUR. Kalenderen viser fri alle dage november 2026 til maj 2027."
+    },
+    {
+     "navn": "Ferienwohnung Seeadler (Traum nr. 235097)",
+     "url": "https://www.traum-ferienwohnungen.de/235097/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/235097/?arrival=2026-12-30&departure=2027-01-02&adults=2",
+     "vaerelse": "Som ovenfor",
+     "naetter": "30.12-2.1",
+     "pris_total": 417,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3117,
+     "ledighed": "ledig 30.12.2026 til 2.1.2027 (Verfügbar)",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Samme vilkår."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Rødby, Puttgarden, Burg og retur",
+     "afgang": "29.12 eller 30.12 ud og 2.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1069,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 359 kr."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 29.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Burg auf Fehmarn via Rødby og Puttgarden",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "ca. 2 t 50 med færge",
+     "km": 168,
+     "hvorfor": "To soveværelser og fest i kvarteret"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 2.1",
+     "koretid_fra_forrige": "ca. 2 t 50 med færge",
+     "km": 168,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Udlejer skriver to soveværelser, essecke med spisebord i køkkenet, WLAN inkluderet og \"sehr ruhig am Rande der Stadt Burg\". Ingen hastighed eller skrivebord oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 346,
+    "braendstof_dkk": 351,
+    "broer_faerger_dkk": 718,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Rødby til Puttgarden Low Price fra 359 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn. Dagsplanen for samme tur bruger OSRM's 189 km hver vej minus ca. 19 km færge plus 20 km lokalt, i alt 360 km, samme færgepris (Low Price 2 x 359 kr.) og mad, i alt 2317 kr. pr. person for 30.12 til 2.1.",
+    "i_alt_dkk": 1069,
+    "pr_person_dkk": 534
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Linned medbringes. 4 nætter fra 29.12 (531 EUR) giver ca. 2564 kr. pr. person. 3 nætter 30.12 til 2.1 er 417 EUR plus kurtaxe skønnet 2 x 3 x 1,50 EUR, i alt 426 EUR eller 3184 kr. Plus bil 1069 kr. giver 4253 kr. delt på to = 2126 kr. pr. person.",
+   "fordele": [
+    "To soveværelser og to bad, bedst til to der arbejder",
+    "Brændeovn",
+    "Bekræftet ledig 29.12 og 30.12 til 2.1"
+   ],
+   "ulemper": [
+    "Medbring linned",
+    "Over 2.000 kr. pr. person ved 4 nætter",
+    "Færgepris for datoerne ikke set"
+   ],
+   "vurdering": 8
+  },
+  {
+   "id": "rt3-de-niendorf-kampmann-glasfiber",
+   "titel": "Niendorf ved Timmendorfer Strand, glasfiber og strand på 3 minutter, nytår i Travemünde",
+   "land": "DE",
+   "by": "Timmendorfer Strand (Niendorf)",
+   "lat": 53.99258,
+   "lon": 10.82448,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Hel uge 28.12 til 4.1 i stille blindgyde med glasfiber, to soveværelser og Lübecks største gratis nytårsfest 12 km væk.",
+   "hvorfor_billigt": "Kurzurlaub-rabat 10 % fra 19.12.2026 til 6.1.2027, allerede trukket fra. 730 EUR før, 665 EUR nu for 7 nætter.",
+   "normalpris_pr_person_dkk": 3525,
+   "nytaar": {
+    "tekst": "Silvester am Meer i Brügmanngarten Travemünde 31.12.2026 fra kl. 19.00, gratis, overdækket dansegulv, DJ og udsigt til hotellernes fyrværkeri. Opvarmning 29.12 med ild og LED-show og 30.12 med DJ. Ca. 12 km fra lejligheden.",
+    "kilde": "https://www.farcecrew.de/unsere-events/silvester-am-meer/"
+   },
+   "nytaarsdag": {
+    "tekst": "Neujahrsgarten i Brügmanngarten løber 25.12.2026 til 3.1.2027 ifølge arrangøren.",
+    "kilde": "https://www.farcecrew.de/unsere-events/neujahrsgarten-travemuende/"
+   },
+   "lockin": {
+    "tekst": "Arbejd ved spisebordet i stuen. Alle huse har glasfiberforbindelse ifølge udlejer.",
+    "steder": [
+     {
+      "navn": "Ferienwohnung Kampmann Haus 33, 1. sal, Meinsweg 33",
+      "url": "https://www.traum-ferienwohnungen.de/165223/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Strand og Steilküste",
+     "tekst": "Stranden 300 m væk. Kyststien over Brodtener Steilufer går mod Travemünde.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/165223/"
+    },
+    {
+     "navn": "Silvester warm up i Travemünde",
+     "tekst": "Ild og LED-show 29.12 og DJ 30.12 i Brügmanngarten.",
+     "pris": "Gratis",
+     "aabent": "29. og 30.12",
+     "url": "https://www.farcecrew.de/unsere-events/silvester-am-meer/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ferienwohnung Kampmann Haus 33 1. Stock (Traum nr. 165223)",
+     "url": "https://www.traum-ferienwohnungen.de/165223/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/165223/?arrival=2026-12-28&departure=2027-01-04&adults=2",
+     "vaerelse": "65 m², 2 soveværelser, 1 bad, 1. sal",
+     "naetter": "28.12-4.1",
+     "pris_total": 665,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 4970,
+     "ledighed": "ledig 28.12.2026 til 4.1.2027 (Verfügbar). 29.12 til 2.1 og 30.12 til 2.1 afvist, fordi afrejse 2.1 ikke er mulig",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding. Rengøring med. Wäschepaket 20 EUR pr. person valgfrit. Kurabgabe i Timmendorfer Strand ikke set. Kalenderen viser fri alle dage 24.12 til 5.1."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Rødby, Puttgarden, Niendorf og retur",
+     "afgang": "28.12 ud og 4.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1296,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 359 kr. Bil til Travemünde nytårsaften indgår i lokal kørsel, parkering ved festen ikke set."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 28.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Niendorf via Rødby og Puttgarden",
+     "naetter": "28.12-4.1",
+     "koretid_fra_forrige": "ca. 3 t 50 med færge",
+     "km": 255,
+     "hvorfor": "Glasfiber og stilhed ved stranden"
+    },
+    {
+     "sted": "Travemünde, Brügmanngarten",
+     "naetter": "aftentur 31.12",
+     "koretid_fra_forrige": "ca. 20 min",
+     "km": 12,
+     "hvorfor": "Gratis nytårsfest"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 4.1",
+     "koretid_fra_forrige": "ca. 3 t 50 med færge",
+     "km": 255,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Udlejer skriver \"Alle Häuser haben einen Glasfaseranschluss\", spisebord i stuen, to soveværelser og \"ruhiger, strandnaher Lage am Ende einer Sackgasse ohne Durchgangsverkehr\". Hastighed ikke oplyst.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 570,
+    "braendstof_dkk": 578,
+    "broer_faerger_dkk": 718,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Rødby til Puttgarden Low Price fra 359 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1296,
+    "pr_person_dkk": 648
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kurtaxe ikke medregnet. 7 nætter 665 EUR plus linned 2 x 20 EUR, i alt 705 EUR eller 5269 kr. Plus bil 1296 kr. giver 6565 kr. delt på to = 3282 kr. pr. person.",
+   "fordele": [
+    "Glasfiber oplyst af udlejer",
+    "Rabat på 10 % allerede trukket fra",
+    "Stor gratis fest og opvarmning to aftener før"
+   ],
+   "ulemper": [
+    "Kun hel uge 28.12 til 4.1, ikke 4 nætter",
+    "Over budget for hele turen",
+    "Kurtaxe og færgepris for datoerne ikke set"
+   ],
+   "vurdering": 7
+  },
+  {
+   "id": "rt3-de-fehmarn-katharinenhof-perle",
+   "titel": "Fehmarn, Katharinenhof ved klinten med to soveværelser hele nytårsugen",
+   "land": "DE",
+   "by": "Katharinenhof, Fehmarn",
+   "lat": 54.43693,
+   "lon": 11.28036,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Rolig lejlighed for præcis to med havudsigt over markerne, 300 m til naturstrand med klint og 6 km til nytårsfesten i Burg.",
+   "hvorfor_billigt": "Ingen rabat. 638 EUR for 7 nætter med rengøring, strøm, varme og internet.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Silvesterparty am Reitsportzentrum i Burg 31.12.2026 kl. 22.00 til 02.00, gratis, DJ og lasershow. Ca. 6 km fra lejligheden.",
+    "kilde": "https://www.fehmarn.de/event/silvesterparty-fehmarn"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet organiseret nytårsbad fundet. Naturstranden med klint ligger ca. 300 m væk ifølge udlejer.",
+    "kilde": "https://www.traum-ferienwohnungen.de/484479/"
+   },
+   "lockin": {
+    "tekst": "Spisebord i stuen og et soveværelse til hver.",
+    "steder": [
+     {
+      "navn": "Fehmarn-Perle, Gartenblick-Wohnung, Katharinenhof 17",
+      "url": "https://www.traum-ferienwohnungen.de/484479/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Naturstrand med klint",
+     "tekst": "Ca. 300 m fra huset med udsigt over havet ifølge udlejer.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/484479/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Fehmarn-Perle Gartenblick-Wohnung (Traum nr. 484479)",
+     "url": "https://www.traum-ferienwohnungen.de/484479/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/484479/?arrival=2026-12-28&departure=2027-01-04&adults=2",
+     "vaerelse": "52 m², 2 soveværelser, balkon, maks. 2 gæster",
+     "naetter": "28.12-4.1",
+     "pris_total": 638,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 4768,
+     "ledighed": "ledig 28.12.2026 til 4.1.2027 (Verfügbar). 29.12 til 2.1 afvist, fordi afrejse 2.1 ikke er mulig",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding. Rengøring, strøm, vand, gas, varme, internet og parkering med. Wäschepaket 25 EUR pr. person pr. uge valgfrit. Egen hjemmeside fehmarn-perle.com nævnt i annoncen."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Rødby, Puttgarden, Katharinenhof og retur",
+     "afgang": "28.12 ud og 4.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1097,
+     "url": "https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 359 kr."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 28.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Katharinenhof via Rødby og Puttgarden",
+     "naetter": "28.12-4.1",
+     "koretid_fra_forrige": "ca. 3 t med færge",
+     "km": 172,
+     "hvorfor": "Rolig base ved klinten"
+    },
+    {
+     "sted": "Burg, Reitsportzentrum",
+     "naetter": "aftentur 31.12",
+     "koretid_fra_forrige": "ca. 10 min",
+     "km": 6,
+     "hvorfor": "Gratis fest"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 4.1",
+     "koretid_fra_forrige": "ca. 3 t med færge",
+     "km": 172,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Udlejer skriver to soveværelser, spisebord i stuen, gratis internet og WLAN, og gæster skriver \"tolle, ruhige Lage\". Hastighed ikke oplyst.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 374,
+    "braendstof_dkk": 379,
+    "broer_faerger_dkk": 718,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Rødby til Puttgarden Low Price fra 359 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/rodby-puttgarden/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1097,
+    "pr_person_dkk": 548
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "7 nætter 638 EUR plus linned 2 x 25 EUR plus kurtaxe skønnet 2 x 7 x 1,50 EUR, i alt 709 EUR eller 5299 kr. Plus bil 1097 kr. giver 6396 kr. delt på to = 3198 kr. pr. person.",
+   "fordele": [
+    "Et soveværelse til hver",
+    "Meget stille beliggenhed ved havet",
+    "Bekræftet ledig hele nytårsugen"
+   ],
+   "ulemper": [
+    "Kun hel uge",
+    "Over budget",
+    "Bil nødvendig til festen"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-de-ruegen-wiek-boddenblick",
+   "titel": "Rügen, Wiek med udsigt til Hiddensee og nytårsfyrværkeri ved Kap Arkona",
+   "land": "DE",
+   "by": "Wiek, Rügen",
+   "lat": 54.627019,
+   "lon": 13.289787,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Hel uge i 75 m² lejlighed på Wittow med to soveværelser, 35 m² stue med spisebord og Kap Arkona et kvarter væk.",
+   "hvorfor_billigt": "Ingen rabat. 650 EUR for 7 nætter med rengøring, strøm, vand, varme, internet og parkering.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Nytårsfyrværkeri ved Kap Arkona 31.12.2026, arrangement kl. 15.30 til 17.30 med fyrværkeri kl. 16.30, arrangeret af Tourismusgesellschaft Kap Arkona. Ca. 12 km. Ingen bekræftet midnatsfest inden for 45 minutter.",
+    "kilde": "https://www.visit-mv.com/event-search/e-new-years-eve-fireworks-at-cape-arkona-31-december-2026"
+   },
+   "nytaarsdag": {
+    "tekst": "Ikke fundet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Arbejd ved spisebordet i den 35 m² store stue. To soveværelser.",
+    "steder": [
+     {
+      "navn": "Haus Boddenblick 9, Boddenblick 22, Wiek",
+      "url": "https://www.traum-ferienwohnungen.de/220677/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Kap Arkona",
+     "tekst": "Fyrtårne og klint på Rügens nordspids, fyrværkeri nytårseftermiddag.",
+     "pris": "Pris ikke angivet",
+     "aabent": "31.12 kl. 15.30 til 17.30",
+     "url": "https://www.visit-mv.com/event-search/e-new-years-eve-fireworks-at-cape-arkona-31-december-2026"
+    },
+    {
+     "navn": "Udsigt over Bodden til Hiddensee",
+     "tekst": "Fra balkonen ifølge udlejer. Sandstrand 4 km væk.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/220677/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Haus Boddenblick 9 (Traum nr. 220677)",
+     "url": "https://www.traum-ferienwohnungen.de/220677/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/220677/?arrival=2026-12-28&departure=2027-01-04&adults=2",
+     "vaerelse": "75 m² over 2 etager, 2 soveværelser, 1 bad",
+     "naetter": "28.12-4.1",
+     "pris_total": 650,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 4858,
+     "ledighed": "ledig 28.12.2026 til 4.1.2027 (Verfügbar). 29.12 og 30.12 til 2.1 afvist, fordi afrejse 2.1 ikke er mulig",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding. Linned 15 EUR og håndklæder 7,50 EUR pr. person valgfrit. Kurabgabe ikke set."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Gedser, Rostock, Wiek og retur",
+     "afgang": "28.12 ud og 4.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1687,
+     "url": "https://www.scandlines.dk/billetter/lowprice/gedser-rostock/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 489 kr."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 28.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Wiek via Gedser, Rostock og Stralsund",
+     "naetter": "28.12-4.1",
+     "koretid_fra_forrige": "ca. 6 t med færge",
+     "km": 320,
+     "hvorfor": "Stille base på Wittow"
+    },
+    {
+     "sted": "Kap Arkona",
+     "naetter": "eftermiddag 31.12",
+     "koretid_fra_forrige": "ca. 15 min",
+     "km": 12,
+     "hvorfor": "Nytårsfyrværkeri"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 4.1",
+     "koretid_fra_forrige": "ca. 6 t med færge",
+     "km": 320,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Udlejer skriver Wohn-/Esszimmer 35 m² med spisebord, rustik essecke, to soveværelser, internet inkluderet og huset \"inmitten vom grünen Achterland\". Hastighed ikke oplyst.",
+   "oplevelse_score": 9,
+   "bil": {
+    "km_i_alt": 700,
+    "braendstof_dkk": 709,
+    "broer_faerger_dkk": 978,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Gedser til Rostock Low Price fra 489 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/gedser-rostock/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1687,
+    "pr_person_dkk": 844
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kurtaxe ikke medregnet. 7 nætter 650 EUR plus linned 2 x 15 EUR, i alt 680 EUR eller 5082 kr. Plus bil 1687 kr. giver 6769 kr. delt på to = 3385 kr. pr. person.",
+   "fordele": [
+    "Stærkeste natur af de fundne",
+    "To soveværelser og stor stue",
+    "Bekræftet ledig hele nytårsugen"
+   ],
+   "ulemper": [
+    "Kun hel uge",
+    "Nytår er eftermiddagsfyrværkeri, ingen midnatsfest i nærheden bekræftet",
+    "Lang køretur og dyreste færge"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-de-usedom-heringsdorf-gruener-weg",
+   "titel": "Usedom, Heringsdorf med tre synkrone molefyrværkerier ved midnat",
+   "land": "DE",
+   "by": "Ostseebad Heringsdorf",
+   "lat": 53.9585,
+   "lon": 14.1489,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "Hel uge i stille lejlighed med to soveværelser 10 til 15 minutters gang fra stranden, Winterwelt og molefyrværkeri.",
+   "hvorfor_billigt": "Ingen rabat. 796 EUR for 7 nætter med rengøring og linned.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Seebrücken-Silvesterfeuerwerk 31.12.2026 med familiefyrværkeri kl. 17 på Eventplatz Heringsdorf og midnatsfyrværkeri samtidig ved molerne i Heringsdorf, Ahlbeck og Bansin, gratis. Kilden er en festivalportal, kurverwaltungens egen side er ikke set.",
+    "kilde": "https://www.festivalsindeutschland.de/festival/seebruecken-silvesterfeuerwerk-kaiserbaeder"
+   },
+   "nytaarsdag": {
+    "tekst": "Zauberhafte Winterwelt am Meer ved Seebrücke Heringsdorf 28.12.2026 til 2.1.2027 ifølge festivalportal.",
+    "kilde": "https://www.festivalsindeutschland.de/festival/zauberhafte-winterwelt-heringsdorf"
+   },
+   "lockin": {
+    "tekst": "Arbejd i stuen eller et soveværelse hver. Spisebord er ikke nævnt i udstyrslisten.",
+    "steder": [
+     {
+      "navn": "Ferienwohnung Grüner Weg 4A, Heringsdorf",
+      "url": "https://www.traum-ferienwohnungen.de/631499/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Traditionel nytårsvandring i Heringsdorfer Wald",
+     "tekst": "Med revierförster og jagthornsblæsere, slutter ved Baumwipfelpfad.",
+     "pris": "Ikke oplyst",
+     "aabent": "31.12.2026 kl. 10.00",
+     "url": "https://www.mvp.de/heringsdorf/veranstaltungen/traditionelle-silvesterwanderung-baumwipfelpfad-usedom/"
+    },
+    {
+     "navn": "Strandpromenaden mellem Heringsdorf, Ahlbeck og Bansin",
+     "tekst": "Stranden 10 til 15 minutters gang fra lejligheden.",
+     "pris": "Gratis",
+     "aabent": "Udendørs",
+     "url": "https://www.traum-ferienwohnungen.de/631499/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ferienwohnung Grüner Weg 4a (Traum nr. 631499)",
+     "url": "https://www.traum-ferienwohnungen.de/631499/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/631499/?arrival=2026-12-28&departure=2027-01-04&adults=2",
+     "vaerelse": "55 m², 2 soveværelser, 1 bad, gulvvarme",
+     "naetter": "28.12-4.1",
+     "pris_total": 796,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 5949,
+     "ledighed": "ledig 28.12.2026 til 4.1.2027 (Verfügbar). 29.12 og 30.12 til 2.1 afvist, fordi afrejse 2.1 ikke er mulig",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding. Rengøring og Wäschepaket med. Kurtaxe 2,90 EUR i november og december og 2,70 EUR fra januar pr. person pr. dag ifølge udlejer."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Gedser, Rostock, Heringsdorf og retur",
+     "afgang": "28.12 ud og 4.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1687,
+     "url": "https://www.scandlines.dk/billetter/lowprice/gedser-rostock/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 489 kr."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 28.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Heringsdorf via Gedser og Rostock",
+     "naetter": "28.12-4.1",
+     "koretid_fra_forrige": "ca. 6 t med færge",
+     "km": 340,
+     "hvorfor": "Stille base i badebyen"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 4.1",
+     "koretid_fra_forrige": "ca. 6 t med færge",
+     "km": 340,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Udlejer skriver \"ruhiger Lage\", to soveværelser og WLAN. Spisebord og hastighed er ikke oplyst.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 700,
+    "braendstof_dkk": 709,
+    "broer_faerger_dkk": 978,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Gedser til Rostock Low Price fra 489 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/gedser-rostock/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1687,
+    "pr_person_dkk": 844
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "7 nætter 796 EUR plus kurtaxe 2 x (4 x 2,90 + 3 x 2,70) EUR, i alt 835,40 EUR eller 6244 kr. Plus bil 1687 kr. giver 7931 kr. delt på to = 3965 kr. pr. person.",
+   "fordele": [
+    "Midnatsfyrværkeri i gåafstand",
+    "Linned og rengøring med",
+    "Bekræftet ledig hele nytårsugen"
+   ],
+   "ulemper": [
+    "Dyreste af de fundne",
+    "Kun hel uge",
+    "Spisebord ikke dokumenteret"
+   ],
+   "vurdering": 6
+  },
+  {
+   "id": "rt3-de-usedom-sauzin-sonnenschein",
+   "titel": "Sauzin ved Usedom, billigste ledige nytårsuge med nytårsmarked i Koserow",
+   "land": "DE",
+   "by": "Sauzin",
+   "lat": 54.03592,
+   "lon": 13.78572,
+   "type": "hytte",
+   "omraade": "Roadtrip Tyskland",
+   "pitch": "525 EUR for hele ugen med rengøring og linned, spisebord og terrasse, og nytårsmarked med musik i Koserow ca. 25 km væk.",
+   "hvorfor_billigt": "Ingen rabat. Laveste ugepris blandt de ledige, og kurtaxe opkræves kun april til oktober ifølge udlejer.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Silvester in Koserow på Seebrückenvorplatz og Kurplatz, marked med musik 29. og 30.12 kl. 12 til 21 og nytårsaften kl. 12 til 01.30. Ca. 25 km. Kaiserbädernes midnatsfyrværkeri ca. 40 km.",
+    "kilde": "https://www.visit-mv.com/event-search/e-new-years-eve-in-koserow"
+   },
+   "nytaarsdag": {
+    "tekst": "Ikke fundet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Arbejd ved spisebordet i stue med køkkenniche. Ét soveværelse plus sovesofa 160x200 i stuen.",
+    "steder": [
+     {
+      "navn": "Ferienwohnung Sonnenschein, Wolgaster Str. 22, Sauzin",
+      "url": "https://www.traum-ferienwohnungen.de/61131/",
+      "aabent_29_31_dec": "Egen lejlighed under opholdet",
+      "pris": "I lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsmarked i Koserow",
+     "tekst": "Marked og musik ved molen 29. og 30.12.",
+     "pris": "Ikke oplyst",
+     "aabent": "29. og 30.12 kl. 12 til 21",
+     "url": "https://www.visit-mv.com/event-search/e-new-years-eve-in-koserow"
+    },
+    {
+     "navn": "Nytårsvandring i Heringsdorfer Wald",
+     "tekst": "Revierförster og jagthornsblæsere.",
+     "pris": "Ikke oplyst",
+     "aabent": "31.12.2026 kl. 10.00",
+     "url": "https://www.mvp.de/heringsdorf/veranstaltungen/traditionelle-silvesterwanderung-baumwipfelpfad-usedom/"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Ferienwohnung Sonnenschein (Traum nr. 61131)",
+     "url": "https://www.traum-ferienwohnungen.de/61131/",
+     "booking_url": "https://www.traum-ferienwohnungen.de/61131/?arrival=2026-12-28&departure=2027-01-04&adults=2",
+     "vaerelse": "50 m², 1 soveværelse plus sovesofa 160x200 i stuen, stueetage, terrasse",
+     "naetter": "28.12-4.1",
+     "pris_total": 525,
+     "valuta": "EUR",
+     "pris_dkk_for_to": 3924,
+     "ledighed": "ledig 28.12.2026 til 4.1.2027 (Verfügbar). 29.12 til 2.1 afvist, fordi afrejse 2.1 ikke er mulig",
+     "tjekket": "2026-11-29T12:15:00+01:00",
+     "kilde": "Traum-Ferienwohnungen, udlejerens kalender og pris pr. dato",
+     "telefon": null,
+     "note": "Forespørgsel uden binding. Rengøring og linned med. Huset har en anden ferielejlighed, der lejes ud separat."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil og Scandlines",
+     "straekning": "København, Gedser, Rostock, Sauzin og retur",
+     "afgang": "28.12 ud og 4.1 hjem, afgange ikke set",
+     "pris_for_to_tur_retur_dkk": 1677,
+     "url": "https://www.scandlines.dk/billetter/lowprice/gedser-rostock/",
+     "tjekket": "2026-11-29T12:17:00+01:00",
+     "note": "Færgen er fra-pris 2 x 489 kr. Lokal kørsel til Koserow eller Heringsdorf indregnet."
+    }
+   ],
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": "start 28.12",
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Afgang i egen bil"
+    },
+    {
+     "sted": "Sauzin via Gedser og Rostock",
+     "naetter": "28.12-4.1",
+     "koretid_fra_forrige": "ca. 5 t 30 med færge",
+     "km": 295,
+     "hvorfor": "Billig og rolig base"
+    },
+    {
+     "sted": "Koserow",
+     "naetter": "aftentur 31.12",
+     "koretid_fra_forrige": "ca. 30 min",
+     "km": 25,
+     "hvorfor": "Nytårsmarked og musik"
+    },
+    {
+     "sted": "København",
+     "naetter": "hjem 4.1",
+     "koretid_fra_forrige": "ca. 5 t 30 med færge",
+     "km": 295,
+     "hvorfor": "Retur"
+    }
+   ],
+   "ro": 5,
+   "ro_tekst": "Udlejer skriver Wohn- und Essbereich med spisebord, ét soveværelse og WLAN. Gæst skriver \"Wer es etwas ruhiger mag ist hier genau richtig\". Hastighed ikke oplyst.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 690,
+    "braendstof_dkk": 699,
+    "broer_faerger_dkk": 978,
+    "parkering_dkk": 0,
+    "note": "6,5 l pr. 100 km og OK's literpris 15,59 kr. Scandlines Gedser til Rostock Low Price fra 489 kr. pr. vej for bil med passagerer, fra-pris set 29.11 kl. 12.17 på https://www.scandlines.dk/billetter/lowprice/gedser-rostock/, ikke set for de konkrete afgange. Gratis parkering ved boligen ifølge annoncen eller ikke nævnt. Km er skøn.",
+    "i_alt_dkk": 1677,
+    "pr_person_dkk": 839
+   },
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "7 nætter 525 EUR med rengøring og linned, i alt 3924 kr. Plus bil 1677 kr. giver 5601 kr. delt på to = 2800 kr. pr. person.",
+   "fordele": [
+    "Laveste ugepris med alt inkluderet",
+    "Bekræftet ledig hele nytårsugen",
+    "Nytårsmarked flere dage i træk"
+   ],
+   "ulemper": [
+    "Kun ét soveværelse",
+    "Nytårsliv 25 til 40 km væk",
+    "Kun hel uge"
+   ],
+   "vurdering": 5
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Optaget over nytår på Traum-Ferienwohnungen (Lübecker Bucht)",
+   "grund": "Kalenderen viste optaget i nytårsdagene ved tjek 29.11 kl. 12.13 til 12.20 dansk tid. Möwennest Niendorf 24.12 til 3.1, Schwalbennest Niendorf 29.12 til 3.1, Kampmann Haus 35 EG 28.12 til 2.1, Refugium 54° Timmendorfer Strand 28.12 til 3.1, Ecksuite Maritim Travemünde 24.12 til 5.1, Wellness-Penthouse Sierksdorf 27.12 til 2.1, Kuschel-Muschel Gronenberg 28.12 til 2.1, Dänisches Ferienhaus Kellenhusen 27.12 til 2.1, Dinius Grömitz 30.12 til 3.1, Meeresrauschen Haffkrug 27.12 til 3.1, Leuchtturm Haffkrug 29.12 til 2.1, Strandburg Weiss Grömitz 24.12 til 2.1, Refugium Grube 28.12 til 5.1, Wolpers im Kaiserhof 27.12 til 3.1, Reetloft Großenbrode 30.12 til 2.1, Strandhaus Treibgut Großenbrode 27.12 til 5.1, Strandglück og Strandkorb Scharbeutz 27.12 og 24.12 til 3.1."
+  },
+  {
+   "navn": "Travemünde og Lübeck på Traum-Ferienwohnungen",
+   "grund": "Optaget i nytårsdagene ved tjek 29.11 kl. 12.25 dansk tid. Mein kleiner Ankerplatz (sauna) 25.12 til 5.1, Ostseeblick 25.12 til 3.1, Europaweg 24.12 til 2.1, Priwall-Päuschen 27.12 til 4.1, Funkenhagen Lübeck (sauna) 24.12 til 5.1, Meeresbrise Lübeck 31.12 til 5.1, Maritim Passatblick 24.12 til 5.1. An der Trave Lübeck har fri kalender, men afviste afrejse både 2.1 og 4.1."
+  },
+  {
+   "navn": "Himmelsgaube, Hahnenklee (Harzen)",
+   "grund": "Optaget 30.12 til 2.1 på Traum ved tjek 29.11 kl. 12.13."
+  },
+  {
+   "navn": "Kalender fri, men datoerne kunne ikke vælges på Traum",
+   "grund": "Siden nulstillede datoerne, så pris og bekræftelse mangler. Typisk minimumsophold eller fast skiftedag i julen. Baltic7 Binz (sauna, nr. 128410), Strandläufer Binz (sauna, nr. 52120), Zeesenhaus6 Sellin (nr. 105020), Lodges Usedom hus 4 Koserow (sauna, 10 % tilbud 22.12 til 7.1, nr. 143534), Cottage 28 Heringsdorf (nr. 837872), Jacobi Bad Harzburg (nr. 49584), Harzer Waldstille Ilsenburg (nr. 205672), Seepferdchen Burg (sauna, nr. 259348), An der Reiterkoppel Burg (nr. 287586), Südstrand Burgtiefe (nr. 120956), schwedisches Blockhaus Wulfen (nr. 75504), FeWo am Schwimmbad Wulfen (nr. 225838, 61418), Ostseefreude Haffkrug (nr. 191504). Tjek selv med datoerne på traum-ferienwohnungen.de/<nr>/."
+  },
+  {
+   "navn": "Afrejse 2.1 ikke mulig",
+   "grund": "Tinyhouse Usedom Zinnowitz (sauna, optaget 3.1 til 5.1), Fasanennest Petersdorf og Lotsenbude Fehmarn afviste afrejse 2.1. Ugen 28.12 til 4.1 ikke afprøvet for de sidste to."
+  },
+  {
+   "navn": "Traum-regionssidernes foreslåede perioder",
+   "grund": "Alle objekter på en regionsside får samme periode og pris, fx 30.12 til 6.1 på Fehmarn, så det er ikke ledighed. Kun objektets egen side med datoer er brugt."
+  },
+  {
+   "navn": "ferienhausmiete.de",
+   "grund": "Ledighed og pris kræver prisberegneren, som er en formular med sikkerhedsnøgle. Ikke udfyldt."
+  },
+  {
+   "navn": "ferienwohnungen.de",
+   "grund": "Drives af Holidu og viser tredjepartsannoncer, ikke udbyderens egen kalender."
+  },
+  {
+   "navn": "DJH vandrerhjem (Prora, Heringsdorf, Burg)",
+   "grund": "robots.txt forbyder bookingdelen, så ledighed kan ikke ses automatisk. Ring til det enkelte vandrerhjem."
+  },
+  {
+   "navn": "Atraveo, Interhome og DanCenter.de",
+   "grund": "robots.txt forbyder detalje, kalender og prisadresser."
+  },
+  {
+   "navn": "Binz nytår 2026",
+   "grund": "Kun programmer for 2024 og 2025 fundet. 2026 ikke bekræftet."
+  },
+  {
+   "navn": "Göhren Strandkorbsilvester",
+   "grund": "Gratis fest og midnatsfyrværkeri 29. til 31.12.2026 ifølge festivalportal, men over en time fra de fundne Rügen-boliger."
+  },
+  {
+   "navn": "Harzen generelt",
+   "grund": "Billige huse findes (fra 415 EUR om ugen), men ca. 1.600 km kørsel og Storebælt gør bilen dyrere end hele Fehmarn-turen. Tidligere fund dækker Harzen."
+  }
+ ],
+ "unge_siger": []
+}

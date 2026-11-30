@@ -1,0 +1,139 @@
+{
+ "titel": "Plan B, flyttecamper fra Antwerpen til Hamborg 4. til 11. januar 2027",
+ "hvorfor": "Roadsurfer flytter en Family Finca fra Antwerpen til Hamborg efter nytår for 129 EUR i alt for op til 7 dage, ca. 18 EUR pr. døgn med seng, parkeringsvarmer, bord og stole. Ruten er kort (638 km), så der er tid til at arbejde i camperen og se Amsterdam, Bremen og Hamborg. Samme rute har en reservetur dagen efter, og Hamborg er tættest på København.",
+ "datoer": "Ud søndag 3.1.2027 kl. 22.25 med natbus. Afhentning mandag 4.1 kl. 15 til 16 i Antwerpen. Aflevering mandag 11.1 kl. 10 til 11 i Hamborg og hjem samme dag. 7 nætter i camperen.",
+ "rute": [
+  {
+   "sted": "Antwerpen, afhentning hos Roadsurfer",
+   "naetter": "0, afhentning 4.1 kl. 15 til 16",
+   "koretid_fra_forrige": "start",
+   "hvorfor": "Fast afhentning på turen. Handl ind til et par dage og kør nordpå med det samme, det er mørkt ved 17-tiden.",
+   "overnatning": "ingen",
+   "pris": "ingen"
+  },
+  {
+   "sted": "Amsterdam, Camping Zeeburg",
+   "naetter": "4.1 til 6.1 (2 nætter)",
+   "koretid_fra_forrige": "2 t 06, 164 km (OSRM)",
+   "hvorfor": "Åben hele året ifølge stedets egen side, gratis wifi nævnt på siden, by med liv og cykel eller sporvogn ind til centrum. En hel arbejdsdag 5.1 i camperen eller på café.",
+   "overnatning": "Camping Zeeburg, Zuider IJdijk 20, Amsterdam, tlf. +31 20 694 44 30, https://www.campingzeeburg.nl/onze-prijzen. Mindst 2 nætter ved booking på hjemmesiden (tredjepart).",
+   "pris": "ca. 34 EUR pr. nat for to med strøm om vinteren (tredjepart park4night, prislisten på egen side er billeder) plus turistskat 16 procent i 2027 (egen side). 2 nætter ca. 79 EUR, ca. 590 kr."
+  },
+  {
+   "sted": "Bremen, Reisemobilstellplatz am Kuhhirten",
+   "naetter": "6.1 til 8.1 (2 nætter)",
+   "koretid_fra_forrige": "4 t 03, 353 km (OSRM)",
+   "hvorfor": "Åben hele året med strøm og gratis wifi, på Weser-øen med gåafstand til Schnoor og gamlebyen. Arbejdsdag 7.1.",
+   "overnatning": "Kuhhirtenweg, 28201 Bremen, tlf. +49 173 9850092, https://www.stellplatz-bremen.de. Kan ikke bookes på forhånd, ring dagen før.",
+   "pris": "fra 23 EUR pr. nat, strøm 0,70 EUR pr. kWh, sanitet 2 EUR pr. bil og nat (tredjepart stellplatz.info, udateret). 2 nætter ca. 57 EUR med 5 kWh strøm pr. nat, ca. 426 kr."
+  },
+  {
+   "sted": "Hamborg, Wohnmobilhafen Hamburg, og aflevering hos Roadsurfer",
+   "naetter": "8.1 til 11.1 (3 nætter), aflevering 11.1 kl. 10 til 11",
+   "koretid_fra_forrige": "1 t 25, 121 km (OSRM)",
+   "hvorfor": "Åben hele året med strøm, centralt i Hammerbrook med S-Bahn ind til byen. To arbejdsdage og storby med havn og sauna til sidst. FlixBus kører 8 gange dagligt herfra til København.",
+   "overnatning": "Grüner Deich 8, 20097 Hamburg, tlf. 040 30091890 (tredjepart), ingen reservation. Billigere reserve er Wohnmobilhafen Hamburg Süd, Finkenrieker Hauptdeich 5, åben hele året med strøm og bad ifølge hamburg-tourism.de, ca. 14 til 17 EUR (tredjepart).",
+   "pris": "35 EUR pr. nat med strøm (tredjepart promobil.de). 3 nætter 105 EUR, ca. 785 kr. Wifi ikke bekræftet."
+  }
+ ],
+ "transport": [
+  {
+   "maade": "FlixBus, natbus (anbefalet ud)",
+   "straekning": "København til Antwerpen",
+   "afgang": "3.1.2027 kl. 22.25, seneste af 4 daglige afgange. Rejsetid ned til 13 t 20, så ankomst omkring middag 4.1. Tjek tiden i shoppen.",
+   "pris_for_to_dkk": 892,
+   "url": "https://www.flixbus.dk/bus/koebenhavn-antwerpen",
+   "tjekket": "29.11.2026 kl. 12.10 dansk tid. Fra-pris 446 kr. pr. person på FlixBus' egen ruteside, ikke prisen for datoen. Shoppen forbyder robotter i robots.txt, så tjek selv datoprisen."
+  },
+  {
+   "maade": "Fly, Brussels Airlines SN2258, direkte, kun personlig taske",
+   "straekning": "København til Bruxelles lufthavn, derefter tog til Antwerpen",
+   "afgang": "4.1.2027 kl. 12.15, lander 13.45. Med kabinekuffert 2529 kr. for to. Toget til Antwerpen tager ca. 35 minutter, pris ikke set. Stramt, men når afhentningen kl. 15 til 16.",
+   "pris_for_to_dkk": 1945,
+   "url": "https://kiwi.com/u/dt4ydhm9wy",
+   "tjekket": "29.11.2026 kl. 12.16 dansk tid via Kiwi.com. 3.1 var dyrere (fra 3481 kr. for to)."
+  },
+  {
+   "maade": "FlixBus (anbefalet hjem)",
+   "straekning": "Hamborg til København",
+   "afgang": "11.1.2027 efter aflevering kl. 10 til 11. 8 daglige afgange mellem 00.40 og 23.20, rejsetid ned til 5 t 20.",
+   "pris_for_to_dkk": 392,
+   "url": "https://www.flixbus.dk/bus/hamborg-koebenhavn",
+   "tjekket": "29.11.2026 kl. 12.10 dansk tid. Fra-pris 196 kr. pr. person på FlixBus' egen ruteside, ikke prisen for datoen. Tjek selv datoprisen."
+  },
+  {
+   "maade": "Fly, SAS SK650, direkte, med kabinekuffert",
+   "straekning": "Hamborg til København",
+   "afgang": "11.1.2027 kl. 15.25, lander 16.15. SK1648 kl. 12.30 samme pris.",
+   "pris_for_to_dkk": 1230,
+   "url": "https://kiwi.com/u/8sj3d4cxvv",
+   "tjekket": "29.11.2026 kl. 12.06 dansk tid via Kiwi.com."
+  },
+  {
+   "maade": "Tog, DSB Orange Europa",
+   "straekning": "København til Antwerpen",
+   "afgang": "Lidt over 12 timer med 3 skift på udvalgte forbindelser, hurtigst om morgenen. Når ikke afhentningen kl. 15 til 16 samme dag, så det kræver afrejse 3.1 og en nat i Antwerpen.",
+   "pris_for_to_dkk": 1050,
+   "url": "https://www.dsb.dk/dsb-udland/belgien/antwerpen",
+   "tjekket": "29.11.2026 kl. 12.24 dansk tid. Fra-pris 525 kr. pr. person på DSB's egen side, ikke prisen for datoen. Billetter sælges ca. tre måneder før, så 3.1 bør være til salg. Tjek selv i DSB's rejseplanlægger."
+  },
+  {
+   "maade": "Tog, DSB, direkte (hurtigere alternativ hjem)",
+   "straekning": "Hamborg til København",
+   "afgang": "11.1.2027 efter aflevering. Op til 8 daglige direkte tog, ca. 4 t 35.",
+   "pris_for_to_dkk": 442,
+   "url": "https://www.dsb.dk/dsb-udland/tyskland/hamborg",
+   "tjekket": "29.11.2026 kl. 12.24 dansk tid. Fra-pris 221 kr. pr. person oplyst for København til Hamborg på DSB's egen side. Hjemretningen og prisen for datoen er ikke set. bahn.de spærrer sine prisdata for robotter."
+  },
+  {
+   "maade": "Til varianten Bruxelles til Berlin",
+   "straekning": "København til Bruxelles og Berlin til København",
+   "afgang": "Ud med FlixBus fra 454 kr. pr. person (5 daglige afgange, ned til 14 t 15) eller SN2258 4.1 kl. 12.15 til 1945 kr. for to. Hjem med FlixBus fra 186 kr. pr. person (10 daglige) eller SAS SK1676 11.1 kl. 15.35 til 1146 kr. for to.",
+   "pris_for_to_dkk": null,
+   "url": "https://www.flixbus.dk/bus/koebenhavn-bruxelles",
+   "tjekket": "29.11.2026 kl. 12.05 til 12.10 dansk tid. FlixBus fra-priser på egne rutesider, fly via Kiwi.com (https://kiwi.com/u/wfrtuktpwz for hjemrejsen)."
+  }
+ ],
+ "camper": {
+  "pris": "Fra 129 EUR pr. booking for op til 7 dage og op til 4 personer, ca. 964 kr. eller 482 kr. pr. person. Slutprisen ses først i bookingen.",
+  "vilkaar": "Fra Roadsurfers rally-side og FAQ 29.11.2026 kl. 12.07 dansk tid. Kilometer er transferafstanden plus 25 procent eller 200 km pr. bookingdag, alt efter hvad der er mest, derefter 0,50 EUR pr. km. Brændstof, vejafgifter og andre bilomkostninger betales selv. Afhentning normalt kl. 15 til 16, aflevering kl. 10 til 11. Depositum 1.100 EUR i Europa på debet- eller kreditkort (Visa eller Mastercard) ved afhentning, blokeret i op til 30 dage, og ledsageren må betale. Anden fører gratis. Rabatkoder gælder ikke, afbestilling som almindelig leje. Bilen afleveres fejet og ryddet. Navigation, aircondition, parkeringsvarmer og bord og stole er med, men rally-biler kan have begrænsede komfortfunktioner og små brugsspor. Ledigheden kan robotten ikke se, fordi booking.roadsurfer.com spærrer robotter. Tjek selv bookingsiden.",
+  "url": "https://booking.roadsurfer.com/rally/pick?station=47&end_station=3&pickup_date=2027-01-04&return_date=2027-01-11&currency=EUR&rallyfeed"
+ },
+ "budget": [
+  {
+   "post": "Camper, 129 EUR delt på to",
+   "pr_person_dkk": 482
+  },
+  {
+   "post": "FlixBus København til Antwerpen 3.1, fra-pris",
+   "pr_person_dkk": 446
+  },
+  {
+   "post": "FlixBus Hamborg til København 11.1, fra-pris",
+   "pr_person_dkk": 196
+  },
+  {
+   "post": "Overnatning 7 nætter, Amsterdam 2, Bremen 2, Hamborg 3, delt på to",
+   "pr_person_dkk": 900
+  },
+  {
+   "post": "Diesel ca. 700 km ved 10 liter pr. 100 km og 2,35 EUR pr. liter, delt på to",
+   "pr_person_dkk": 615
+  },
+  {
+   "post": "Broer, færger og vejafgift (ingen på ruten, undgå Liefkenshoektunnelen i Antwerpen)",
+   "pr_person_dkk": 0
+  }
+ ],
+ "i_alt_pr_person_dkk": 2639,
+ "forbehold": [
+  "Ledigheden hos Roadsurfer kan robotten ikke se. Turen stod på rally-siden 29.11 kl. 12.07 dansk tid, men tjek selv bookingsiden, før noget andet bookes.",
+  "Reserve på samme rute er Camper Castle fra Antwerpen til Hamborg 5.1 til 12.1. Variant er Family Finca fra Bruxelles til Berlin 4.1 til 11.1 (https://booking.roadsurfer.com/rally/pick?station=42&end_station=6&pickup_date=2027-01-04&return_date=2027-01-11&currency=EUR&rallyfeed).",
+  "FlixBus-priserne er fra-priser fra rutesiderne. Med fly begge veje (SN2258 ud og SK650 hjem, set via Kiwi) bliver turen ca. 945 kr. dyrere pr. person, i alt ca. 3.584 kr.",
+  "Pladspriserne er fra tredjepart og kan være ændret. Kun åbningen hele året er set på Zeeburgs egen side og hos hamburg-tourism.de. Ring før.",
+  "Diesel er et skøn. Camperens forbrug er ikke oplyst, så 10 liter pr. 100 km er antaget. Prisen er ADAC's tyske gennemsnit 2,181 EUR pr. liter 18.11.2026 plus ca. 17 cent, fordi den tyske energiskattelettelse udløber 31.12.2026. Tank i Tyskland.",
+  "Mad, lokal transport til og fra stationerne og eventuelle ekstra km er ikke med. Ruten bruger ca. 700 af ca. 1.400 inkluderede km.",
+  "Depositum på 1.100 EUR blokeres på et kort med højt nok loft i op til 30 dage.",
+  "Januar kan give frost og sne. Tjek vinterdæk og varmer ved afhentning, og hav ekstra lag tøj med."
+ ]
+}

@@ -1,0 +1,1396 @@
+{
+ "tjekket": "2026-11-29T08:41:18+01:00",
+ "konklusion": "Seks konkrete ruter. Eskilsbys uge 27.12 til 03.01 står ledig til 7.500 SEK. Skanör og Halmstad viser ledige nytårsuger og døgnsatser, men kortophold kræver bekræftelse. Ingen fuldt prissat tur eller usædvanligt stor nytårsrabat dokumenteret.",
+ "forudsaetninger": {
+  "valuta": null,
+  "bil": "Vejafstande og køretider er afrundede planlægningsskøn uden trafik og vinterforsinkelser.",
+  "priser": "Samlet pris er ukendt, hvor en nødvendig udgift er ukendt. Regneeksempler er beregninger fra annoncer eller daterede kalenderpriser. Kun Eskilsby har både pris og ledighed for præcis hele det foreslåede ophold.",
+  "rangering": "Sorteret efter regneeksempel for overnatning og kendte biludgifter, ikke efter en bekræftet totalpris.",
+  "bro": "Normalpris 470 DKK før årsskiftet og 480 DKK efter giver 950 DKK retur. Onlinepris med nyhedsbrev er 420 + 428 = 848 DKK. En ny ØresundGO-aftale oprettet i 2026 giver efter den læste prisliste 370 + 182 + 187 = 739 DKK inklusiv første årsafgift. Løbende aftale, intet oprettet.",
+  "pris_total": null
+ },
+ "muligheder": [
+  {
+   "id": "rt-syd-skanor",
+   "titel": "Skanör med skrivebord, skærm og nytårsskål ved havnen",
+   "land": "SE",
+   "by": "Skanör",
+   "lat": 55.411,
+   "lon": 12.8605,
+   "type": "hytte",
+   "pitch": "Det eneste svenske spor her med udtrykkeligt skrivebord og skærm",
+   "status": "Offentlig takst kontrolleret. Begge konkrete kortophold og alle tillæg kræver bekræftelse",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Skanör via Øresundsbroen og Vellinge",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "1 t 20",
+     "km": 85,
+     "hvorfor": "Arbejde ved skrivebord og køkkenplads"
+    },
+    {
+     "sted": "Malmö",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 40",
+     "km": 35,
+     "hvorfor": "Babel som muligt tilvalg. Retur 35 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "1 t 20",
+     "km": 85,
+     "hvorfor": "20 km lokal kørsel på halvøen er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Privat hus på 40 m² i roligt boligkvarter. Skrivebord med skærm, køkken med to siddepladser og wifi. Internethastighed og to fulde arbejdspladser ikke dokumenteret.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 260,
+    "braendstof_dkk": 263.47,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat."
+   },
+   "hvorfor_billigt": "Ingen særlig rabat dokumenteret. Dateret kalender viser 1.000 SEK pr. døgn over nytår. Regneeksemplet bruger tre nætter med eget køkken. Kortopholdet kræver bekræftelse.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "JP i Skanörs havn angiver nytårsskål 31.12 kl. 11 til 14 på en side, der også viser januar 2027. Pris og pladser ukendt. Til senere liv er Babel i Malmö et dateret tilvalg med ukendt billetpris.",
+    "kilde": "https://jpskanorshamn.se/test/om/",
+    "tjekket": "2026-11-29T08:35:46+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "JP angiver åbent 01.01.2027 kl. 11 til 17. Mad og drikke betales særskilt. Kombinér med strandtur.",
+    "kilde": "https://jpskanorshamn.se/test/om/"
+   },
+   "lockin": {
+    "tekst": "Privat hus på 40 m² i roligt boligkvarter. Skrivebord med skærm, køkken med to siddepladser og wifi. Internethastighed og to fulde arbejdspladser ikke dokumenteret.",
+    "steder": [
+     {
+      "navn": "Attefallshuset i Skanör",
+      "url": "https://www.stugorskane.se/objekt.php?nr=26975",
+      "aabent_29_31_dec": "Eget lejemål, hvis opholdet bekræftes. Ledig på udbyderens kalender i ugerne 21.12 til 11.1, kortophold skal aftales",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Strand og havn i Skanör",
+     "tekst": "Egen tur fra huset. Annoncen beskriver kort cykelafstand til havet.",
+     "pris": "Egen gåtur, parkering ukendt",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugorskane.se/objekt.php?nr=26975"
+    },
+    {
+     "navn": "Babel i Malmö",
+     "tekst": "Dateret klubfest efter midnat, kun forsalg. Pris og billetledighed ikke set.",
+     "pris": "Ikke set",
+     "aabent": "natten til 1.1 kl. 00.15 til 04.00",
+     "url": "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Attefallshuset i Skanör",
+     "url": "https://www.stugorskane.se/objekt.php?nr=26975",
+     "booking_url": "https://www.stugorskane.se/objekt.php?nr=26975",
+     "vaerelse": "Dobbeltseng. Ingen to separate senge dokumenteret",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig på udbyderens kalender i ugerne 21.12 til 11.1, kortophold skal aftales, ring",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 70 466 47 41",
+     "note": "Genkontrolleret 29. nov. kl. 09.13. Ugerne 21.12 til 28.12, 28.12 til 4.1 og 4.1 til 11.1 er alle Ledig i lavsæson. 1.000 SEK pr. døgn eller 5.000 SEK pr. uge. Valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 5.000 SEK, kun 1.000 SEK mere end fire nætter. Rengøring og linned er ikke nævnt i annoncen. Skrivebord med skærm. Wifi uden hastighed. Ring. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "ledig",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "uger_ledige": [
+       "2026-12-21 til 2026-12-28",
+       "2026-12-28 til 2027-01-04",
+       "2027-01-04 til 2027-01-11"
+      ],
+      "ugepris_SEK": 5000,
+      "doegnpris_SEK": 1000,
+      "skiftedag": "valgfri",
+      "note": "Kalenderen viser kun hele uger. Enkeltdage ses ikke"
+     },
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 4,
+      "leje": 4000,
+      "tillaeg": 0,
+      "beloeb": 4000,
+      "valuta": "SEK",
+      "dkk": 2667.2,
+      "grundlag": "4 x 1.000 SEK fra kalenderugen 28.12.2026 til 04.01.2027. Rengøring og linned er ikke prissat. Ikke en slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ],
+     "alternativ_uge": {
+      "naetter": "28.12-04.01",
+      "pris_SEK": 5000,
+      "dkk": 3334.0,
+      "note": "Ugepris fra kalenderen. Rengøring og linned ukendt"
+     }
+    },
+    {
+     "navn": "Attefallshuset i Skanör",
+     "url": "https://www.stugorskane.se/objekt.php?nr=26975",
+     "booking_url": "https://www.stugorskane.se/objekt.php?nr=26975",
+     "vaerelse": "Dobbeltseng. Ingen to separate senge dokumenteret",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig på udbyderens kalender i ugerne 21.12 til 11.1, kortophold skal aftales, ring",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 70 466 47 41",
+     "note": "Genkontrolleret 29. nov. kl. 09.13. Ugerne 21.12 til 28.12, 28.12 til 4.1 og 4.1 til 11.1 er alle Ledig i lavsæson. 1.000 SEK pr. døgn eller 5.000 SEK pr. uge. Valgfri skiftedag. Hele ugen 28.12 til 4.1 koster 5.000 SEK, kun 1.000 SEK mere end fire nætter. Rengøring og linned er ikke nævnt i annoncen. Skrivebord med skærm. Wifi uden hastighed. Ring. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "ledig",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "uger_ledige": [
+       "2026-12-21 til 2026-12-28",
+       "2026-12-28 til 2027-01-04",
+       "2027-01-04 til 2027-01-11"
+      ],
+      "ugepris_SEK": 5000,
+      "doegnpris_SEK": 1000,
+      "skiftedag": "valgfri",
+      "note": "Kalenderen viser kun hele uger. Enkeltdage ses ikke"
+     },
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 3,
+      "leje": 3000,
+      "tillaeg": 0,
+      "beloeb": 3000,
+      "valuta": "SEK",
+      "dkk": 2000.4,
+      "grundlag": "3 x 1.000 SEK fra kalenderugen 28.12.2026 til 04.01.2027. Rengøring og linned er ikke prissat. Ikke en slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ],
+     "alternativ_uge": {
+      "naetter": "28.12-04.01",
+      "pris_SEK": 5000,
+      "dkk": 3334.0,
+      "note": "Ugepris fra kalenderen. Rengøring og linned ukendt"
+     }
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Skanör og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 263.47 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun regneeksempel hvis den annoncerede sats gælder. 3 nætter x 1000 SEK x 0.6668 = 2000.40 DKK for to. Plus brændstof 263.47 DKK og bro 950 DKK, delt på to = 1606.93 DKK pr. person. Ukendt parkering, eventuelle tillæg og nytårsaktivitet kommer oveni. Dette er ikke en datopris.",
+   "regneeksempel_pr_person_dkk": 1606.93,
+   "regneeksempel_sats": 1000,
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Det eneste svenske spor her med udtrykkeligt skrivebord og skærm",
+    "Kort rejse og konkret nytårsliv i lokal havn"
+   ],
+   "ulemper": [
+    "Kun dobbeltseng dokumenteret",
+    "Wifi uden hastighed",
+    "Nytårsaften er middagstid lokalt eller bil til Malmö om natten"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "kilder": [
+    "https://www.stugorskane.se/objekt.php?nr=26975",
+    "https://www.oresundsbron.com/da/priser",
+    "https://jpskanorshamn.se/test/om/",
+    "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18"
+   ],
+   "tjekket": "2026-11-29T09:13:00+01:00",
+   "tidligere_status": "Ledig uge og dateret døgnsats set. Tre nætters ophold kræver bekræftelse",
+   "kontakt": {
+    "telefon": "+46 70 466 47 41",
+    "email": null,
+    "email_note": "Udlejerens e-mail er ikke offentliggjort i den læste annonce",
+    "handling": "ring",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://www.stugorskane.se/objekt.php?nr=26975"
+   }
+  },
+  {
+   "id": "rt-syd-rosdala",
+   "titel": "Rosdala gård med arbejdsro og nytår i Malmö",
+   "land": "SE",
+   "by": "Rydsgård",
+   "lat": 55.47,
+   "lon": 13.59,
+   "type": "hytte",
+   "pitch": "Tydeligt dokumenteret spisebord og eget lejemål",
+   "status": "Kalenderdage er ledige for begge perioder. Kortophold og datopris kræver aftale",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Rosdala gård via Øresundsbroen og E65",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "1 t 30",
+     "km": 105,
+     "hvorfor": "Arbejd ved spisebordet i gæstehuset"
+    },
+    {
+     "sted": "Malmö",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 45",
+     "km": 43,
+     "hvorfor": "Babel som tilvalg. Retur 43 km efter festen"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "1 t 30",
+     "km": 105,
+     "hvorfor": "44 km til Mossbystrand og andre lokale ture er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Eget gæstehus på 50 m² ved marker. Spisebord med fire stole og eget wifi er udtrykkeligt oplyst. Hastighed og stabilitet er ikke dokumenteret.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 340,
+    "braendstof_dkk": 344.54,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat."
+   },
+   "hvorfor_billigt": "Ingen dokumenteret rabat. Lav annonceret dagspris og eget køkken. Tre nætter er mindste foreslåede ophold uden for sommeren og skal aftales.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Babel har et dateret arrangement ind i 2027. Programmet siger natten til 1.1 kl. 00.15 til 04.00, mens oversigten siger start 23.59 den 31.12. Kun forsalg. Billetpris og ledighed ikke set. Det er et tilvalg uden for bilbudgettet.",
+    "kilde": "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18",
+    "tjekket": "2026-11-29T08:36:40+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Mossbystrand som egen tur og roligt arbejde i huset.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/23724"
+   },
+   "lockin": {
+    "tekst": "Eget gæstehus på 50 m² ved marker. Spisebord med fire stole og eget wifi er udtrykkeligt oplyst. Hastighed og stabilitet er ikke dokumenteret.",
+    "steder": [
+     {
+      "navn": "Rosdala gårds gæstehus",
+      "url": "https://www.stugknuten.com/sv/stuga/23724",
+      "aabent_29_31_dec": "Eget lejemål, hvis opholdet bekræftes. Ledig alle dage 26.12 til 10.1 på udbyderens kalender, kortophold skal aftales",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Mossbystrand",
+     "tekst": "Havet ligger omkring 10 km fra gården ifølge annoncen.",
+     "pris": "Ingen særskilt aktivitetspris oplyst",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugknuten.com/sv/stuga/23724"
+    },
+    {
+     "navn": "Ystad",
+     "tekst": "Annonce angiver 17 km til de gamle gader og havet. Alternativ til en ekstra køretur til Malmö.",
+     "pris": "Egen gåtur, parkering ukendt",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugknuten.com/sv/stuga/23724"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Rosdala gårds gæstehus",
+     "url": "https://www.stugknuten.com/sv/stuga/23724",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/23724",
+     "vaerelse": "Dobbeltseng på loft og separat 140 cm sovesofa. Medbring linned",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig alle dage 26.12 til 10.1 på udbyderens kalender, kortophold skal aftales, ring for nytårspris",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 73 150 01 11",
+     "note": "Genkontrolleret 29. nov. kl. 09.13. Alle dage 26.12 til 10.1 står ledige, kun 23. til 25.12 er utilgængelige. Alle fire nytårsvinduer er ledige på kalenderen. Annoncen viser kun 990 til 1.200 SEK pr. døgn og 4.900 til 6.500 SEK pr. uge uden at fordele satserne på datoer. Rengøring 650 SEK eller selv. Linned og håndklæder 100 SEK pr. person pr. uge eller medbring. Gratis parkering. Eget wifi uden hastighed. Kortophold skal aftales, ring for nytårssats. Ingen formular udfyldt.",
+     "telefon_alternativ": "+46 73 322 05 01",
+     "kalender": {
+      "status": "ledig på kalenderdagene",
+      "ankomst": "2026-12-29",
+      "afrejse": "2027-01-02",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "kilde": "https://www.stugknuten.com/sv/stuga/23724",
+      "note": "Kode 5 er Ledigt. Kortophold på mindst tre nætter kan ifølge annoncen drøftes uden for sommeren",
+      "ledige_datoer": [
+       "2026-12-26 til 2027-01-10"
+      ],
+      "utilgaengelige_datoer": [
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25"
+      ]
+     },
+     "offentliggjort_prisberegning": {
+      "fra": {
+       "naetter_antal": 4,
+       "leje": 3960,
+       "tillaeg": 850,
+       "beloeb": 4810,
+       "valuta": "SEK",
+       "dkk": 3207.31,
+       "grundlag": "4 x 990 SEK plus rengøring 650 og linned til to 200. Fra-satsen er ikke bekræftet for nytår",
+       "slutpris_bekraeftet": false
+      },
+      "til": {
+       "naetter_antal": 4,
+       "leje": 4800,
+       "tillaeg": 850,
+       "beloeb": 5650,
+       "valuta": "SEK",
+       "dkk": 3767.42,
+       "grundlag": "4 x 1.200 SEK plus rengøring 650 og linned til to 200. Annoncens prisinterval, ikke et tilbud for datoerne",
+       "slutpris_bekraeftet": false
+      }
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig på kalenderen"
+      }
+     ]
+    },
+    {
+     "navn": "Rosdala gårds gæstehus",
+     "url": "https://www.stugknuten.com/sv/stuga/23724",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/23724",
+     "vaerelse": "Dobbeltseng på loft og separat 140 cm sovesofa. Medbring linned",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig alle dage 26.12 til 10.1 på udbyderens kalender, kortophold skal aftales, ring for nytårspris",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 73 150 01 11",
+     "note": "Genkontrolleret 29. nov. kl. 09.13. Alle dage 26.12 til 10.1 står ledige, kun 23. til 25.12 er utilgængelige. Alle fire nytårsvinduer er ledige på kalenderen. Annoncen viser kun 990 til 1.200 SEK pr. døgn og 4.900 til 6.500 SEK pr. uge uden at fordele satserne på datoer. Rengøring 650 SEK eller selv. Linned og håndklæder 100 SEK pr. person pr. uge eller medbring. Gratis parkering. Eget wifi uden hastighed. Kortophold skal aftales, ring for nytårssats. Ingen formular udfyldt.",
+     "telefon_alternativ": "+46 73 322 05 01",
+     "kalender": {
+      "status": "ledig på kalenderdagene",
+      "ankomst": "2026-12-30",
+      "afrejse": "2027-01-02",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "kilde": "https://www.stugknuten.com/sv/stuga/23724",
+      "note": "Kode 5 er Ledigt. Kortophold på mindst tre nætter kan ifølge annoncen drøftes uden for sommeren",
+      "ledige_datoer": [
+       "2026-12-26 til 2027-01-10"
+      ],
+      "utilgaengelige_datoer": [
+       "2026-12-23",
+       "2026-12-24",
+       "2026-12-25"
+      ]
+     },
+     "offentliggjort_prisberegning": {
+      "fra": {
+       "naetter_antal": 3,
+       "leje": 2970,
+       "tillaeg": 850,
+       "beloeb": 3820,
+       "valuta": "SEK",
+       "dkk": 2547.18,
+       "grundlag": "3 x 990 SEK plus rengøring 650 og linned til to 200. Fra-satsen er ikke bekræftet for nytår",
+       "slutpris_bekraeftet": false
+      },
+      "til": {
+       "naetter_antal": 3,
+       "leje": 3600,
+       "tillaeg": 850,
+       "beloeb": 4450,
+       "valuta": "SEK",
+       "dkk": 2967.26,
+       "grundlag": "3 x 1.200 SEK plus rengøring 650 og linned til to 200. Annoncens prisinterval, ikke et tilbud for datoerne",
+       "slutpris_bekraeftet": false
+      }
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig på kalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig på kalenderen"
+      }
+     ]
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Rydsgård og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 344.54 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun regneeksempel hvis den annoncerede sats gælder. 3 nætter x 990 SEK x 0.6668 = 1980.40 DKK for to. Plus brændstof 344.54 DKK og bro 950 DKK, delt på to = 1637.47 DKK pr. person. Ukendt parkering, eventuelle tillæg og nytårsaktivitet kommer oveni. Dette er ikke en datopris.",
+   "regneeksempel_pr_person_dkk": 1637.47,
+   "regneeksempel_sats": 990,
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Tydeligt dokumenteret spisebord og eget lejemål",
+    "Gratis parkering på gården og kort kørsel fra København"
+   ],
+   "ulemper": [
+    "Wifi har ingen dokumenteret hastighed",
+    "Sovesofa er nødvendig for separate senge",
+    "Den længste arbejdsdag 29.12 ligger hjemme i tre nætters forslaget"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/23724",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.tickster.com/se/da/events/f65l8t4ud9z663d/2026-12-31/nyarsafton-i-malmo-torsdag-31-december-18"
+   ],
+   "tjekket": "2026-11-29T09:13:00+01:00",
+   "tidligere_status": "Delvist dokumenteret. Kræver egen kontrol før valg",
+   "kontakt": {
+    "telefon": "+46 73 150 01 11",
+    "email": null,
+    "email_note": "Udlejerens e-mail er ikke offentliggjort i den læste annonce",
+    "handling": "ring",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://www.stugknuten.com/sv/stuga/23724",
+    "telefon_alternativ": "+46 73 322 05 01"
+   }
+  },
+  {
+   "id": "rt-syd-granarp",
+   "titel": "Granarpssjön med sauna og en aften i Jönköping",
+   "land": "SE",
+   "by": "Jönköping",
+   "lat": 57.65,
+   "lon": 14.14,
+   "type": "hytte",
+   "pitch": "Bedst dokumenterede kombination af hurtig fiber, spisebord, sø og sauna",
+   "status": "Begge ønskede ophold indeholder kalenderdage, der er markeret utilgængelige",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Granarpssjön via Malmö, Helsingborg og E4",
+     "naetter": "29.12-02.01",
+     "koretid_fra_forrige": "4 t 30",
+     "km": 375,
+     "hvorfor": "Fire nætter med arbejde ved spisebordet og sauna ved søen"
+    },
+    {
+     "sted": "Jönköping",
+     "naetter": "Dagstur 31.12",
+     "koretid_fra_forrige": "0 t 20",
+     "km": 15,
+     "hvorfor": "Nytårsmiddag som tilvalg. Retur 15 km samme aften"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "4 t 30",
+     "km": 375,
+     "hvorfor": "Dertil er 30 km til lokale naturture medregnet"
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Egen hytte på 30 m² med spiseplads til fire og oplyst fiber 100/100. Udlejeren beskriver ro ved søen. Ingen ergonomiske kontorstole dokumenteret.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 810,
+    "braendstof_dkk": 820.81,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat."
+   },
+   "hvorfor_billigt": "Det tidligere tilbud på 699 SEK er ikke genfundet. Ingen nytårsrabat dokumenteret",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "NÒR har bekræftet nytårsmenu til indgangen til 2027. Fem retter og otte serveringer koster 1.295 SEK pr. person, ca. 864 DKK ekstra. Tid og ledige borde ikke set. Intet gratis offentligt fyrværkeri bekræftet.",
+    "kilde": "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor",
+    "tjekket": "2026-11-29T08:31:01+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Sauna ved hytten og egen søpromenade. Intet organiseret nytårsbad bekræftet.",
+    "kilde": "https://www.stugknuten.com/sv/stuga/44491"
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 30 m² med spiseplads til fire og oplyst fiber 100/100. Udlejeren beskriver ro ved søen. Ingen ergonomiske kontorstole dokumenteret.",
+    "steder": [
+     {
+      "navn": "Bjælkehytten ved Granarpssjön",
+      "url": "https://www.stugknuten.com/sv/stuga/44491",
+      "aabent_29_31_dec": "Optaget 20.12 til 31.12 på udbyderens kalender. 1. til 3.1 er ledige",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sauna ved søen",
+     "tekst": "Sauna og første portion brænde indgår. Ekstra brænde 50 SEK pr. påfyldning.",
+     "pris": "Inkluderet, ekstra brænde ca. 33 DKK",
+     "aabent": "Efter aftale med udlejer",
+     "url": "https://www.stugknuten.com/sv/stuga/44491"
+    },
+    {
+     "navn": "Taberg og stier ved søen",
+     "tekst": "Annonce beskriver naturreservat og vandrestier. Brug turen som pause fra arbejdet.",
+     "pris": "Ingen særskilt aktivitetspris oplyst",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugknuten.com/sv/stuga/44491"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Bjælkehytten ved Granarpssjön",
+     "url": "https://www.stugknuten.com/sv/stuga/44491",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44491",
+     "vaerelse": "Køjeseng med 120 cm underkøje og 90 cm overkøje. Linned og håndklæder med",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "optaget",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Genkontrolleret 29. nov. kl. 09.13. 20.12 til 31.12 er utilgængelige, 1. til 3.1 ledige, 4. til 6.1 utilgængelige. Intet treognatsvindue med nytårsaften inden for 26.12 til 4.1 er ledigt. Pris 749 SEK pr. døgn og 4.200 SEK pr. uge uden sæsonforskel. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring. Ekstra brænde 50 SEK. Dagene står som Ej tillgängligt, ikke som Bokat. Om de er udlejet andetsteds ses ikke, så spørg via annoncens kontaktlink. Telefon og e-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "utilgængelig for alle nytårsvinduer",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "kilde": "https://www.stugknuten.com/sv/stuga/44491",
+      "utilgaengelige_datoer": [
+       "2026-12-20 til 2026-12-31",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06"
+      ],
+      "ledige_datoer": [
+       "2027-01-01",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-07 og frem"
+      ],
+      "note": "Kode 2 betyder Ej tillgängligt, kode 1 betyder Bokat. Ingen dage frem til 2033 har kode 1. Om de lukkede dage er udlejet andetsteds eller blot lukket ses ikke. Spørg via annoncens kontaktlink"
+     },
+     "tilgaengelig": false,
+     "handling": "tjek selv",
+     "internet_hastighed_mbit": {
+      "download": 100,
+      "upload": 100
+     },
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "optaget",
+       "grund": "29., 30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "optaget",
+       "grund": "30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "optaget",
+       "grund": "29., 30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "optaget",
+       "grund": "31.12 utilgængelig"
+      },
+      {
+       "naetter": "01.01-03.01",
+       "status": "ledig på kalenderen",
+       "grund": "Kun to nætter og uden nytårsaften. 4.1 er utilgængelig, så 01.01-04.01 er usikker"
+      }
+     ]
+    },
+    {
+     "navn": "Bjælkehytten ved Granarpssjön",
+     "url": "https://www.stugknuten.com/sv/stuga/44491",
+     "booking_url": "https://www.stugknuten.com/sv/stuga/44491",
+     "vaerelse": "Køjeseng med 120 cm underkøje og 90 cm overkøje. Linned og håndklæder med",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "optaget",
+     "tjekket": "2026-11-29T09:13:00+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Genkontrolleret 29. nov. kl. 09.13. 20.12 til 31.12 er utilgængelige, 1. til 3.1 ledige, 4. til 6.1 utilgængelige. Intet treognatsvindue med nytårsaften inden for 26.12 til 4.1 er ledigt. Pris 749 SEK pr. døgn og 4.200 SEK pr. uge uden sæsonforskel. Fiber 100/100 Mbit/s. Linned og håndklæder med. Selvstændig slutrengøring. Ekstra brænde 50 SEK. Dagene står som Ej tillgängligt, ikke som Bokat. Om de er udlejet andetsteds ses ikke, så spørg via annoncens kontaktlink. Telefon og e-mail er ikke offentliggjort. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "utilgængelig for alle nytårsvinduer",
+      "tjekket": "2026-11-29T09:13:00+01:00",
+      "kilde": "https://www.stugknuten.com/sv/stuga/44491",
+      "utilgaengelige_datoer": [
+       "2026-12-20 til 2026-12-31",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06"
+      ],
+      "ledige_datoer": [
+       "2027-01-01",
+       "2027-01-02",
+       "2027-01-03",
+       "2027-01-07 og frem"
+      ],
+      "note": "Kode 2 betyder Ej tillgängligt, kode 1 betyder Bokat. Ingen dage frem til 2033 har kode 1. Om de lukkede dage er udlejet andetsteds eller blot lukket ses ikke. Spørg via annoncens kontaktlink"
+     },
+     "tilgaengelig": false,
+     "handling": "tjek selv",
+     "internet_hastighed_mbit": {
+      "download": 100,
+      "upload": 100
+     },
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "optaget",
+       "grund": "29., 30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "optaget",
+       "grund": "30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "optaget",
+       "grund": "29., 30. og 31.12 utilgængelige"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "optaget",
+       "grund": "31.12 utilgængelig"
+      },
+      {
+       "naetter": "01.01-03.01",
+       "status": "ledig på kalenderen",
+       "grund": "Kun to nætter og uden nytårsaften. 4.1 er utilgængelig, så 01.01-04.01 er usikker"
+      }
+     ]
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Jönköping og retur med lokale ture",
+     "afgang": "29.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 820.81 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Ingen samlet pris. Alle nytårsvinduer indeholder utilgængelige dage ved tjek 29. nov. kl. 09.13",
+   "regneeksempel_pr_person_dkk": null,
+   "regneeksempel_sats": 699,
+   "regneeksempel_naetter": 4,
+   "fordele": [
+    "Bedst dokumenterede kombination af hurtig fiber, spisebord, sø og sauna",
+    "Separate sovepladser og linned med"
+   ],
+   "ulemper": [
+    "Optaget 20.12 til 31.12, pris ukendt",
+    "Nytårsmiddagen øger regneeksemplet med ca. 864 DKK pr. person",
+    "Mobilforbindelsen beskrives som svag",
+    "Kalenderen er lukket 20.12 til 31.12. Ingen nytårsvinduer ledige ved tjek 29. nov. kl. 09.13"
+   ],
+   "vurdering": 1,
+   "tjek_selv": true,
+   "kilder": [
+    "https://www.stugknuten.com/sv/stuga/44491",
+    "https://www.oresundsbron.com/da/priser",
+    "https://jonkoping.restaurant-nor.com/event/nyarsmeny-pa-nor"
+   ],
+   "tjekket": "2026-11-29T09:13:00+01:00",
+   "tidligere_status": "Delvist dokumenteret. Kræver egen kontrol før valg",
+   "kontakt": {
+    "telefon": null,
+    "email": null,
+    "email_note": "Udlejerens e-mail er ikke offentliggjort i den læste annonce",
+    "handling": "tjek selv",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://www.stugknuten.com/sv/stuga/44491"
+   }
+  },
+  {
+   "id": "rt-syd-halmstad",
+   "titel": "Østra stranden med fiber og fyrværkeri ved Tylösand",
+   "land": "SE",
+   "by": "Halmstad",
+   "lat": 56.65,
+   "lon": 12.87,
+   "type": "hytte",
+   "pitch": "Fiber og spiseplads er nævnt i selve annoncen",
+   "status": "Offentlig takst kontrolleret. Begge konkrete kortophold og alle tillæg kræver bekræftelse",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Østra stranden via Malmö, Helsingborg og E6",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "2 t 40",
+     "km": 200,
+     "hvorfor": "Tre nætter med arbejde og strandpauser"
+    },
+    {
+     "sted": "Tylösand",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 25",
+     "km": 20,
+     "hvorfor": "Se fyrværkeriet fra stranden. Retur 20 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "2 t 40",
+     "km": 200,
+     "hvorfor": "20 km øvrig lokal kørsel er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Egen hytte på 48 m² i beskrevet roligt område. Lille indendørs spiseplads og fiber er oplyst. Bordmål, hastighed og kontorstole ukendt.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 460,
+    "braendstof_dkk": 466.14,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat."
+   },
+   "hvorfor_billigt": "Ingen dokumenteret rabat. Kalenderens nytårsperiode har 1.200 SEK pr. døgn. Tre nætter giver et regneeksempel tæt ved budgettet, men kortopholdet skal accepteres.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Hotel Tylösands program 2026/2027 bekræfter fyrværkeri ved midnat. Destination Halmstad nævner stranden som udsigtssted. At se fra offentlig strand kræver ikke hotelpakke. Indendørs fest og balkonadgang indgår ikke.",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram",
+    "tjekket": "2026-11-29T08:31:05+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Leif’s Pizzeria har Stora Pizzadagen 01.01 kl. 12 til 21. Pris ikke set. Stranden kan bruges til egen dagslystur.",
+    "kilde": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 48 m² i beskrevet roligt område. Lille indendørs spiseplads og fiber er oplyst. Bordmål, hastighed og kontorstole ukendt.",
+    "steder": [
+     {
+      "navn": "Stuga Østra Stranden, annonce 26329",
+      "url": "https://www.stugnet.se/objekt.asp?id=26329",
+      "aabent_29_31_dec": "Eget lejemål, hvis opholdet bekræftes. Ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), kortophold skal aftales",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Østra stranden",
+     "tekst": "Annonce angiver to minutters gang til havet.",
+     "pris": "Egen gåtur",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugnet.se/objekt.asp?id=26329"
+    },
+    {
+     "navn": "Tylösands fælles havbad",
+     "tekst": "Programmet angiver fælles nytårsbad 31.12 kl. 16. Adgang for gæster uden hotelpakke og pris er ikke bekræftet.",
+     "pris": "Ikke set",
+     "aabent": "31.12 kl. 16, deltagelse kræver afklaring",
+     "url": "https://www.tylosand.se/paket-nojen/nyarsprogram"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Stuga Østra Stranden, annonce 26329",
+     "url": "https://www.stugnet.se/objekt.asp?id=26329",
+     "booking_url": "https://www.stugnet.se/objekt.asp?id=26329",
+     "vaerelse": "Dobbeltseng, to enkeltsenge på loft og sovesofa. Medbring linned, håndklæder og puder",
+     "naetter": "29.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), kortophold skal aftales, ring",
+     "tjekket": "2026-11-29T09:14:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 73 539 39 33",
+     "note": "Genkontrolleret 29. nov. kl. 09.14. Ugerne 20.12 til 27.12, 27.12 til 3.1 og 3.1 til 10.1 står Ledig. 1.200 SEK pr. døgn eller 8.000 SEK pr. uge. Søndag er skiftedag, så kortophold skal aftales. Medbring selv linned, håndklæder og puder. Rengøring er ikke prissat. Fiber uden hastighed. Ring. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "ledig",
+      "tjekket": "2026-11-29T09:14:00+01:00",
+      "uger_ledige": [
+       "2026-12-20 til 2026-12-27",
+       "2026-12-27 til 2027-01-03",
+       "2027-01-03 til 2027-01-10"
+      ],
+      "ugepris_SEK": 8000,
+      "doegnpris_SEK": 1200,
+      "skiftedag": "søndag",
+      "note": "Kalenderen viser kun hele uger. Kortophold midt i ugen skal aftales"
+     },
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 4,
+      "leje": 4800,
+      "tillaeg": 0,
+      "beloeb": 4800,
+      "valuta": "SEK",
+      "dkk": 3200.64,
+      "grundlag": "4 x 1.200 SEK fra ledig kalenderuge 27.12.2026 til 03.01.2027. Ikke en slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ]
+    },
+    {
+     "navn": "Stuga Østra Stranden, annonce 26329",
+     "url": "https://www.stugnet.se/objekt.asp?id=26329",
+     "booking_url": "https://www.stugnet.se/objekt.asp?id=26329",
+     "vaerelse": "Dobbeltseng, to enkeltsenge på loft og sovesofa. Medbring linned, håndklæder og puder",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "SEK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig på kalenderen i ugerne 20.12 til 10.1 (skiftedag søndag), kortophold skal aftales, ring",
+     "tjekket": "2026-11-29T09:14:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+46 73 539 39 33",
+     "note": "Genkontrolleret 29. nov. kl. 09.14. Ugerne 20.12 til 27.12, 27.12 til 3.1 og 3.1 til 10.1 står Ledig. 1.200 SEK pr. døgn eller 8.000 SEK pr. uge. Søndag er skiftedag, så kortophold skal aftales. Medbring selv linned, håndklæder og puder. Rengøring er ikke prissat. Fiber uden hastighed. Ring. Ingen formular udfyldt.",
+     "kalender": {
+      "status": "ledig",
+      "tjekket": "2026-11-29T09:14:00+01:00",
+      "uger_ledige": [
+       "2026-12-20 til 2026-12-27",
+       "2026-12-27 til 2027-01-03",
+       "2027-01-03 til 2027-01-10"
+      ],
+      "ugepris_SEK": 8000,
+      "doegnpris_SEK": 1200,
+      "skiftedag": "søndag",
+      "note": "Kalenderen viser kun hele uger. Kortophold midt i ugen skal aftales"
+     },
+     "offentliggjort_prisberegning": {
+      "naetter_antal": 3,
+      "leje": 3600,
+      "tillaeg": 0,
+      "beloeb": 3600,
+      "valuta": "SEK",
+      "dkk": 2400.48,
+      "grundlag": "3 x 1.200 SEK fra ledig kalenderuge 27.12.2026 til 03.01.2027. Ikke en slutpris",
+      "slutpris_bekraeftet": false
+     },
+     "handling": "ring",
+     "internet_hastighed_mbit": null,
+     "vinduer": [
+      {
+       "naetter": "29.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "30.12-02.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "29.12-01.01",
+       "status": "ledig i ugekalenderen"
+      },
+      {
+       "naetter": "31.12-03.01",
+       "status": "ledig i ugekalenderen"
+      }
+     ]
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Halmstad og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 466.14 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun regneeksempel hvis den annoncerede sats gælder. 3 nætter x 1200 SEK x 0.6668 = 2400.48 DKK for to. Plus brændstof 466.14 DKK og bro 950 DKK, delt på to = 1908.31 DKK pr. person. Ukendt parkering, eventuelle tillæg og nytårsaktivitet kommer oveni. Dette er ikke en datopris.",
+   "regneeksempel_pr_person_dkk": 1908.31,
+   "regneeksempel_sats": 1200,
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Fiber og spiseplads er nævnt i selve annoncen",
+    "Aktuelt fyrværkeriprogram og pizza nytårsdag"
+   ],
+   "ulemper": [
+    "Tre nætter er nødvendige for et regneeksempel tæt ved målet",
+    "Plads til to computere ved bordet er ikke dokumenteret",
+    "Parkering ved udflugter ukendt"
+   ],
+   "vurdering": 6,
+   "tjek_selv": true,
+   "kilder": [
+    "https://www.stugnet.se/objekt.asp?id=26329",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.tylosand.se/paket-nojen/nyarsprogram"
+   ],
+   "tjekket": "2026-11-29T09:14:00+01:00",
+   "tidligere_status": "Ledig uge og dateret døgnsats set. Tre nætters ophold kræver bekræftelse",
+   "kontakt": {
+    "telefon": "+46 73 539 39 33",
+    "email": null,
+    "email_note": "Udlejerens e-mail er ikke offentliggjort i den læste annonce",
+    "handling": "ring",
+    "tjekket": "2026-11-29T08:55:04+01:00",
+    "url": "https://www.stugnet.se/objekt.asp?id=26329"
+   }
+  },
+  {
+   "id": "rt-syd-spetalen",
+   "titel": "Fjordhytte ved Fredrikstad med skrivebord og nytår på taget",
+   "land": "NO",
+   "by": "Spetalen ved Fredrikstad",
+   "lat": 59.18,
+   "lon": 10.84,
+   "type": "hytte",
+   "pitch": "Skrivebord er udtrykkeligt oplyst og omgivelserne er private",
+   "status": "Delvist dokumenteret. Kræver egen kontrol før valg",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Spetalen via Øresundsbroen, E6 og Svinesund",
+     "naetter": "30.12-02.01",
+     "koretid_fra_forrige": "7 t",
+     "km": 570,
+     "hvorfor": "Tre nætter ved fjorden med egen arbejdsplads"
+    },
+    {
+     "sted": "Fredrikstad",
+     "naetter": "Aftentur 31.12",
+     "koretid_fra_forrige": "0 t 30",
+     "km": 30,
+     "hvorfor": "Nytårsmiddag og DJ som tilvalg. Retur 30 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 02.01",
+     "koretid_fra_forrige": "7 t",
+     "km": 570,
+     "hvorfor": "20 km lokal naturkørsel er medregnet"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Egen hytte på 75 m² med skrivebord, skrivebordslampe og wifi. To hytter på grunden udlejes ifølge udbyderen ikke samtidig. Hastighed og vinterstabilitet ukendt.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 1220,
+    "braendstof_dkk": 1236.29,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat. Norske bompenge er ikke set og kommer oveni.",
+    "norske_bompenge_dkk": null
+   },
+   "hvorfor_billigt": "Ingen rabat dokumenteret. Ny annonce fra november 2026 betyder ikke åbningstilbud. Generisk fra-pris 2.054 NOK pr. nat. Dyrere reserve.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Arrangørens Tickster-side bekræfter nytår 31.12.2026 på Quality Hotel Fredrikstad. Start kl. 19, middag fra 19.30, DJ på taget fra ca. 22. Pris 1.050 NOK, ca. 734 DKK pr. person ekstra. Billetledighed ikke set.",
+    "kilde": "https://www.tickster.com/no/nb/events/1x4fj006z7gplu5/2026-12-31/nyttar-pa-taket",
+    "tjekket": "2026-11-29T08:33:43+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Egen gåtur på kyststien mellem Dypeklo og Foten. Intet organiseret nytårsarrangement 01.01 bekræftet.",
+    "kilde": "https://landfolk.com/no/l/ef51b62e"
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 75 m² med skrivebord, skrivebordslampe og wifi. To hytter på grunden udlejes ifølge udbyderen ikke samtidig. Hastighed og vinterstabilitet ukendt.",
+    "steder": [
+     {
+      "navn": "Hytte på plateau ved fjorden",
+      "url": "https://landfolk.com/no/l/ef51b62e",
+      "aabent_29_31_dec": "Eget lejemål, hvis opholdet bekræftes. Ledighed for perioden er ikke set",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Fjordudsigt og kyststi",
+     "tekst": "Udbyderen beskriver kyststi fra parkeringen mod Dypeklo og Foten.",
+     "pris": "Egen gåtur",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://landfolk.com/no/l/ef51b62e"
+    },
+    {
+     "navn": "Gamlebyen i Fredrikstad",
+     "tekst": "Egen gåtur i den gamle by. Helligdagsåbning for museer og caféer er ikke set.",
+     "pris": "Egen gåtur, parkering ukendt",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://landfolk.com/no/l/ef51b62e"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Hytte på plateau ved fjorden",
+     "url": "https://landfolk.com/no/l/ef51b62e",
+     "booking_url": "https://landfolk.com/no/l/ef51b62e?checkin=2026-12-30&checkout=2027-01-02",
+     "vaerelse": "Tre soveværelser og syv pladser. Fordeling på enkeltsenge ikke set",
+     "naetter": "30.12.2026-02.01.2027",
+     "pris_total": null,
+     "valuta": "NOK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ikke set",
+     "tjekket": "2026-11-29T08:30:07+01:00",
+     "kilde": "egen side",
+     "telefon": "+47 21 56 46 13",
+     "note": "Både annoncesiden og et link med 30.12.2026 til 02.01.2027 viste kun den generiske fra-pris og bad om datovalg. Ingen datopris eller ledighed. Gratis privat parkering ved hytten. Norske bompenge er ukendte og mangler i regneeksemplet. Prisen for de konkrete nætter er ikke set. Tjek selv. Ingen formular udfyldt."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Spetalen ved Fredrikstad og retur med lokale ture",
+     "afgang": "30.12.2026-02.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 1236.29 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kun regneeksempel hvis den annoncerede sats gælder. 3 nætter x 2054 NOK x 0.6995 = 4310.32 DKK for to. Plus brændstof 1236.29 DKK og bro 950 DKK, delt på to = 3248.30 DKK pr. person. Ukendt parkering, eventuelle tillæg og nytårsaktivitet kommer oveni. Dette er ikke en datopris.",
+   "regneeksempel_pr_person_dkk": 3248.3,
+   "regneeksempel_sats": 2054,
+   "regneeksempel_naetter": 3,
+   "fordele": [
+    "Skrivebord er udtrykkeligt oplyst og omgivelserne er private",
+    "Fjord, kyststi og konkret nytårsfest inden for kørsel"
+   ],
+   "ulemper": [
+    "Lang køretur og klart over budget",
+    "Norske vejafgifter og byparkering er ikke prissat",
+    "Wifi uden dokumenteret hastighed"
+   ],
+   "vurdering": 4,
+   "tjek_selv": true,
+   "kilder": [
+    "https://landfolk.com/no/l/ef51b62e",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.tickster.com/no/nb/events/1x4fj006z7gplu5/2026-12-31/nyttar-pa-taket"
+   ]
+  },
+  {
+   "id": "rt-syd-eskilsby",
+   "titel": "Västra Ingsjön med egen sauna og Göteborgs fyrværkeri",
+   "land": "SE",
+   "by": "Eskilsby",
+   "lat": 57.58,
+   "lon": 12.27,
+   "type": "hytte",
+   "pitch": "Fiber, spisebord, sauna og sø på samme sted",
+   "status": "Dateret ugepris og kalenderledighed set. Samlet pris mangler parkering",
+   "rute": [
+    {
+     "sted": "København H",
+     "naetter": null,
+     "koretid_fra_forrige": "0",
+     "km": 0,
+     "hvorfor": "Start i egen bil"
+    },
+    {
+     "sted": "Eskilsby via Øresundsbroen og E6",
+     "naetter": "27.12-03.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 340,
+     "hvorfor": "Hel uge fra søndag til søndag passer annoncens skiftedag"
+    },
+    {
+     "sted": "Göteborg",
+     "naetter": "Eftermiddagstur 31.12",
+     "koretid_fra_forrige": "0 t 25",
+     "km": 30,
+     "hvorfor": "Fyrværkeri kl. 17 ved elven. Retur 30 km"
+    },
+    {
+     "sted": "København H",
+     "naetter": "Hjem 03.01",
+     "koretid_fra_forrige": "4 t 15",
+     "km": 340,
+     "hvorfor": "20 km øvrige lokale ture er medregnet"
+    }
+   ],
+   "ro": 9,
+   "ro_tekst": "Egen hytte på 30 m² ved søen med indendørs spiseplads, fiber og varme. Ingen hastighed oplyst. Sauna ligger i hytten.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 760,
+    "braendstof_dkk": 770.15,
+    "broer_faerger_dkk": 950,
+    "parkering_dkk": null,
+    "note": "Bro for bil højst 6 m koster 470 DKK ud og 480 DKK hjem. Lokal kørsel er med. Parkering er ikke fuldt prissat."
+   },
+   "hvorfor_billigt": "Ingen dokumenteret nytårsrabat. Lavsæsonugen er 7.500 SEK mod højsæson 12.500 SEK. Rabatter på to til fire uger er irrelevante. Dyrere reserve.",
+   "normalpris_pr_person_dkk": null,
+   "nytaar": {
+    "tekst": "Göteborgs officielle decemberguide for 2026 angiver fyrværkeri 31.12 kl. 17. Se det fra kajen ved operaen eller Stenpiren og kør tilbage til søen samme aften. Ingen entré for den foreslåede udsigt fra kajen.",
+    "kilde": "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december",
+    "tjekket": "2026-11-29T08:29:51+01:00"
+   },
+   "nytaarsdag": {
+    "tekst": "Egen sauna og tur ved Västra Ingsjön. Ingen organiseret nytårsdukkert bekræftet.",
+    "kilde": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302"
+   },
+   "lockin": {
+    "tekst": "Egen hytte på 30 m² ved søen med indendørs spiseplads, fiber og varme. Ingen hastighed oplyst. Sauna ligger i hytten.",
+    "steder": [
+     {
+      "navn": "Søhytten i Eskilsby, annonce 8302",
+      "url": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302",
+      "aabent_29_31_dec": "Den foreslåede uge står ledig i udlejerens kalender. Arbejdsplads i egen hytte under opholdet",
+      "pris": "Del af lejen, datopris ikke set"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Privat sauna ved Västra Ingsjön",
+     "tekst": "Sauna, varme og linned indgår ifølge annoncen.",
+     "pris": "Inkluderet i annonceret leje",
+     "aabent": "Under et bekræftet ophold",
+     "url": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302"
+    },
+    {
+     "navn": "Skovtur langs søen",
+     "tekst": "Annonce beskriver gåture direkte fra hytten. Kano og SUP anbefales ikke som vinterplan.",
+     "pris": "Egen gåtur",
+     "aabent": "Egen tur i dagslys. Vinteradgang ikke særskilt bekræftet",
+     "url": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Søhytten i Eskilsby, annonce 8302",
+     "url": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302",
+     "booking_url": "https://www.stugnet.se/objekt.asp?ar=2026&id=8302",
+     "vaerelse": "Køjeseng med 140 cm og 90 cm madrasser samt ekstra 90 cm seng. Linned med",
+     "naetter": "27.12.2026-03.01.2027",
+     "pris_total": 7500,
+     "valuta": "SEK",
+     "pris_dkk_for_to": 5001,
+     "ledighed": "ledig ved tjek 29.11 kl. 08.39",
+     "tjekket": "2026-11-29T08:39:40+01:00",
+     "kilde": "egen side",
+     "telefon": null,
+     "note": "Egen annoncekalenders hjælpetekst angiver ledig, ankomst 27.12.2026, afrejse 03.01.2027, lavsæson og 7.500 SEK pr. uge. Det er en dateret kalenderpris, ikke et bindende bookingtilbud. Ingen formular udfyldt. Kortere ophold er ikke prissat."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "Egen bil via Øresundsbroen",
+     "straekning": "København H til Eskilsby og retur med lokale ture",
+     "afgang": "27.12.2026-03.01.2027",
+     "pris_for_to_tur_retur_dkk": null,
+     "url": "https://www.oresundsbron.com/da/priser",
+     "tjekket": "2026-11-29T08:29:16+01:00",
+     "note": "Brændstof 770.15 DKK og bro 950 DKK. Parkering ukendt. Ingen færge nødvendig."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Kalenderpris 7.500 SEK x 0,6668 = 5.001 DKK for to. Plus brændstof 770.15 DKK og bro 950 DKK, delt på to = 3360.57 DKK pr. person før ukendt parkering. Intet bindende bookingtilbud.",
+   "regneeksempel_pr_person_dkk": 3360.57,
+   "regneeksempel_sats": 7500,
+   "regneeksempel_naetter": 7,
+   "fordele": [
+    "Fiber, spisebord, sauna og sø på samme sted",
+    "Syv nætter giver god tid til roligt arbejde",
+    "Kalenderen viser præcis den foreslåede uge som ledig til 7.500 SEK"
+   ],
+   "ulemper": [
+    "Klart dyrere end målet ved en hel uge",
+    "Kortere ophold er ikke udtrykkeligt tilbudt",
+    "Parkering ved hytte og udflugter ukendt"
+   ],
+   "vurdering": 7,
+   "tjek_selv": true,
+   "kilder": [
+    "https://www.stugnet.se/objekt.asp?ar=2026&id=8302",
+    "https://www.oresundsbron.com/da/priser",
+    "https://www.goteborg.com/guider/vad-hander-i-goteborg-i-december"
+   ],
+   "regneeksempel_sats_enhed": "SEK pr. uge"
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Yngsjö, annonce 23835",
+   "grund": "Fiber 100/10 og spiseplads, men den læste prisliste dækker kun uge 19 til 39. Vinteråbning og nytårspris ukendt.",
+   "url": "https://www.stugknuten.com/sv/stuga/23835"
+  },
+  {
+   "navn": "Lilla Fjellsholmen, annonce 23854",
+   "grund": "Fiber og sauna, men mindst fire nætter til 1.800 til 3.500 SEK plus obligatorisk rengøring 1.500 SEK. Ingen billig nytårspris bekræftet.",
+   "url": "https://www.stugknuten.com/sv/stuga/23854"
+  },
+  {
+   "navn": "Sandbäck, annonce 24079",
+   "grund": "Spiseplads og wifi er beskrevet, men saunahytten anbefales som sommerbolig. Nytårsperioden og internetstabilitet er ikke afklaret.",
+   "url": "https://www.stugknuten.com/sv/stuga/24079"
+  },
+  {
+   "navn": "Immeln, annonce 12483",
+   "grund": "600 SEK pr. nat, fiber og sauna er oplyst. Indendørs arbejdsbord og vinteråbning er ikke dokumenteret, og der blev ikke fundet et bekræftet nært nytårsarrangement.",
+   "url": "https://www.stugknuten.com/sv/stuga/12483"
+  },
+  {
+   "navn": "Åhus Stugor",
+   "grund": "Meget stærkt arbejdsspor med skrivebord og oplyst fiber 1000/1000 i Äspet. Generisk lavsæson fra 2.100 SEK pr. nat og ingen datopris. Dyrere end de nærmere spor, derfor ikke endnu en dyr reserve.",
+   "url": "https://ahusstugor.se/guide/distansarbete-i-ahus"
+  },
+  {
+   "navn": "Malmö Lives nytårsgala 31.12",
+   "grund": "Begge forestillinger kl. 14 og 17 stod udsolgt på egen side. Ikke brugt som tilgængelig nytårsoplevelse.",
+   "url": "https://malmolive.se/program/nyarsgala-2026"
+  },
+  {
+   "navn": "Helsingør til Helsingborg som beregnet billig færgerute",
+   "grund": "Egen prisside viser fra 199 DKK enkelt, men ingen pris eller plads for ud- og hjemdatoerne er set. Fra-prisen er derfor ikke brugt i bilbudgetterne.",
+   "url": "https://www.oresundslinjen.dk/priser"
+  },
+  {
+   "navn": "Ystad Sandskog, annonce 139",
+   "grund": "Kalenderen viser ledig 26.12.2026 til 02.01.2027 til 3.200 SEK for ugen, og fiber er beskrevet. Billigt spor, men bord, stole og et konkret nytårsarrangement blev ikke dokumenteret. Derfor ikke en arbejdsanbefaling.",
+   "url": "https://www.stugnet.se/objekt.asp?id=139"
+  }
+ ],
+ "unge_siger": [],
+ "adgang": "Ingen browser, login eller formularindsendelse. Ukendt robotstatus eller adgangsfejl blev respekteret. Kalenderoplysninger er læst fra offentlige sidetekster og hjælpetekster i HTML."
+}

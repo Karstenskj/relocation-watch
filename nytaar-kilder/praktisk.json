@@ -1,0 +1,318 @@
+{
+ "tjekket": "2026-11-29T12:41:00+01:00",
+ "regler": [
+  {
+   "emne": "Vinterdæk",
+   "land": "Sverige",
+   "tekst": "Fra 1. december til 31. marts skal personbiler have vinterdæk eller tilsvarende udstyr, når der er vinterføre. Vinterføre er sne, is, sjap eller rim på en del af vejen, og politiet vurderer det på stedet. Mindst 3 mm mønster. Pigdæk er tilladt 1. oktober til 15. april og må ikke blandes med dæk uden pigge.",
+   "kilde": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/dack/vinterdack/",
+   "tjekket": "2026-11-29T12:29:00+01:00"
+  },
+  {
+   "emne": "Vinterdæk",
+   "land": "Danmark og Sverige",
+   "tekst": "Øresundsbron skriver, at de svenske regler også gælder biler fra andre lande, der kører i Sverige. I Danmark er der ingen lov om vinterdæk, men dæk skal altid have mindst 1,6 mm mønster, og forkert dæktype kan give bøde, fx uden vinterdæk på sne eller isslag. Pigdæk er tilladt i Danmark fra 1. november til 15. april.",
+   "kilde": "https://www.oresundsbron.com/da/inden-du-rejser/vinterdaek-sverige",
+   "tjekket": "2026-11-29T12:32:00+01:00"
+  },
+  {
+   "emne": "Vinterdæk",
+   "land": "Tyskland",
+   "tekst": "Kravet følger føret, ikke datoen. Ved glatis, sne, sjap, isglat eller rimglat må en bil kun køre, hvis alle hjul har vinterdæk. Reglen står i StVO § 2 stk. 3a og gælder enhver fører af motorkøretøj i Tyskland.",
+   "kilde": "https://www.gesetze-im-internet.de/stvo_2013/__2.html",
+   "tjekket": "2026-11-29T12:30:00+01:00"
+  },
+  {
+   "emne": "Vinterdæk, mærkning",
+   "land": "Tyskland",
+   "tekst": "Som vinterdæk tæller kun dæk med Alpine-symbolet, et bjerg med et snefnug (StVZO § 36 stk. 4). Dæk, der kun er mærket M+S, har ikke symbolet og tæller derfor ikke.",
+   "kilde": "https://www.gesetze-im-internet.de/stvzo_2012/__36.html",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Vinterdæk",
+   "land": "Norge",
+   "tekst": "Føreren skal sørge for godt nok vejgreb og skal bruge vinterdæk, pigdæk eller kæder, når føret kræver det. Fra 1. november til første søndag efter 2. påskedag skal dækkene have mindst 3 mm mønster. Pigdæk er tilladt i samme periode og skal sidde på alle hjul. Sommerdæk må ikke bruges på vinterføre.",
+   "kilde": "https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/dekk-og-kjetting/",
+   "tjekket": "2026-11-29T12:27:00+01:00"
+  },
+  {
+   "emne": "Trængselsskat i Göteborg",
+   "land": "Sverige",
+   "tekst": "Skatten gælder også udenlandske biler. En passage koster 9 til 22 SEK på hverdage fra kl. 6 til 18.29, højst 60 SEK pr. dag. Ingen skat i weekender, på helligdage, dagen før en helligdag og i juli. 31.12.2026 er fri, og 1.1 er helligdag. Hverdagene 28., 29. og 30.12 koster. Listen over fridage i 2027 er ikke lagt ud endnu.",
+   "kilde": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/trangselskatt/trangselskatt-i-goteborg/",
+   "tjekket": "2026-11-29T12:38:00+01:00"
+  },
+  {
+   "emne": "Trængselsskat i Stockholm",
+   "land": "Sverige",
+   "tekst": "December og januar er lavsæson. En passage koster 11 til 35 SEK på hverdage fra kl. 6 til 18.29, højst 105 SEK pr. dag. 31.12.2026 er fri ligesom 24. og 25.12. Essingeleden har lidt andre beløb.",
+   "kilde": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/hours-and-amounts-in-stockholm/",
+   "tjekket": "2026-11-29T12:30:00+01:00"
+  },
+  {
+   "emne": "Trængselsskat, betaling for danske biler",
+   "land": "Sverige",
+   "tekst": "Kameraer fotograferer nummerpladen. For udenlandske biler finder EPASS24 ejeren, sender fakturaen og tager imod betalingen på Transportstyrelsens vegne, så man betaler bagefter via epass24.com. Transportstyrelsen sender aldrig betalingskrav på sms eller mail, så klik ikke på den slags beskeder.",
+   "kilde": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/",
+   "tjekket": "2026-11-29T12:29:00+01:00"
+  },
+  {
+   "emne": "Miljøzoner",
+   "land": "Tyskland",
+   "tekst": "Der er 35 miljøzoner (Umweltzonen) i Tyskland. Kørsel i en zone uden plakette eller undtagelse koster 100 euro i bøde. En plakette gælder i alle tyske zoner. Siden er opdateret 1.10.2026 og linker til listen over zoner.",
+   "kilde": "https://www.umweltbundesamt.de/umweltzonen-in-deutschland",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Miljømærke i Berlin",
+   "land": "Tyskland",
+   "tekst": "Også besøgende fra udlandet skal have en Umweltplakette for at køre ind i Berlins miljøzone. Den kan bestilles online hos Berlins registreringsmyndighed med en scanning af registreringsattesten. Farven afgøres af euronormen i papirerne eller af datoen for første registrering. Bestil i god tid før turen.",
+   "kilde": "https://www.berlin.de/sen/uvk/umwelt/luft/luftreinhaltung/umweltzone/fahrzeuge-aus-dem-ausland/",
+   "tjekket": "2026-11-29T12:38:00+01:00"
+  },
+  {
+   "emne": "Miljømærke i Hamborg",
+   "land": "Tyskland",
+   "tekst": "Hamborg har ingen miljøzone lige nu, så der kræves ingen plakette. Siden er opdateret 28.11.2026.",
+   "kilde": "https://www.hamburg.de/service/info/11433309/n0/",
+   "tjekket": "2026-11-29T12:32:00+01:00"
+  },
+  {
+   "emne": "Miljøzoner",
+   "land": "Danmark",
+   "tekst": "Bøden er 1.500 kr. for personbiler.",
+   "kilde": "https://miljoezoner.dk/",
+   "tjekket": "2026-11-29T12:37:00+01:00"
+  },
+  {
+   "emne": "Bompenge",
+   "land": "Norge",
+   "tekst": "De fleste betalingsstationer er automatiske. Biler uden AutoPASS-brik bliver fotograferet, og ejeren får fakturaen med posten uden ekstra gebyr. Private kan ikke bruge en dansk BroBizz i Norge. Bilen kan registreres til Visitors' Payment før turen. Ellers kommer fakturaen med posten, og det kan tage flere måneder.",
+   "kilde": "https://www.norway.no/no/denmark/tjenester-info/besoke/bompenger/",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Rabat på Øresundsbron",
+   "land": "Danmark og Sverige",
+   "tekst": "Personbil op til 6 m koster 470 kr. i betalingsanlægget og 420 kr. som onlinebillet (480 og 428 kr. fra 1.1.2027). Onlineprisen er med 10 % rabat, som gælder, når man tilmelder sig nyhedsbrevet. ØresundGO, som BroPas nu hedder, koster 370 kr. om året (380 kr. fra 2027) plus 182 kr. pr. tur (187 kr. fra 2027). Ud 29.12 og hjem 2.1 koster 739 kr. med ØresundGO, 848 kr. med onlinebilletter og 950 kr. i betalingsanlægget.",
+   "kilde": "https://www.oresundsbron.com/da/priser",
+   "tjekket": "2026-11-29T12:30:00+01:00"
+  },
+  {
+   "emne": "Rabat på Storebælt",
+   "land": "Danmark",
+   "tekst": "Personbil 3 til 6 m koster 235 kr. med kort eller kontant og 205 kr. med Bizz eller nummerpladeaftale. Aften-, weekend- og helligdagsrabatten kræver Storebælt Privataftale og gælder kun ud og hjem samme aften, samme weekend (fredag kl. 12 til søndag kl. 24) eller samme helligdag. Den passer derfor ikke til en tur over flere dage.",
+   "kilde": "https://storebaelt.dk/priser-rabatter/privat/",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Færge Helsingør til Helsingborg",
+   "land": "Danmark og Sverige",
+   "tekst": "Øresundslinjen tager pris for bilen med alle passagerer. Lavpris fra 199 kr. enkelt, Standard 460 kr. (kan refunderes) og 1-dagsbillet 595 kr. i lavsæson, som december 2026 hører til. Returbillet og 1-dagsbillet bookes på hjemmesiden. Turkort med 3 til 9 klip koster 359 kr. pr. tur, og AutoBizz Smart med årsgebyr 289 kr. giver enkeltpris fra 225 kr.",
+   "kilde": "https://www.oresundslinjen.dk/priser",
+   "tjekket": "2026-11-29T12:33:00+01:00"
+  },
+  {
+   "emne": "Færge Rødby til Puttgarden",
+   "land": "Danmark og Tyskland",
+   "tekst": "Scandlines Low Price fra 359 kr. enkelt kan kun bookes online og findes på få afgange i begrænset antal. Standard fra 459 kr. online mod fra 829 kr. i havnen. 1-dagsbillet tur og retur fra 199 kr. (fra 299 kr. i havnen). Book altid online.",
+   "kilde": "https://www.scandlines.dk/",
+   "tjekket": "2026-11-29T12:37:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri nytårsaften",
+   "land": "Danmark",
+   "tekst": "Privatpersoner må kun affyre fyrværkeri 31. december og 1. januar. Hold mindst 100 m til bygninger med let antændeligt tag (200 m i vindretningen), og for raketter 200 m (400 m i vindretningen). Kommunen kan forbyde fyrværkeri i et område.",
+   "kilde": "https://www.borger.dk/kultur-og-fritid/fyrvaerkeri",
+   "tjekket": "2026-11-29T12:30:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri nytårsaften",
+   "land": "Sverige",
+   "tekst": "Kanonslag (smällare) må kun bruges med særlig uddannelse og tilladelse. Tilladelse fra politiet kan være nødvendig, fx hvor mange mennesker færdes eller tæt på huse, og mange kommuner har egne regler for hvornår og hvor.",
+   "kilde": "https://polisen.se/tjanster-tillstand/tillstand-ansok/fyrverkerier/",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri i Malmö",
+   "land": "Sverige",
+   "tekst": "Uden tilladelse fra politiet må raketter kun skydes af på offentlig plads nytårsaften fra kl. 22 til kl. 2 natten til nytårsdag. Aldrig på kirkegårde, nærmere end 200 m fra Skånes universitetssjukhus eller indendørs.",
+   "kilde": "https://malmo.se/fyrverkeri",
+   "tjekket": "2026-11-29T12:32:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri nytårsaften",
+   "land": "Norge",
+   "tekst": "Fyrværkeri sælges kun over disk fra 27. til 31. december. Raketter med pind og kinesere er forbudt for privatpersoner. Det er ulovligt at bestille eller tage fyrværkeri med fra udlandet, også fra Danmark.",
+   "kilde": "https://www.dsb.no/sikkerhverdag/fyrverkeri-og-eksplosiver/for-du-kjoper-fyrverkeri/",
+   "tjekket": "2026-11-29T12:35:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri i Oslo",
+   "land": "Norge",
+   "tekst": "Godkendt fyrværkeri må kun skydes op uden for Ring 2 nytårsaften fra kl. 18 til kl. 2. Inden for Ring 2 og i træhusområderne på Vålerenga og Kampen er alt fyrværkeri forbudt.",
+   "kilde": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/fyrverkeri/",
+   "tjekket": "2026-11-29T12:31:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri nytårsaften",
+   "land": "Tyskland",
+   "tekst": "Forbudt tæt ved kirker, hospitaler, børne- og ældrehjem og særligt brandfarlige bygninger. Tjek også byens egne regler før nytårsaften.",
+   "kilde": "https://www.gesetze-im-internet.de/sprengv_1/__23.html",
+   "tjekket": "2026-11-29T12:30:00+01:00"
+  },
+  {
+   "emne": "Fyrværkeri, salg",
+   "land": "Tyskland",
+   "tekst": "Nytårsfyrværkeri (kategori 2) må kun sælges til forbrugere 29. til 31. december, i 2026 altså tirsdag til torsdag. Falder en af dagene på en søndag, starter salget 28. december.",
+   "kilde": "https://www.gesetze-im-internet.de/sprengv_1/__22.html",
+   "tjekket": "2026-11-29T12:34:00+01:00"
+  },
+  {
+   "emne": "Uheld i udlandet",
+   "land": "EU og EØS",
+   "tekst": "Bliv på stedet og kontakt politi eller redning ved behov. Skriv modpartens navn, adresse, telefon, forsikringsselskab, policenummer og nummerplade ned og vidners kontaktoplysninger. Udfyld gerne den fælles europæiske skadeanmeldelse, men skriv kun under, hvis du forstår den, og påtag dig ikke skylden. Tag billeder og få en politirapport, hvis det kan lade sig gøre. Anmeld altid uheldet til dit eget forsikringsselskab. Hjemme kan kravet sendes til modpartens forsikringsselskabs repræsentant i Danmark, og det nationale kontor for grønne kort kan oplyse, hvem det er.",
+   "kilde": "https://europa.eu/youreurope/citizens/vehicles/insurance/accident/index_da.htm",
+   "tjekket": "2026-11-29T12:32:00+01:00"
+  },
+  {
+   "emne": "Alarmnummer",
+   "land": "Danmark, Sverige og Tyskland",
+   "tekst": "112 er gratis og virker overalt i EU fra fastnet og mobil.",
+   "kilde": "https://digital-strategy.ec.europa.eu/en/policies/112",
+   "tjekket": "2026-11-29T12:37:00+01:00"
+  },
+  {
+   "emne": "Alarmnummer",
+   "land": "Norge",
+   "tekst": "I Norge er 112 politiet, 113 ambulance og akut lægehjælp og 110 brand.",
+   "kilde": "https://www.baerum.kommune.no/dognapne-vakttjenester/",
+   "tjekket": "2026-11-29T12:40:00+01:00"
+  }
+ ],
+ "pakkeliste": [
+  "Forlængerledning på 10 m og en stikdåse med flere udtag",
+  "Mobilt bredbånd som reserve, enten en 4G/5G-router eller hotspot på telefonen",
+  "Tjek at dit abonnement dækker data i Sverige, Norge og Tyskland",
+  "Opladere til computer og telefon, ladekabel til bilen og en powerbank",
+  "Mus, høretelefoner og en computerstander, så bordet kan bruges en hel dag",
+  "Sengelinned og håndklæder, hvis de ikke er med i prisen",
+  "Isskraber, snebørste og sprinklervæske, der tåler frost",
+  "Startkabler, pandelampe og et tæppe i bilen",
+  "Advarselstrekant og refleksvest",
+  "Vinterdæk monteret og tjekket for mønsterdybde før afgang",
+  "Kørekort, registreringsattest, pas og det blå EU-sygesikringskort",
+  "Den europæiske skadeanmeldelse printet og lagt i handskerummet",
+  "Umweltplakette i forruden, hvis I kører ind i Berlin eller en anden tysk miljøzone",
+  "Varmt tøj i lag, uldundertøj, hue, vanter og vinterstøvler",
+  "Badetøj, badesko og ekstra håndklæde til sauna og vinterbad",
+  "Mad og kaffe til første aften, termokande og madkasse",
+  "Ørepropper, hvis der er fyrværkeri eller tynde vægge",
+  "Lille førstehjælpssæt og de piller, I plejer at bruge",
+  "Brætspil eller kortspil til de mørke aftener"
+ ],
+ "dagslys": [
+  {
+   "sted": "København",
+   "dato": "2026-12-31",
+   "solop": "08.39",
+   "solned": "15.46"
+  },
+  {
+   "sted": "Malmö",
+   "dato": "2026-12-31",
+   "solop": "08.36",
+   "solned": "15.45"
+  },
+  {
+   "sted": "Göteborg",
+   "dato": "2026-12-31",
+   "solop": "08.55",
+   "solned": "15.34"
+  },
+  {
+   "sted": "Oslo",
+   "dato": "2026-12-31",
+   "solop": "09.19",
+   "solned": "15.21"
+  },
+  {
+   "sted": "Aalborg",
+   "dato": "2026-12-31",
+   "solop": "08.59",
+   "solned": "15.47"
+  },
+  {
+   "sted": "Hamborg",
+   "dato": "2026-12-31",
+   "solop": "08.36",
+   "solned": "16.09"
+  }
+ ],
+ "dagslys_kilde": "Meteorologisk institutt (Norge), Sunrise API 3.0, api.met.no/weatherapi/sunrise/3.0/sun med lat, lon, date=2026-12-31 og offset=+01.00. Tiderne er lokal vintertid (UTC+1) i alle seks byer.",
+ "mad": {
+  "tekst": "Overslag for almindelig hjemmelavet mad i fire dage for to, altså otte persondage. Grundtallet er Konsumentverkets beregning for 2027, hvor maten for en voksen koster ca. 2.760 SEK om måneden, når al mad laves hjemme. Danmark og Tyskland er regnet ud fra Eurostats prisniveau for fødevarer i 2024 (EU = 100, Danmark 120,2, Sverige 106,4, Tyskland 102,7, Norge 131,2). Det svenske tal er sat 5,5 % ned, fordi regeringen oplyser, at fødevarepriserne faldt så meget, efter momsen på mad blev halveret i 2026. Tallene er et overslag, ikke en kassebon. Nytårsmiddag, snacks, alkohol og kaffe ude kommer oveni. Sverige og Tyskland er billigere end Danmark, så det kan betale sig at handle stort ind efter grænsen. Tjek butikkernes åbningstider omkring jul og nytår, og køb ind dagen før helligdagene.",
+  "overslag": [
+   {
+    "land": "Sverige",
+    "for_to_fire_dage": "ca. 730 SEK",
+    "dkk": 480.0,
+    "regnestykke": "2.760 SEK x 12 / 365 x 8 persondage = 726 SEK = 484 kr."
+   },
+   {
+    "land": "Danmark",
+    "for_to_fire_dage": "ca. 580 kr.",
+    "dkk": 580.0,
+    "regnestykke": "484 kr. x 120,2 / (106,4 x 0,945) = 579 kr."
+   },
+   {
+    "land": "Tyskland",
+    "for_to_fire_dage": "ca. 66 EUR",
+    "dkk": 490.0,
+    "regnestykke": "484 kr. x 102,7 / (106,4 x 0,945) = 494 kr. = 66 EUR"
+   },
+   {
+    "land": "Norge (ekstra)",
+    "for_to_fire_dage": "ca. 900 NOK",
+    "dkk": 630.0,
+    "regnestykke": "484 kr. x 131,2 / (106,4 x 0,945) = 632 kr. = 903 NOK"
+   }
+  ],
+  "kilder": [
+   "https://www.konsumentverket.se/ekonomi/vad-kostar-maten-varje-manad/",
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&na_item=PLI_EU27_2020&ppp_cat=A0101&geo=DK&geo=SE&geo=DE&geo=NO",
+   "https://regeringen.se/pressmeddelanden/2026/09/livsmedelspriserna-sjonk-med-55-procent-efter-halveringen-av-matmomsen/"
+  ],
+  "valuta": null,
+  "tjekket": "2026-11-29T12:39:00+01:00",
+  "pris_total": null
+ },
+ "beskeder": [
+  {
+   "sprog": "dansk",
+   "emne": "Forespørgsel om leje over nytår (3 eller 4 nætter)",
+   "tekst": "Hej\n\nVi er to voksne, der gerne vil leje jeres hus over nytår. Vi kommer i egen bil og vil gerne bo 3 eller 4 nætter, fx fra 29.12 til 2.1 eller fra 30.12 til 2.1. Hvis de datoer er optaget, hører vi gerne om andre ledige nætter mellem 26.12 og 4.1.\n\nVi har et par spørgsmål.\n1. Er huset ledigt, og udlejer I kortere end en uge?\n2. Hvad bliver den samlede pris med slutrengøring, sengelinned og håndklæder?\n3. Er der et bord, hvor to personer kan sidde og arbejde ved computer?\n4. Er der stabilt internet, og ved I cirka, hvor hurtigt det er (fx fiber eller antal Mbit/s)?\n\nVi er stille gæster og passer godt på huset. På forhånd tak for svaret.\n\nVenlig hilsen\n[navn]"
+  },
+  {
+   "sprog": "svensk",
+   "emne": "Förfrågan om att hyra över nyår (3 eller 4 nätter)",
+   "tekst": "Hej!\n\nVi är två vuxna som gärna vill hyra er stuga över nyår. Vi kommer med egen bil och vill stanna 3 eller 4 nätter, till exempel 29/12 till 2/1 eller 30/12 till 2/1. Om de datumen är upptagna hör vi gärna om andra lediga nätter mellan 26/12 och 4/1.\n\nVi undrar över några saker.\n1. Är stugan ledig, och hyr ni ut kortare än en vecka?\n2. Vad blir totalpriset inklusive slutstädning, sänglinne och handdukar?\n3. Finns det ett bord där två personer kan sitta och arbeta vid dator?\n4. Finns det stabilt internet, och vet ni ungefär hur snabbt det är (till exempel fiber eller antal Mbit/s)?\n\nVi är lugna gäster och är rädda om stugan. Tack på förhand för svaret!\n\nVänliga hälsningar\n[navn]"
+  },
+  {
+   "sprog": "norsk",
+   "emne": "Forespørsel om leie over nyttår (3 eller 4 netter)",
+   "tekst": "Hei!\n\nVi er to voksne som gjerne vil leie hytta deres over nyttår. Vi kommer med egen bil og ønsker å bo 3 eller 4 netter, for eksempel fra 29.12. til 2.1. eller fra 30.12. til 2.1. Hvis de datoene er opptatt, hører vi gjerne om andre ledige netter mellom 26.12. og 4.1.\n\nVi lurer på noen ting.\n1. Er hytta ledig, og leier dere ut for kortere enn en uke?\n2. Hva blir totalprisen med sluttrengjøring, sengetøy og håndklær?\n3. Finnes det et bord der to personer kan sitte og jobbe på PC?\n4. Er det stabilt internett, og vet dere omtrent hvor raskt det er (for eksempel fiber eller antall Mbit/s)?\n\nVi er rolige gjester og tar godt vare på hytta. Takk på forhånd for svar!\n\nVennlig hilsen\n[navn]"
+  },
+  {
+   "sprog": "tysk",
+   "emne": "Anfrage für Silvester (3 oder 4 Nächte)",
+   "tekst": "Hallo,\n\nwir sind zwei Erwachsene und würden gern Ihre Unterkunft über Silvester mieten. Wir reisen mit dem eigenen Auto an und möchten 3 oder 4 Nächte bleiben, zum Beispiel vom 29.12. bis zum 2.1. oder vom 30.12. bis zum 2.1. Falls diese Tage schon belegt sind, freuen wir uns über ein Angebot für andere freie Nächte zwischen dem 26.12. und dem 4.1.\n\nWir hätten ein paar Fragen.\n1. Ist die Unterkunft frei, und vermieten Sie auch für weniger als eine Woche?\n2. Wie hoch ist der Gesamtpreis inklusive Endreinigung, Bettwäsche, Handtüchern und gegebenenfalls Kurtaxe?\n3. Gibt es einen Tisch, an dem zwei Personen am Laptop arbeiten können?\n4. Gibt es stabiles Internet, und wissen Sie ungefähr, wie schnell es ist (zum Beispiel Glasfaser oder Mbit/s)?\n\nWir sind ruhige Gäste und gehen sorgsam mit der Unterkunft um. Vielen Dank im Voraus für Ihre Antwort!\n\nViele Grüße\n[navn]"
+  },
+  {
+   "sprog": "engelsk",
+   "emne": "Enquiry about a stay over New Year (3 or 4 nights)",
+   "tekst": "Hello,\n\nWe are two adults and would like to rent your place over New Year. We are coming by car and would like to stay 3 or 4 nights, for example from 29 December to 2 January or from 30 December to 2 January. If those dates are taken, we would be glad to hear about other free nights between 26 December and 4 January.\n\nWe have a few questions.\n1. Is it available, and do you rent for less than a week?\n2. What is the total price including final cleaning, bed linen and towels?\n3. Is there a table where two people can sit and work on laptops?\n4. Is the internet stable, and do you know roughly how fast it is (for example fibre or Mbit/s)?\n\nWe are quiet guests and will take good care of the place. Thank you in advance for your reply!\n\nKind regards,\n[navn]"
+  }
+ ]
+}

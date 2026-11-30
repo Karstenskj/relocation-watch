@@ -1,0 +1,989 @@
+{
+ "tjekket": "2026-11-29T12:24:00+01:00",
+ "muligheder": [
+  {
+   "id": "rt3-gudhjem-koebmandsgaard",
+   "titel": "Gudhjem med to værelser og gratis sauna",
+   "land": "DK",
+   "by": "Gudhjem, Bornholm",
+   "lat": 55.20956,
+   "lon": 14.972037,
+   "type": "hytte",
+   "pitch": "Lejlighed i den gamle købmandsgård midt i Gudhjem med to soveværelser, wifi og gratis svømmehal og sauna, ledig på alle grunddatoer.",
+   "nytaar": {
+    "tekst": "Griffen Spahotel i Rønne holder nytårsaften 31.12.2026 med middag og vinmenu, DJ, dans og fyrværkeri. Prisen er 2.995 kr. pr. person inkl. overnatning i dobbeltværelse med havudsigt, så det er kun til en dyr aften. Et billigere offentligt nytårsarrangement på Bornholm er ikke fundet for 2026. Rønne ligger 28 minutter fra Gudhjem.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-years-stay-on-bornholm-gdk1162209"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 46 m² med to soveværelser, dobbeltseng og køjeseng, så hver har sit rum. Udlejer skriver gratis trådløs internetforbindelse uden hastighed. Spisebord er ikke nævnt, kun køkken og et sofabord på hjul.",
+    "steder": [
+     {
+      "navn": "Lejligheden",
+      "url": "https://www.sologstrand.dk/hus/95-5030",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Gudhjem Svømmehal og sauna",
+     "tekst": "Gratis adgang i åbningstiden året rundt følger med lejligheden ifølge udlejer. Åbningstider i juledagene er ikke fundet, ring +45 56 48 67 69.",
+     "pris": "gratis for lejere",
+     "aabent": "ikke set for 29.12 til 2.1",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/gudhjem-indoor-swimming-pool-gdk614642"
+    },
+    {
+     "navn": "Klippekysten ved Gudhjem",
+     "tekst": "Gåtur langs klipperne direkte fra byen. Havet ligger 500 m fra lejligheden ifølge udlejer.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/95-5030"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 95-5030, Gudhjem Købmandsgård lejl. 23",
+     "url": "https://www.sologstrand.dk/hus/95-5030",
+     "booking_url": "https://www.sologstrand.dk/hus/95-5030",
+     "vaerelse": "2 soveværelser, dobbeltseng og køjeseng, 46 m², 4 pers.",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-2.1, 30.12-2.1, 29.12-3.1, 30.12-3.1, 28.12-2.1 og 31.12-2.1",
+     "tjekket": "2026-11-29T12:16:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 96 96 55 50",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 1.999 kr. for ugen 29.11 til 6.12 efter 282 kr. rabat, inkl. slutrengøring, el og vand. Linned 128 kr. pr. person."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil og færge",
+     "straekning": "København, Øresundsbroen, Ystad, færge til Rønne, Gudhjem",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 1336,
+     "url": "https://www.bornholmslinjen.dk/priser",
+     "tjekket": "2026-11-29T12:20:00+01:00",
+     "note": "Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag. Fra-pris for en hel uge i lavsæson 1.999 kr. inkl. rengøring, el og vand (nytårsprisen ikke set) + linned 256 kr. + bil 1.336 kr. (brændstof 298, Øresundsbro 840, færge Lavpris 198) = 3.591 kr. / 2 = 1.796 kr. pr. person",
+   "fordele": [
+    "Hver sit soveværelse",
+    "Rengøring, el og vand er med i lejen",
+    "Gratis svømmehal og sauna",
+    "Ledig på begge grundforslag"
+   ],
+   "ulemper": [
+    "Nytårsprisen og færgeprisen på datoerne er ikke set",
+    "Med Standardbillet på færgen bliver det 800 kr. mere pr. person",
+    "Internethastighed ikke oplyst",
+    "Eneste bekræftede nytårsfest er dyr"
+   ],
+   "vurdering": 7,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Ystad, færge til Rønne",
+     "naetter": null,
+     "koretid_fra_forrige": "1 t 17",
+     "km": 91,
+     "hvorfor": "Øresundsbroen og Bornholmslinjen"
+    },
+    {
+     "sted": "Gudhjem",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "28 min fra Rønne",
+     "km": 26,
+     "hvorfor": "Arbejdsbase med sauna og klippekyst"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Egen lejlighed med to soveværelser. Udlejer skriver gratis trådløs internetforbindelse, men ingen hastighed. Intet spisebord nævnt, kun køkken og sofabord på hjul.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 294,
+    "braendstof_dkk": 298,
+    "broer_faerger_dkk": 1038,
+    "parkering_dkk": 0,
+    "note": "Parkering ved lejligheden ifølge udlejer. Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+   },
+   "hvorfor_billigt": "Lavsæson på Bornholm. Fra-ugen var sat 282 kr. ned ved tjek og inkluderer slutrengøring, el og vand. Færgen har Lavpris fra 99 kr. for bil med op til 5 personer.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-rudkobing-lejlighed",
+   "titel": "Rudkøbing på Langeland med nytårsbobler i byen",
+   "land": "DK",
+   "by": "Rudkøbing, Langeland",
+   "lat": 54.93641,
+   "lon": 10.714179,
+   "type": "hytte",
+   "pitch": "Lys lejlighed på 1. sal midt i den gamle købstad med terrasse og wifi, ledig 29.12-2.1, og byen holder festlig formiddag nytårsaften.",
+   "nytaar": {
+    "tekst": "VisitDenmarks nytårsside for Langeland med datoer fra 27.12.2026 til 2.1.2027 nævner festlig formiddag i Rudkøbings butikker nytårsaften kl. 9.30 til 12 med kransekage og champagne og Besøgscenter Langeland åbent 9.30 til 12. Broløkke Herregård har nytårsophold med fire retter og livemusik, og Restaurant Kaos og Charlottes Køkken sælger nytårsmenu ud af huset. Offentligt fyrværkeri er ikke nævnt.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet bekræftet for 1.1.2027. Siden nævner en vinterbadefestival i Bagenkop uden dato.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 75 m² med ét soveværelse og dobbelt sovesofa i stuen, så man kan sove hver for sig. Trådløst internet ifølge udlejer uden hastighed. Spisebord er ikke nævnt. Butik 5 m fra døren.",
+    "steder": [
+     {
+      "navn": "Lejligheden",
+      "url": "https://www.sologstrand.dk/hus/75-2355",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Nytårsformiddag i Rudkøbing",
+     "tekst": "Kransekage og champagne i butikkerne 31.12 kl. 9.30 til 12.",
+     "pris": "gratis",
+     "aabent": "31.12 kl. 9.30 til 12",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+    },
+    {
+     "navn": "Havet ved Rudkøbing",
+     "tekst": "Der er 400 m til havet ifølge udlejer. Gåtur eller vinterbad på egen hånd.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/75-2355"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 75-2355, Ørstedsgade, Rudkøbing",
+     "url": "https://www.sologstrand.dk/hus/75-2355",
+     "booking_url": "https://www.sologstrand.dk/hus/75-2355",
+     "vaerelse": "1 soveværelse med dobbeltseng og dobbelt sovesofa i stuen, 75 m²",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-2.1, 30.12-2.1, 29.12-1.1, 30.12-3.1 og 31.12-2.1",
+     "tjekket": "2026-11-29T12:09:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 62 51 51 77",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 1.753 kr. for ugen 9.1 til 16.1.2027. Linned 128 kr. pr. person. El 3,05 kr. pr. kWh og fjernvarme efter forbrug."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København til Rudkøbing over Storebælt",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 922,
+     "url": "https://storebaelt.dk/en/prices/",
+     "tjekket": "2026-11-29T12:12:00+01:00",
+     "note": "Storebælt 235 kr. pr. vej med kort i 2026, 205 kr. med nummerpladeaftale."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag med egen slutrengøring. Fra-pris for en hel uge i januar 1.753 kr. (nytårsprisen ikke set) + linned 256 kr. + el ca. 62 kr. (4 døgn à 5,1 kWh à 3,05 kr.) + bil 922 kr. (brændstof 452, Storebælt 470) = 2.993 kr. / 2 = 1.497 kr. pr. person",
+   "fordele": [
+    "Bekræftet nytårsprogram i byen for 2026",
+    "Ledig på alle grunddatoer",
+    "Billigste fra-pris i fundet"
+   ],
+   "ulemper": [
+    "Midt i byen over en butik, ikke helt stille",
+    "Kun ét soveværelse",
+    "Internethastighed ikke oplyst",
+    "Nytårsprisen ikke set"
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Rudkøbing",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "2 t 30",
+     "km": 193,
+     "hvorfor": "Lejlighed i byen med nytårsformiddag"
+    }
+   ],
+   "ro": 5,
+   "ro_tekst": "Eget soveværelse plus sovesofa i stuen. Trådløst internet ifølge udlejer, ingen hastighed, intet spisebord nævnt. Ligger i byen 5 m fra en butik.",
+   "oplevelse_score": 5,
+   "bil": {
+    "km_i_alt": 446,
+    "braendstof_dkk": 452,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Parkering ved lejligheden er ikke nævnt. VisitDenmark nævner gratis parkering tæt på butikkerne i Rudkøbing."
+   },
+   "hvorfor_billigt": "Lavsæson og en lille lejlighed. Fra-prisen er en uge i januar, så nytårsprisen kan være højere.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-faaborg-byhus",
+   "titel": "Faaborg byhus ved havnebadet med sauna",
+   "land": "DK",
+   "by": "Faaborg",
+   "lat": 55.095255,
+   "lon": 10.245651,
+   "type": "hytte",
+   "pitch": "Istandsat byhus fra 1777 til to personer med spisestue, wifi og privat parkering, tæt på Faaborg Havnebad, der er åbent hele året.",
+   "nytaar": {
+    "tekst": "Intet nytårsarrangement i Faaborg er bekræftet for 2026. Langelands program i Rudkøbing 31.12 kl. 9.30 til 12 ligger 52 minutter væk. Odense ligger 44 minutter væk, men intet konkret 2026-arrangement er set.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet bekræftet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Hus på 61 m² i to plan med spisestue og køkken i stueplan og stue med soveværelse på 1. sal. Trådløst internet ifølge udlejer uden hastighed. Kun én dobbeltseng.",
+    "steder": [
+     {
+      "navn": "Byhuset",
+      "url": "https://www.sologstrand.dk/hus/71-1033",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Faaborg Havnebad og sauna",
+     "tekst": "Havnebadet er åbent og gratis hele året. Saunaen kræver medlemskab eller SMS-billet med dansk telefonnummer og har åbent mandag til torsdag 6.15 til 11 og 14 til 20, fredag til søndag 6.15 til 20. Juletider er ikke oplyst, ring 72 53 22 13.",
+     "pris": "havnebad gratis, saunapris ikke set",
+     "aabent": "hele året",
+     "url": "https://www.visitfaaborg.com/faaborg-harbour-bath-gdk911523"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 71-1033, Kapellanstræde, Faaborg",
+     "url": "https://www.sologstrand.dk/hus/71-1033",
+     "booking_url": "https://www.sologstrand.dk/hus/71-1033",
+     "vaerelse": "1 soveværelse med dobbeltseng, 61 m², 2 pers.",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-1.1, 29.12-2.1, 30.12-2.1, 28.12-1.1 og 31.12-2.1, ikke 30.12-3.1",
+     "tjekket": "2026-11-29T12:08:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 62 51 51 77",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 2.791 kr. for ugen 9.1 til 16.1.2027. Ingen linnedpakke på husets liste, så medbring linned eller spørg. El 3,05 kr. pr. kWh og fjernvarme efter forbrug."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København til Faaborg over Storebælt",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 938,
+     "url": "https://storebaelt.dk/en/prices/",
+     "tjekket": "2026-11-29T12:12:00+01:00",
+     "note": "Storebælt 235 kr. pr. vej med kort i 2026, 205 kr. med nummerpladeaftale."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag med egen slutrengøring. Fra-pris for en hel uge i januar 2.791 kr. (nytårsprisen ikke set) + el og varme ca. 94 kr. efter husets vintergennemsnit + bil 938 kr. (brændstof 468, Storebælt 470) = 3.823 kr. / 2 = 1.912 kr. pr. person",
+   "fordele": [
+    "Spisestue og to etager",
+    "Havnebad og sauna i gåafstand",
+    "Privat parkering i gården"
+   ],
+   "ulemper": [
+    "Kun dobbeltseng",
+    "Nytårsliv ikke bekræftet for 2026",
+    "Nytårsprisen ikke set"
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Faaborg",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "2 t 22",
+     "km": 191,
+     "hvorfor": "Byhus ved havnebadet"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Eget hus med spisestue i stueplan og stue på 1. sal, så der er to rum at arbejde i. Trådløst internet ifølge udlejer, ingen hastighed. Ligger i den gamle bydel tæt på gågaden.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 462,
+    "braendstof_dkk": 468,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Privat parkering i gården bag huset ifølge udlejer."
+   },
+   "hvorfor_billigt": "Lavsæson og et hus kun til to. Fra-prisen er en uge i januar, så nytårsprisen kan være højere.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-roadtrip-sydfyn-langeland",
+   "titel": "Roadtrip med arbejde i Faaborg og nytår i Rudkøbing",
+   "land": "DK",
+   "by": "Faaborg og Rudkøbing",
+   "lat": 54.93641,
+   "lon": 10.714179,
+   "type": "roadtrip",
+   "pitch": "To nætter i byhuset i Faaborg med havnebad og sauna, derefter nytårsaften og to nætter i lejligheden i Rudkøbing. Begge kalendere viser nætterne ledige.",
+   "nytaar": {
+    "tekst": "Nytårsaften i Rudkøbing med festlig formiddag i butikkerne kl. 9.30 til 12 med kransekage og champagne ifølge VisitDenmarks Langelandside for 27.12.2026 til 2.1.2027. Kør fra Faaborg om morgenen, så I når det. Offentligt fyrværkeri er ikke nævnt.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet bekræftet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "29.12 til 31.12 i byhuset i Faaborg med spisestue og wifi. 31.12 til 2.1 i lejligheden i Rudkøbing med wifi og sovesofa i stuen. Ingen hastighed oplyst nogen af stederne.",
+    "steder": [
+     {
+      "navn": "Byhuset i Faaborg",
+      "url": "https://www.sologstrand.dk/hus/71-1033",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     },
+     {
+      "navn": "Lejligheden i Rudkøbing",
+      "url": "https://www.sologstrand.dk/hus/75-2355",
+      "aabent_29_31_dec": "fra 31.12",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Faaborg Havnebad og sauna",
+     "tekst": "Gratis havnebad hele året, sauna med SMS-billet.",
+     "pris": "havnebad gratis",
+     "aabent": "hele året",
+     "url": "https://www.visitfaaborg.com/faaborg-harbour-bath-gdk911523"
+    },
+    {
+     "navn": "Nytårsformiddag i Rudkøbing",
+     "tekst": "Kransekage og champagne i butikkerne.",
+     "pris": "gratis",
+     "aabent": "31.12 kl. 9.30 til 12",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/new-year-on-langeland-gdk1141279"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 71-1033, Faaborg",
+     "url": "https://www.sologstrand.dk/hus/71-1033",
+     "booking_url": "https://www.sologstrand.dk/hus/71-1033",
+     "vaerelse": "1 soveværelse med dobbeltseng",
+     "naetter": "29.12-31.12",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-31.12, to nætter er tilladt fra 29.12",
+     "tjekket": "2026-11-29T12:08:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 62 51 51 77",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 2.791 kr. for en hel uge i januar."
+    },
+    {
+     "navn": "Sol og Strand 75-2355, Rudkøbing",
+     "url": "https://www.sologstrand.dk/hus/75-2355",
+     "booking_url": "https://www.sologstrand.dk/hus/75-2355",
+     "vaerelse": "1 soveværelse og dobbelt sovesofa",
+     "naetter": "31.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 31.12-2.1, to nætter er tilladt fra 31.12",
+     "tjekket": "2026-11-29T12:09:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 62 51 51 77",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 1.753 kr. for en hel uge i januar. Linned 128 kr. pr. person."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København, Faaborg, Rudkøbing, København",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 943,
+     "url": "https://storebaelt.dk/en/prices/",
+     "tjekket": "2026-11-29T12:12:00+01:00",
+     "note": "Storebælt 235 kr. pr. vej med kort i 2026."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Usikkert overslag med egen slutrengøring, da priserne for to nætter ikke er set. To fra-priser for hele uger i januar 2.791 + 1.753 kr. + linned 256 kr. + el og varme ca. 80 kr. + bil 943 kr. (brændstof 473, Storebælt 470) = 5.823 kr. / 2 = 2.912 kr. pr. person",
+   "fordele": [
+    "Et rigtigt roadtrip med to stop",
+    "Begge nætter bekræftet ledige",
+    "Havnebad og sauna og bekræftet nytårsprogram"
+   ],
+   "ulemper": [
+    "To lejemål med hver sin pris, ingen af dem set",
+    "Dobbeltseng i Faaborg",
+    "Formentlig dyrere end ét sted"
+   ],
+   "vurdering": 5,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Faaborg",
+     "naetter": "29.12-31.12",
+     "koretid_fra_forrige": "2 t 22",
+     "km": 191,
+     "hvorfor": "Arbejde og havnebad med sauna"
+    },
+    {
+     "sted": "Rudkøbing",
+     "naetter": "31.12-2.1",
+     "koretid_fra_forrige": "52 min",
+     "km": 43,
+     "hvorfor": "Nytårsaften i byen"
+    }
+   ],
+   "ro": 6,
+   "ro_tekst": "Faaborg har spisestue og wifi. Rudkøbing har wifi og sovesofa i stuen. Ingen oplyst hastighed.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 467,
+    "braendstof_dkk": 473,
+    "broer_faerger_dkk": 470,
+    "parkering_dkk": 0,
+    "note": "Privat parkering i Faaborg. Parkering i Rudkøbing ikke nævnt."
+   },
+   "hvorfor_billigt": "Lavsæson. Ingen dokumenteret rabat.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-sejeroe-bugt-ahus",
+   "titel": "A-hus ved Sejerø Bugt med fred og ro",
+   "land": "DK",
+   "by": "Vig, Odsherred",
+   "lat": 55.882748,
+   "lon": 11.546358,
+   "type": "hytte",
+   "pitch": "Mindre A-hus på 1.700 m² naturgrund 800 m fra Sejerø Bugt, renoveret i 2024, med to soveværelser, brændeovn og wifi, 1 t 15 fra København uden broafgift.",
+   "nytaar": {
+    "tekst": "VisitDenmark viser Nykøbing/Rørvig Jazz Festival vinterudgave tirsdag 29.12, onsdag 30.12 og torsdag 31.12 kl. 10 til 17 på flere scener med adresse Algade 36 i Nykøbing Sjælland, 15 minutter fra huset. Ugedagene passer med 2026, men program og billetpris er ikke bekræftet. Ingen nytårsfest om aftenen er fundet.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/nykobingrorvig-jazz-festival-winter-edition-gdk1106626"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet bekræftet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Eget hus på 70 m² med to soveværelser, dobbeltseng og enkeltseng, plus hems. Udlejer skriver masser af fred og ro og trådløst internet uden hastighed. Spisebord er ikke nævnt, åbent køkken og overdækket terrasse.",
+    "steder": [
+     {
+      "navn": "Huset",
+      "url": "https://www.sologstrand.dk/hus/90-2723",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Sejerø Bugt",
+     "tekst": "Stranden ligger 800 m fra huset ifølge udlejer. Gåtur og vinterbad på egen hånd.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/90-2723"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 90-2723, Koglevej, Ellinge Lyng ved Vig",
+     "url": "https://www.sologstrand.dk/hus/90-2723",
+     "booking_url": "https://www.sologstrand.dk/hus/90-2723",
+     "vaerelse": "2 soveværelser, dobbeltseng og enkeltseng, hems, 70 m²",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-1.1, 29.12-2.1, 30.12-2.1, 28.12-1.1, 28.12-2.1 og 31.12-2.1, intet ud over 2.1",
+     "tjekket": "2026-11-29T12:12:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 96 96 55 55",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 2.589 kr. for ugen 29.11 til 6.12. Linned 128 kr. pr. person. El 3,05 kr. pr. kWh, vinterforbrug i snit 20,4 kWh pr. døgn ifølge husets data."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København til Vig",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 261,
+     "url": null,
+     "tjekket": "2026-11-29T12:24:00+01:00",
+     "note": "Ingen broafgift."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag med egen slutrengøring. Fra-pris for en hel uge i lavsæson 2.589 kr. (nytårsprisen ikke set) + linned 256 kr. + el ca. 249 kr. (4 døgn à 20,4 kWh à 3,05 kr.) + bil 261 kr. = 3.355 kr. / 2 = 1.678 kr. pr. person",
+   "fordele": [
+    "Kort køretur uden bro",
+    "Fred og ro på stor naturgrund",
+    "To soveværelser og brændeovn",
+    "Vinterjazz i Nykøbing Sjælland 29.12 til 31.12 ifølge VisitDenmark"
+   ],
+   "ulemper": [
+    "Ingen nytårsfest om aftenen fundet",
+    "Internethastighed ikke oplyst",
+    "Nytårsprisen ikke set"
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Ellinge Lyng ved Vig",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "1 t 15",
+     "km": 94,
+     "hvorfor": "Stille A-hus ved bugten"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus med to soveværelser på 1.700 m² naturgrund. Udlejer skriver 'masser af fred og ro' og trådløst internet, men ingen hastighed og intet spisebord.",
+   "oplevelse_score": 5,
+   "bil": {
+    "km_i_alt": 258,
+    "braendstof_dkk": 261,
+    "broer_faerger_dkk": 0,
+    "parkering_dkk": 0,
+    "note": "Parkering ved huset ifølge udlejer."
+   },
+   "hvorfor_billigt": "Lavsæson og kort afstand, så bilen næsten intet koster. Ingen dokumenteret rabat.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-gedser-feriepark",
+   "titel": "Gedser med havudsigt og to enkeltsenge, en hel uge",
+   "land": "DK",
+   "by": "Gedser, Falster",
+   "lat": 54.58283,
+   "lon": 11.92359,
+   "type": "hytte",
+   "pitch": "Lille hus i Gedser feriepark 100 m fra vandet med havudsigt fra køkkenet, spiseplads, to værelser med enkeltsenge og wifi, ledigt som hel uge.",
+   "nytaar": {
+    "tekst": "Intet nytårsarrangement i Gedser eller Nykøbing Falster er bekræftet for 2026. Nykøbing Falster ligger 24 minutter væk.",
+    "kilde": null
+   },
+   "nytaarsdag": {
+    "tekst": "Intet bekræftet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Eget hus på 42 m² med to soveværelser, det ene med to gode enkeltsenge og altan. Hyggelig spiseplads ved stuen og trådløst internet ifølge udlejer uden hastighed. Varmepumpe, så huset kan bruges hele året.",
+    "steder": [
+     {
+      "navn": "Huset",
+      "url": "https://www.sologstrand.dk/hus/81-0545",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Badebro og lystbådehavn",
+     "tekst": "Under 200 m til stranden med badebro og 100 m til lystbådehavnen med restaurant ifølge udlejer. Restaurantens åbning i nytåret er ikke tjekket.",
+     "pris": "gratis",
+     "aabent": "badebroen altid",
+     "url": "https://www.sologstrand.dk/hus/81-0545"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 81-0545, Gedser feriepark hus 15",
+     "url": "https://www.sologstrand.dk/hus/81-0545",
+     "booking_url": "https://www.sologstrand.dk/hus/81-0545",
+     "vaerelse": "2 soveværelser med enkeltsenge, 42 m², 4 pers.",
+     "naetter": "28.12-3.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 26.12-1.1, 26.12-2.1, 27.12-2.1, 27.12-3.1, 28.12-3.1, 28.12-4.1 og 29.12-4.1, kun 6 til 9 nætter",
+     "tjekket": "2026-11-29T12:08:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 54 13 29 30",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 1.866 kr. for ugen 7.12 til 14.12.2026 efter 367 kr. rabat. Linned 128 kr. pr. person. El 3,05 kr. pr. kWh."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil",
+     "straekning": "København til Gedser",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 369,
+     "url": null,
+     "tjekket": "2026-11-29T12:24:00+01:00",
+     "note": "Ingen broafgift."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag for 28.12-3.1 med egen slutrengøring og uden el. Fra-pris for en hel uge i december 1.866 kr. (nytårsprisen ikke set) + linned 256 kr. + bil 369 kr. = 2.491 kr. / 2 = 1.246 kr. pr. person",
+   "fordele": [
+    "To rigtige enkeltsenge",
+    "Havudsigt og badebro",
+    "Billigt overslag for seks nætter"
+   ],
+   "ulemper": [
+    "Kun hele uger eller seks nætter",
+    "Nytårsliv ikke bekræftet for 2026",
+    "Lille hus på 42 m²"
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Gedser",
+     "naetter": "28.12-3.1",
+     "koretid_fra_forrige": "1 t 57",
+     "km": 152,
+     "hvorfor": "Hus ved vandet i feriepark"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Eget hus med to soveværelser, spiseplads og wifi ifølge udlejer, ingen hastighed. Udlejer kalder det et fristed med ro og natur.",
+   "oplevelse_score": 6,
+   "bil": {
+    "km_i_alt": 364,
+    "braendstof_dkk": 369,
+    "broer_faerger_dkk": 0,
+    "parkering_dkk": 0,
+    "note": "Parkering ved huset ifølge udlejer."
+   },
+   "hvorfor_billigt": "Lille hus i lavsæson. Fra-ugen i december var sat 367 kr. ned ved tjek.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-gudhjem-fiber",
+   "titel": "Gudhjem med fiberbredbånd, havkig og sauna (lidt dyrere)",
+   "land": "DK",
+   "by": "Gudhjem, Bornholm",
+   "lat": 55.20956,
+   "lon": 14.972037,
+   "type": "hytte",
+   "pitch": "Toetagers lejlighed i samme købmandsgård med trådløst fiberbredbånd, havkig fra 1. sal, to soveværelser og gratis svømmehal og sauna.",
+   "nytaar": {
+    "tekst": "Griffen Spahotel i Rønne holder nytårsaften 31.12.2026 med middag og vinmenu, DJ, dans og fyrværkeri. Prisen er 2.995 kr. pr. person inkl. overnatning i dobbeltværelse med havudsigt, så det er kun til en dyr aften. Et billigere offentligt nytårsarrangement på Bornholm er ikke fundet for 2026. Rønne ligger 28 minutter fra Gudhjem.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-years-stay-on-bornholm-gdk1162209"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed på 65 m² i to plan med to soveværelser, dobbeltseng og to enkeltsenge. Udlejer skriver 'Der er trådløst fiberbredbånd til rådighed'. Hastighed og spisebord er ikke nævnt.",
+    "steder": [
+     {
+      "navn": "Lejligheden",
+      "url": "https://www.sologstrand.dk/hus/95-5019",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Gudhjem Svømmehal og sauna",
+     "tekst": "Gratis adgang i svømmehallens åbningstid følger med ifølge udlejer. Juletider ikke fundet, ring +45 56 48 67 69.",
+     "pris": "gratis for lejere",
+     "aabent": "ikke set for 29.12 til 2.1",
+     "url": "https://www.visitdenmark.com/denmark/plan-your-trip/gudhjem-indoor-swimming-pool-gdk614642"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 95-5019, Gudhjem Købmandsgård lejl. 17",
+     "url": "https://www.sologstrand.dk/hus/95-5019",
+     "booking_url": "https://www.sologstrand.dk/hus/95-5019",
+     "vaerelse": "2 soveværelser, dobbeltseng og to enkeltsenge, 65 m²",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-2.1, 30.12-2.1, 29.12-3.1, 30.12-3.1 og 31.12-3.1",
+     "tjekket": "2026-11-29T12:16:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 96 96 55 50",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 4.790 kr. for ugen 29.11 til 6.12 efter 925 kr. rabat. Strøm og vand står til 0 kr. i husets data. Linned 128 kr. pr. person."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil og færge",
+     "straekning": "København, Øresundsbroen, Ystad, færge til Rønne, Gudhjem",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 1336,
+     "url": "https://www.bornholmslinjen.dk/priser",
+     "tjekket": "2026-11-29T12:20:00+01:00",
+     "note": "Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag med egen slutrengøring. Fra-pris for en hel uge 4.790 kr. (nytårsprisen ikke set) + linned 256 kr. + bil 1.336 kr. (færge Lavpris) = 6.382 kr. / 2 = 3.191 kr. pr. person",
+   "fordele": [
+    "Eneste ledige med fiber i området",
+    "Enkeltsenge og to soveværelser",
+    "Gratis svømmehal og sauna"
+   ],
+   "ulemper": [
+    "Over budget efter overslaget",
+    "Nytårsprisen og færgeprisen ikke set"
+   ],
+   "vurdering": 6,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Ystad, færge til Rønne",
+     "naetter": null,
+     "koretid_fra_forrige": "1 t 17",
+     "km": 91,
+     "hvorfor": "Øresundsbroen og Bornholmslinjen"
+    },
+    {
+     "sted": "Gudhjem",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "28 min fra Rønne",
+     "km": 26,
+     "hvorfor": "Fiber, havkig og sauna"
+    }
+   ],
+   "ro": 8,
+   "ro_tekst": "Egen lejlighed i to plan med to soveværelser. Udlejer skriver 'Der er trådløst fiberbredbånd til rådighed', men ingen hastighed og intet spisebord.",
+   "oplevelse_score": 8,
+   "bil": {
+    "km_i_alt": 294,
+    "braendstof_dkk": 298,
+    "broer_faerger_dkk": 1038,
+    "parkering_dkk": 0,
+    "note": "Parkering ved lejligheden ifølge udlejer. Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+   },
+   "hvorfor_billigt": "Fra-ugen var sat 925 kr. ned ved tjek. Ellers ikke billigt.",
+   "normalpris_pr_person_dkk": null
+  },
+  {
+   "id": "rt3-arnager-gildesgaard",
+   "titel": "Arnager på Bornholm med stor spisestue tæt på Rønne (lidt dyrere)",
+   "land": "DK",
+   "by": "Arnager, Bornholm",
+   "lat": 55.05459,
+   "lon": 14.77718,
+   "type": "hytte",
+   "pitch": "Renoveret lejlighed på 100 m² på gården Gildesgård med egen indgang, stor opholds- og spisestue, tre soveværelser og 250 m til stranden, 12 minutter fra Rønne.",
+   "nytaar": {
+    "tekst": "Griffen Spahotel i Rønne holder nytårsaften 31.12.2026 med middag og vinmenu, DJ, dans og fyrværkeri. Prisen er 2.995 kr. pr. person inkl. overnatning i dobbeltværelse med havudsigt, så det er kun til en dyr aften. Et billigere offentligt nytårsarrangement på Bornholm er ikke fundet for 2026. Rønne ligger 12 minutter fra Arnager.",
+    "kilde": "https://www.visitdenmark.com/denmark/plan-your-trip/new-years-stay-on-bornholm-gdk1162209"
+   },
+   "nytaarsdag": {
+    "tekst": "Intet arrangement fundet for 1.1.2027.",
+    "kilde": null
+   },
+   "lockin": {
+    "tekst": "Egen lejlighed i to plan med egen indgang, have og parkering. Stor kombineret opholds- og spisestue og tre soveværelser, ét med enkeltsenge. Trådløst internet ifølge udlejer uden hastighed.",
+    "steder": [
+     {
+      "navn": "Lejligheden",
+      "url": "https://www.sologstrand.dk/hus/95-0264",
+      "aabent_29_31_dec": "ja, egen bolig",
+      "pris": "med i lejen"
+     }
+    ]
+   },
+   "oplevelser": [
+    {
+     "navn": "Arnager strand og havn",
+     "tekst": "Lille fiskerleje med sandstrand 250 m fra lejligheden ifølge udlejer.",
+     "pris": "gratis",
+     "aabent": "altid",
+     "url": "https://www.sologstrand.dk/hus/95-0264"
+    }
+   ],
+   "overnatning": [
+    {
+     "navn": "Sol og Strand 95-0264, Gildesgård, Varpeløkken, Arnager",
+     "url": "https://www.sologstrand.dk/hus/95-0264",
+     "booking_url": "https://www.sologstrand.dk/hus/95-0264",
+     "vaerelse": "3 soveværelser, dobbeltseng, enkeltsenge og køjeseng, 100 m²",
+     "naetter": "29.12-2.1",
+     "pris_total": null,
+     "valuta": "DKK",
+     "pris_dkk_for_to": null,
+     "ledighed": "ledig 29.12-2.1, 30.12-2.1, 29.12-3.1, 30.12-3.1 og 31.12-3.1",
+     "tjekket": "2026-11-29T12:12:00+01:00",
+     "kilde": "egen side",
+     "telefon": "+45 96 96 55 50",
+     "note": "Kalenderen er læst i de data, som husets side selv indlejrer. Nytårsprisen vises først efter datovalg og er ikke set. Slutrengøring kan bestilles eller gøres selv ifølge Sol og Strand. Fra-pris 3.541 kr. for ugen 29.11 til 6.12 efter 785 kr. rabat. Linned 128 kr. pr. person. El 3,05 kr. pr. kWh, vinterforbrug i snit 14,2 kWh pr. døgn."
+    }
+   ],
+   "transport": [
+    {
+     "maade": "egen bil og færge",
+     "straekning": "København, Øresundsbroen, Ystad, færge til Rønne, Arnager",
+     "afgang": null,
+     "pris_for_to_tur_retur_dkk": 1281,
+     "url": "https://www.bornholmslinjen.dk/priser",
+     "tjekket": "2026-11-29T12:20:00+01:00",
+     "note": "Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+    }
+   ],
+   "samlet_pris_pr_person_dkk": null,
+   "regnestykke": "Overslag med egen slutrengøring. Fra-pris for en hel uge i lavsæson 3.541 kr. (nytårsprisen ikke set) + linned 256 kr. + el ca. 173 kr. + bil 1.281 kr. (færge Lavpris) = 5.251 kr. / 2 = 2.626 kr. pr. person",
+   "fordele": [
+    "Stor spisestue til arbejde",
+    "Enkeltsenge og flere værelser",
+    "Tæt på Rønne og stranden"
+   ],
+   "ulemper": [
+    "Over budget efter overslaget",
+    "Nytårsprisen og færgeprisen ikke set",
+    "Internethastighed ikke oplyst"
+   ],
+   "vurdering": 5,
+   "rute": [
+    {
+     "sted": "København",
+     "naetter": null,
+     "koretid_fra_forrige": null,
+     "km": 0,
+     "hvorfor": "Start"
+    },
+    {
+     "sted": "Ystad, færge til Rønne",
+     "naetter": null,
+     "koretid_fra_forrige": "1 t 17",
+     "km": 91,
+     "hvorfor": "Øresundsbroen og Bornholmslinjen"
+    },
+    {
+     "sted": "Arnager",
+     "naetter": "29.12-2.1",
+     "koretid_fra_forrige": "12 min fra Rønne",
+     "km": 9,
+     "hvorfor": "Gård ved stranden nær Rønne"
+    }
+   ],
+   "ro": 7,
+   "ro_tekst": "Egen lejlighed med egen indgang på en gård, stor opholds- og spisestue og tre soveværelser. Trådløst internet ifølge udlejer, ingen hastighed.",
+   "oplevelse_score": 7,
+   "bil": {
+    "km_i_alt": 240,
+    "braendstof_dkk": 243,
+    "broer_faerger_dkk": 1038,
+    "parkering_dkk": 0,
+    "note": "Parkering ved lejligheden ifølge udlejer. Øresundsbroen 420 kr. pr. vej med onlinebillet i 2026. Bornholmslinjen Ystad til Rønne Lavpris fra 99 kr. pr. vej for bil med op til 5 personer i lavsæsonen 19.10 til 31.12.2026, Standard fra 899 kr. Prisen på de konkrete afgange og januarprisen hjem er ikke set."
+   },
+   "hvorfor_billigt": "Fra-ugen var sat 785 kr. ned ved tjek. Ellers ikke billigt.",
+   "normalpris_pr_person_dkk": null
+  }
+ ],
+ "droppet": [
+  {
+   "navn": "Sol og Strands priser for nytårsnætterne",
+   "grund": "Prisen for valgte datoer hentes fra api.sologstrand.dk, som svarer 401 uden login-token. Derfor er kun fra-priser for andre uger brugt. Ring til lokalkontoret for nytårsprisen."
+  },
+  {
+   "navn": "Møn og Bogø hos Sol og Strand",
+   "grund": "Alle 14 huse på Møn og Bogø (Askeby, Stege, Ulvshale, Klintholm, Råbylille Strand og Bogø) var optaget eller lukket hen over nytårsaften ved tjek 29.11 kl. 12.10."
+  },
+  {
+   "navn": "Fakse Ladeplads, Sol og Strand 92-5011",
+   "grund": "Ledig 29.12-2.1 og 30.12-2.1, men fra-pris 4.409 kr. pr. uge, ejer bor på ejendommen, og intet nytårsliv er bekræftet."
+  },
+  {
+   "navn": "Marielyst, Sol og Strand 82-2247",
+   "grund": "Kun ankomst 31.12 er ledig, og fra-prisen er 4.243 kr. pr. uge."
+  },
+  {
+   "navn": "Lammefjord, Sol og Strand 94-7506",
+   "grund": "Ledig på alle datoer, men et hus til 9 personer med fra-pris 4.772 kr. pr. uge."
+  },
+  {
+   "navn": "Sømarken på Bornholm med sauna, Sol og Strand 95-0571 og 95-0572",
+   "grund": "Ledige, men fra-pris 6.053 til 8.230 kr. pr. uge."
+  },
+  {
+   "navn": "Dueodde Feriepark, Sol og Strand 95-1159",
+   "grund": "Ledig, men kun 27 m², og parkens sauna er lukket fra efterårsferien til påske."
+  },
+  {
+   "navn": "Marielyst, Sol og Strand 82-2241",
+   "grund": "Billig fra-pris, men intet internet nævnt."
+  },
+  {
+   "navn": "DanCenter",
+   "grund": "robots.txt forbyder kalender- og prisadresserne, så ledighed er ikke læst."
+  },
+  {
+   "navn": "Feriepartner",
+   "grund": "Husenes egne sider fra sitemap giver 404."
+  },
+  {
+   "navn": "Novasol",
+   "grund": "robots.txt svarer med fejl 503, så siden er ikke brugt."
+  },
+  {
+   "navn": "Landfolk",
+   "grund": "Søgning med datoer er forbudt i robots.txt og er ikke nået inden for tiden."
+  },
+  {
+   "navn": "Nytårskoncert i Allinge",
+   "grund": "Er 10.1.2027, uden for perioden."
+  }
+ ],
+ "unge_siger": []
+}

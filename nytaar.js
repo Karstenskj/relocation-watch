@@ -48,7 +48,25 @@ details.sub[open]>summary::after{transform:rotate(90deg)}
 .ny-todo.done .t{text-decoration:line-through;color:var(--muted)}
 .tag.good{background:var(--goodbg);color:var(--good)} .tag.warn{background:var(--warnbg);color:var(--warn)}
 h3.ny-h3{font-size:.98rem;letter-spacing:-.02em;margin:22px 0 8px}
-@media(max-width:560px){.stats.s4{grid-template-columns:1fr 1fr}.ny-pc{grid-template-columns:1fr}.ny-bar select{flex:1 1 140px}}
+.ny-ledig{display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:720;padding:4px 10px;border-radius:8px;background:var(--good);color:var(--card);line-height:1.35}
+.tag.ny-nyt{background:var(--accent);color:var(--card);font-weight:750;letter-spacing:.04em}
+button.tag,button.btn{border:0;cursor:pointer;font-family:inherit}
+.ny-nytbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin:0 0 14px;padding:10px 14px;font-size:.9rem;
+  border-radius:12px;background:color-mix(in srgb,var(--accent) 9%,var(--card));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line))}
+.ny-hop{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.ny-hop button{font:inherit;font-size:.8rem;font-weight:640;min-height:36px;padding:6px 11px;border-radius:8px;cursor:pointer;
+  background:var(--card);border:1px solid var(--line);color:var(--accent);box-shadow:var(--sh1)}
+#ny h2{scroll-margin-top:70px}
+.ny-head .btn{flex:none}
+.ny-msg{white-space:pre-line;font-size:.88rem;color:var(--ink2);background:var(--bg2);border-radius:10px;padding:10px 12px;margin-top:6px;-webkit-user-select:text;user-select:text}
+.ny-sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.88rem;color:var(--ink2)}
+.ny-sum b{white-space:nowrap;color:var(--ink)}
+.ny-sum.i-alt{border-bottom:0;font-weight:700;color:var(--ink)}
+.ny-kilde{display:block;font-size:.76rem;color:var(--muted)}
+.ny-ul{margin:0;padding:6px 0 4px 18px;font-size:.87rem;color:var(--ink2)}
+.ny-pak{display:grid;gap:8px;padding:4px 0 6px}
+.grid.ny-g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:560px){.stats.s4,.grid.ny-g4{grid-template-columns:1fr 1fr}.ny-pc{grid-template-columns:1fr}.ny-bar select{flex:1 1 140px}}
 `;
 document.head.appendChild(css);
 
@@ -60,9 +78,19 @@ const a = (u, html, cls, goto) => {
   return href ? `<a${cls ? ` class="${e(cls)}"` : ""} href="${e(href)}"${intern ? "" : ' target="_blank" rel="noopener"'}${goto ? ` data-goto="${e(goto)}"` : ""}>${html}</a>` : "";
 };
 const kr = n => n == null ? "ukendt" : e(`${Math.round(n).toLocaleString("da-DK")} kr.`);
-const tid = iso => iso ? new Date(iso).toLocaleString("da-DK", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"}) : "";
-const dag = iso => iso ? new Date(iso + (iso.length === 10 ? "T12:00:00" : "")).toLocaleDateString("da-DK", {day: "numeric", month: "short"}) : "";
-const kl = iso => iso ? new Date(iso).toLocaleTimeString("da-DK", {hour: "2-digit", minute: "2-digit"}) : "";
+/* Alle tider vises i dansk tid, uanset hvor siden læses fra, fx "29. nov. kl. 12.10". En ren dato har ingen tidszone. */
+const MDR = ["jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."];
+const KBH = (() => { try { return new Intl.DateTimeFormat("en-GB", {timeZone: "Europe/Copenhagen", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23"}); } catch (_) { return null; } })();
+const dele = iso => {
+  const s = String(iso || ""), d = s.match(/^(\d{4})-(\d{2})-(\d{2})$/), t = new Date(s);
+  if (d) return {dag: +d[3], md: +d[2]};
+  if (!s || isNaN(t) || !KBH) return null;
+  const p = Object.fromEntries(KBH.formatToParts(t).map(x => [x.type, x.value]));
+  return {dag: +p.day, md: +p.month, kl: `${p.hour}.${p.minute}`};
+};
+const dag = iso => { const p = dele(iso); return p ? `${p.dag}. ${MDR[p.md - 1]}` : ""; };
+const kl = iso => { const p = dele(iso); return p && p.kl ? p.kl : ""; };
+const tid = iso => { const p = dele(iso); return p ? dag(iso) + (p.kl ? ` kl. ${p.kl}` : "") : ""; };
 const maps = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
 const navn = s => String(s || "").split(",")[0].replace(/\(.*?\)/g, "").trim();
 const sted = (x, by) => x.adresse ? `${x.adresse}, ${by || ""}` : `${navn(x.navn)}, ${by || ""}`;
@@ -75,18 +103,47 @@ const TYPE = {roadtrip: "Roadtrip", hytte: "Hytte", by: "By", natur: "Natur", kr
 const roadtrip = f => f.type === "roadtrip" || f.type === "hytte";
 const KAT = ["Egen bil", "Flyttebil", "Tog", "Bus", "Færge", "Fly", "Andet"];
 const store = {
-  get(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch (_) { return new Set(); } },
+  raw(k) { try { const v = JSON.parse(localStorage.getItem(k)); return Array.isArray(v) ? v : null; } catch (_) { return null; } },
+  get(k) { return new Set(store.raw(k) || []); },
   set(k, s) { try { localStorage.setItem(k, JSON.stringify([...s])); } catch (_) {} }
 };
-const stars = store.get("nytaar-gemt"), done = store.get("nytaar-todo");
-const S = {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, sort: "anbefalet", alle: false};
-let D = null, started = false;
+const stars = store.get("nytaar-gemt"), done = store.get("nytaar-todo"), pakket = store.get("nytaar-pakket");
+const sete = store.raw("nytaar-sete");   // null ved første besøg, så intet står som nyt
+const S = {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false, sort: "anbefalet", alle: false};
+let D = null, started = false, nye = new Set(), BESK = [], PAK = [];
+const arr = v => Array.isArray(v) ? v : [];
+const host = u => u.replace(/^https?:\/\/(www\.)?/i, "").split(/[/?#]/)[0];
+const belob = v => typeof v === "number" ? kr(v) : v ? e(v) : "ukendt";
+const cap = s => { s = String(s ?? ""); return s.charAt(0).toUpperCase() + s.slice(1); };
+const paen = k => k === "dkk" ? "I kroner" : cap(String(k).replace(/_/g, " ").replace(/\bdkk\b/gi, "kr.").replace(/aa/g, "å").replace(/ae/g, "æ").replace(/oe/g, "ø"));
+const naar = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(v) && !isNaN(new Date(v)) ? tid(v) : /^\d{4}-\d{2}-\d{2}$/.test(String(v)) ? dag(v) : v;
+/* Tekst med links. Adresser bliver til links via a(), alt andet escapes. */
+const txt = s => String(s ?? "").split(/(https?:\/\/[^\s"'<>]+)/i).map((p, i) => {
+  if (!(i % 2)) return e(p);
+  const m = p.match(/^(.*?)([.,;:!?)\]]*)$/);
+  return (a(m[1], e(host(m[1]))) || e(m[1])) + e(m[2]);
+}).join("");
+const vis = v => v == null ? "" : Array.isArray(v) ? v.map(vis).filter(Boolean).join("<br>")
+  : typeof v === "object" ? Object.entries(v).filter(([, x]) => x != null && x !== "").map(([k, x]) => /^(kilde|url)$/i.test(k)
+    ? (ok(x) ? a(x, "Kilde") : `${lbl("Kilde")}${vis(x)}`) : /^tekst$/i.test(k) ? vis(x) : `${lbl(paen(k))}${vis(x)}`).join(" ")
+  : typeof v === "string" && naar(v) !== v ? e(naar(v)) : txt(v);
+/* Kun udbyderens egen kalender giver "Ledig ifølge kalender". Set hos tredjepart tæller ikke som bekræftet. */
+const ledigTag = f => {
+  if (!f || !(f.ledig || f.ledig_tredjepart)) return "";
+  const navn = !f.ledig ? "Set ledig hos tredjepart" : f.kortophold ? "Ledig ifølge kalender, kortophold skal aftales" : "Ledig ifølge kalender";
+  const t = e(`${navn}, tjekket ${tid(f.ledig_tjekket_iso) || f.ledig_tjekket || "uden tidspunkt"}`);
+  return f.ledig ? `<span class="ny-ledig">✓ ${t}</span>` : `<span class="tag warn">${t}</span>`;
+};
+const harLedig = f => f && (f.ledig || f.ledig_tredjepart);
+const nyTag = f => f && nye.has(f.id) ? `<span class="tag ny-nyt">Ny</span>` : "";
+const tjekLbl = f => f.ledig ? "Bekræft pris og ledighed hos udbyderen" : "Tjek selv, om der er plads";
+const planTag = f => arr(D.planer).some(p => p && p.id === f.id) ? `<button type="button" class="tag good" data-hop="ny-p-${e(f.id)}">Se planen</button>` : "";
 
 const lbl = t => `<span class="lbl">${e(t)}</span>`;
 const tekst = (k, titel) => k && k.tekst ? `<div class="ny-row"><div class="t">${e(titel)}</div><div class="d">${e(k.tekst)}</div>
-  ${k.kilde ? `<div class="ny-links">${a(k.kilde, "Kilde")}</div>` : k.kilde_tekst ? `<div class="d">Kilde ${e(k.kilde_tekst)}</div>` : ""}</div>` : "";
+  ${k.kilde ? `<div class="ny-links">${a(k.kilde, "Kilde")}${arr(k.kilder).map(u => a(u, "Flere kilder")).join("")}</div>` : k.kilde_tekst ? `<div class="d">Kilde ${e(k.kilde_tekst)}</div>` : ""}</div>` : "";
 const sub = (titel, n, html) => html ? `<details class="sub"><summary><span>${e(titel)}${n ? ` (${e(n)})` : ""}</span></summary>${html}</details>` : "";
-const ledig = s => /^udsolgt/i.test(s) ? "warn" : /^ledig/i.test(s) ? "good" : "";
+const ledig = o => o.ledig_status === "bekraeftet" ? "good" : /^udsolgt/i.test(o.ledighed || "") ? "warn" : "";
 
 function bilRows(b) {
   if (!b) return "";
@@ -101,7 +158,7 @@ function bilRows(b) {
 }
 
 function prisCells(f) {
-  return `<div class="grid">
+  return `<div class="grid ny-g4">
    <div class="cell ${f.under_maal ? "ok" : ""}"><div class="k">Pris pr. person</div><div class="v">${f.pris_pp != null ? kr(f.pris_pp) : f.pris_est != null ? `ca. ${kr(f.pris_est)}` : "Ukendt"}</div>${f.pris_pp == null && f.pris_est != null ? `<div class="k">overslag, ikke en datopris</div>` : ""}</div>
    <div class="cell"><div class="k">Normalpris</div><div class="v">${f.normal_pp != null ? kr(f.normal_pp) : "Ukendt"}</div></div>
    <div class="cell ${f.besparelse_pp ? "ok" : ""}"><div class="k">Besparelse</div><div class="v">${f.besparelse_pp ? `${kr(f.besparelse_pp)}, ${e(f.besparelse_pct)} %` : "Ingen kendt"}</div></div>
@@ -132,8 +189,8 @@ function card(f) {
      <div class="t">${a(o.url, e(o.navn)) || e(o.navn)}</div>
      ${o.vaerelse ? `<div class="d">${e(o.vaerelse)}</div>` : ""}
      <div class="d">${lbl("Nætter")}${e(o.naetter || "ukendt")}</div>
-     <div class="d">${lbl("Pris")}${o.pris_dkk_for_to != null ? `${kr(o.pris_dkk_for_to)} for to, ${kr(o.pris_dkk_pp)} pr. person` : "ukendt"}${o.pris_total != null && o.valuta ? ` (${e(o.pris_total.toLocaleString("da-DK"))} ${e(o.valuta)})` : ""}</div>
-     <div class="tags"><span class="tag ${ledig(o.ledighed)}">${e(o.ledighed)}</span><span class="tag">Tjekket ${e(tid(o.tjekket_iso) || o.tjekket || "ukendt")}</span>${o.kilde ? `<span class="tag">${e(o.kilde)}</span>` : ""}</div>
+     <div class="d">${lbl("Pris")}${o.pris_dkk_for_to != null ? `${kr(o.pris_dkk_for_to)} for to, ${kr(o.pris_dkk_pp)} pr. person` : "ukendt"}${o.pris_total != null && o.valuta && !(o.valuta === "DKK" && o.pris_total === o.pris_dkk_for_to) ? ` (${e(o.pris_total.toLocaleString("da-DK"))} ${e(o.valuta)})` : ""}</div>
+     <div class="tags"><span class="tag ${ledig(o)}">${e(o.ledighed)}</span>${o.ledig_status === "tredjepart" ? `<span class="tag warn">Set ledig hos tredjepart</span>` : ""}<span class="tag">Tjekket ${e(tid(o.tjekket_iso) || o.tjekket || "ukendt")}</span>${o.kilde && o.ledig_status !== "tredjepart" ? `<span class="tag">${e(o.kilde)}</span>` : ""}</div>
      ${o.telefon ? `<div class="d">${lbl("Telefon")}${e(o.telefon)}</div>` : ""}
      ${o.note ? `<div class="d">${e(o.note)}</div>` : ""}
      <div class="ny-links">${a(o.booking_url, "Book med datoer", "btn sm")}${kort(o, o.by)}</div></div>`).join("");
@@ -145,9 +202,9 @@ function card(f) {
    <div class="ny-head"><div>
      <div class="prov">${e(f.titel)}</div>
      <div class="plat">${e([f.by, landNavn(f)].filter(Boolean).join(", "))} · ${e(TYPE[f.type] || f.type)} · ${e(f.omraade)}</div>
-     <div class="tags">${badge}${reserve}${f.under_maal ? `<span class="tag good">Under ${kr(D.maal_pp)} pr. person</span>` : ""}${f.frist ? `<span class="tag warn">Frist ${e(dag(f.frist))}</span>` : ""}</div>
+     <div class="tags">${nyTag(f)}${ledigTag(f)}${badge}${reserve}${f.under_maal ? `<span class="tag good">Under ${kr(D.maal_pp)} pr. person</span>` : ""}${f.frist ? `<span class="tag warn">Frist ${e(dag(f.frist))}</span>` : ""}${planTag(f)}</div>
    </div><button class="ny-star" type="button" data-star="${e(f.id)}" aria-pressed="${st}" aria-label="Gem til senere" title="Gem til senere">${st ? "★" : "☆"}</button></div>
-   ${f.tjek_selv ? `<div class="ny-tjek">${lbl("Tjek selv, om der er plads")}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
+   ${f.tjek_selv ? `<div class="ny-tjek">${lbl(tjekLbl(f))}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
    ${prisCells(f)}
    ${f.ro != null || f.ro_tekst ? `<div class="ny-row"><div class="t">Ro til arbejde${f.ro != null ? ` ${e(f.ro)} af 10` : " ikke vurderet"}</div><div class="d">${e(f.ro_tekst || "Bevis ikke oplyst.")}</div></div>` : ""}
    ${f.oplevelse_score != null ? `<p class="meta">${lbl("Oplevelse")}${e(f.oplevelse_score)} af 10</p>` : ""}
@@ -180,7 +237,8 @@ function transportRow(t) {
 }
 
 function liste() {
-  let fs = D.fund.filter(f => (!S.land || lande(f).includes(S.land)) && (!S.type || f.type === S.type) && (!S.roadtrips || roadtrip(f)) && (!S.tilbud || f.tilbud) && (!S.gemte || stars.has(f.id)));
+  let fs = D.fund.filter(f => (!S.land || lande(f).includes(S.land)) && (!S.type || f.type === S.type) && (!S.roadtrips || roadtrip(f)) && (!S.tilbud || f.tilbud) && (!S.gemte || stars.has(f.id))
+    && (!S.ledige || f.ledig) && (!S.nye || nye.has(f.id)));
   const pris = f => f.pris_pp ?? f.pris_est ?? 9e9;
   const by = {
     anbefalet: () => 0,
@@ -189,7 +247,8 @@ function liste() {
     vurdering: (x, y) => ((y.vurdering || 0) - (x.vurdering || 0)) || pris(x) - pris(y)
   }[S.sort];
   fs = [...fs].sort(by);
-  document.getElementById("ny-count").textContent = `Viser ${fs.length} af ${D.fund.length} fund.`;
+  const nl = D.fund.filter(f => f.ledig).length;
+  document.getElementById("ny-count").textContent = `Viser ${fs.length} af ${D.fund.length} fund.${nl ? ` ${nl} er bekræftet ledige i nytårsugen.` : ""}`;
   document.getElementById("ny-list").innerHTML = fs.length ? fs.map(card).join("")
     : `<div class="empty">Ingen fund passer til filtrene.${S.gemte && !stars.size ? " Du har ikke gemt nogen endnu. Tryk på stjernen på et fund." : ""}</div>`;
 }
@@ -207,6 +266,137 @@ function todo() {
     : `<div class="empty">Intet at booke endnu.</div>`;
 }
 
+function budgetStatus(rows, total) {
+  const budget = arr(rows).filter(b => b && typeof b === "object");
+  const ukendte = budget.filter(b => typeof b.pr_person_dkk !== "number").map(b => b.post || "Post");
+  return { ukendte, total: ukendte.length ? budget.reduce((sum, b) => sum + (typeof b.pr_person_dkk === "number" ? b.pr_person_dkk : 0), 0) : total };
+}
+function budgetRows(rows, total) {
+  const status = budgetStatus(rows, total);
+  return arr(rows).filter(b => b && typeof b === "object").map(b => `<div class="ny-sum"><span>${e(b.post || "Post")}${b.kilde ? `<span class="ny-kilde">${ok(b.kilde) ? a(b.kilde, "Kilde") : vis(b.kilde)}</span>` : ""}</span><b>${belob(b.pr_person_dkk)}</b></div>`).join("")
+    + (status.total != null ? `<div class="ny-sum i-alt"><span>${status.ukendte.length ? 'Kendte udgifter pr. person<span class="ny-kilde">plus ukendte udgifter</span>' : "I alt pr. person"}</span><b>${status.ukendte.length ? "ca. " : ""}${belob(status.total)}</b></div>` : "");
+}
+const forbehold = v => arr(v).length ? `<ul class="ny-ul">${arr(v).map(x => `<li>${vis(x)}</li>`).join("")}</ul>` : "";
+const felter = (par) => par.filter(([, v]) => v != null && v !== "").map(([k, v]) => `<div class="d">${lbl(k)}${vis(v)}</div>`).join("");
+
+function planKort(p, i, f) {
+  const nat = arr(p.nat_for_nat).filter(n => n && typeof n === "object");
+  const datoer = nat.length ? [nat[0].dato, nat.length > 1 ? nat[nat.length - 1].dato : null].filter(Boolean).join(" til ") : "";
+  const natHtml = nat.map(n => `<div class="ny-row"><div class="t">${e([n.dato, n.sted].filter(Boolean).join(", ") || "Dag")}</div>
+    ${felter([["Kørsel", n.koersel], ["Arbejde", n.arbejde], ["Oplevelse", n.oplevelse], ["Sover", n.overnatning]])}</div>`).join("");
+  const book = arr(p.book).filter(b => b && typeof b === "object").map((b, j) => `<div class="ny-row"><div class="t">${j + 1}. ${e(b.hvad || "Book")}</div>
+    ${b.hvordan ? `<div class="d">${vis(b.hvordan)}</div>` : ""}${felter([["Senest", b.senest], ["Telefon", b.telefon]])}
+    ${ok(b.url || b.booking_url) ? `<div class="ny-links">${a(b.url || b.booking_url, "Åbn", "btn sm")}</div>` : ""}
+    ${typeof b.besked === "string" && b.besked.trim() ? `<div class="ny-head" style="margin-top:8px"><div class="d">Besked til udlejeren. Ret [navn], før du sender.</div>
+    <button class="btn sm" type="button" data-copy="p${i}-${j}">Kopiér</button></div>
+    ${sub("Vis beskeden", 0, `<div class="ny-msg" id="ny-msg-p${i}-${j}">${e(b.besked)}</div>`)}` : ""}</div>`).join("");
+  const budget = budgetStatus(p.budget, p.i_alt_pr_person_dkk);
+  const under = !budget.ukendte.length && typeof budget.total === "number" && budget.total <= D.maal_pp;
+  return `<article class="deal${f && f.ledig ? " ny-tilbud" : ""}" id="ny-p-${e(p.id)}"><div class="body">
+    <div class="ny-rank">Plan ${i + 1}</div>
+    <div class="prov">${e(p.titel || (f && f.titel) || "Plan")}</div>
+    ${f ? `<div class="plat">${e([f.by, landNavn(f)].filter(Boolean).join(", "))} · ${e(TYPE[f.type] || f.type)} · ${e(f.omraade)}</div>` : ""}
+    ${f && (harLedig(f) || nye.has(f.id)) ? `<div class="tags">${nyTag(f)}${ledigTag(f)}</div>` : ""}
+    <div class="grid">
+      <div class="cell ${under ? "ok" : ""}"><div class="k">${budget.ukendte.length ? "Kendte udgifter pr. person" : "I alt pr. person"}</div><div class="v">${budget.ukendte.length ? "ca. " : ""}${belob(budget.total)}${budget.ukendte.length ? " plus ukendte udgifter" : ""}</div></div>
+      <div class="cell"><div class="k">Datoer</div><div class="v">${e(datoer || "ukendt")}</div></div>
+    </div>
+    ${budget.ukendte.length ? `<p class="meta">Ukendte udgifter, ${budget.ukendte.map(e).join(", ")}.</p>` : ""}
+    ${p.hvorfor ? `<p class="why">${vis(p.hvorfor)}</p>` : ""}
+    ${p.nytaarsaften ? `<div class="ny-row"><div class="t">Nytårsaften</div><div class="d">${vis(p.nytaarsaften)}</div></div>` : ""}
+    ${sub("Nat for nat", nat.length, natHtml)}
+    ${sub("Budget pr. person", 0, budgetRows(p.budget, p.i_alt_pr_person_dkk))}
+    ${sub("Book i denne rækkefølge", arr(p.book).length, book)}
+    ${sub("Forbehold", arr(p.forbehold).length, forbehold(p.forbehold))}
+    ${f ? `<div class="ny-links">${a("#nytaar", "Se hele fundet", "btn sm", f.id)}</div>` : ""}
+  </div></article>`;
+}
+
+function planer(byId) {
+  const P = arr(D.planer).filter(p => p && typeof p === "object");
+  return P.length ? `<h2 id="ny-s-planer">Fire færdige planer</h2>
+  <p class="hint">Valgt blandt bekræftet ledige fund med dokumenteret arbejdsplads og pris nær målet. Planer for to i egen bil fra København. Nat for nat, nytårsaften, budget pr. person og hvad der skal bookes i hvilken rækkefølge. Intet er booket.</p>
+  ${P.map((p, i) => planKort(p, i, byId[p.id])).join("")}` : "";
+}
+
+function planB() {
+  const b = D.planb;
+  if (!b || typeof b !== "object" || Array.isArray(b)) return "";
+  const c = b.camper && typeof b.camper === "object" ? b.camper : null;
+  const rute = arr(b.rute).filter(r => r && typeof r === "object").map(r => `<div class="ny-row"><div class="t">${e(r.sted || "Stop")}</div>
+    ${felter([["Nætter", r.naetter], ["Køretid fra forrige", r.koretid_fra_forrige], ["Overnatning", r.overnatning], ["Pris", r.pris]])}
+    ${r.hvorfor ? `<div class="d">${vis(r.hvorfor)}</div>` : ""}</div>`).join("");
+  const tr = arr(b.transport).filter(t => t && typeof t === "object").map(t => `<div class="ny-row"><div class="t">${e([t.maade, t.straekning].filter(Boolean).join(", ") || "Transport")}</div>
+    <div class="d">${lbl("Pris for to")}${belob(t.pris_for_to_dkk)}</div>${felter([["Afgang", t.afgang], ["Tjekket", t.tjekket]])}
+    ${ok(t.url) ? `<div class="ny-links">${a(t.url, "Åbn")}</div>` : ""}</div>`).join("");
+  const camper = c ? `<div class="ny-row">${felter([["Pris", c.pris], ["Vilkår", c.vilkaar]])}
+    ${ok(c.url) ? `<div class="ny-links">${a(c.url, "Se turen hos udlejeren", "btn sm")}</div>` : ""}</div>` : "";
+  return `<h2 id="ny-s-planb">Plan B, flyttebil efter nytår</h2>
+  <p class="hint">Hvis nytårsturen ikke bliver til noget. En flyttebil efter nytår med rejsen derhen og hjem. Udlejerens ledighed kan ikke ses automatisk, så tjek bookingsiden selv.</p>
+  <article class="deal"><div class="body">
+    <div class="prov">${e(b.titel || "Plan B")}</div>
+    <div class="grid"><div class="cell"><div class="k">I alt pr. person</div><div class="v">${belob(b.i_alt_pr_person_dkk)}</div></div></div>
+    ${b.hvorfor ? `<p class="why">${vis(b.hvorfor)}</p>` : ""}
+    ${b.datoer ? `<p class="meta">${lbl("Datoer")}${vis(b.datoer)}</p>` : ""}
+    ${sub("Rute", arr(b.rute).length, rute)}
+    ${sub("Transport", arr(b.transport).length, tr)}
+    ${sub("Bilen", 0, camper)}
+    ${sub("Budget pr. person", 0, budgetRows(b.budget, b.i_alt_pr_person_dkk))}
+    ${sub("Forbehold", arr(b.forbehold).length, forbehold(b.forbehold))}
+    <div class="ny-links">${a("#flyttebiler", "Se alle flyttebiler →")}</div>
+  </div></article>`;
+}
+
+const rows = list => arr(list).map(o => o && typeof o === "object" && !Array.isArray(o) ? `<div class="ny-row">
+   <div class="t">${e(o.land || o.sted || o.post || o.navn || o.emne || "")}</div>
+   ${Object.entries(o).filter(([k, v]) => v != null && v !== "" && !["land", "sted", "post", "navn", "emne"].includes(k)).map(([k, v]) => `<div class="d">${/^(kilde|url)$/i.test(k)
+     ? (ok(v) ? a(v, "Kilde") : lbl("Kilde") + vis(v)) : lbl(paen(k)) + (typeof v === "number" && /dkk|kr|pris/i.test(k) ? kr(v) : vis(v))}</div>`).join("")}</div>`
+  : `<div class="ny-row"><div class="d">${vis(o)}</div></div>`).join("");
+const minut = t => { const m = String(t ?? "").match(/(\d{1,2})[:.](\d{2})/); return m ? +m[1] * 60 + +m[2] : null; };
+const lys = x => { const op = minut(x.solop), ned = minut(x.solned); return op == null || ned == null || ned <= op ? "" : `${Math.floor((ned - op) / 60)} t ${(ned - op) % 60} min lys`; };
+const klok = t => String(t ?? "ukendt").replace(/(\d{1,2}):(\d{2})/g, "$1.$2");
+const pakTekst = () => `${PAK.filter(x => pakket.has(x)).length} af ${PAK.length} pakket. Afkrydsningen gemmes kun i denne browser.`;
+
+function praktisk() {
+  const P = D.praktisk;
+  if (!P || typeof P !== "object" || Array.isArray(P)) return "";
+  const regler = arr(P.regler).filter(r => r && typeof r === "object");
+  const landAf = r => LAND[String(r.land || "").toUpperCase()] || cap(r.land || "Alle lande");
+  const orden = ["Danmark", "Sverige", "Norge", "Tyskland"], plads = l => orden.includes(l) ? orden.indexOf(l) : 99;
+  const landeR = [...new Set(regler.map(landAf))].sort((x, y) => plads(x) - plads(y) || x.localeCompare(y, "da"));
+  const gruppe = l => { const rs = regler.filter(r => landAf(r) === l);
+    return [...new Set(rs.map(r => r.kilde || ""))].map(k => { const ks = rs.filter(r => (r.kilde || "") === k), tj = [...new Set(ks.map(r => naar(r.tjekket)).filter(Boolean))];
+      return `<div class="ny-row">${ks.map(r => `<div class="t">${e(r.emne || "Regel")}</div><div class="d" style="margin-bottom:6px">${vis(r.tekst)}</div>`).join("")}
+        <div class="ny-links">${k ? (ok(k) ? a(k, e(`Kilde, ${host(k)}`)) : `<span>${lbl("Kilde")}${vis(k)}</span>`) : `<span class="lbl">Kilde ikke oplyst</span>`}${tj.length ? `<span class="lbl">Tjekket ${e(tj.join(", "))}</span>` : ""}</div></div>`; }).join(""); };
+  PAK = arr(P.pakkeliste).map(x => x && typeof x === "object" ? x.tekst || x.punkt || x.navn : x).filter(x => x != null && x !== "").map(String);
+  const sol = arr(P.dagslys).filter(x => x && typeof x === "object");
+  const datoer = [...new Set(sol.map(x => x.dato).filter(Boolean))];
+  return `<h2 id="ny-s-praktisk">Praktisk for bilturen</h2>
+  <p class="hint">Det, en dansk bil skal vide på turen, med kilde og dato for tjekket. Reglerne er samlet pr. land og kilde.${P.tjekket ? ` Samlet ${e(naar(P.tjekket))}.` : ""} Tjek igen tæt på afrejse.</p>
+  <div class="list">
+    ${landeR.map(l => `<div class="item">${sub(l, regler.filter(r => landAf(r) === l).length, gruppe(l))}</div>`).join("")}
+    ${PAK.length ? `<div class="item">${sub("Pakkeliste", PAK.length, `<p class="ny-count" id="ny-pak-n" style="margin:6px 0 4px">${e(pakTekst())}</p><div class="ny-pak">${PAK.map(x => `<label class="ny-todo${pakket.has(x) ? " done" : ""}"><input type="checkbox" data-pak="${e(x)}"${pakket.has(x) ? " checked" : ""}><span class="t">${e(x)}</span></label>`).join("")}</div>`)}</div>` : ""}
+    ${sol.length ? `<div class="item"><div class="t">Dagslys${datoer.length === 1 ? ` ${e(naar(datoer[0]))}` : ""}</div>
+      <div class="grid">${sol.map(x => `<div class="cell"><div class="k">${e(x.sted || "Sted")}${datoer.length > 1 && x.dato ? `, ${e(naar(x.dato))}` : ""}</div><div class="v">${e(klok(x.solop))} til ${e(klok(x.solned))}</div>${lys(x) ? `<div class="k">${e(lys(x))}</div>` : ""}</div>`).join("")}</div>
+      ${sol.some(x => x.kilde) ? `<div class="ny-links">${[...new Set(sol.map(x => x.kilde).filter(Boolean))].map(k => ok(k) ? a(k, "Kilde") : `<span class="lbl">Kilde ${vis(k)}</span>`).join(" ")}</div>` : ""}
+      ${P.dagslys_kilde ? `<div class="d">${lbl("Kilde")}${vis(P.dagslys_kilde)}</div>` : ""}</div>` : ""}
+    ${P.mad ? `<div class="item">${sub("Mad til fire dage for to", 0, typeof P.mad !== "object" ? `<div class="ny-row"><div class="d">${vis(P.mad)}</div></div>`
+      : Array.isArray(P.mad) ? rows(P.mad) : (P.mad.tekst ? `<div class="ny-row"><div class="d">${vis(P.mad.tekst)}</div></div>` : "")
+        + Object.values(P.mad).filter(Array.isArray).map(rows).join("")
+        + (Object.entries(P.mad).some(([k, v]) => k !== "tekst" && !Array.isArray(v)) ? `<div class="ny-row"><div class="d">${vis(Object.fromEntries(Object.entries(P.mad).filter(([k, v]) => k !== "tekst" && !Array.isArray(v))))}</div></div>` : ""))}</div>` : ""}
+  </div>`;
+}
+
+function beskeder() {
+  BESK = arr(D.praktisk && D.praktisk.beskeder).filter(x => x && typeof x === "object" && x.tekst);
+  return BESK.length ? `<h2 id="ny-s-beskeder">Beskeder til udlejere</h2>
+  <p class="hint">Færdige beskeder om tre eller fire nætter over nytår. Tryk Kopiér, og sæt teksten ind i udlejerens formular eller mail. Ret [navn], før du sender.</p>
+  <div class="list">${BESK.map((x, i) => `<div class="item">
+    <div class="ny-head"><div><div class="t">${e(cap(x.sprog || "Besked"))}</div>${x.emne ? `<div class="d">${e(x.emne)}</div>` : ""}</div>
+    <button class="btn sm" type="button" data-copy="${i}">Kopiér</button></div>
+    ${sub("Vis teksten", 0, `<div class="ny-msg" id="ny-msg-${i}">${e(x.tekst)}</div>`)}</div>`).join("")}</div>` : "";
+}
+
 function render() {
   const n = D.noegletal || {}, byId = Object.fromEntries(D.fund.map(f => [f.id, f]));
   const best = (D.bedste || []).map(id => byId[id]).filter(Boolean);
@@ -216,10 +406,16 @@ function render() {
   const grupper = KAT.map(k => [k, D.transport.filter(t => t.kategori === k)]).filter(([, l]) => l.length);
   const emner = [...new Set(D.husk.map(h => h.emne))];
   const same = n.tjekket_fra && n.tjekket_til && dag(n.tjekket_fra) === dag(n.tjekket_til);
+  const nLedige = D.fund.filter(f => f.ledig).length;
+  const sek = {planer: planer(byId), planb: planB(), beskeder: beskeder(), praktisk: praktisk()};
+  const hop = [["ny-s-bedste", "Bedste bud"], sek.planer && ["ny-s-planer", "Planer"], sek.planb && ["ny-s-planb", "Plan B"], ["ny-s-alle", "Alle fund"], ["ny-s-todo", "To do"],
+    sek.beskeder && ["ny-s-beskeder", "Beskeder"], sek.praktisk && ["ny-s-praktisk", "Praktisk"], ["ny-s-transport", "Transport"], ["ny-s-husk", "Husk"]].filter(Boolean);
   NY.innerHTML = `
   <div class="hero">
     <div class="route"><span class="city">Nytår, alle fund</span></div>
-    <p class="lede">Ture for to fra København med ro til arbejde, oplevelser og lidt nytårsliv. Roadtrips og hytter står først. Tidligere fund er reserve.</p>
+    ${nye.size ? `<div class="ny-nytbar"><span><span class="tag ny-nyt">Ny</span> <b>${e(nye.size)} ${nye.size === 1 ? "nyt fund" : "nye fund"}</b> siden dit sidste besøg</span><button class="btn sm" type="button" data-visnye>Vis kun de nye</button></div>` : ""}
+    <nav class="ny-hop" aria-label="Hop til">${hop.map(([id, t]) => `<button type="button" data-hop="${id}">${e(t)}</button>`).join("")}</nav>
+    <p class="lede">Ture for to fra København med ro til arbejde, oplevelser og lidt nytårsliv. Bekræftet ledige står først, derefter roadtrips og hytter med ro til arbejde. Tidligere fund er reserve.</p>
     <div class="chips">
       <span class="chip">Grundforslag <b>29. dec. til 2. jan.</b></span>
       <span class="chip">Andre datoer fra <b>26. dec. til 4. jan.</b> med nytårsaften</span>
@@ -228,31 +424,37 @@ function render() {
     </div>
     <div class="ny-banner">Intet er booket. Ukendte priser og ledighed står som ikke set. Biludgifter er overslag for to. Bekræft ophold, internet og slutpris før booking.</div>
     <div class="stats s4">
-      <div class="stat g"><div class="n">${n.billigst ? kr(n.billigst.pris_pp) : "Ukendt"}</div><div class="l">billigste tur pr. person${n.billigst ? `, ${e(n.billigst.titel)}` : ""}</div></div>
-      <div class="stat"><div class="n">${e(n.antal || 0)}</div><div class="l">fund, heraf ${e(n.antal_tilbud || 0)} mindst ${e(D.tilbud_pct)} % under normalpris</div></div>
+      <div class="stat g"><div class="n">${n.billigst ? (n.billigst.overslag ? "ca. " : "") + kr(n.billigst.pris_pp) : "Ukendt"}</div><div class="l">billigste ledige tur pr. person${n.billigst ? `${n.billigst.overslag ? ", overslag" : ""}, ${e(n.billigst.titel)}` : ""}</div></div>
+      <div class="stat"><div class="n">${e(n.antal || 0)}</div><div class="l">fund, heraf ${e(nLedige)} bekræftet ledige og ${e(n.antal_tilbud || 0)} mindst ${e(D.tilbud_pct)} % under normalpris</div></div>
       <div class="stat g"><div class="n">${n.stoerst ? kr(n.stoerst.besparelse_pp) : "Ingen"}</div><div class="l">${n.stoerst ? `største besparelse pr. person, ${e(n.stoerst.pct)} %` : "ingen normalpris at sammenligne med endnu"}</div></div>
       <div class="stat"><div class="n sm">${n.tjekket_fra ? e(dag(n.tjekket_fra)) + (same ? "" : ` til ${e(dag(n.tjekket_til))}`) : "Ukendt"}</div><div class="l">priser tjekket${n.tjekket_fra ? `, kl. ${e(kl(n.tjekket_fra))} til ${e(kl(n.tjekket_til))}` : ""}</div></div>
     </div>
   </div>
 
-  <h2>Bedste bud</h2>
-  <p class="hint">Ro til arbejde først, derefter oplevelse, nytårsliv med kilde og samlet pris. Ukendte priser tæller ikke som billige.</p>
+  <h2 id="ny-s-bedste">Bedste bud</h2>
+  <p class="hint">Bekræftet ledige først, derefter ro til arbejde, oplevelse, nytårsliv med kilde og samlet pris. Optagne ture og ture langt over målet står bagerst. Ukendte priser tæller ikke som billige.</p>
   ${best.length ? `<div class="ny-best">${best.map((f, i) => `<div class="item">
      <div class="ny-rank">Nr. ${i + 1}${f.tilbud ? ", tilbud" : ""}</div>
      <div class="t">${e(f.titel)}</div>
+     ${harLedig(f) || nye.has(f.id) ? `<div class="tags" style="margin:2px 0">${nyTag(f)}${ledigTag(f)}</div>` : ""}
      <div class="ny-big">${f.pris_pp != null ? kr(f.pris_pp) : f.pris_est != null ? `ca. ${kr(f.pris_est)}` : "Pris ukendt"}<span class="lbl" style="margin-left:6px">pr. person${f.pris_pp == null && f.pris_est != null ? ", overslag" : ""}</span></div>
      <div class="d">${f.besparelse_pp ? `Normalt ${kr(f.normal_pp)}, du sparer ${kr(f.besparelse_pp)} (${e(f.besparelse_pct)} %)` : f.normal_pp != null ? "Almindelig pris, intet tilbud" : "Ingen normalpris at sammenligne med"}</div>
      <div class="d">${e(f.begrundelse)}</div>
-     ${f.tjek_selv ? `<div class="ny-tjek">${lbl("Tjek selv, om der er plads")}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
-     <div class="ny-links">${a("#nytaar", "Se hele fundet", "btn sm", f.id)}</div></div>`).join("")}</div>` : `<div class="empty">Ingen fund endnu.</div>`}
+     ${f.tjek_selv ? `<div class="ny-tjek">${lbl(tjekLbl(f))}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
+     <div class="ny-links">${a("#nytaar", "Se hele fundet", "btn sm", f.id)}${arr(D.planer).some(p => p && p.id === f.id) ? `<button type="button" class="btn sm" data-hop="ny-p-${e(f.id)}">Se planen</button>` : ""}</div></div>`).join("")}</div>` : `<div class="empty">Ingen fund endnu.</div>`}
 
-  <h2>Alle fund</h2>
+  ${sek.planer}
+  ${sek.planb}
+
+  <h2 id="ny-s-alle">Alle fund</h2>
   <p class="hint">Ét kort pr. mulighed. Tryk på stjernen for at gemme et fund til senere. Detaljerne er foldet sammen.</p>
   <div class="ny-bar" role="group" aria-label="Til at gennemgå">
     <span class="lbl">Til at gennemgå</span>
     <select data-f="land" aria-label="Land">${opts(landeAlle, LAND, "Alle lande")}</select>
     <select data-f="type" aria-label="Type">${opts(typer, TYPE, "Alle typer")}</select>
-    <select data-f="sort" aria-label="Sortering"><option value="anbefalet">Arbejdsro først</option><option value="besparelse">Sortér efter besparelse</option><option value="pris">Sortér efter pris</option><option value="vurdering">Sortér efter vurdering</option></select>
+    <select data-f="sort" aria-label="Sortering"><option value="anbefalet">Ledige og arbejdsro først</option><option value="besparelse">Sortér efter besparelse</option><option value="pris">Sortér efter pris</option><option value="vurdering">Sortér efter vurdering</option></select>
+    <label><input type="checkbox" data-f="ledige"> Kun ledige i nytårsugen</label>
+    ${nye.size ? `<label><input type="checkbox" data-f="nye"> Kun nye</label>` : ""}
     <label><input type="checkbox" data-f="roadtrips"> Kun roadtrips</label>
     <label><input type="checkbox" data-f="tilbud"> Kun mindst ${e(D.tilbud_pct)} % under normalpris</label>
     <label><input type="checkbox" data-f="gemte"> Kun gemte</label>
@@ -260,23 +462,26 @@ function render() {
   <p class="ny-count" id="ny-count"></p>
   <div id="ny-list"></div>
 
-  <h2>Transport samlet</h2>
+  <h2 id="ny-s-transport">Transport samlet</h2>
   <p class="hint">Al transport fra fundene, delt op efter måde. Priser er for to tur retur. Egen bil er regnet med brændstof, broer og færger, og prisen pr. person er delt på to.</p>
   <div class="list">
     <div class="item"><div class="t">${a("#flyttebiler", "Flyttebiler omkring nytår →")}</div><div class="d">Gratis eller næsten gratis flyttebiler til og fra Danmark står på den anden fane på denne side.</div></div>
     ${grupper.map(([k, l]) => `<div class="item">${sub(k, l.length, l.map(transportRow).join(""))}</div>`).join("") || `<div class="empty">Ingen transport skrevet endnu.</div>`}
   </div>
 
-  <h2>To do</h2>
+  <h2 id="ny-s-todo">To do</h2>
   <p class="hint">Det, der skal bookes for de tre bedste bud og dem, du har gemt. Tilbud, hvor pladsen skal tjekkes, står øverst, og resten er sorteret efter frist. Afkrydsningen gemmes kun i denne browser.</p>
   <div class="ny-bar"><label><input type="checkbox" data-t="alle"> Vis for alle fund</label></div>
   <div id="ny-todo"></div>
 
-  <h2>Husk</h2>
+  ${sek.beskeder}
+  ${sek.praktisk}
+
+  <h2 id="ny-s-husk">Husk</h2>
   <p class="hint">Faldgruber fundet undervejs, med kilde. Tjek åbningstider igen tæt på afrejse.</p>
   ${emner.map(em => `<h3 class="ny-h3">${e(em)}</h3><div class="list">${D.husk.filter(h => h.emne === em).map(h => `<div class="item">
      <div class="d" style="margin:0">${e(h.tekst)}</div>
-     <div class="tags">${h.sted ? `<span class="tag">${e(h.sted)}</span>` : ""}${ok(h.url) ? a(h.url, "Kilde", "tag") : ""}</div></div>`).join("")}</div>`).join("") || `<div class="empty">Ingen faldgruber skrevet endnu.</div>`}
+     <div class="tags">${h.sted ? `<span class="tag">${e(h.sted)}</span>` : ""}${ok(h.url) ? a(h.url, "Kilde", "tag") : ""}${arr(h.kilder).map(u => a(u, "Flere kilder", "tag")).join("")}</div></div>`).join("")}</div>`).join("") || `<div class="empty">Ingen faldgruber skrevet endnu.</div>`}
   <h3 class="ny-h3">Det siger unge selv</h3>
   <div class="list">${D.unge_siger.map(u => `<div class="item"><div class="d" style="margin:0">${e(u.tekst)}</div>
      <div class="tags">${u.kilde ? `<span class="tag">${e(u.kilde)}</span>` : ""}${ok(u.url) ? a(u.url, "Åbn", "tag") : ""}</div></div>`).join("") || `<div class="empty">Intet fundet endnu.</div>`}</div>
@@ -290,7 +495,7 @@ function render() {
   <div class="list"><div class="item"><div class="t">${a("https://github.com/Karstenskj/ture/blob/main/noter/2026-11-billig-arbejdstur-jan-mar.md", "Billige arbejdsture i januar til marts →")}</div>
   <div class="d">Den første rapport, uden nytår.</div></div></div>
 
-  <footer>Fundene er samlet ${e(tid(D.bygget))}. ${e((D.omraader || []).map(o => `${o.omraade} ${o.fundet ? o.antal : "mangler"}`).join(", "))}.<br>
+  <footer>Fundene er samlet ${e(tid(D.bygget))}. Alle tider er dansk tid. ${e((D.omraader || []).map(o => `${o.omraade} ${o.fundet ? o.antal : "mangler"}`).join(", "))}.<br>
   Kroner er omregnet med ECB's referencekurser fra 27. nov. 2026, fx 1 euro = 7,4737 kr.<br>
   Alle priser, datoer og åbningstider skal bekræftes hos udbyderen, før der bookes.</footer>`;
   NY.querySelector('[data-f="sort"]').value = S.sort;
@@ -302,8 +507,31 @@ NY.addEventListener("change", ev => {
   if (t.dataset.f) { S[t.dataset.f] = t.type === "checkbox" ? t.checked : t.value; liste(); }
   if (t.dataset.t) { S.alle = t.checked; todo(); }
   if (t.dataset.todo) { t.checked ? done.add(t.dataset.todo) : done.delete(t.dataset.todo); store.set("nytaar-todo", done); todo(); }
+  if (t.dataset.pak != null) {
+    t.checked ? pakket.add(t.dataset.pak) : pakket.delete(t.dataset.pak); store.set("nytaar-pakket", pakket);
+    t.closest("label").classList.toggle("done", t.checked);
+    const el = document.getElementById("ny-pak-n"); if (el) el.textContent = pakTekst();
+  }
 });
 NY.addEventListener("click", ev => {
+  const c = ev.target.closest("[data-copy]");
+  if (c) {
+    const box = document.getElementById("ny-msg-" + c.dataset.copy), tekst = box ? box.textContent : "";   // beskeder og planernes beskeder
+    const marker = () => {   // Kan teksten ikke kopieres, markeres den, så den kan kopieres i hånden.
+      const d = box && box.closest("details"); if (d) d.open = true;
+      try { const r = document.createRange(); r.selectNodeContents(box); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); } catch (_) {}
+      c.textContent = "Markeret, kopiér selv";
+    };
+    try { navigator.clipboard.writeText(tekst).then(() => { c.textContent = "Kopieret"; setTimeout(() => { c.textContent = "Kopiér"; }, 2500); }, marker); }
+    catch (_) { marker(); }
+    return;
+  }
+  const h = ev.target.closest("[data-hop]");
+  if (h) { const el = document.getElementById(h.dataset.hop); if (el) el.scrollIntoView({behavior: "smooth", block: "start"}); return; }
+  if (ev.target.closest("[data-visnye]")) {
+    S.nye = true; const cb = NY.querySelector('input[data-f="nye"]'); if (cb) cb.checked = true;
+    liste(); document.getElementById("ny-s-alle").scrollIntoView({behavior: "smooth", block: "start"}); return;
+  }
   const s = ev.target.closest("[data-star]");
   if (s) {
     const id = s.dataset.star;
@@ -319,7 +547,7 @@ NY.addEventListener("click", ev => {
     ev.preventDefault();
     let el = document.getElementById("ny-f-" + g.dataset.goto);
     if (!el) {
-      Object.assign(S, {land: "", type: "", roadtrips: false, tilbud: false, gemte: false});
+      Object.assign(S, {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false});
       NY.querySelectorAll(".ny-bar select:not([data-f=sort])").forEach(x => x.value = "");
       NY.querySelectorAll(".ny-bar input[data-f]").forEach(x => x.checked = false);
       liste(); el = document.getElementById("ny-f-" + g.dataset.goto);
@@ -332,7 +560,13 @@ window.nytaarStart = () => {
   if (started) return;
   started = true;
   fetch("nytaar.json?t=" + Date.now()).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(d => { D = d; render(); })
+    .then(d => {
+      D = d;
+      const ids = arr(D.fund).map(f => f.id), set_ = new Set(sete || []);
+      nye = new Set(sete ? ids.filter(id => !set_.has(id)) : []);   // første besøg viser ingen nye
+      store.set("nytaar-sete", [...new Set([...set_, ...ids])].slice(-2000));
+      render();
+    })
     .catch(err => { started = false; NY.innerHTML = `<div class="err" style="margin-top:30px">Kunne ikke hente nytaar.json. ${e(err.message)}</div>`; });
 };
 })();

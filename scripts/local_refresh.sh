@@ -7,16 +7,21 @@
 #
 # Efter datoen i data.json (window.stopAfter) afinstallerer scriptet sig selv.
 #
-# Slå den fra i utide med:
-#   launchctl bootout gui/$(id -u)/dk.cpha.relocation-watch
+# Jobbets plist ligger i ~/Library/LaunchAgents, og navnet ender på relocation-watch.plist.
+# Slå jobbet fra i utide med
+#   for f in ~/Library/LaunchAgents/*relocation-watch.plist; do launchctl bootout gui/$(id -u) "$f"; done
 set -u
 cd "$(dirname "$0")/.." || exit 1
 export PATH="/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
-LABEL="dk.cpha.relocation-watch"
-PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
+# Jobbets label er plist-filens navn uden .plist.
+PLIST=""
+for f in "$HOME"/Library/LaunchAgents/*relocation-watch.plist; do
+  [ -f "$f" ] && PLIST="$f" && break
+done
+LABEL=$(basename "${PLIST:-relocation-watch.plist}" .plist)
 
-log() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*"; }
+log() { echo "$(TZ=Europe/Copenhagen date '+%d.%m.%Y kl. %H.%M.%S') $*"; }
 
 # Uden netværk er der intet at gøre.
 curl -sf --max-time 15 -o /dev/null https://api.github.com || { log "intet netværk, springer over"; exit 0; }
@@ -35,7 +40,7 @@ git add -A
 if git diff --cached --quiet; then
   log "ingen ændringer"
 else
-  git commit --quiet -m "tjek: automatisk opdatering fra Karstens Mac"
+  git commit --quiet -m "tjek: automatisk opdatering fra lokal Mac"
   if git push --quiet origin main; then log "pushet"; else log "kunne ikke pushe"; fi
 fi
 
