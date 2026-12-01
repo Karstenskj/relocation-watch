@@ -40,6 +40,63 @@ class BygTest(unittest.TestCase):
     def tearDown(self):
         self.env.stop()
 
+    def test_aktiviteter_paa_fire_sprog(self):
+        eksempler = {
+            "sauna": ["Sauna og vinterbad", "Bastu og kallbad", "Badstue og vinterbading", "Sauna und Eisbaden"],
+            "hav": ["Stranden ved kysten", "Havet vid kusten", "Strand langs kysten", "Küste an der Ostsee"],
+            "natur": ["Vandretur i naturen", "Vandring i nationalparken", "Fottur på turstier", "Wanderwege zum Nationalpark"],
+            "soe-skov": ["Søen og skoven", "Sjön och skogen", "Sjøen og skog", "See und Wald"],
+            "ski": ["Ski og skøjtebane", "Skidåkning og skridskor", "Skitur og langrenn", "Skifahren und Schnee"],
+            "by-mad": ["Byliv og restaurant", "Middag og buffet", "Stadsliv och restauranger", "Kafé og restaurant", "Stadtbummel und Restaurants"],
+            "kultur": ["Museer og udstillinger", "Museet och utställningar", "Museum og konsert", "Museen und Ausstellungen"],
+            "fest": ["Nytårsfest og fyrværkeri", "Nyårsfest og fyrverkeri", "Nyttårsfest", "Silvester und Feuerwerk"],
+        }
+        for id_, tekster in eksempler.items():
+            for tekst in tekster:
+                with self.subTest(id=id_, tekst=tekst):
+                    f = fund(pitch=tekst)
+                    self.assertIn(id_, f["aktiviteter"])
+                    self.assertEqual(len(f["aktiviteter"]), len(f["aktivitet_navne"]))
+
+    def test_aktiviteter_kun_fra_indhold_og_uden_naegtelser(self):
+        self.assertEqual(fund(pitch="Søge efter måske billige priser", nytaar=None)["aktiviteter"], [])
+        self.assertEqual(fund(pitch="Se https://example.com/sauna", nytaar=None)["aktiviteter"], [])
+        for tekst in ["Ingen sauna", "Uden sauna", "Inte bastu", "Uten badstue", "Ohne Sauna", "Sauna er lukket", "Bastu är stängd"]:
+            with self.subTest(tekst=tekst):
+                self.assertNotIn("sauna", fund(pitch=tekst)["aktiviteter"])
+        f = fund(pitch="Ingen sauna. Men sauna i nabobyen.")
+        self.assertIn("sauna", f["aktiviteter"])
+        f = fund(nytaar=None, overnatning=[ophold(note="Sauna ved søen")],
+                 oplevelser=[{"url": "https://example.com/sauna", "pris": "Sauna", "aabent": "Ski"}])
+        self.assertEqual(f["aktiviteter"], [])
+        f = fund(pitch="Arbejd i stilhed", ro_tekst="Arbejdsro", nytaar=None)
+        self.assertEqual(f["aktiviteter"], ["arbejde-ro"])
+        self.assertNotIn("arbejde-ro", fund(pitch="Arbejdsro og vandring")["aktiviteter"])
+
+    def test_aktiviteter_alle_felter_og_januar_uden_fest(self):
+        m = {"pitch": "Strand", "ro_tekst": "Ro ved skoven", "nytaar": {"tekst": "Nytårsfest"},
+             "oplevelser": [{"navn": "Sauna", "tekst": "Vandretur og museum"}]}
+        f = b.normalisér(m, "feb", None)
+        self.assertEqual(set(f["aktiviteter"]), {"hav", "soe-skov", "sauna", "natur", "kultur"})
+        self.assertNotIn("Fest og nytårsliv", f["aktivitet_navne"])
+        self.assertIn("fest", b.normalisér(m, "dk", None)["aktiviteter"])
+
+    def test_biler_renses_som_de_andre_bilag(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            rod = pathlib.Path(tmp)
+            kilde, biler, ud, ord_ = [rod / n for n in ("resultat.json", "biler.json", "ud.json", "ord.txt")]
+            kilde.write_text('{"muligheder": []}')
+            ord_.write_text("hemmeligtord")
+            biler.write_text(json.dumps({"status": "hemmeligtord. Intet set.", "moenstre": [{
+                "title": "En fører på 24 år", "text": "Ingen fast frist.", "checked": "2026-11-29T04:00:00Z"}]}))
+            with patch.dict(os.environ, {"NYTAAR_PRIVATE_WORDS": str(ord_)}):
+                b.main([str(kilde), "--out", str(ud), "--biler", str(biler),
+                        "--planer", str(rod / "mangler"), "--planb", str(rod / "mangler"), "--praktisk", str(rod / "mangler")])
+            tekst = ud.read_text()
+            self.assertNotIn("hemmeligtord", tekst)
+            self.assertNotIn("24 år", tekst)
+            self.assertEqual(json.loads(tekst)["biler"]["moenstre"][0]["checked"], "2026-11-29T05:00:00+01:00")
+
     def test_tal_og_overslag(self):
         self.assertEqual(b.tal("1.523 kr."), 1523)
         self.assertEqual(b.tal("762,5"), 762.5)

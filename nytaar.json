@@ -1,5 +1,5 @@
 {
- "bygget": "2026-11-30T07:27:53+01:00",
+ "bygget": "2026-12-01T10:37:02+01:00",
  "tilbud_pct": 30,
  "maal_pp": 2000,
  "noegletal": {
@@ -285,6 +285,12 @@
    ],
    "tjekket_iso": "2026-11-29T09:14:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -460,6 +466,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -656,6 +668,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -849,6 +867,14 @@
    ],
    "tjekket_iso": "2026-11-29T09:14:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1044,6 +1070,12 @@
    ],
    "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1240,6 +1272,12 @@
    ],
    "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1446,6 +1484,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "natur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Vandring og natur",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1623,6 +1669,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1821,6 +1877,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1997,6 +2061,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2173,6 +2243,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2377,6 +2455,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2562,6 +2650,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2737,6 +2835,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov",
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov",
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2888,6 +2994,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:24:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur",
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur",
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3041,6 +3157,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:24:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3213,6 +3337,18 @@
    ],
    "tjekket_iso": "2026-11-29T12:20:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3405,6 +3541,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "natur"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "Vandring og natur"
+   ],
    "frist": null,
    "frist_tekst": "Vesterhav, Limfjordens udløb og gratis adgang til sauna og dampbad for hostelgæster, billigst af alle bekræftede.",
    "tjek_selv": false,
@@ -3557,6 +3703,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:12:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3726,6 +3878,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3917,6 +4077,18 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur",
+    "soe-skov",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur",
+    "Sø og skov",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -4083,6 +4255,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4259,6 +4437,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:21:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4450,6 +4634,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4615,6 +4805,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:22:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "natur",
+    "soe-skov",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Vandring og natur",
+    "Sø og skov",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4790,6 +4990,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov",
+    "kultur"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov",
+    "Kultur og museer"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4966,6 +5174,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:16:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "natur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Vandring og natur",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -5126,6 +5342,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -5287,6 +5511,18 @@
    ],
    "tjekket_iso": "2026-11-29T12:12:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -5473,6 +5709,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:10:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -5657,6 +5903,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:10:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -5915,6 +6171,22 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "soe-skov",
+    "ski",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "Sø og skov",
+    "Ski og sne",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -6385,6 +6657,12 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -6594,6 +6872,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:10:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -6868,6 +7156,18 @@
    ],
    "tjekket_iso": "2026-11-29T04:01:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -7282,6 +7582,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:01:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "ski",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Ski og sne",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -7542,6 +7852,22 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav",
+    "soe-skov",
+    "ski",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand",
+    "Sø og skov",
+    "Ski og sne",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -7705,6 +8031,14 @@
    ],
    "tjekket_iso": "2026-11-29T03:56:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "ski",
+    "kultur"
+   ],
+   "aktivitet_navne": [
+    "Ski og sne",
+    "Kultur og museer"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -7920,6 +8254,12 @@
    ],
    "tjekket_iso": "2026-11-29T03:56:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "kultur"
+   ],
+   "aktivitet_navne": [
+    "Kultur og museer"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -8061,6 +8401,8 @@
    ],
    "tjekket_iso": "2026-11-29T04:11:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [],
+   "aktivitet_navne": [],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -8241,6 +8583,12 @@
    ],
    "tjekket_iso": "2026-11-29T09:02:19+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -8439,6 +8787,16 @@
    ],
    "tjekket_iso": "2026-11-29T08:55:04+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -8616,6 +8974,14 @@
    ],
    "tjekket_iso": "2026-11-29T08:30:25+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "ski",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Ski og sne",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -8794,6 +9160,14 @@
    ],
    "tjekket_iso": "2026-11-29T08:32:10+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -8996,6 +9370,12 @@
    ],
    "tjekket_iso": "2026-11-29T09:06:38+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -9178,6 +9558,12 @@
    ],
    "tjekket_iso": "2026-11-29T08:59:21+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -9369,6 +9755,14 @@
    ],
    "tjekket_iso": "2026-11-29T08:55:04+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -9552,6 +9946,16 @@
    ],
    "tjekket_iso": "2026-11-29T09:03:11+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -9782,6 +10186,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -10041,6 +10455,14 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -10152,6 +10574,12 @@
    ],
    "tjekket_iso": "2026-11-29T04:13:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -10381,6 +10809,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -10523,6 +10961,14 @@
    ],
    "tjekket_iso": "2026-11-29T04:06:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -10716,6 +11162,16 @@
    ],
    "tjekket_iso": "2026-11-29T04:01:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "ski",
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Ski og sne",
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -10837,6 +11293,14 @@
    ],
    "tjekket_iso": "2026-11-29T04:06:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -10955,6 +11419,14 @@
    ],
    "tjekket_iso": "2026-11-29T03:53:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -11193,6 +11665,14 @@
    ],
    "tjekket_iso": "2026-11-29T03:57:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -11408,6 +11888,14 @@
    ],
    "tjekket_iso": "2026-11-29T04:10:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -11667,6 +12155,12 @@
    ],
    "tjekket_iso": "2026-11-29T03:46:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -11843,6 +12337,16 @@
    ],
    "tjekket_iso": "2026-11-29T08:39:40+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "soe-skov",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Sø og skov",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -12019,6 +12523,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:22:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -12197,6 +12709,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -12357,6 +12877,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:20:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -12524,6 +13054,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -12699,6 +13237,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -12859,6 +13403,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "natur",
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Vandring og natur",
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -13026,6 +13578,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:31:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -13215,6 +13775,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -13383,6 +13949,12 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -13543,6 +14115,16 @@
    ],
    "tjekket_iso": "2026-11-29T12:20:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -13715,6 +14297,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -13915,6 +14505,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:12:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -14076,6 +14674,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:31:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -14242,6 +14848,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:23:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -14418,6 +15032,14 @@
    ],
    "tjekket_iso": "2026-11-29T12:17:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -14635,6 +15257,14 @@
    ],
    "tjekket_iso": "2026-11-29T04:00:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -14831,6 +15461,14 @@
    ],
    "tjekket_iso": "2026-11-29T03:56:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "kultur",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Kultur og museer",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -15025,6 +15663,16 @@
    ],
    "tjekket_iso": "2026-11-29T09:13:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "natur",
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Vandring og natur",
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -15202,6 +15850,14 @@
    ],
    "tjekket_iso": "2026-11-29T08:30:07+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "by-mad",
+    "kultur"
+   ],
+   "aktivitet_navne": [
+    "By og mad",
+    "Kultur og museer"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -15346,8 +16002,18 @@
    ],
    "tjekket_iso": "2026-11-29T03:45:00+01:00",
    "tjekket_tekst": null,
-   "frist": "2026-11-30",
-   "frist_tekst": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026.",
+   "aktiviteter": [
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
+   "frist": "2027-01-10",
+   "frist_tekst": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events.",
    "tjek_selv": false,
    "tjek_noter": [],
    "score": 8.0,
@@ -15473,6 +16139,16 @@
    ],
    "tjekket_iso": "2026-11-29T03:45:00+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "by-mad",
+    "fest"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "By og mad",
+    "Fest og nytårsliv"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": false,
@@ -19691,16 +20367,16 @@
    "frist_tekst": null
   },
   {
-   "tekst": "Book senest 30. nov.",
+   "tekst": "Book senest 10. jan.",
    "url": "https://www.meyou.dk/takeoffer/kampagner/153792",
    "haster": true,
-   "note": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026.",
+   "note": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events.",
    "tjek_selv": false,
    "id": "gonordic-takeoffer-30dec-0",
    "fund_id": "gonordic-takeoffer-30dec",
    "fund": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
-   "frist": "2026-11-30",
-   "frist_tekst": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026."
+   "frist": "2027-01-10",
+   "frist_tekst": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events."
   },
   {
    "tekst": "Overnatning, Go Nordic Cruiseline, Deal 1 via Take Offer, 30.12-1.1",
@@ -19711,8 +20387,8 @@
    "id": "gonordic-takeoffer-30dec-1",
    "fund_id": "gonordic-takeoffer-30dec",
    "fund": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
-   "frist": "2026-11-30",
-   "frist_tekst": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026."
+   "frist": "2027-01-10",
+   "frist_tekst": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events."
   },
   {
    "tekst": "Metro eller bus til Go Nordic-terminalen i Nordhavn, København H til terminalen tur/retur",
@@ -19723,8 +20399,8 @@
    "id": "gonordic-takeoffer-30dec-2",
    "fund_id": "gonordic-takeoffer-30dec",
    "fund": "Go Nordic MiniCruise til Oslo 30.12 til 1.1 til 198 kr. pr. kahyt",
-   "frist": "2026-11-30",
-   "frist_tekst": "Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026."
+   "frist": "2027-01-10",
+   "frist_tekst": "Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events."
   },
   {
    "tekst": "Overnatning, Go Nordic NytårsCruise (Maritim Maskerade), 31.12-2.1",

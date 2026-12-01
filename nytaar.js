@@ -20,6 +20,9 @@ body.vis-ny #stamp{display:none}
 .ny-bar select{font:inherit;font-size:.86rem;padding:8px 10px;border-radius:9px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);max-width:100%}
 .ny-bar label{display:flex;align-items:center;gap:6px;font-size:.86rem;color:var(--ink2);min-height:36px}
 .ny-bar input{width:18px;height:18px;margin:0}
+.ny-akt{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
+.ny-akt button{font:inherit;font-size:.86rem;min-height:38px;cursor:pointer;color:var(--ink);border:1px solid var(--line2)}
+.ny-akt button[aria-pressed="true"]{background:var(--accent);color:var(--card);border-color:var(--accent)}
 .ny-count{font-size:.82rem;color:var(--muted);margin:0 0 10px}
 .deal.ny-tilbud{border-color:var(--goodline)}
 .ny-tjek{background:var(--warnbg);border:1px solid var(--warnline);border-radius:11px;padding:10px 13px;margin:12px 0 0;font-size:.88rem}
@@ -111,9 +114,38 @@ const stars = store.get("nytaar-gemt"), done = store.get("nytaar-todo"), pakket 
 let sete = store.raw("nytaar-sete");
 let JAN = false, FIL = "nytaar.json";
 const HX = () => JAN ? "#januar" : "#nytaar";   // null ved første besøg, så intet står som nyt
-const S = {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false, sort: "anbefalet", alle: false};
-let D = null, started = false, nye = new Set(), BESK = [], PAK = [];
+const S = {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false, sort: "anbefalet", alle: false, aktiviteter: new Set()};
+let D = null, ROBOT = null, robotFejl = "", hentning = 0, nye = new Set(), BESK = [], PAK = [];
 const arr = v => Array.isArray(v) ? v : [];
+const AKT = {sauna: "Sauna og vinterbad", hav: "Hav og strand", natur: "Vandring og natur", "soe-skov": "Sø og skov", ski: "Ski og sne", "by-mad": "By og mad", kultur: "Kultur og museer", fest: "Fest og nytårsliv", "arbejde-ro": "Kun arbejde og ro"};
+const aktivitetTags = f => arr(f.aktiviteter).filter(id => AKT[id] && (!JAN || id !== "fest")).map(id => `<span class="tag">${e(AKT[id])}</span>`).join("");
+const aktivitetKey = () => JAN ? "januar-aktiviteter" : "nytaar-aktiviteter";
+const tal = v => typeof v === "number" && Number.isFinite(v) ? v : null;
+const cmp = (x, y, ned = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : ned ? y - x : x - y;
+const pris = f => tal(f.pris_pp) ?? tal(f.pris_est);
+const minutter = tekst => {
+  const s = String(tekst || "").toLowerCase().replace(/,/g, ".");
+  // Et interval har ingen entydig værdi, så det bliver ved de ukendte.
+  if (/\d\s*[-–]|\d\s+til\s+\d/.test(s)) return null;
+  const timer = s.match(/\b(\d+(?:\.\d+)?)\s*(?:t(?:ime(?:r)?)?|h)\b(?:\s*(\d{1,2})(?!\d))?/);
+  const min = s.match(/\b(\d+)\s*min(?:utter)?\b/);
+  return timer ? +timer[1] * 60 + (min ? +min[1] : +(timer[2] || 0)) : min ? +min[1] : null;
+};
+const koretid = f => {
+  const r = arr(f.rute);
+  if (r.length < 2 || !/københavn|copenhagen|\bcph\b/i.test(r[0].sted || "")) return null;
+  return minutter(r[1].koretid_fra_forrige);
+};
+const sortering = {
+  anbefalet: () => 0,
+  pris: (x, y) => cmp(pris(x), pris(y)),
+  besparelse: (x, y) => cmp(tal(x.besparelse_pct), tal(y.besparelse_pct), true) || cmp(tal(x.besparelse_pp), tal(y.besparelse_pp), true),
+  ro: (x, y) => cmp(tal(x.ro), tal(y.ro), true),
+  oplevelse: (x, y) => cmp(tal(x.oplevelse_score), tal(y.oplevelse_score), true),
+  koretid: (x, y) => cmp(koretid(x), koretid(y)),
+  km: (x, y) => cmp(tal(x.bil?.km_i_alt), tal(y.bil?.km_i_alt)),
+  vurdering: (x, y) => cmp(tal(x.vurdering), tal(y.vurdering), true)
+};
 const host = u => u.replace(/^https?:\/\/(www\.)?/i, "").split(/[/?#]/)[0];
 const belob = v => typeof v === "number" ? kr(v) : v ? e(v) : "ukendt";
 const cap = s => { s = String(s ?? ""); return s.charAt(0).toUpperCase() + s.slice(1); };
@@ -204,7 +236,7 @@ function card(f) {
    <div class="ny-head"><div>
      <div class="prov">${e(f.titel)}</div>
      <div class="plat">${e([f.by, landNavn(f)].filter(Boolean).join(", "))} · ${e(TYPE[f.type] || f.type)} · ${e(f.omraade)}</div>
-     <div class="tags">${nyTag(f)}${ledigTag(f)}${badge}${reserve}${f.under_maal ? `<span class="tag good">Under ${kr(D.maal_pp)} pr. person</span>` : ""}${f.frist ? `<span class="tag warn">Frist ${e(dag(f.frist))}</span>` : ""}${planTag(f)}</div>
+     <div class="tags">${nyTag(f)}${ledigTag(f)}${badge}${reserve}${aktivitetTags(f) || `<span class="tag">Aktiviteter ikke beskrevet</span>`}${f.under_maal ? `<span class="tag good">Under ${kr(D.maal_pp)} pr. person</span>` : ""}${f.frist ? `<span class="tag warn">Frist ${e(dag(f.frist))}</span>` : ""}${planTag(f)}</div>
    </div><button class="ny-star" type="button" data-star="${e(f.id)}" aria-pressed="${st}" aria-label="Gem til senere" title="Gem til senere">${st ? "★" : "☆"}</button></div>
    ${f.tjek_selv ? `<div class="ny-tjek">${lbl(tjekLbl(f))}${(f.tjek_noter || []).map(x => `<div>${e(x)}</div>`).join("")}</div>` : ""}
    ${prisCells(f)}
@@ -238,17 +270,21 @@ function transportRow(t) {
    ${ok(t.url) ? `<div class="ny-links">${a(t.url, "Åbn")}</div>` : ""}</div>`;
 }
 
+const grundfilter = f => (!S.land || lande(f).includes(S.land)) && (!S.type || f.type === S.type) && (!S.roadtrips || roadtrip(f)) && (!S.tilbud || f.tilbud) && (!S.gemte || stars.has(f.id))
+  && (!S.ledige || f.ledig) && (!S.nye || nye.has(f.id));
+
+function aktivitetChips() {
+  const fs = D.fund.filter(grundfilter);
+  const valg = Object.entries(AKT).filter(([id]) => (!JAN || id !== "fest") && (S.aktiviteter.has(id) || D.fund.some(f => arr(f.aktiviteter).includes(id))));
+  document.getElementById("ny-aktiviteter").innerHTML = `<button type="button" class="chip" data-akt="alle" aria-pressed="${!S.aktiviteter.size}">Alle aktiviteter (${e(fs.length)})</button>`
+    + valg.map(([id, navn]) => `<button type="button" class="chip" data-akt="${e(id)}" aria-pressed="${S.aktiviteter.has(id)}">${e(navn)} (${e(fs.filter(f => arr(f.aktiviteter).includes(id)).length)})</button>`).join("");
+}
+
 function liste() {
-  let fs = D.fund.filter(f => (!S.land || lande(f).includes(S.land)) && (!S.type || f.type === S.type) && (!S.roadtrips || roadtrip(f)) && (!S.tilbud || f.tilbud) && (!S.gemte || stars.has(f.id))
-    && (!S.ledige || f.ledig) && (!S.nye || nye.has(f.id)));
-  const pris = f => f.pris_pp ?? f.pris_est ?? 9e9;
-  const by = {
-    anbefalet: () => 0,
-    pris: (x, y) => pris(x) - pris(y),
-    besparelse: (x, y) => ((y.besparelse_pct || 0) - (x.besparelse_pct || 0)) || ((y.besparelse_pp || 0) - (x.besparelse_pp || 0)) || pris(x) - pris(y),
-    vurdering: (x, y) => ((y.vurdering || 0) - (x.vurdering || 0)) || pris(x) - pris(y)
-  }[S.sort];
-  fs = [...fs].sort(by);
+  // Flere aktiviteter betyder mindst én af de valgte. De øvrige filtre gælder samtidig.
+  let fs = D.fund.filter(f => grundfilter(f) && (!S.aktiviteter.size || arr(f.aktiviteter).some(id => S.aktiviteter.has(id))));
+  fs = [...fs].sort(sortering[S.sort] || sortering.anbefalet);
+  aktivitetChips();
   const nl = D.fund.filter(f => f.ledig).length;
   document.getElementById("ny-count").textContent = `Viser ${fs.length} af ${D.fund.length} fund.${nl ? ` ${nl} er bekræftet ledige ${JAN ? "23. til 31. januar" : "i nytårsugen"}.` : ""}`;
   document.getElementById("ny-list").innerHTML = fs.length ? fs.map(card).join("")
@@ -410,8 +446,8 @@ function render() {
   const same = n.tjekket_fra && n.tjekket_til && dag(n.tjekket_fra) === dag(n.tjekket_til);
   const nLedige = D.fund.filter(f => f.ledig).length;
   const sek = {planer: planer(byId), planb: planB(), beskeder: beskeder(), praktisk: praktisk()};
-  const hop = [["ny-s-bedste", "Bedste bud"], sek.planer && ["ny-s-planer", "Planer"], sek.planb && ["ny-s-planb", "Plan B"], ["ny-s-alle", "Alle fund"], ["ny-s-todo", "To do"],
-    sek.beskeder && ["ny-s-beskeder", "Beskeder"], sek.praktisk && ["ny-s-praktisk", "Praktisk"], D.biler && ["ny-s-biler", "Flyttebiler"], ["ny-s-transport", "Transport"], ["ny-s-husk", "Husk"]].filter(Boolean);
+  const hop = [["ny-s-lookout", "Relocation lookout"], ["ny-s-bedste", "Bedste bud"], sek.planer && ["ny-s-planer", "Planer"], sek.planb && ["ny-s-planb", "Plan B"], ["ny-s-alle", "Alle fund"], ["ny-s-todo", "To do"],
+    sek.beskeder && ["ny-s-beskeder", "Beskeder"], sek.praktisk && ["ny-s-praktisk", "Praktisk"], ["ny-s-transport", "Transport"], ["ny-s-husk", "Husk"]].filter(Boolean);
   NY.innerHTML = `
   <div class="hero">
     <div class="route"><span class="city">${JAN ? "23. til 31. januar" : "Nytår, alle fund"}</span></div>
@@ -432,6 +468,8 @@ function render() {
       <div class="stat"><div class="n sm">${n.tjekket_fra ? e(dag(n.tjekket_fra)) + (same ? "" : ` til ${e(dag(n.tjekket_til))}`) : "Ukendt"}</div><div class="l">priser tjekket${n.tjekket_fra ? `, kl. ${e(kl(n.tjekket_fra))} til ${e(kl(n.tjekket_til))}` : ""}</div></div>
     </div>
   </div>
+
+  <section id="ny-lookout">${lookout()}</section>
 
   <h2 id="ny-s-bedste">Bedste bud</h2>
   <p class="hint">Bekræftet ledige først, derefter ro til arbejde, oplevelse, nytårsliv med kilde og samlet pris. Optagne ture og ture langt over målet står bagerst. Ukendte priser tæller ikke som billige.</p>
@@ -454,17 +492,18 @@ function render() {
     <span class="lbl">Til at gennemgå</span>
     <select data-f="land" aria-label="Land">${opts(landeAlle, LAND, "Alle lande")}</select>
     <select data-f="type" aria-label="Type">${opts(typer, TYPE, "Alle typer")}</select>
-    <select data-f="sort" aria-label="Sortering"><option value="anbefalet">Ledige og arbejdsro først</option><option value="besparelse">Sortér efter besparelse</option><option value="pris">Sortér efter pris</option><option value="vurdering">Sortér efter vurdering</option></select>
+    <select data-f="sort" aria-label="Sortering"><option value="anbefalet">Anbefalet</option><option value="pris">Pris, laveste først</option><option value="besparelse">Besparelse, størst først</option><option value="ro">Ro til arbejde, bedst først</option><option value="oplevelse">Oplevelse, bedst først</option><option value="koretid">Køretid fra København, kortest først</option><option value="km">Antal km, færrest først</option><option value="vurdering">Vurdering, højest først</option></select>
     <label><input type="checkbox" data-f="ledige"> ${JAN ? "Kun ledige i perioden" : "Kun ledige i nytårsugen"}</label>
     ${nye.size ? `<label><input type="checkbox" data-f="nye"> Kun nye</label>` : ""}
     <label><input type="checkbox" data-f="roadtrips"> Kun roadtrips</label>
     <label><input type="checkbox" data-f="tilbud"> Kun mindst ${e(D.tilbud_pct)} % under normalpris</label>
     <label><input type="checkbox" data-f="gemte"> Kun gemte</label>
   </div>
-  <p class="ny-count" id="ny-count"></p>
+  <p class="hint">Vælg flere aktiviteter for at se fund med mindst én af dem. Antallene følger de øvrige filtre. Kilometer er hele bilturen.</p>
+  <div class="ny-akt" id="ny-aktiviteter" role="group" aria-label="Aktiviteter"></div>
+  <p class="ny-count" id="ny-count" aria-live="polite"></p>
   <div id="ny-list"></div>
 
-  ${bilerSek()}
   <h2 id="ny-s-transport">Transport samlet</h2>
   <p class="hint">Al transport fra fundene, delt op efter måde. Priser er for to tur retur. Egen bil er regnet med brændstof, broer og færger, og prisen pr. person er delt på to.</p>
   <div class="list">
@@ -501,7 +540,7 @@ function render() {
   <footer>Fundene er samlet ${e(tid(D.bygget))}. Alle tider er dansk tid. ${e((D.omraader || []).map(o => `${o.omraade} ${o.fundet ? o.antal : "mangler"}`).join(", "))}.<br>
   Kroner er omregnet med ECB's referencekurser fra 27. nov. 2026, fx 1 euro = 7,4737 kr.<br>
   Alle priser, datoer og åbningstider skal bekræftes hos udbyderen, før der bookes.</footer>`;
-  NY.querySelector('[data-f="sort"]').value = S.sort;
+  NY.querySelectorAll("[data-f]").forEach(el => { if (el.type === "checkbox") el.checked = S[el.dataset.f]; else el.value = S[el.dataset.f]; });
   liste(); todo();
 }
 
@@ -517,6 +556,14 @@ NY.addEventListener("change", ev => {
   }
 });
 NY.addEventListener("click", ev => {
+  const ak = ev.target.closest("[data-akt]");
+  if (ak) {
+    const id = ak.dataset.akt;
+    if (id === "alle") S.aktiviteter.clear();
+    else S.aktiviteter.has(id) ? S.aktiviteter.delete(id) : S.aktiviteter.add(id);
+    store.set(aktivitetKey(), S.aktiviteter); liste();
+    NY.querySelector(`[data-akt="${id}"]`)?.focus(); return;
+  }
   const c = ev.target.closest("[data-copy]");
   if (c) {
     const box = document.getElementById("ny-msg-" + c.dataset.copy), tekst = box ? box.textContent : "";   // beskeder og planernes beskeder
@@ -551,6 +598,7 @@ NY.addEventListener("click", ev => {
     let el = document.getElementById("ny-f-" + g.dataset.goto);
     if (!el) {
       Object.assign(S, {land: "", type: "", roadtrips: false, tilbud: false, gemte: false, ledige: false, nye: false});
+      S.aktiviteter.clear(); store.set(aktivitetKey(), S.aktiviteter);
       NY.querySelectorAll(".ny-bar select:not([data-f=sort])").forEach(x => x.value = "");
       NY.querySelectorAll(".ny-bar input[data-f]").forEach(x => x.checked = false);
       liste(); el = document.getElementById("ny-f-" + g.dataset.goto);
@@ -559,28 +607,85 @@ NY.addEventListener("click", ev => {
   }
 });
 
-function bilerSek() {
-  const B = D.biler;
-  if (!B) return "";
-  const rk = arr(B.moenstre).map(m => `<div class="item"><div class="t">${e(m.title)}</div><div class="d">${e(m.text)}${a(m.url, " Kilde", "")}${m.checked ? `, tjekket ${e(m.checked)}` : ""}</div></div>`).join("");
-  return `<h2 id="ny-s-biler">Flyttebiler 23. til 31. januar</h2>
-  <p class="hint">${e(B.status)} Robotten tjekker flyttebilerne hver tredje time på fanen Flyttebiler.</p>
-  <div class="list">${rk}</div>`;
+// Robotten vurderer perioderne. Vis kun opslag, som robotten har knyttet til den åbne fane.
+const periodeDeals = (robot, id) => arr(robot.deals).filter(d => arr(d.periods).includes(id));
+const robotTekst = s => String(s ?? "").split(/(https?:\/\/[^\s"'<>]+)/i).map((p, i) => i % 2 ? p : p
+  .replace(/\b(\d{4}-\d{2}-\d{2})(T\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:\d{2})?)?\b/g, (_, d, t) => tid(d + (t || "")) || "ukendt")
+  .replace(/(\d{1,2}):(\d{2})/g, "$1.$2").replace(/:\s*/g, ", ").replace(/[–—]/g, " til ")).join("");
+
+function relocationKort(d) {
+  const av = d.availability || {};
+  const dom = {passer: "Passer", ukendt: "Mangler tjek", naesten: "Næsten"};
+  const prisDag = tal(d.pricePerDay) == null ? "Dagspris ukendt" : `${d.pricePerDay} ${d.currency || "valuta ukendt"} pr. dag`;
+  const alder = d.minAge == null ? "Tjek aldersgrænsen" : `Mindst ${d.minAge} år`;
+  const felt = (navn, tekst) => `<div class="d">${lbl(navn)}${e(robotTekst(tekst))}</div>`;
+  return `<article class="item">
+    <div class="t">${e(robotTekst(d.route || [d.pickupCity, d.dropoffCity].filter(Boolean).join(" til ") || "Rute ukendt"))}</div>
+    <div class="tags"><span class="tag">${e(dom[d.fit] || "Mangler tjek")}</span><span class="tag">${e(d.provider || d.platform || "Udlejer ukendt")}</span></div>
+    ${felt("Datoer", av.from || av.to ? `${dag(av.from) || "ukendt"} til ${dag(av.to) || "ukendt"}` : "Afhentningsdatoer ukendte")}
+    ${av.detail ? felt("Afhentning", av.detail) : ""}
+    ${d.yourPlan ? felt("Mulig plan", d.yourPlan) : ""}
+    ${felt("Pris", prisDag + (tal(d.pricePerDayDKK) != null ? `, ca. ${Math.round(d.pricePerDayDKK)} kr. pr. dag` : ""))}
+    ${d.price ? felt("Prisvilkår", d.price) : ""}${d.totalCost ? felt("Samlet pris", d.totalCost) : ""}
+    ${felt("Alderskrav", alder + (d.licenseYears != null ? `, kørekort i mindst ${d.licenseYears} år` : ""))}
+    ${d.minAgeNote ? felt("Førerkrav", d.minAgeNote) : ""}
+    ${felt("Vurdering", d.fitReason || "Mangler begrundelse")}
+    <div class="ny-links">${a(d.url, "Se opslaget")}</div>
+  </article>`;
+}
+
+function lookout() {
+  const titel = `<h2 id="ny-s-lookout">Relocation lookout</h2>`;
+  if (!ROBOT) return titel + `<div class="err">Robotdata kunne ikke hentes. ${e(robotFejl)} ${a("#flyttebiler", "Se Flyttebiler")}</div>`;
+  const id = JAN ? "januar" : "nytaar";
+  const per = arr(ROBOT.window?.windows).find(w => w.id === id);
+  if (!per) return titel + `<div class="empty">Robotten har ikke et afhentningsvindue for denne periode. Sidst tjekket ${e(tid(ROBOT.updated) || "ukendt")} dansk tid.</div>`;
+  const ds = periodeDeals(ROBOT, id);
+  const gruppe = (fit, navn) => {
+    const fund = ds.filter(d => d.fit === fit).sort((x, y) => cmp(tal(x.pricePerDayDKK), tal(y.pricePerDayDKK)));
+    return `<h3 class="ny-h3">${e(navn)} (${e(fund.length)})</h3><div class="list">${fund.length ? fund.map(relocationKort).join("") : `<div class="empty">Ingen lige nu.</div>`}</div>`;
+  };
+  const passer = ds.some(d => d.fit === "passer");
+  const monstre = JAN ? arr(D.biler?.moenstre) : arr(ROBOT.patterns);
+  const baggrund = monstre.map(m => `<div class="item"><div class="t">${e(robotTekst(m.title))}</div><div class="d">${e(robotTekst(m.text))}</div>
+    <div class="ny-links">${a(m.url, "Kilde")}${m.checked ? `<span>Tjekket ${e(tid(m.checked) || "ukendt")}</span>` : ""}</div></div>`).join("");
+  const betydning = {høj: 0, middel: 1, lav: 2};
+  const manuel = arr(ROBOT.manualCheck).slice().sort((x, y) => (betydning[x.impact] ?? 3) - (betydning[y.impact] ?? 3));
+  return titel + `<p class="hint">Afhentning ${e(dag(per.pickupFrom).replace(/\.$/, ""))} til ${e(dag(per.pickupTo).replace(/\.$/, ""))}. Kun opslag for denne periode.</p>
+    <div class="ny-banner"><b>Sidst tjekket ${e(tid(ROBOT.updated) || "ukendt")} dansk tid.</b> ${ROBOT.stopped ? "Robotten er stoppet." : "Robotten tjekker hver tredje time."}</div>
+    ${gruppe("passer", "Passer")}${gruppe("ukendt", "Mangler tjek")}${gruppe("naesten", "Næsten")}
+    <p class="hint">${e(ds.filter(d => d.fit === "nej").length)} opslag opfylder ikke kravene i perioden.</p>
+    ${!passer ? `<div class="empty">${e(JAN ? "Ingen bekræftet passende flyttebil til slutningen af januar. " + (D.biler?.status || "Robotten har endnu ingen passende opslag.") : "Ingen bekræftet passende flyttebil til nytår. Udlejerne lægger ofte biler op med kort varsel.")}</div>` : ""}
+    ${baggrund ? sub("Hvornår kommer bilerne", monstre.length, `<div class="list">${baggrund}</div>`) : ""}
+    ${!JAN && D.planb ? `<p class="hint"><button type="button" class="btn sm" data-hop="ny-s-planb">Se også Plan B</button> Tjek planen og de manuelle bookinglinks.</p>` : ""}
+    <h3 class="ny-h3">Disse sider skal du selv tjekke</h3>
+    <p class="hint">Høj betydning står først. Vejledninger kan nævne andre datoer. Brug afhentningsperioden ovenfor.</p>
+    <div class="list">${manuel.map(m => `<div class="item"><div class="t">${a(m.url, e(robotTekst(m.name))) || e(robotTekst(m.name))}</div>
+      <div class="tags"><span class="tag">${e(m.impact || "Ukendt")} betydning</span></div>
+      <div class="d">${e(robotTekst(m.reason))}</div><div class="d">${txt(robotTekst(m.workaround))}</div></div>`).join("") || `<div class="empty">Ingen manuelle sider oplyst.</div>`}</div>`;
 }
 
 window.nytaarStart = (fil) => {
-  const j = fil === "januar.json";
-  if (started && j === JAN) return;
-  started = true; JAN = j; FIL = j ? "januar.json" : "nytaar.json";
+  const j = fil === "januar.json", forespoergsel = ++hentning;
+  JAN = j; FIL = j ? "januar.json" : "nytaar.json";
+  const valgtFil = FIL;
   sete = store.raw(j ? "januar-sete" : "nytaar-sete");
-  fetch(FIL + "?t=" + Date.now()).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(d => {
-      D = d;
-      const ids = arr(D.fund).map(f => f.id), set_ = new Set(sete || []);
-      nye = new Set(sete ? ids.filter(id => !set_.has(id)) : []);   // første besøg viser ingen nye
-      store.set(JAN ? "januar-sete" : "nytaar-sete", [...new Set([...set_, ...ids])].slice(-2000));
-      render();
-    })
-    .catch(err => { started = false; NY.innerHTML = `<div class="err" style="margin-top:30px">Kunne ikke hente ${e(FIL)}. ${e(err.message)}</div>`; });
+  S.aktiviteter = new Set([...store.get(aktivitetKey())].filter(id => AKT[id] && (!j || id !== "fest")));
+  NY.innerHTML = `<div class="empty">Henter fund og flyttebiler.</div>`;
+  const hent = sti => fetch(sti + "?t=" + Date.now(), {cache: "no-store"}).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  return Promise.allSettled([hent(valgtFil), hent("data.json")]).then(([fund, robot]) => {
+    // Et sent svar fra en anden periode må ikke overskrive den åbne fane.
+    if (forespoergsel !== hentning) return;
+    if (fund.status === "rejected") {
+      NY.innerHTML = `<div class="err">Kunne ikke hente ${e(valgtFil)}. ${e(fund.reason.message)}</div>`; return;
+    }
+    D = fund.value;
+    ROBOT = robot.status === "fulfilled" ? robot.value : null;
+    robotFejl = robot.status === "rejected" ? robot.reason.message : "";
+    const ids = arr(D.fund).map(f => f.id), set_ = new Set(sete || []);
+    nye = new Set(sete ? ids.filter(id => !set_.has(id)) : []);
+    store.set(JAN ? "januar-sete" : "nytaar-sete", [...new Set([...set_, ...ids])].slice(-2000));
+    render();
+  });
 };
 })();

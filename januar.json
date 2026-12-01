@@ -1,5 +1,5 @@
 {
- "bygget": "2026-11-30T21:52:46+01:00",
+ "bygget": "2026-12-01T10:37:02+01:00",
  "tilbud_pct": 30,
  "maal_pp": 2000,
  "noegletal": {
@@ -189,6 +189,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:34+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -356,6 +364,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:41+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -525,6 +539,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:07+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -686,6 +708,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:56+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -856,6 +884,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:01+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1025,6 +1061,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:05+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1186,6 +1230,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:59+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1347,6 +1397,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:03+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1507,6 +1563,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:45+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1665,6 +1727,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:43+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1825,6 +1893,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:11+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -1985,6 +2059,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:09+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2153,6 +2233,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:47+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2320,6 +2408,16 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:54+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "ski",
+    "by-mad"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Ski og sne",
+    "By og mad"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2479,6 +2577,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:36+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav",
+    "natur"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand",
+    "Vandring og natur"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2638,6 +2744,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:49+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "soe-skov"
+   ],
+   "aktivitet_navne": [
+    "Sø og skov"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2799,6 +2911,12 @@
    ],
    "tjekket_iso": "2026-11-30T21:39:13+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -2957,6 +3075,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:44:50+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "hav"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Hav og strand"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3125,6 +3251,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:38+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "ski"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Ski og sne"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -3292,6 +3426,14 @@
    ],
    "tjekket_iso": "2026-11-30T21:38:51+01:00",
    "tjekket_tekst": null,
+   "aktiviteter": [
+    "sauna",
+    "ski"
+   ],
+   "aktivitet_navne": [
+    "Sauna og vinterbad",
+    "Ski og sne"
+   ],
    "frist": null,
    "frist_tekst": null,
    "tjek_selv": true,
@@ -4269,8 +4411,8 @@
     "checked": "2026-11-30T21:19:22+01:00"
    },
    {
-    "title": "Roadsurfer kan aldersmæssigt passe til en fører på 22 år",
-    "text": "FAQ angiver mindst 18 år og ét års kørekort i Europa uden Storbritannien og Irland. Storbritannien kræver 21 år og to års køreerfaring. Irland kræver 21 år og ét år. Alderen 22 er derfor tilstrækkelig, men kørekortets anciennitet er ikke oplyst i kilden. Dansk kørekort er ikke verificeret mod et konkret opslag. Bookingdomænets robots.txt forbyder hentning, så bookingmotoren er ikke åbnet.",
+    "title": null,
+    "text": "Alderen 22 er derfor tilstrækkelig, men kørekortets anciennitet er ikke oplyst i kilden. Dansk kørekort er ikke verificeret mod et konkret opslag. Bookingdomænets robots.txt forbyder hentning, så bookingmotoren er ikke åbnet.",
     "url": "https://roadsurfer.com/uk/faqs/campervan-hire/rental-age/",
     "checked": "2026-11-30T21:19:22+01:00"
    },
@@ -4300,7 +4442,7 @@
    },
    {
     "title": "Indies aldersregler er kun læst i søgeindekset",
-    "text": "Søgeindeksets gengivelse af den officielle hjælp angiver mindst 18 år for egen flåde i Europa, Standard beskyttelse fra 21 år og Premium fra 25 år. Marketplace kan have andre krav. En fører på 22 år er derfor ikke generelt udelukket, men konkrete vilkår er ikke bekræftet. Hjælpecentret returnerede 403 ved et andet artikelopslag efter tilladt robots.txt, hvorefter direkte hentning blev stoppet.",
+    "text": "Marketplace kan have andre krav. Hjælpecentret returnerede 403 ved et andet artikelopslag efter tilladt robots.txt, hvorefter direkte hentning blev stoppet.",
     "url": "https://help.indiecampers.com/hc/en-us/articles/360019264297-Who-Can-Drive-the-Campervan-License-Age-Additional-Driver-Requirements",
     "checked": "2026-11-30T21:22:42+01:00"
    },
@@ -4311,8 +4453,8 @@
     "checked": "2026-11-30T21:18:45+01:00"
    },
    {
-    "title": "Movacar Xpress passer ikke til en fører på 22 år",
-    "text": "Xpress kræver mindst 25 år og EU kørekort i mindst 24 måneder. Andre tilbud har alderskrav fra den enkelte udlejer, oftest mindst ét års kørekort og eventuelt tillæg eller højere selvrisiko under 23 år. Et dansk kørekort er ikke verificeret for et konkret almindeligt tilbud. Ingen konkret tur til jeres datoer er bekræftet.",
+    "title": null,
+    "text": "Et dansk kørekort er ikke verificeret for et konkret almindeligt tilbud. Ingen konkret tur til jeres datoer er bekræftet.",
     "url": "https://mobility.movacar.de/content/faq-frequently-asked-questions/",
     "checked": "2026-11-30T21:18:45+01:00"
    },
@@ -4324,7 +4466,7 @@
    },
    {
     "title": "DriveBack er transport, som normalt skal afsluttes samme dag",
-    "text": "FAQ siger gratis lån med op til første tank inkluderet, direkte kørsel og aflevering samme dag. Passagerer er tilladt ifølge oversigtssiden. Registrering kræver mindst 19 år og ét års kørekort, mens konkrete ture ofte kræver 21 år. Det gør ordningen relevant som tilslutning til et arbejdsophold, men den giver ikke rådighed over bilen i tre til otte nætter. Ingen fast udgivelsesplan er oplyst.",
+    "text": "FAQ siger gratis lån med op til første tank inkluderet, direkte kørsel og aflevering samme dag. Passagerer er tilladt ifølge oversigtssiden. Det gør ordningen relevant som tilslutning til et arbejdsophold, men den giver ikke rådighed over bilen i tre til otte nætter. Ingen fast udgivelsesplan er oplyst.",
     "url": "https://www.driveback.se/faq",
     "checked": "2026-11-30T21:18:45+01:00"
    },
@@ -4359,8 +4501,8 @@
     "checked": "2026-11-30T21:22:42+01:00"
    },
    {
-    "title": "Hertz Freerider i Danmark har minimumsalder 22 år",
-    "text": "De officielle betingelser siger mindst 22 år og kørekort i mindst 12 måneder. FAQ kræver gyldigt fysisk dansk kørekort og dansk sygesikringskort. Første tank og billejen er gratis, mens broer og færger normalt betales selv. Der skal køres direkte til slutstationen. Offentligt hentet forside viser ingen læsbare konkrete bildatoer. Ingen januartur eller fast offentliggørelsesplan er bekræftet.",
+    "title": null,
+    "text": "FAQ kræver gyldigt fysisk dansk kørekort og dansk sygesikringskort. Første tank og billejen er gratis, mens broer og færger normalt betales selv. Der skal køres direkte til slutstationen. Offentligt hentet forside viser ingen læsbare konkrete bildatoer. Ingen januartur eller fast offentliggørelsesplan er bekræftet.",
     "url": "https://hertzfreerider.nu/handelsbetingelser/",
     "checked": "2026-11-30T21:20:17+01:00"
    },

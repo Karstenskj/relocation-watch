@@ -506,6 +506,44 @@ def prisgrundlag(m, ov):
     return [billigste(kandidater)] if kandidater else []
 
 
+# Hele ord og kendte bøjninger. Fx må 'søge' ikke blive til sø og 'måske' ikke til ski.
+AKTIVITETER = [
+    ("sauna", "Sauna og vinterbad", r"sauna(?:en|er|n)?|bastu(?:n)?|badstu(?:e|en)?|vinterbad(?:ning|et)?|vinterbading|kallbad(?:hus)?|eisbaden"),
+    ("hav", "Hav og strand", r"hav(?:et)?|strand(?:en|e|er)?|kyst(?:en|er)?|kust(?:en)?|k[üu]ste|meer|ostsee|nordsee|østersøen|östersjön"),
+    ("natur", "Vandring og natur", r"vandretur(?:e|en)?|vandring|vandra|tursti(?:er)?|fottur(?:er)?|wanderweg(?:e)?|wandern|nationalpark(?:en|er)?|natur(?:en|område|reservat|park)?"),
+    ("soe-skov", "Sø og skov", r"sø(?:en|er)?|sj[øö](?:en|n|ar)?|see|seen|skov(?:en|e)?|skog(?:en|ar)?|wald|w[äa]lder"),
+    ("ski", "Ski og sne", r"ski|skil[øö]b|skitur(?:er)?|skifahren|skid[åa]kning|langrend|langrenn|langlauf|sk[øö]jte(?:r|bane|banen|løb)?|skridsko(?:r)?|schlittschuh(?:laufen)?|sne|sn[øö]|schnee"),
+    ("by-mad", "By og mad", r"byliv|bytur|storby|stadsliv|stadtbummel|madmarked(?:er)?|streetfood|restaurant(?:er|en|s)?|restaurang(?:er)?|café(?:er)?|kaf[eé](?:er)?|gastronomi|middag(?:en)?|buffet|nytårsmiddag"),
+    ("kultur", "Kultur og museer", r"kultur|museum|museer|museet|museen|kunstmuseum|galleri(?:er)?|galerie|udstilling(?:er)?|utst[äa]llning(?:ar)?|ausstellung(?:en)?|koncert(?:er)?|konsert(?:er)?|konzert(?:e)?"),
+    ("fest", "Fest og nytårsliv", r"fest(?:en|er)?|fyrværkeri|fyrverkeri|feuerwerk|silvester|nytårsliv|nytårsfest|nyårsfest|nyttårsfest|nedtælling(?:er)?|party"),
+]
+RO_ORD = r"arbejdsro|ro til arbejde|roligt|rolig|stilhed|stille|lugn(?:t)?|arbetsro|ruhig|ruhe"
+
+
+def aktiviteter(f, januar=False):
+    """Kun indholdstekst, aldrig links, priser, åbningstider eller stedets navn alene."""
+    tekster_ = [f.get("pitch"), f.get("ro_tekst"), (f.get("nytaar") or {}).get("tekst")]
+    tekster_ += [o.get(k) for o in f.get("oplevelser", []) for k in ("navn", "tekst")]
+    # En nægtet eller lukket aktivitet er ikke noget, man kan lave.
+    led = [s.strip() for t in tekster_ if t for s in re.split(r"[.!?;\n]|\bmen\b|\baber\b", LINK.sub(" ", t), flags=re.I)]
+
+    def nævnt(ordliste):
+        for s in led:
+            for hit in re.finditer(r"\b(?:" + ordliste + r")\b", s, re.I):
+                før, efter = s[:hit.start()], s[hit.end():]
+                if re.search(r"\b(?:ingen?|intet|ikke|uden|uten|utan|inte|ej|kein\w*|ohne|nicht)\b(?:\s+\w+){0,3}\s*$", før, re.I):
+                    continue
+                if re.search(r"^\s+(?:(?:er|är|ist)\s+)?(?:lukket|st[äa]ngd|stengt|geschlossen|ikke tilgængelig)\b", efter, re.I):
+                    continue
+                return True
+        return False
+
+    valg = [(id_, navn_) for id_, navn_, ord_ in AKTIVITETER if not (januar and id_ == "fest") and nævnt(ord_)]
+    if not valg and nævnt(RO_ORD):
+        valg = [("arbejde-ro", "Kun arbejde og ro")]
+    return [x[0] for x in valg], [x[1] for x in valg]
+
+
 def normalisér(m, omr, hold_tid, nu=None):
     by = rens(m.get("by"))
     fid = fund_id(m.get("id") or rens(m.get("titel")) or "fund")
@@ -582,6 +620,7 @@ def normalisér(m, omr, hold_tid, nu=None):
         "kilder": alle_links(m, []), "tjekket_iso": max(tider, key=lambda t: datetime.fromisoformat(t)) if tider else None,
         "tjekket_tekst": None if tider else rens(m.get("tjekket")),
     }
+    f["aktiviteter"], f["aktivitet_navne"] = aktiviteter(f, januar=omr == "feb")
     f["frist"], f["frist_tekst"] = frist_af(m)
     if not f["frist_tekst"]:
         # Den tidligste frist, der ikke er passeret, ud fra sætninger som "book senest 30. nov."
@@ -1061,7 +1100,7 @@ def main(argv=None):
     filer = a.filer or [rod / "nytaar-kilder" / omr / "resultat.json" for omr in OMRAADE if omr != "feb"]
     data = byg(filer, bilag_stier={"planer": a.planer, "praktisk": a.praktisk, "planb": a.planb})
     if a.biler and pathlib.Path(a.biler).exists():
-        data["biler"] = json.loads(pathlib.Path(a.biler).read_text(encoding="utf-8"))
+        data["biler"] = bilag(a.biler, "biler")
     pathlib.Path(a.out).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     if a.md:
         pathlib.Path(a.md).parent.mkdir(parents=True, exist_ok=True)

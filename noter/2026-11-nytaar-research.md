@@ -1,6 +1,6 @@
 # Nytår 2026, alle fund
 
-Bygget 30. nov. 2026 kl. 07.27. Alle tider er dansk tid. Intet er booket. Kendte priser og ledighed har tidspunkt ved fundet. Ukendte priser og ledighed står som ikke set. Bekræft hos udbyderen før booking. Kroner er omregnet med ECB's kurser fra 27. nov. 2026.
+Bygget 1. dec. 2026 kl. 10.37. Alle tider er dansk tid. Intet er booket. Kendte priser og ledighed har tidspunkt ved fundet. Ukendte priser og ledighed står som ikke set. Bekræft hos udbyderen før booking. Kroner er omregnet med ECB's kurser fra 27. nov. 2026.
 
 Siden med filtre og stjerner ligger på https://karstenskj.github.io/relocation-watch/#nytaar
 
@@ -2882,7 +2882,7 @@ Kind regards,
 - Pris pr. person 169 kr., normalpris ukendt.
 - Kort fortalt. To nætter på krydstogtskibet København Oslo for 169 kr. pr. person for kahytten, og nytårsaften på havet på hjemvejen sammen med et skib fuld af nytårsgæster.
 - Hvorfor billigt. Black Month-kampagne. Take Offer sælger en kode til en indvendig standardkahyt med køjesenge for 198 kr. for to, og Go Nordic lægger kun klimaafgiften (ETS) på 70 kr. pr. person oven i. Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026. Man betaler kun for kahytten. Mad, wifi og nytårspakke er ikke med, og koden kan ikke kombineres med events. Normalprisen er ukendt, fordi den laveste almindelige pris, fra 259 kr. pr. person, gælder andre datoer. Prisen på en almindelig kahyt på nytårsafgangen er ikke set. Nytårspakken med middag, fri øl og vin og morgenbuffet koster fra 2.188 kr. pr. person, men det er en anden vare. Take Offers kampagneside viste 29.11 tallet 332 køb og teksten Slutter om 1 dag, og prisen er uden gebyrer.
-- Frist. Go Nordics egen Black November giver samme slags rabat (op til 70 procent på indvendige kahytter, søndag til onsdag), men skal bookes senest 30. november 2026.
+- Frist. Kampagnevilkår afrejse søndag til onsdag 1.11.2026 til 18.3.2027, book senest 10.1.2027, torsdag til lørdag mod tillæg (beløb ikke vist), højst 14 personer, ingen kombination med events.
 - Nytårsaften. Skibet er fyldt med gæster på Go Nordics NytårsCruise med maritim maskerade. Program 31.12 ifølge egen side nytårsbanko 16.15, musikquiz 17.00, kongens nytårstale 18.00, livemusik 22.00, nedtælling med champagne og kransekage 23.45 i Club Liva, Anker og Natt, DJ fra 00.15 i Natt på Nordic Crown og fra 01.00 i Club Liva på Nordic Pearl, og natmad 01.00 til 02.00. Middag, champagne og kransekage hører til nytårspakken. Om barerne og Club Liva er åbne for gæster uden pakke, står ikke på siden. Spørg kundeservice. [kilde](https://www.gonordiccruiseline.dk/minicruise/events/nytaarscruise/)
 - Nytårsdag. Ankomst København 1.1 kl. 10.00 (generel sejlplan). Resten af nytårsdagen hjemme. [kilde](https://www.gonordiccruiseline.dk/kundeservice/sejlplaner/)
 - Arbejde. Svag. Arbejd hjemme 29.12 og 30.12 indtil afgang. Normal boarding for standardkahytter er kl. 15.15 til 16.15, og skibet sejler kl. 16.30. Om bord er der kun kahyt og barer. Wifi koster 39 kr. for 1 time, 79 kr. for 5 timer, 119 kr. for 24 timer og 199 kr. for 44 timer. Køjekahytten har ikke skrivebord nævnt. Tænk det som en fest og to nætter væk, ikke en arbejdsuge.
