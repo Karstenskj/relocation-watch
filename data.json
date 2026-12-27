@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:46:17+01:00",
+  "updated": "2026-12-27T06:40:19+01:00",
   "window": {
     "pickupFrom": "2026-12-26",
     "pickupTo": "2027-01-04",
@@ -85,7 +85,7 @@
         "to": "2026-12-29",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 29. dec, aflevering senest 5. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 29. dec, aflever senest 5. jan",
@@ -100,22 +100,22 @@
       ]
     },
     {
-      "id": "roadsurfer-109-38-2026-12-31",
+      "id": "roadsurfer-55-17-2026-12-31",
       "source": "roadsurfer-auto",
       "provider": "Roadsurfer",
       "platform": "Roadsurfer Rally",
-      "url": "https://booking.roadsurfer.com/rally/pick?station=109&end_station=38&pickup_date=2026-12-31&return_date=2027-01-07&currency=EUR&rallyfeed",
-      "vehicle": "Road House",
+      "url": "https://booking.roadsurfer.com/rally/pick?station=55&end_station=17&pickup_date=2026-12-31&return_date=2027-01-07&currency=EUR&rallyfeed",
+      "vehicle": "Surfer Suite",
       "vehicleType": "campervan",
       "sleeps": null,
       "canSleepIn": true,
       "imageUrl": null,
-      "route": "Lübeck → Valencia",
+      "route": "Bremen → Barcelona",
       "direction": "zone",
-      "zonePlace": "Lübeck, ca. 95 km fra Danmark",
-      "zoneDistanceKm": 96,
-      "pickupCity": "Lübeck",
-      "dropoffCity": "Valencia",
+      "zonePlace": "Bremen, ca. 195 km fra Danmark",
+      "zoneDistanceKm": 194,
+      "pickupCity": "Bremen",
+      "dropoffCity": "Barcelona",
       "pickupCountry": "DE",
       "dropoffCountry": "ES",
       "days": 7,
@@ -138,12 +138,12 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
       "fit": "passer",
-      "fitReason": "En ende inden for 300 km af Danmark (Lübeck, ca. 95 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
+      "fitReason": "En ende inden for 300 km af Danmark (Bremen, ca. 195 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
       "period": {
         "id": "nytaar",
         "label": "Nytår"
@@ -191,60 +191,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
-        "confidence": "liste, ledighed ikke bekræftet"
-      },
-      "yourPlan": "Hent 31. dec, aflever senest 7. jan",
-      "fit": "passer",
-      "fitReason": "En ende inden for 300 km af Danmark (Bremen, ca. 195 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
-      "period": {
-        "id": "nytaar",
-        "label": "Nytår"
-      },
-      "periods": [
-        "nytaar"
-      ]
-    },
-    {
-      "id": "roadsurfer-52-55-2026-12-31",
-      "source": "roadsurfer-auto",
-      "provider": "Roadsurfer",
-      "platform": "Roadsurfer Rally",
-      "url": "https://booking.roadsurfer.com/rally/pick?station=52&end_station=55&pickup_date=2026-12-31&return_date=2027-01-07&currency=EUR&rallyfeed",
-      "vehicle": "Surfer Suite",
-      "vehicleType": "campervan",
-      "sleeps": null,
-      "canSleepIn": true,
-      "imageUrl": null,
-      "route": "Köln-Bonn → Bremen",
-      "direction": "zone",
-      "zonePlace": "Bremen, ca. 195 km fra Danmark",
-      "zoneDistanceKm": 194,
-      "pickupCity": "Köln-Bonn",
-      "dropoffCity": "Bremen",
-      "pickupCountry": "DE",
-      "dropoffCountry": "DE",
-      "days": 7,
-      "price": "129 EUR for hele turen, op til 7 dage",
-      "pricePerDay": 18.43,
-      "currency": "EUR",
-      "pricePerDayDKK": 137.75,
-      "totalCost": "129 EUR (ca. 964 kr.) + brændstof, vejafgift og færge",
-      "fuel": "ikke inkluderet",
-      "kmLimit": "transferafstand + 25 % eller 200 km/dag, derefter 0,50 €/km",
-      "minAge": null,
-      "minAgeNote": "18 år i de fleste europæiske lande ifølge Roadsurfer, ikke bekræftet for afhentningslandet",
-      "licenseYears": null,
-      "youngDriverFee": "ikke bekræftet",
-      "bond": "depositum før turen, beløb ikke bekræftet",
-      "notes": "Automatisk aflæst fra Roadsurfers rally-side. Om turen stadig er ledig, kan kun ses på bookingsiden. Op til 4 personer, anden fører gratis.",
-      "availability": {
-        "state": "ledig-snaevert",
-        "from": "2026-12-31",
-        "to": "2026-12-31",
-        "spaces": "Ukendt",
-        "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -297,7 +244,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -350,7 +297,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -365,22 +312,22 @@
       ]
     },
     {
-      "id": "roadsurfer-55-17-2026-12-31",
+      "id": "roadsurfer-109-38-2026-12-31",
       "source": "roadsurfer-auto",
       "provider": "Roadsurfer",
       "platform": "Roadsurfer Rally",
-      "url": "https://booking.roadsurfer.com/rally/pick?station=55&end_station=17&pickup_date=2026-12-31&return_date=2027-01-07&currency=EUR&rallyfeed",
-      "vehicle": "Surfer Suite",
+      "url": "https://booking.roadsurfer.com/rally/pick?station=109&end_station=38&pickup_date=2026-12-31&return_date=2027-01-07&currency=EUR&rallyfeed",
+      "vehicle": "Road House",
       "vehicleType": "campervan",
       "sleeps": null,
       "canSleepIn": true,
       "imageUrl": null,
-      "route": "Bremen → Barcelona",
+      "route": "Lübeck → Valencia",
       "direction": "zone",
-      "zonePlace": "Bremen, ca. 195 km fra Danmark",
-      "zoneDistanceKm": 194,
-      "pickupCity": "Bremen",
-      "dropoffCity": "Barcelona",
+      "zonePlace": "Lübeck, ca. 95 km fra Danmark",
+      "zoneDistanceKm": 96,
+      "pickupCity": "Lübeck",
+      "dropoffCity": "Valencia",
       "pickupCountry": "DE",
       "dropoffCountry": "ES",
       "days": 7,
@@ -403,12 +350,65 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
       "fit": "passer",
-      "fitReason": "En ende inden for 300 km af Danmark (Bremen, ca. 195 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
+      "fitReason": "En ende inden for 300 km af Danmark (Lübeck, ca. 95 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
+      "period": {
+        "id": "nytaar",
+        "label": "Nytår"
+      },
+      "periods": [
+        "nytaar"
+      ]
+    },
+    {
+      "id": "roadsurfer-3-13-2027-01-04",
+      "source": "roadsurfer-auto",
+      "provider": "Roadsurfer",
+      "platform": "Roadsurfer Rally",
+      "url": "https://booking.roadsurfer.com/rally/pick?station=3&end_station=13&pickup_date=2027-01-04&return_date=2027-01-11&currency=EUR&rallyfeed",
+      "vehicle": "Sunrise Suite",
+      "vehicleType": "campervan",
+      "sleeps": null,
+      "canSleepIn": true,
+      "imageUrl": null,
+      "route": "Hamburg → Bordeaux",
+      "direction": "zone",
+      "zonePlace": "Hamborg, ca. 140 km fra Danmark",
+      "zoneDistanceKm": 139,
+      "pickupCity": "Hamburg",
+      "dropoffCity": "Bordeaux",
+      "pickupCountry": "DE",
+      "dropoffCountry": "FR",
+      "days": 7,
+      "price": "129 EUR for hele turen, op til 7 dage",
+      "pricePerDay": 18.43,
+      "currency": "EUR",
+      "pricePerDayDKK": 137.75,
+      "totalCost": "129 EUR (ca. 964 kr.) + brændstof, vejafgift og færge",
+      "fuel": "ikke inkluderet",
+      "kmLimit": "transferafstand + 25 % eller 200 km/dag, derefter 0,50 €/km",
+      "minAge": null,
+      "minAgeNote": "18 år i de fleste europæiske lande ifølge Roadsurfer, ikke bekræftet for afhentningslandet",
+      "licenseYears": null,
+      "youngDriverFee": "ikke bekræftet",
+      "bond": "depositum før turen, beløb ikke bekræftet",
+      "notes": "Automatisk aflæst fra Roadsurfers rally-side. Om turen stadig er ledig, kan kun ses på bookingsiden. Op til 4 personer, anden fører gratis.",
+      "availability": {
+        "state": "ledig-snaevert",
+        "from": "2027-01-04",
+        "to": "2027-01-04",
+        "spaces": "Ukendt",
+        "detail": "Fast afhentning 4. jan, aflevering senest 11. jan.",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
+        "confidence": "liste, ledighed ikke bekræftet"
+      },
+      "yourPlan": "Hent 4. jan, aflever senest 11. jan",
+      "fit": "passer",
+      "fitReason": "En ende inden for 300 km af Danmark (Hamborg, ca. 140 km fra Danmark), afhentning i vinduet og ca. 138 kr./dag. Tjek aldersgrænsen.",
       "period": {
         "id": "nytaar",
         "label": "Nytår"
@@ -456,7 +456,7 @@
         "to": "2026-12-30",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 30. dec, aflevering senest 6. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 30. dec, aflever senest 6. jan",
@@ -509,7 +509,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -562,7 +562,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -615,7 +615,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -668,7 +668,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -721,7 +721,7 @@
         "to": "2027-01-04",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 4. jan, aflevering senest 11. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 4. jan, aflever senest 11. jan",
@@ -774,7 +774,7 @@
         "to": "2027-01-04",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 4. jan, aflevering senest 11. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 4. jan, aflever senest 11. jan",
@@ -827,7 +827,7 @@
         "to": "2027-01-07",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 7. jan, aflevering senest 14. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Tidligste afhentning 7. jan, 3 dag(e) for sent",
@@ -880,7 +880,7 @@
         "to": "2027-01-11",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 11. jan, aflevering senest 18. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
@@ -933,7 +933,7 @@
         "to": "2027-01-11",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 11. jan, aflevering senest 18. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
@@ -986,7 +986,7 @@
         "to": "2027-01-11",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 11. jan, aflevering senest 18. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
@@ -1039,7 +1039,7 @@
         "to": "2027-01-11",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 11. jan, aflevering senest 18. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
@@ -1092,7 +1092,7 @@
         "to": "2027-01-11",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 11. jan, aflevering senest 18. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
@@ -1145,7 +1145,7 @@
         "to": "2026-12-30",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 30. dec, aflevering senest 6. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 30. dec, aflever senest 6. jan",
@@ -1198,7 +1198,7 @@
         "to": "2027-01-04",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 4. jan, aflevering senest 11. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 4. jan, aflever senest 11. jan",
@@ -1251,7 +1251,7 @@
         "to": "2027-01-07",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 7. jan, aflevering senest 14. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Tidligste afhentning 7. jan, 3 dag(e) for sent",
@@ -1304,7 +1304,7 @@
         "to": "2027-01-25",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 25. jan, aflevering senest 1. feb.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 25. jan, aflever senest 1. feb",
@@ -1357,7 +1357,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 31. dec, aflevering senest 7. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 31. dec, aflever senest 7. jan",
@@ -1410,7 +1410,7 @@
         "to": "2027-01-02",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 2. jan, aflevering senest 9. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Hent 2. jan, aflever senest 9. jan",
@@ -1463,65 +1463,12 @@
         "to": "2027-01-13",
         "spaces": "Ukendt",
         "detail": "Fast afhentning 13. jan, aflevering senest 20. jan.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, ledighed ikke bekræftet"
       },
       "yourPlan": "Ingen dato lander i vinduet",
       "fit": "nej",
       "fitReason": "Ingen afhentningsdato lander i vinduet.",
-      "period": {
-        "id": "nytaar",
-        "label": "Nytår"
-      },
-      "periods": [
-        "nytaar"
-      ]
-    },
-    {
-      "id": "freerider-71301",
-      "source": "freerider-auto",
-      "provider": "Hertz",
-      "platform": "Hertz Freerider",
-      "url": "https://www.hertzfreerider.se/sv-se/",
-      "vehicle": "Toyota Bz4X 64Kwh 4Wd Aut El",
-      "vehicleType": "sedan",
-      "sleeps": null,
-      "canSleepIn": false,
-      "imageUrl": null,
-      "route": "GARDERMOEN → SOGNDAL",
-      "direction": "zone",
-      "zonePlace": "Oslo, ca. 240 km fra Danmark",
-      "zoneDistanceKm": 241,
-      "pickupCity": "GARDERMOEN",
-      "dropoffCity": "SOGNDAL",
-      "pickupCountry": "NO",
-      "dropoffCountry": "NO",
-      "days": 1,
-      "price": "Gratis (0 kr.), første tank med",
-      "pricePerDay": 0,
-      "currency": "SEK",
-      "pricePerDayDKK": 0.0,
-      "totalCost": "0 kr. + bro og afgifter, som føreren betaler",
-      "fuel": "første tank med",
-      "kmLimit": "390 km",
-      "minAge": null,
-      "minAgeNote": "ikke bekræftet",
-      "licenseYears": null,
-      "youngDriverFee": "ikke bekræftet",
-      "bond": "500 SEK reserveres på kortet",
-      "notes": "Automatisk aflæst fra Hertz Freeriders åbne liste. Kun til at se mønstret.",
-      "availability": {
-        "state": "ledig",
-        "from": "2026-12-21",
-        "to": "2026-12-31",
-        "spaces": "1 bil",
-        "detail": "Afhentning fra 2026-12-21T09:00:00, fremme senest 2026-12-31T22:00:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
-        "confidence": "direkte"
-      },
-      "yourPlan": "Hent 26. dec, aflever senest 27. dec (afhentning mulig 26. dec til 31. dec)",
-      "fit": "nej",
-      "fitReason": "Kræver svensk personnummer i profilen. Dansk kørekort (EØS) accepteres ifølge FAQ'en, men uden personnummer kan turen ikke bookes.",
       "period": {
         "id": "nytaar",
         "label": "Nytår"
@@ -1569,7 +1516,7 @@
         "to": "2026-12-29",
         "spaces": "1 bil",
         "detail": "Afhentning fra 2026-12-22T09:15:00, fremme senest 2026-12-29T16:30:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "direkte"
       },
       "yourPlan": "Hent 26. dec, aflever senest 27. dec (afhentning mulig 26. dec til 29. dec)",
@@ -1622,7 +1569,7 @@
         "to": "2026-12-29",
         "spaces": "1 bil",
         "detail": "Afhentning fra 2026-12-22T09:15:00, fremme senest 2026-12-29T16:30:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "direkte"
       },
       "yourPlan": "Hent 26. dec, aflever senest 27. dec (afhentning mulig 26. dec til 29. dec)",
@@ -1675,7 +1622,7 @@
         "to": "2026-12-28",
         "spaces": "1 bil",
         "detail": "Afhentning fra 2026-12-23T07:15:00, fremme senest 2026-12-28T07:15:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "direkte"
       },
       "yourPlan": "Hent 26. dec, aflever senest 27. dec (afhentning mulig 26. dec til 28. dec)",
@@ -1728,10 +1675,63 @@
         "to": "2026-12-28",
         "spaces": "1 bil",
         "detail": "Afhentning fra 2026-12-23T07:15:00, fremme senest 2026-12-28T07:24:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "direkte"
       },
       "yourPlan": "Hent 26. dec, aflever senest 27. dec (afhentning mulig 26. dec til 28. dec)",
+      "fit": "nej",
+      "fitReason": "Kræver svensk personnummer i profilen. Dansk kørekort (EØS) accepteres ifølge FAQ'en, men uden personnummer kan turen ikke bookes.",
+      "period": {
+        "id": "nytaar",
+        "label": "Nytår"
+      },
+      "periods": [
+        "nytaar"
+      ]
+    },
+    {
+      "id": "freerider-71491",
+      "source": "freerider-auto",
+      "provider": "Hertz",
+      "platform": "Hertz Freerider",
+      "url": "https://www.hertzfreerider.se/sv-se/",
+      "vehicle": "Volvo Xc40 B3 Fwd Aut Plus Dar",
+      "vehicleType": "sedan",
+      "sleeps": null,
+      "canSleepIn": false,
+      "imageUrl": null,
+      "route": "Karlsborg → Stockholm (Arlanda)",
+      "direction": "zone",
+      "zonePlace": "Karlsborg, ca. 240 km fra Danmark",
+      "zoneDistanceKm": 238,
+      "pickupCity": "Karlsborg",
+      "dropoffCity": "Stockholm (Arlanda)",
+      "pickupCountry": "SE",
+      "dropoffCountry": "SE",
+      "days": 1,
+      "price": "Gratis (0 kr.), første tank med",
+      "pricePerDay": 0,
+      "currency": "SEK",
+      "pricePerDayDKK": 0.0,
+      "totalCost": "0 kr. + bro og afgifter, som føreren betaler",
+      "fuel": "første tank med",
+      "kmLimit": "363 km",
+      "minAge": null,
+      "minAgeNote": "ikke bekræftet",
+      "licenseYears": null,
+      "youngDriverFee": "ikke bekræftet",
+      "bond": "500 SEK reserveres på kortet",
+      "notes": "Automatisk aflæst fra Hertz Freeriders åbne liste. Kun til at se mønstret.",
+      "availability": {
+        "state": "ledig-snaevert",
+        "from": "2026-12-28",
+        "to": "2026-12-28",
+        "spaces": "1 bil",
+        "detail": "Afhentning fra 2026-12-28T07:00:00, fremme senest 2026-12-28T22:45:00.",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
+        "confidence": "direkte"
+      },
+      "yourPlan": "Hent 28. dec, aflever senest 29. dec",
       "fit": "nej",
       "fitReason": "Kræver svensk personnummer i profilen. Dansk kørekort (EØS) accepteres ifølge FAQ'en, men uden personnummer kan turen ikke bookes.",
       "period": {
@@ -1781,7 +1781,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-26. Seneste aflevering 2027-05-01. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -1834,7 +1834,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 4 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -1887,7 +1887,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-26. Seneste aflevering 2027-04-24. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -1940,7 +1940,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 4 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -1993,7 +1993,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-26. Seneste aflevering 2027-04-24. Højst 4 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2046,7 +2046,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-09. Seneste aflevering 2027-05-08. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2099,7 +2099,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2152,7 +2152,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-09. Seneste aflevering 2027-05-08. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2205,7 +2205,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2258,7 +2258,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-08. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2311,7 +2311,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2364,7 +2364,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 6 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2417,7 +2417,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 5 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2470,7 +2470,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-26. Seneste aflevering 2027-04-24. Højst 4 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2523,7 +2523,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-26. Seneste aflevering 2027-05-01. Højst 6 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2576,7 +2576,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-04-02. Seneste aflevering 2027-05-01. Højst 3 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2629,7 +2629,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-19. Seneste aflevering 2027-04-17. Højst 6 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2682,7 +2682,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligste afhentning 2027-03-19. Seneste aflevering 2027-04-17. Højst 7 nætter. Kun udvalgte datoer er ledige. Seneste afhentning er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning, lejelængde og pris hos Indie Campers",
@@ -2735,7 +2735,7 @@
         "to": "2027-01-15",
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2027-01-02 til 2027-01-15. Lejelængde og mulig afhentning skal bekræftes.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, konkrete datoer skal bekræftes"
       },
       "yourPlan": "Bekræft afhentning og lejelængde hos Touring Cars",
@@ -2788,7 +2788,7 @@
         "to": "2026-12-27",
         "spaces": "1 bil, 5 sæder",
         "detail": "Turen skal ligge mellem 25. dec og 27. dec. Lejetid 48 timer. Opslaget udløber 27. dec kl. 18:00.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste"
       },
       "yourPlan": "Hent 26. dec, aflever senest 28. dec (afhentning mulig 26. dec til 27. dec)",
@@ -2843,7 +2843,7 @@
         "to": "2027-01-02",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-29. Skal hentes før 2027-01-02. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -2898,7 +2898,7 @@
         "to": "2027-01-02",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-29. Skal hentes før 2027-01-02. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -2953,7 +2953,7 @@
         "to": "2026-12-31",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-26. Skal hentes før 2026-12-31. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3008,7 +3008,7 @@
         "to": "2027-01-01",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-26. Skal hentes før 2027-01-01. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3063,7 +3063,7 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-24. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3118,7 +3118,7 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-23. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3173,7 +3173,7 @@
         "to": "2026-12-24",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-22. Skal hentes før 2026-12-24. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3228,7 +3228,7 @@
         "to": "2026-12-22",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-22. Skal hentes før 2026-12-22. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3283,7 +3283,7 @@
         "to": "2026-12-24",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-22. Skal hentes før 2026-12-24. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3338,7 +3338,7 @@
         "to": "2026-12-26",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-21. Skal hentes før 2026-12-26. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3393,7 +3393,7 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-21. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3448,7 +3448,7 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-19. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3503,7 +3503,7 @@
         "to": "2026-12-24",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-17. Skal hentes før 2026-12-24. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3558,67 +3558,12 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-16. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
       "fit": "ukendt",
       "fitReason": "Alderskravet er ikke oplyst. Pris, lejetid og accept af dansk kørekort skal bekræftes.",
-      "period": {
-        "id": "nytaar",
-        "label": "Nytår"
-      },
-      "periods": [
-        "nytaar"
-      ]
-    },
-    {
-      "id": "hjemferd-3781",
-      "source": "hjemferd-auto",
-      "provider": "Hjemferd",
-      "platform": "Hjemferd",
-      "url": "https://www.hjemferd.no/bil/3781/stavanger-bodo",
-      "vehicle": "Køretøj",
-      "vehicleType": "sedan",
-      "sleeps": null,
-      "canSleepIn": false,
-      "imageUrl": null,
-      "route": "Stavanger → Bodø",
-      "direction": "zone",
-      "zonePlace": "Stavanger, ca. 265 km fra Danmark",
-      "zoneDistanceKm": 266,
-      "pickupCity": "Stavanger",
-      "dropoffCity": "Bodø",
-      "pickupCountry": "NO",
-      "dropoffCountry": "NO",
-      "days": null,
-      "price": "Lejepris ikke bekræftet",
-      "pricePerDay": null,
-      "currency": null,
-      "pricePerDayDKK": null,
-      "totalCost": "Lejepris, lejetid og øvrige udgifter skal bekræftes",
-      "fuel": "Brændstof og strøm inkluderet",
-      "kmLimit": null,
-      "minAge": null,
-      "minAgeNote": "Bekræft førerkrav hos udbyderen",
-      "licenseYears": null,
-      "youngDriverFee": null,
-      "bond": null,
-      "notes": "Brændstof og strøm inkluderet. Vejafgifter inkluderet. Booking kræver konto og udbyderens godkendelse. Kræver kørekort B. 5 sæder. Gebyr ved udeblivelse 0 kr. ifølge kilden.",
-      "seats": 5,
-      "licenseClass": "B",
-      "availability": {
-        "state": "ukendt",
-        "from": "2026-12-14",
-        "to": "2026-12-20",
-        "spaces": "Ukendt",
-        "detail": "Ledig fra 2026-12-14. Skal hentes før 2026-12-20. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
-        "confidence": "liste, kræver udbyderens godkendelse"
-      },
-      "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
-      "fit": "nej",
-      "fitReason": "Afhentningsfristen ligger før søgevinduet. Alderskravet er ikke oplyst. Pris, lejetid og accept af dansk kørekort skal bekræftes.",
       "period": {
         "id": "nytaar",
         "label": "Nytår"
@@ -3668,7 +3613,7 @@
         "to": "2026-12-28",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-14. Skal hentes før 2026-12-28. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3723,7 +3668,7 @@
         "to": "2026-12-27",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-19. Skal hentes før 2026-12-27. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3778,7 +3723,7 @@
         "to": "2026-12-26",
         "spaces": "Ukendt",
         "detail": "Ledig fra 2026-12-19. Skal hentes før 2026-12-26. Lejetid og aflevering er ikke oplyst.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "liste, kræver udbyderens godkendelse"
       },
       "yourPlan": "Bekræft dato, pris, kørekort og lejetid hos udbyderen",
@@ -3832,7 +3777,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Tidligst 2026-11-20. Seneste dato i tabellens afleveringskolonne er 2027-02-28. Konkret afhentningsdag og lejetid skal bekræftes.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "tilbudstabel, kræver bekræftelse"
       },
       "yourPlan": "Indhent tilbud med slutpris, afhentningsdag og førerkrav",
@@ -3890,7 +3835,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-29 til 2027-01-05. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -3948,7 +3893,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-29 til 2027-01-05. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4006,7 +3951,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-29 til 2027-01-05. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4064,7 +4009,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-30 til 2027-01-06. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4122,7 +4067,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-30 til 2027-01-06. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4180,7 +4125,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-31 til 2027-01-07. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4238,7 +4183,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-31 til 2027-01-07. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4296,7 +4241,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2026-12-31 til 2027-01-07. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4354,7 +4299,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2027-01-04 til 2027-01-11. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4412,65 +4357,7 @@
         "to": null,
         "spaces": "Ukendt",
         "detail": "Rejseperiode 2027-01-04 til 2027-01-11. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
-        "confidence": "samleside, originalkilden skal bekræfte"
-      },
-      "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
-      "fit": "ukendt",
-      "fitReason": "Pris, førerkrav og konkret afhentningsdag mangler og skal bekræftes hos originalkilden. Søgeresultatet viser et overlap i rejseperioden.",
-      "period": {
-        "id": "nytaar",
-        "label": "Nytår"
-      },
-      "periods": [
-        "nytaar"
-      ]
-    },
-    {
-      "id": "camperrally-bd2d58ed806fdcdc2d56",
-      "source": "camperrally-auto",
-      "provider": "Roadsurfer",
-      "platform": "Camper Rally Map",
-      "url": "https://booking.roadsurfer.com/en/rally/pick?pickupdate=2027-01-04&returndate&startStation=77&endStation=3&currency=EUR&pickup_date=2027-01-04&return_date=2027-01-11",
-      "vehicle": "Camper",
-      "vehicleType": "campervan",
-      "sleeps": null,
-      "canSleepIn": true,
-      "imageUrl": null,
-      "route": "Gothenburg → Hamburg",
-      "direction": "zone",
-      "zonePlace": "Göteborg, ca. 65 km fra Danmark",
-      "zoneDistanceKm": 63,
-      "pickupCity": "Gothenburg",
-      "dropoffCity": "Hamburg",
-      "pickupCountry": "SE",
-      "dropoffCountry": "DE",
-      "days": null,
-      "price": "Pris ikke oplyst",
-      "pricePerDay": null,
-      "currency": null,
-      "pricePerDayDKK": null,
-      "totalCost": "Lejepris, lejetid og gebyrer skal bekræftes",
-      "fuel": null,
-      "kmLimit": null,
-      "minAge": null,
-      "minAgeNote": null,
-      "licenseYears": null,
-      "youngDriverFee": null,
-      "bond": null,
-      "notes": "Automatisk læst fra den offentlige MCP. Pris, sæder, alder og kørekortskrav er ikke oplyst. Originalkildens tilbud og kortet er linket. Ledighed skal bekræftes.",
-      "mapUrl": "https://camper.artems.net/?utm_source=mcp&station=rs%3A77&startDate=2027-01-04&endDate=2027-01-11",
-      "travelWindow": {
-        "from": "2027-01-04",
-        "to": "2027-01-11"
-      },
-      "availability": {
-        "state": "ukendt",
-        "from": null,
-        "to": null,
-        "spaces": "Ukendt",
-        "detail": "Rejseperiode 2027-01-04 til 2027-01-11. Et overlap er ikke en bekræftet afhentning i søgevinduet.",
-        "checkedAt": "2026-12-26T22:46:17+01:00",
+        "checkedAt": "2026-12-27T06:40:19+01:00",
         "confidence": "samleside, originalkilden skal bekræfte"
       },
       "yourPlan": "Bekræft afhentningsdag, pris og førerkrav hos originalkilden",
@@ -4822,7 +4709,7 @@
       "denmark": "ja, sider for Danmark og København, 0 opslag i Danmark og zonen 21. nov.",
       "note": "Største samleside for flyttebiler i Europa. Læses fra Europa-siden og lande-siderne for Danmark, Tyskland, Sverige, Norge, Holland og Polen (fra og til). API'et er lukket for robotter og bruges ikke. 1 EUR pr. dag plus bookinggebyr (99 EUR set 20. nov.).",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 0,
         "others": 3,
@@ -4843,10 +4730,10 @@
       "denmark": "nej, men stationer inden for 300 km (Hamborg, Berlin, Bremen, Hannover, Lübeck, Flensborg)",
       "note": "Campere til 129 EUR for op til 7 dage. 21. nov. var der ture til og fra Hamborg, Berlin og Bremen i vinduet. Bookingsiden er lukket for robotter, så ledigheden skal tjekkes ved at klikke.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 27,
-        "others": 235,
+        "others": 236,
         "hidden": null,
         "skipped": false,
         "partial": null
@@ -4864,7 +4751,7 @@
       "denmark": "ja, af og til (Kastrup til Göteborg i dec. 2025)",
       "note": "Svensk ordning med gratis ture, en tank med, aflevering samme dag. Aldersgrænse og kørekortsår står ved hver tur. Booking kræver en gratis konto.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 0,
         "others": 0,
@@ -4885,11 +4772,11 @@
       "denmark": "nej, men mange ture i Sverige og Norge inden for 300 km",
       "note": "Kan læses, men kræver svensk personnummer i profilen. Dansk kørekort (EØS) accepteres ifølge FAQ'en (hertzfreerider.se/page-data/faq/sv-se/page-data.json, 21. nov.). Uden personnummer kan turene ikke bookes. Kun de 5 ture tættest på vinduet vises, resten står som et tal.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 5,
-        "others": 47,
-        "hidden": 33,
+        "others": 51,
+        "hidden": 32,
         "skipped": false,
         "partial": null
       }
@@ -4917,7 +4804,7 @@
       "note": "1 euro-ture, næsten alle i Frankrig. Hele den offentlige liste læses side for side, højst 60 kald med mindst 2 sekunders pause. Opslag og booking kræver login.",
       "autoKey": "driiveme",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 1,
         "others": 135,
@@ -4953,10 +4840,10 @@
       "note": "Hele Europas liste læses fra indlejret JSON i de offentlige sider, højst 19 sider. Fra-prisens valuta og konkrete afhentningsdatoer fremgår ikke. De bekræftes manuelt. Dagens ture ligger i foråret 2027.",
       "autoKey": "indiecampers",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 18,
-        "others": 40,
+        "others": 39,
         "hidden": null,
         "skipped": false,
         "partial": null
@@ -4974,7 +4861,7 @@
       "note": "Tilbud læses fra offentlige HTML-kort. Dagsprisen er oplyst, men lejelængde, konkrete datoer og fast stationsgebyr skal bekræftes.",
       "autoKey": "touringcars",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 1,
         "others": 4,
@@ -5072,15 +4959,15 @@
       "denmark": "Norske ruter med blandt andet Oslo, Drammen og Larvik i zonen. Begge ender kontrolleres.",
       "note": "Kortene viser afhentningsfrist, sæder, kørekortsklasse og inkluderede udgifter. Nogle biler kræver BE. Pris, lejetid og dansk kørekort skal bekræftes hos udbyderen. Booking kræver konto og udbyderens godkendelse.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
-        "count": 18,
-        "others": 4,
+        "count": 17,
+        "others": 3,
         "hidden": null,
         "skipped": false,
         "partial": null,
-        "total": 22,
-        "inZone": 18,
+        "total": 20,
+        "inZone": 17,
         "duplicates": 0,
         "calls": 2
       }
@@ -5097,7 +4984,7 @@
       "denmark": "Oslo ligger i zonen. Tilbudstabellen har en tur fra Oslo til Tromsø.",
       "note": "Beløbet i tabellen er en rabat fra normalprisen. Slutpris, konkret afhentningsdag og førerkrav kræver et tilbud fra udlejeren. Derfor er vurderingen ukendt.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
         "count": 1,
         "others": 0,
@@ -5122,16 +5009,16 @@
       "denmark": "Begge ender kontrolleres mod Danmark og zonen.",
       "note": "Offentlig MCP uden konto. Kun læseopslag bruges. Dubletter fra Roadsurfer, Indie Campers og Imoova fjernes på rute og første dato. Pris, førerkrav og konkret afhentning skal bekræftes hos originalkilden. Et rejseoverlap bekræfter ikke afhentning i vinduet.",
       "lastCheck": {
-        "ts": "2026-12-26T22:46:17+01:00",
+        "ts": "2026-12-27T06:40:19+01:00",
         "ok": true,
-        "count": 11,
-        "others": 72,
+        "count": 10,
+        "others": 75,
         "hidden": null,
         "skipped": false,
-        "partial": "delvist læst (kun 100 af 139 opslag blev returneret)",
-        "total": 139,
-        "inZone": 28,
-        "duplicates": 17,
+        "partial": "delvist læst (kun 100 af 141 opslag blev returneret)",
+        "total": 141,
+        "inZone": 25,
+        "duplicates": 15,
         "calls": 2
       }
     }
@@ -5175,10 +5062,6 @@
     }
   ],
   "log": [
-    {
-      "ts": "2026-12-14T14:58:22+01:00",
-      "summary": "Automatisk tjek (Imoova 1 med Danmark eller zonen og 16 andre, Roadsurfer Rally 20 med Danmark eller zonen og 155 andre, DriveBack 6 med Danmark eller zonen og 2 andre, Hertz Freerider 5 med Danmark eller zonen (82 flere ikke vist) og 79 andre, Indie Campers 20 med Danmark eller zonen og 41 andre, Touring Cars Flash Deals 2 med Danmark eller zonen og 5 andre, DriiveMe 1 med Danmark eller zonen og 503 andre, Hjemferd 11 med Danmark eller zonen og 3 andre, Norway Campers 1 med Danmark eller zonen og 0 andre, Camper Rally Map 15 med Danmark eller zonen og 81 andre). uafklaret tilbud fra Hjemferd. Elbil (Oslo - Helsfyr → Ålesund, lejetid ikke bekræftet, Lejepris ikke bekræftet, afhentning 2026-12-21 til 2026-12-27) · uafklaret tilbud fra Hjemferd. Elbil (Oslo → Mo I Rana, lejetid ikke bekræftet, Lejepris ikke bekræftet, afhentning 2026-12-14 til 2026-12-21) · uafklaret tilbud fra Camper Rally Map. Camper (Marburg → Bremen, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Hamburg → Valencia, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Linz → Berlin, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · 10 nye opslag, der ikke opfylder kravene · ændret hos Imoova. 2 Berth Campervan, nu nej, 2026-12-14 til 2026-12-22 · væk fra Roadsurfer Rally. Couple Cottage (Bremen → Malaga) · væk fra Roadsurfer Rally. Road House (Hamburg → Valencia) · væk fra Roadsurfer Rally. Couple Cottage (Wien → Berlin-Schönefeld) · væk fra Roadsurfer Rally. Road House (Wien-Süd → Berlin-Schönefeld) · væk fra Hertz Freerider. Ford Tourneo Aut Phev 9Pax (Landvetter → Sälen) · væk fra Hjemferd. Personbil (Arendal → Oslo) · væk fra Hjemferd. Varevogn (Sandnes → Oslo) · Camper Rally Map delvist læst (kun 100 af 105 opslag blev returneret)"
-    },
     {
       "ts": "2026-12-15T13:00:13+01:00",
       "summary": "Automatisk tjek (Imoova 1 med Danmark eller zonen og 14 andre, Roadsurfer Rally 27 med Danmark eller zonen og 242 andre, DriveBack 9 med Danmark eller zonen og 2 andre, Hertz Freerider 5 med Danmark eller zonen (56 flere ikke vist) og 84 andre, Indie Campers 20 med Danmark eller zonen og 41 andre, Touring Cars Flash Deals 2 med Danmark eller zonen og 4 andre, DriiveMe 1 med Danmark eller zonen og 521 andre, Hjemferd 11 med Danmark eller zonen og 3 andre, Norway Campers 1 med Danmark eller zonen og 0 andre, Camper Rally Map 12 med Danmark eller zonen og 77 andre). tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Hamburg → Nantes, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Berlin-Schönefeld → Madrid, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Hamburg → Toulouse, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Camper Cabin Deluxe (Berlin-Schönefeld → Barcelona, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Sunrise Suite (Hamburg → Bordeaux, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Hamburg → Venedig, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Beach Hostel (Marburg → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Couple Cottage (Wien → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Couple Cottage (Graz → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-21 til 2026-12-21) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Wien-Süd → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-23 til 2026-12-23) · tilbud tæt på kravene fra Roadsurfer Rally. Road House (Linz → Berlin, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-23 til 2026-12-23) · tilbud tæt på kravene fra Roadsurfer Rally. Road House (Wien-Süd → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-24 til 2026-12-24) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Graz → Bremen, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-24 til 2026-12-24) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Linz → Berlin, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-24 til 2026-12-24) · tilbud tæt på kravene fra Roadsurfer Rally. Surfer Suite (Graz → Flensburg, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-24 til 2026-12-24) · NYT tilbud fra Roadsurfer Rally. Cozy Cottage (Wien-Süd → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-28 til 2026-12-28) · tilbud tæt på kravene fra Roadsurfer Rally. Beach Hostel (Antwerpen → Flensburg, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-23 til 2026-12-23) · NYT tilbud fra Roadsurfer Rally. Camper Castle (Brüssel → Hamburg Flughafen, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2027-01-25 til 2027-01-25) · tilbud tæt på kravene fra Roadsurfer Rally. Camper Cabin (Lyon → Berlin-Schönefeld, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-24 til 2026-12-24) · NYT tilbud fra Roadsurfer Rally. Family Finca (Toulouse → Hannover, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2026-12-28 til 2026-12-28) · uafklaret tilbud fra Hjemferd. Personbil (Oslo → Molde, lejetid ikke bekræftet, Lejepris ikke bekræftet, afhentning 2026-12-20 til 2026-12-24) · uafklaret tilbud fra Camper Rally Map. Camper (Berlin-Schönefeld → Madrid, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Gothenburg → Hamburg, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Malmo → Berlin-Schönefeld, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Malmo → Hamburg, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Stockholm → Hamburg, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · 8 nye opslag, der ikke opfylder kravene · ændret hos Imoova. 2 Berth Campervan, nu nej, 2026-12-15 til 2026-12-22 · væk fra Roadsurfer Rally. Couple Cottage (Bremen → Malaga) · væk fra Roadsurfer Rally. Family Finca (Berlin-Schönefeld → Madrid) · væk fra Roadsurfer Rally. Road House (Berlin-Schönefeld → Sevilla) · væk fra Roadsurfer Rally. Couple Cottage (Wien → Berlin-Schönefeld) · væk fra Roadsurfer Rally. Couple Cottage (Graz → Berlin-Schönefeld) · væk fra Roadsurfer Rally. Surfer Suite (Wien-Süd → Berlin-Schönefeld) · væk fra Roadsurfer Rally. Road House (Linz → Berlin) · væk fra Roadsurfer Rally. Road House (Wien-Süd → Berlin-Schönefeld) · væk fra Roadsurfer Rally. Surfer Suite (Graz → Bremen) · væk fra Roadsurfer Rally. Surfer Suite (Linz → Berlin) · væk fra Roadsurfer Rally. Surfer Suite (Graz → Flensburg) · væk fra Roadsurfer Rally. Surfer Suite (Wien-Süd → Berlin) · væk fra Roadsurfer Rally. Beach Hostel (Antwerpen → Flensburg) · væk fra Roadsurfer Rally. Family Finca (Toulouse → Hannover) · væk fra Roadsurfer Rally. Family Finca (Aix-Marseille → Berlin) · væk fra Hertz Freerider. Proace Electric Van (OSLO → BERGEN) · væk fra Hertz Freerider. Proace Electric Van (OSLO → BLOMSTERDALEN) · væk fra Hertz Freerider. Ford Transit 12M3 Vare Diesel (GARDERMOEN → TRONDHEIM) · væk fra Hjemferd. Elbil (Oslo - Helsfyr → Ålesund) · væk fra Camper Rally Map. Camper (Berlin-Schönefeld → Barcelona) · væk fra Camper Rally Map. Camper (Berlin-Schönefeld → Madrid) · væk fra Camper Rally Map. Camper (Hamburg → Bordeaux) · væk fra Camper Rally Map. Camper (Hamburg → Nantes) · væk fra Camper Rally Map. Camper (Hamburg → Toulouse) · væk fra Camper Rally Map. Camper (Hamburg → Venice) · væk fra Camper Rally Map. Camper (Marburg → Bremen) · væk fra Camper Rally Map. Camper (Linz → Berlin) · Camper Rally Map delvist læst (kun 100 af 239 opslag blev returneret)"
@@ -5334,27 +5217,31 @@
     {
       "ts": "2026-12-26T22:46:17+01:00",
       "summary": "Automatisk tjek (Imoova 0 med Danmark eller zonen og 3 andre, Roadsurfer Rally 27 med Danmark eller zonen og 235 andre, DriveBack 0 med Danmark eller zonen og 0 andre, Hertz Freerider 5 med Danmark eller zonen (33 flere ikke vist) og 47 andre, Indie Campers 18 med Danmark eller zonen og 40 andre, Touring Cars Flash Deals 1 med Danmark eller zonen og 4 andre, DriiveMe 1 med Danmark eller zonen og 135 andre, Hjemferd 18 med Danmark eller zonen og 4 andre, Norway Campers 1 med Danmark eller zonen og 0 andre, Camper Rally Map 11 med Danmark eller zonen og 72 andre). uafklaret tilbud fra Hjemferd. SUV (Bergen → Oslo, lejetid ikke bekræftet, Lejepris ikke bekræftet, afhentning 2026-12-29 til 2027-01-02) · uafklaret tilbud fra Hjemferd. Køretøj (Sandnes → Oslo, lejetid ikke bekræftet, Lejepris ikke bekræftet, afhentning 2026-12-29 til 2027-01-02) · uafklaret tilbud fra Camper Rally Map. Camper (Gothenburg → Cologne-Bonn, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · uafklaret tilbud fra Camper Rally Map. Camper (Gothenburg → Hamburg, lejetid ikke bekræftet, Pris ikke oplyst, afhentningsdag ikke bekræftet) · væk fra Hjemferd. Personbil (Egersund → Oslo) · Camper Rally Map delvist læst (kun 100 af 139 opslag blev returneret)"
+    },
+    {
+      "ts": "2026-12-27T06:40:19+01:00",
+      "summary": "Automatisk tjek (Imoova 0 med Danmark eller zonen og 3 andre, Roadsurfer Rally 27 med Danmark eller zonen og 236 andre, DriveBack 0 med Danmark eller zonen og 0 andre, Hertz Freerider 5 med Danmark eller zonen (32 flere ikke vist) og 51 andre, Indie Campers 18 med Danmark eller zonen og 39 andre, Touring Cars Flash Deals 1 med Danmark eller zonen og 4 andre, DriiveMe 1 med Danmark eller zonen og 135 andre, Hjemferd 17 med Danmark eller zonen og 3 andre, Norway Campers 1 med Danmark eller zonen og 0 andre, Camper Rally Map 10 med Danmark eller zonen og 75 andre). NYT tilbud fra Roadsurfer Rally. Sunrise Suite (Hamburg → Bordeaux, 7 dage, 129 EUR for hele turen, op til 7 dage, afhentning 2027-01-04 til 2027-01-04) · 1 nye opslag, der ikke opfylder kravene · væk fra Roadsurfer Rally. Surfer Suite (Köln-Bonn → Bremen) · væk fra Hertz Freerider. Toyota Bz4X 64Kwh 4Wd Aut El (GARDERMOEN → SOGNDAL) · væk fra Hjemferd. Køretøj (Stavanger → Bodø) · væk fra Camper Rally Map. Camper (Gothenburg → Hamburg) · Camper Rally Map delvist læst (kun 100 af 141 opslag blev returneret)"
     }
   ],
   "watch": [
     {
       "name": "Just go, flyttetilbud",
       "url": "https://www.justgo.uk.com/one-way-relocate.html",
-      "checkedAt": "2026-12-26T22:46:17+01:00",
+      "checkedAt": "2026-12-27T06:40:19+01:00",
       "status": "uændret",
       "detail": "Ingen ændring siden sidste tjek."
     },
     {
       "name": "returbil.no",
       "url": "https://returbil.no/",
-      "checkedAt": "2026-12-26T22:46:17+01:00",
+      "checkedAt": "2026-12-27T06:40:19+01:00",
       "status": "uændret",
       "detail": "Ingen ændring siden sidste tjek."
     },
     {
       "name": "Europcar Danmark, gebyrer",
       "url": "https://www.europcar.dk/info/en/prices-and-fees",
-      "checkedAt": "2026-12-26T22:46:17+01:00",
+      "checkedAt": "2026-12-27T06:40:19+01:00",
       "status": "uændret",
       "detail": "Ingen ændring siden sidste tjek."
     }
